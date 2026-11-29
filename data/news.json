@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-11-29T13:19:02Z",
-  "last_success_at": "2026-11-29T13:19:02Z",
+  "updated_at": "2026-11-29T21:43:51Z",
+  "last_success_at": "2026-11-29T21:43:51Z",
   "retention_days": 7,
   "sources": [
     {
@@ -16,10 +16,10 @@
       "publisher_id": "ithome",
       "status": "ok",
       "feed_items": 60,
-      "accepted": 7,
-      "skipped": 53,
-      "last_success_at": "2026-11-29T13:19:02Z",
-      "last_attempt_at": "2026-11-29T13:19:02Z"
+      "accepted": 8,
+      "skipped": 52,
+      "last_success_at": "2026-11-29T21:43:51Z",
+      "last_attempt_at": "2026-11-29T21:43:51Z"
     },
     {
       "id": "ifanr",
@@ -35,8 +35,8 @@
       "feed_items": 20,
       "accepted": 1,
       "skipped": 19,
-      "last_success_at": "2026-11-29T13:19:02Z",
-      "last_attempt_at": "2026-11-29T13:19:02Z"
+      "last_success_at": "2026-11-29T21:43:51Z",
+      "last_attempt_at": "2026-11-29T21:43:51Z"
     },
     {
       "id": "apple",
@@ -53,8 +53,8 @@
       "feed_items": 20,
       "accepted": 0,
       "skipped": 20,
-      "last_success_at": "2026-11-29T13:19:02Z",
-      "last_attempt_at": "2026-11-29T13:19:02Z"
+      "last_success_at": "2026-11-29T21:43:51Z",
+      "last_attempt_at": "2026-11-29T21:43:51Z"
     },
     {
       "id": "openai",
@@ -71,8 +71,8 @@
       "feed_items": 1430,
       "accepted": 8,
       "skipped": 1422,
-      "last_success_at": "2026-11-29T13:19:02Z",
-      "last_attempt_at": "2026-11-29T13:19:02Z"
+      "last_success_at": "2026-11-29T21:43:51Z",
+      "last_attempt_at": "2026-11-29T21:43:51Z"
     },
     {
       "id": "geekpark",
@@ -88,8 +88,8 @@
       "feed_items": 30,
       "accepted": 2,
       "skipped": 28,
-      "last_success_at": "2026-11-29T13:19:02Z",
-      "last_attempt_at": "2026-11-29T13:19:02Z"
+      "last_success_at": "2026-11-29T21:43:51Z",
+      "last_attempt_at": "2026-11-29T21:43:51Z"
     }
   ],
   "disabled_sources": [
@@ -172,6 +172,74 @@
   ],
   "news": [
     {
+      "id": "rss-e3a51dbe3d77ab2a3a4b",
+      "title": "OpenAI CEO 奥尔特曼被玩家恶搞进游戏：挨家挨户“偷”内存",
+      "published": "2026-11-29T15:03:27Z",
+      "company": "OpenAI",
+      "companies": [
+        "OpenAI"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/034/243.htm",
+      "summary": "IT之家 11 月 29 日消息，据科技媒体 Tom's Hardware 昨天报道，玩家 CKx 最近在 itch.io 平台上架了《RAM Altman》游戏。你将在游戏中扮演 OpenAI CEO 萨姆 · 奥尔特曼的恶搞形象，挨家挨户偷走内存，目标是提高 RAM Altman 每个季度的业绩。 据介绍，这款游戏采用等距视角和像素美术风格，如果玩家被汽车撞到，就会掉落一部分内存，这些内存可能会被加入工会的地精偷走。 这款游戏还藏着许多小彩蛋和恶搞内容。例如玩家可以打开一台笔记本电脑、阅读服务条款并诱导用户同意捐出自己的内存，或者关掉智能冰箱上的广告、将所有受害者的照片上传到云端。 IT之家从原报道获悉，这款游戏的作者 CKx 承认自己在创作中使用了生成式 AI，甚至连游戏说明也采用了诙谐的写法：“所有内容…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-11-29T21:43:51Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-0763e264c6e46ee4ea81",
+      "title": "阿里 Qoder IDE V1.42 手机远程控制回归：手机能看进度、点确认、追加指令，目前仅支持 iOS",
+      "published": "2026-11-29T14:48:38Z",
+      "company": "阿里巴巴",
+      "companies": [
+        "阿里巴巴",
+        "苹果"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/034/241.htm",
+      "summary": "IT之家 11 月 29 日消息，阿里 Qoder 今日宣布，Qoder IDE V1.42 更新后，Qoder 移动端现在也可以远程遥控 IDE 里的任务了。离开电脑后，手机上随时能看进度、点确认、追加指令，也可以新建或停掉任务。 IT之家注：Qoder IDE 是阿里巴巴推出的 AI 编程 IDE，为 Qoder 产品矩阵的组成部分。 据介绍，之前 Qoder IDE 的移动端远程控制只做在 Quest 视窗里。Quest 视窗下线后，这项功能也就跟着下线了。这次 V1.42 把移动端远程控制重新加回 Qoder IDE。 把 Qoder IDE 升级到 V1.42、Qoder Mobile 升级到 1.48.0 及以上（目前仅支持 iOS），在 IDE「设置 > 移动端」里打开远程控制和保持唤醒就能用。",
+      "summary_status": "source",
+      "fetched_at": "2026-11-29T21:43:51Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-2e69733c9d8f5f21a0de",
+      "title": "12 月新机曝光：含 vivo S70 系列、小米 18、华为 nova 17 系列、荣耀 X90 Pro Max 等",
+      "published": "2026-11-29T14:06:02Z",
+      "company": "小米",
+      "companies": [
+        "小米",
+        "华为"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/034/230.htm",
+      "summary": "IT之家 11 月 29 日消息，博主 @体验more 今日曝光了预计将于 12 月发布的新款手机。 IT之家汇总如下： vivo S70 系列：骁龙 8s，90W 快充，LYT610 旗舰级潜望长焦，“闪光外挂”「人像套装」，田曦薇代言 小米 18：无背屏无防窥的小米 18 Pro 华为 nova 17 系列：麒麟 8 系 + 200MP 超大底影像 荣耀 X90 Pro Max：90W + 13300mAh 额定，电池容量再创新高 星芒 OSTA O1：7 英寸 1.5K 四微曲，麒麟 9020 系 OPPO A7 Ultra：12000mAh 级别大电池 一加 Turbo 7 系列：骁龙 8 Gen 5 + 全局 165Hz + 200MP 大底影像 REDMI Note 18 系列（大概率） 相关阅读：…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-11-29T21:43:51Z",
+      "kind": "rss",
+      "report_type": "unconfirmed"
+    },
+    {
       "id": "rss-6ce8025c1d7797225887",
       "title": "深蓝汽车邓承浩谈华为乾崑智驾和星驰辅助驾驶差异：定位略有不同，但资源共享、流程质量同标",
       "published": "2026-11-29T12:43:21Z",
@@ -189,7 +257,7 @@
       "url": "https://www.ithome.com/1/034/213.htm",
       "summary": "IT之家 11 月 29 日消息，在 11 月 26 日晚的 2026 华为乾崑生态大会上，华为智能汽车解决方案 BU CEO 靳玉志正式发布了华为星驰辅助驾驶系统。 IT之家注意到，深蓝汽车董事长邓承浩在 27 日发布视频，就乾崑和星驰的区别、AI 激光版老车主后续安排等问题进行了解答。 邓承浩表示，乾崑是面向自动驾驶的解决方案，星驰则是专注辅助驾驶的解决方案，两者定位略有不同，但资源共享、流程质量同标。 功能方面，华为星驰辅助驾驶支持高速领航驾驶辅助、全场景辅助泊车、全维防碰撞系统等能力。 根据规划，已经和即将购买的 S07 AI 激光版和 L07 AI 激光版的用户，明年均会通过 OTA，免费迭代升级至星驰智能辅助驾驶系统。 据IT之家从华为官方了解到的信息，星驰辅助驾驶与乾崑智驾技术同源、资源共享：将采…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-11-29T13:19:02Z",
+      "fetched_at": "2026-11-29T21:43:51Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -211,7 +279,7 @@
       "url": "https://www.ithome.com/1/034/210.htm",
       "summary": "IT之家 11 月 29 日消息，博主 @熊猫很禿然 今日曝光小米 REDMI Turbo 6 Max 手机部分配置，并称其为“第一款 7 英寸偏旗舰配置的手机”。 据其爆料，该机搭载 7 英寸显示屏并匹配 2K 超窄边框，配备天玑 9 系处理器、对称扬声器，内置 11000mAh 大电池。 据另一位博主 @数码闲聊站 此前爆料，某厂子系测试了 4 台 7 英寸大屏 + 万级大电池，包含有 2nm 旗舰机，预计明年上半年都能见到。当时，外界推测该系列机型为小米 REDMI 旗下。 目前在售的旗舰手机中，小米 17 Ultra、华为 Mate 80 Pro Max、苹果 iPhone 17 Pro Max 等均配备 6.9 英寸大屏。结合目前的爆料来看，近期市场有望出现多款大屏新机，喜欢大屏手机的用户可以关注IT…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-11-29T13:19:02Z",
+      "fetched_at": "2026-11-29T21:43:51Z",
       "kind": "rss",
       "report_type": "unconfirmed"
     },
@@ -233,7 +301,7 @@
       "url": "https://www.ithome.com/1/034/174.htm",
       "summary": "IT之家 11 月 29 日消息，广汽埃安今日宣布，开启 Ray7 首批车主交付。 据IT之家此前报道，11 月 12 日，广汽埃安 Ray 7 上市，定价 12.38 万元起，上市限时价 11.47 万元起： 车型版本 原价 上市限时价 530 后驱驾趣版 12.38 万元 11.47 万元 530 后驱激光版 13.38 万元 12.47 万元 702 后驱驾趣宁德版 13.38 万元 12.47 万元 702 后驱激光宁德版 14.38 万元 13.47 万元 702 后驱 EMB 激光宁德版 15.38 万元 14.47 万元 新车长宽高为 4960×1900×1455mm，轴距 2920mm，采用低趴宽体设计，风阻系数低至 0.22Cd，面向年轻市场打造；座舱配备高通骁龙 8295P 座舱芯片，搭载 …",
       "summary_status": "excerpt",
-      "fetched_at": "2026-11-29T13:19:02Z",
+      "fetched_at": "2026-11-29T21:43:51Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -255,7 +323,7 @@
       "url": "https://www.ithome.com/1/034/153.htm",
       "summary": "IT之家 11 月 29 日消息，Telegram 创始人兼 CEO 帕维尔 · 杜罗夫前天在 X 平台发文称，他们正在向所有旧版苹果 iOS 系统用户发送警告，敦促这些用户尽快更新系统，并警告称“你的 iOS 版本哪怕只落后一点，所有数据都可能面临风险。仅仅打开一个网站，你的设备就可能被黑客入侵。” 杜罗夫分享的一张截图显示，Telegram 官方账号向用户发送了警告信息，称用户当前使用的 iOS 版本已经过时，存在安全漏洞，可能危及数据和账户安全。 同时，币安联合创始人赵长鹏近日在 X 平台表示，使用 iOS 18.4 至 iOS 18.7 系统的用户，将在币安生态系统中的大多数应用和网站上看到安全警告弹窗。赵长鹏还呼吁其他加密货币应用采取类似措施。 谷歌威胁情报团队（IT之家注：Google Threat…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-11-29T13:19:02Z",
+      "fetched_at": "2026-11-29T21:43:51Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -277,7 +345,7 @@
       "url": "https://www.ithome.com/1/034/147.htm",
       "summary": "IT之家 11 月 29 日消息，长期关注国内手机市场份额的博主 @RD观测 今日分享了华为折叠屏手机的销量情况：截至 2026 W46（IT之家注：11 月 9 日-11 月 15 日），华为 Pura X Max 约 68.3 万台、Pura X Max 典藏版约 58.7 万台。 从数据来看，华为 Pura X Max 系列大阔折叠手机的总销量约破 127 万台。值得一提的是，普通版与典藏版拉开了约 10 万台的差距（典藏版的销量此前长期高于普通版，在 W40 时期，普通版完成反超）。 参考IT之家此前报道，行业首款横向阔折叠手机 —— 华为 Pura X Max 已于今年 4 月 25 日 10:08 开售，全系搭载麒麟 9030 Pro 旗舰处理器，定价 10999 元起。 标准版 12GB+256G…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-11-29T13:19:02Z",
+      "fetched_at": "2026-11-29T21:43:51Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1290,7 +1358,7 @@
       "url": "https://www.ifanr.com/1695926",
       "summary": "穿西装的方盒子。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-11-29T13:19:02Z",
+      "fetched_at": "2026-11-29T21:43:51Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -3405,7 +3473,7 @@
       "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
       "summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
       "summary_status": "source",
-      "fetched_at": "2026-11-29T13:19:02Z",
+      "fetched_at": "2026-11-29T21:43:51Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -3539,7 +3607,7 @@
       "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
       "summary": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
       "summary_status": "source",
-      "fetched_at": "2026-11-29T13:19:02Z",
+      "fetched_at": "2026-11-29T21:43:51Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -3671,7 +3739,7 @@
       "url": "http://www.geekpark.net/news/374417",
       "summary": "随着 iOS 27.2 的更新，中国大陆用户日盼夜盼的苹果智能，终于露出了一小手，但各种原因吧，仍然是犹抱琵琶半遮面。 如果对消费电子看得比较多的同学，可能会感到现在手机 AI 比较割裂。既有大厂在一点点摸索，上了 AI，但是散落在键盘、录音、文字记录、笔记等等各个功能之中；然后也有来自字节、阶跃这样的挑战者，走的是 Rabbit R1 的路子，想用一个 AI 助手，一杆子捅到底，然后被互联网大厂南墙撞得头破血流。 星芒 OSTA O1 Pro 采用了阔直板形式｜图片来源：极客公园 历史肯定是要发展的，但道路无疑注定是曲折的，先进的技术，未必总是一开始就能势如破竹。 极客公园最近试用了华为刚刚曝光的新品牌，华为星芒OSTA 的首款产品——华为星芒 OSTA O1 Pro，从这台手机上，我们或许看到，大厂在手机 …",
       "summary_status": "excerpt",
-      "fetched_at": "2026-11-29T13:19:02Z",
+      "fetched_at": "2026-11-29T21:43:51Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -3893,7 +3961,7 @@
       "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
       "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
       "summary_status": "source",
-      "fetched_at": "2026-11-29T13:19:02Z",
+      "fetched_at": "2026-11-29T21:43:51Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -3915,7 +3983,7 @@
       "url": "https://openai.com/business/customer-stories/ifood",
       "summary": "",
       "summary_status": "missing",
-      "fetched_at": "2026-11-29T13:19:02Z",
+      "fetched_at": "2026-11-29T21:43:51Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -3937,7 +4005,7 @@
       "url": "https://openai.com/business/customer-stories/intentful-dots",
       "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
       "summary_status": "source",
-      "fetched_at": "2026-11-29T13:19:02Z",
+      "fetched_at": "2026-11-29T21:43:51Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -4029,7 +4097,7 @@
       "url": "https://openai.com/index/introducing-shirudo",
       "summary": "OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches.",
       "summary_status": "source",
-      "fetched_at": "2026-11-29T13:19:02Z",
+      "fetched_at": "2026-11-29T21:43:51Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -4051,7 +4119,7 @@
       "url": "http://www.geekpark.net/news/374374",
       "summary": "11 月 19 日，财联社援引供应链人士的消息称，富士康旗下的富智康已经拿到 OpenAI 手机的组装订单，首款产品有望在 2027 年底或 2028 年面市。OpenAI 至今没有确认自己在做手机，但从今年 4 月起，围绕这台手机的供应链消息就没有断过。 而在中国，一家 AI 公司的手机其实已经卖到了第二代，这就是豆包手机。只不过在这台手机上，让助手帮你叫一辆车已经不算难事，但想让它接着给朋友回一条「我上车了」的微信，目前还做不到。 按曹操出行公布的用法，看到想去的地方，按一下手机侧面的 AI 键，豆包就能认出屏幕上的地址，路线和车型也都可以在对话里选。但等你上了车，它却没办法替你在微信里点下「发送」。 车之所以叫得到，是因为曹操出行把服务直接接给了豆包。微信并没有这么做：它和淘宝、美团一起，被列在豆包手机助…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-11-29T13:19:02Z",
+      "fetched_at": "2026-11-29T21:43:51Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -4323,7 +4391,7 @@
       "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
       "summary": "Richpanel uses GPT-6 Astra and GPT-6.1 Sol to equip its AI support agents with tools and procedures, and GPT-6 Luna for their conversations.",
       "summary_status": "source",
-      "fetched_at": "2026-11-29T13:19:02Z",
+      "fetched_at": "2026-11-29T21:43:51Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -4345,7 +4413,7 @@
       "url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
       "summary": "Watch OpenAI’s Stacey Wang and Craig Bruney, Mary O’Carroll of LECG, and Cooley’s Richard Segal explore how AI can help in-house legal teams connect business context, build reusable workflows and get more from outside counsel.",
       "summary_status": "source",
-      "fetched_at": "2026-11-29T13:19:02Z",
+      "fetched_at": "2026-11-29T21:43:51Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -4704,28 +4772,6 @@
       "summary": "更多的新品，也不能消除苹果的 AI 焦虑 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
       "fetched_at": "2026-11-25T00:40:13Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-e3a546ca47929044085c",
-      "title": "Oracle：已确保履行与 OpenAI 合同全部所需资金",
-      "published": "2026-11-22T14:24:17Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/030/715.htm",
-      "summary": "IT之家 11 月 22 日消息，Oracle（甲骨文）当地时间本月 20 日表示，该企业已在本月初筹集到了履行与 OpenAI 交易的全部所需资金，与供应商进行的任何进一步私下讨论仅为补充选项。 ▲ Abilene Oracle 称其与 OpenAI 在 AI 基础设施合作方面的进展迅速：位于美国得克萨斯州 Abilene 的园区已用于 GPT-6 Astra 的训练，整体接近完工；下一个 GW 级项目 Shackelford 已获得所有许可；NVIDIA Vera Rubin 机架交付工作正按计划进行，预计将在未来几周内完成。 ▲ Shackelford 该企业仍预计可在 FY2028H2 实现正的自由现金流，目标是在 FY2029 实现超过 300 亿美元（IT之家注：现汇率约合 2,008 亿元人民币）…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-11-23T02:42:04Z",
       "kind": "rss",
       "report_type": "report"
     }
