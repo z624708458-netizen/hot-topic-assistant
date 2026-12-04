@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-03T07:06:59Z",
-  "last_success_at": "2026-12-03T07:06:59Z",
+  "updated_at": "2026-12-04T06:49:58Z",
+  "last_success_at": "2026-12-04T06:49:58Z",
   "retention_days": 7,
   "sources": [
     {
@@ -16,10 +16,10 @@
       "publisher_id": "ithome",
       "status": "ok",
       "feed_items": 60,
-      "accepted": 14,
-      "skipped": 46,
-      "last_success_at": "2026-12-03T07:06:59Z",
-      "last_attempt_at": "2026-12-03T07:06:59Z"
+      "accepted": 17,
+      "skipped": 43,
+      "last_success_at": "2026-12-04T06:49:58Z",
+      "last_attempt_at": "2026-12-04T06:49:58Z"
     },
     {
       "id": "ifanr",
@@ -33,10 +33,10 @@
       "publisher_id": "ifanr",
       "status": "ok",
       "feed_items": 20,
-      "accepted": 3,
-      "skipped": 17,
-      "last_success_at": "2026-12-03T07:06:59Z",
-      "last_attempt_at": "2026-12-03T07:06:59Z"
+      "accepted": 6,
+      "skipped": 14,
+      "last_success_at": "2026-12-04T06:49:58Z",
+      "last_attempt_at": "2026-12-04T06:49:58Z"
     },
     {
       "id": "apple",
@@ -53,8 +53,8 @@
       "feed_items": 20,
       "accepted": 0,
       "skipped": 20,
-      "last_success_at": "2026-12-03T07:06:59Z",
-      "last_attempt_at": "2026-12-03T07:06:59Z"
+      "last_success_at": "2026-12-04T06:49:58Z",
+      "last_attempt_at": "2026-12-04T06:49:58Z"
     },
     {
       "id": "openai",
@@ -68,11 +68,11 @@
       "enabled": true,
       "publisher_id": "openai",
       "status": "ok",
-      "feed_items": 1441,
-      "accepted": 11,
+      "feed_items": 1444,
+      "accepted": 14,
       "skipped": 1430,
-      "last_success_at": "2026-12-03T07:06:59Z",
-      "last_attempt_at": "2026-12-03T07:06:59Z"
+      "last_success_at": "2026-12-04T06:49:58Z",
+      "last_attempt_at": "2026-12-04T06:49:58Z"
     },
     {
       "id": "geekpark",
@@ -88,8 +88,8 @@
       "feed_items": 30,
       "accepted": 3,
       "skipped": 27,
-      "last_success_at": "2026-12-03T07:06:59Z",
-      "last_attempt_at": "2026-12-03T07:06:59Z"
+      "last_success_at": "2026-12-04T06:49:58Z",
+      "last_attempt_at": "2026-12-04T06:49:58Z"
     }
   ],
   "disabled_sources": [
@@ -171,6 +171,519 @@
     }
   ],
   "news": [
+    {
+      "id": "rss-eb0f7e5e7c329ccb12bd",
+      "title": "CounterPoint 称 2026Q3 苹果 iPhone 均价首破 1000 美元，拿下全球 50% 智能手机收入",
+      "published": "2026-12-04T06:29:55Z",
+      "company": "苹果",
+      "companies": [
+        "苹果"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/036/913.htm",
+      "summary": "IT之家 12 月 4 日消息，市场研究机构 Counterpoint Research 昨日（12 月 3 日）发布报告，称在 2026 年第三季度苹果的 iPad、iPhone 和 MacBook 三大产品类别中，出货量份额与收入份额均实现同比增长，展现出较强的硬件业务韧性。 其中，MacBook 表现最为亮眼：苹果在全球笔记本电脑出货量中的份额从去年同期的 11% 跃升至 20%，成为五大追踪品类中增幅最大的产品线。 平板电脑方面，苹果的全球出货量份额由 34% 增至 37%；智能手机出货量份额则由 18% 升至 21%。在收入端，iPhone 占据全球智能手机收入的 50%，较去年同期的 44% 明显提升。 Counterpoint 指出，iPhone 第三季度平均售价同比上涨 19%，首次在第三季度突…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-04T06:49:58Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-b331f72bda5d7f729526",
+      "title": "两机构向联合国投诉 OpenAI：数据中心气候污染相当于爱尔兰、挪威两国年排放之和",
+      "published": "2026-12-04T06:07:11Z",
+      "company": "OpenAI",
+      "companies": [
+        "OpenAI"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/036/905.htm",
+      "summary": "IT之家 12 月 4 日消息，据外媒 The Verge 报道，国际组织 ClientEarth 与欧洲智库 Leitmotiv 向联合国人权理事会递交投诉，指称 OpenAI 未能防止高能耗 AI 数据中心加剧气候变化所带来的人权损害。 投诉认为，OpenAI 没有采取足够措施，防止或减轻其业务活动和服务通过气候变化助长的人权损害。投诉方还指出，OpenAI 计划在本世纪 20 年代末前持续扩大数据中心容量，由此造成的气候污染将会相当于爱尔兰和挪威两国一年的排放总量，并加剧气候灾害。 这份投诉不会要求 OpenAI 出庭，却可能引发针对 OpenAI 商业活动的人权调查，并为未来针对 OpenAI 及其他高能耗 AI 模型开发商的诉讼提供素材。 Leitmotiv 根据 OpenAI 的一份投资者备忘录，对…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-04T06:49:58Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-915a0852a17c9c867eed",
+      "title": "部分用户反馈苹果 M5 系列 Mac 外接高刷显示器出现滚动卡顿",
+      "published": "2026-12-04T05:34:42Z",
+      "company": "苹果",
+      "companies": [
+        "苹果"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/036/898.htm",
+      "summary": "IT之家 12 月 4 日消息，科技媒体 MacRumors 昨日（12 月 3 日）发布博文，报道称部分搭载 M5 Pro、M5 Max 及 M5 Ultra 芯片的 Mac 用户反映，外接苹果 Studio Display XDR 及部分 120Hz 以上高刷新率显示器后，会出现滚动卡顿、画面不流畅等问题。 报道称该问题可以追溯到今年 8 月，涉及 MacBook Pro、Mac mini 及 Mac Studio 等多款机型。当外接显示器刷新率设为 120Hz 或更高后，用户在应用内滚动可能出现轻微卡顿或画面撕裂。IT之家附上相关视频如下： 有用户使用 Xcode Instruments 测试后发现，在 120Hz 刷新率下，约 30% 的帧会被丢弃，该网友推测，诱因之一可能是 GPU 电源管理策略过于激…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-04T06:49:58Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-3deb5f05566858eaad97",
+      "title": "微信读书回应大量账号被封：部分账号通过私自安装第三方阅读插件、违规爬取内容并借此牟利",
+      "published": "2026-12-04T04:49:26Z",
+      "company": "腾讯",
+      "companies": [
+        "腾讯"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/036/892.htm",
+      "summary": "IT之家 12 月 4 日消息，近日有大量网友发帖，表示自己的微信读书账号突然被封禁，提示原因为“通过非官方软件登录或使用微信读书”，封号日期基本都是 3 天。 对此，微信读书团队今日（12 月 4 日）发布声明称，近期监测到部分账号通过私自安装第三方阅读插件、违规爬取内容并借此牟利。 为什么要进行紧急封号处理？微信读书团队解释称，部分插件开发者在明知违规的情况下，仍持续进行平台对抗，不断绕过安全措施、扩大传播。为遏制风险蔓延、保护用户信息的安全，微信读书团队不得已采取紧急封号处理。“我们深知这可能给部分用户带来不便，对此深表歉意，也恳请大家理解与配合。” 微信读书团队表示，通过官方渠道使用微信读书的账号不受影响，均可正常使用。 IT之家获悉，对于已封禁用户，可通过官方客服渠道进行反馈（微信读书 App → 我…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-04T06:49:58Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-966c77c4abe2248763e5",
+      "title": "字节火山引擎：有群众因购买非官方 Seedance API 被诈骗 700 余万，平台已对五家违约转售公司采取措施",
+      "published": "2026-12-04T04:30:14Z",
+      "company": "字节跳动",
+      "companies": [
+        "字节跳动"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/036/888.htm",
+      "summary": "IT之家 12 月 4 日消息，字节跳动旗下火山引擎今日发布 Seedance API 转售事件声明，称近期收到上海警方的协查通知，有群众因购买非官方的 Seedance API 被诈骗 700 余万。 火山引擎特此提醒终端客户：接入未经官方授权的模型 API，存在较大的数据隐私、商业秘密、资金诈骗和内容安全风险，目前已有多家终端客户因此遭到较大损失及纠纷。 火山引擎官方表示：为了保障客户的合法权益和数据安全，我们谨提示您避免通过非官方渠道购买模型服务。市场上任何出现以“火山 Seedance 模型接口”“Seedance 低价中转接口”“代充代调 Seedance API”等名义提供服务的公司，并非火山引擎官方授权的接入方式，也不代表字节跳动或火山引擎提供任何服务承诺。任何声称提供 Seedance API …",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-04T06:49:58Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-4a88e356f1fea803d8f5",
+      "title": "史上首次全手机直播大型晚会，2026 鸿蒙星光盛典设立 22 个华为 Mate 90 系列拍摄机位",
+      "published": "2026-12-04T04:21:26Z",
+      "company": "华为",
+      "companies": [
+        "华为"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/036/886.htm",
+      "summary": "IT之家 12 月 4 日消息，2026《鸿蒙星光盛典》将于 12 月 5 日在深圳湾体育中心“春茧”体育场举办，共同见证鸿蒙应用体验进入成熟好用阶段。 根据央视频今日晒出的预热视频，2026《鸿蒙星光盛典》是史上首次全手机直播大型晚会，11 路升降机位、3 路滑轨机位、6 路游机、1 路特殊机位、1 路 AR 虚拟机位，共 22 个专属手机机位全方位记录。 央视频报道称，总台技术制作团队自研“黑科技”，搭载鸿蒙系统的手机 Mate 90 系列实现专业级拍摄。 据IT之家此前报道，在 10 月 1 日举行的华为 Mate 90 系列及全场景新品发布会上，华为年度旗舰 —— Mate 90 系列手机正式发布，售价 5999 元起。 华为 Mate 90 Pro Max 后置 5000 万像素超高动态摄像头、400…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-04T06:49:58Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-80215cbe8b9c9875490a",
+      "title": "苹果前设计总监：iOS 26 液态玻璃早已为折叠 iPhone Duo 铺路",
+      "published": "2026-12-04T03:58:30Z",
+      "company": "苹果",
+      "companies": [
+        "苹果"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/036/855.htm",
+      "summary": "IT之家 12 月 4 日消息，在最新一期 Power On 播客节目中，苹果前设计总监艾伦 · 戴（Alan Dye）表示，苹果的“液态玻璃”界面并非单纯为了美化现有设备，早在设计阶段便为可折叠设备、空间计算及尚未发布的未来硬件预留了空间。 IT之家查询公开资料，艾伦 · 戴于 2006 年加入苹果公司，于 2015 年起担任人机界面设计副总裁，统管苹果各平台的界面与交互设计，影响了 iPhone、Apple Watch、Vision Pro 等产品的软件体验。他于 2025 年年底离开苹果，转任 Meta 首席设计官。 在播客节目中，艾伦 · 戴非常认可苹果设计团队在“液态玻璃”上的工作，并表示在设计该语言过程中，已经充分考量了折叠手机、虚拟现实、增强现实和空间计算等设备。 液态玻璃（Liquid Glas…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-04T06:49:58Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-421e5741a3b0d5ac4a39",
+      "title": "华为智选车产品总监彭磊：享界 G9 本周达成第 10000 辆新车下线",
+      "published": "2026-12-04T03:19:56Z",
+      "company": "华为",
+      "companies": [
+        "华为"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/036/844.htm",
+      "summary": "IT之家 12 月 4 日消息，华为智选车产品总监（享界系列）彭磊今天（4 日）上午宣布，本周，享界 G9 第 10000 辆下线，又达成一个里程碑。 本月早些时候，彭磊透露，享界 G9 在 11 月的 ToC（IT之家注：面向个人消费者）交付数据达到了 6084 辆，超过了月初制定的交付 5000 辆目标，成交均价超过 50 万元。 鸿蒙智行首款科技豪华硬派 SUV 享界 G9 已于今年 8 月上市发布。该车首发搭载鸿蒙智行智能全地形系统、800V 全主动可断开稳定杆、自适应牙嵌式差速锁等硬核配置，去露营还能升起电动顶帐、打开尾门厨房，售价 42.98 万元起。 11 月初，彭磊表示，随着享界超级工厂生产爬坡上量，享界 G9 在 11 月第一周完成 ToC 交付 1435 辆，均价超过了 50 万。享界 G9…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-04T06:49:58Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-ddd8279ddda34245e8c3",
+      "title": "GPT-6.2 市场反响平平，曝 OpenAI 今年 Q4 营收未能跟上内部目标",
+      "published": "2026-12-04T03:13:08Z",
+      "company": "OpenAI",
+      "companies": [
+        "OpenAI"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/036/840.htm",
+      "summary": "IT之家 12 月 4 日消息，《华尔街日报》今天（4 日）上午援引知情人士消息称，OpenAI 第四季度营收未能跟上内部目标，进一步加大了公司在未来可能上市前改善财务状况的压力。 知情人士透露，自第三季度末以来，OpenAI 的销售额增长乏力，很大程度上受到最新模型 GPT-6.2 推出后市场反响平平的影响。截至 11 月底，OpenAI 的年化营收指标为 500 亿美元（IT之家注：现汇率约合 3,336.75 亿元人民币），与两个月前基本持平。 此前彭博社消息称，OpenAI 第三季度营收首次达到 100 亿美元（现汇率约合 667.35 亿元人民币），环比增长近 50%，达到去年同期的近 3 倍。 一名知情人士披露，OpenAI 第三季度调整后营业利润率从上一季度的-150% 改善至-109%，亏损幅度…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-04T06:49:58Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-bff1c38b8238865796c1",
+      "title": "网易云音乐官宣适配苹果 iPhone Duo 折叠屏手机",
+      "published": "2026-12-04T02:51:30Z",
+      "company": "苹果",
+      "companies": [
+        "苹果"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/036/816.htm",
+      "summary": "IT之家 12 月 4 日消息，网易云音乐 iOS 版于 12 月 3 日更新到 9.6.40 版本，官宣适配了苹果 iPhone Duo。 根据一些博主晒出的截图，网易云音乐已适配了 iPhone Duo 的外屏、横竖向内屏，不过没有适配半折叠态。 IT之家注意到，QQ 音乐早在今年 9 月就官宣适配了苹果 iPhone Duo，导航栏显示在屏幕一侧，以便为内容留出尽可能多的纵向空间，音乐控制项则依然在屏幕下方。 此外，QQ 音乐适配了 iPhone Duo 的半折叠态，手机上半部分显示了歌词等信息，下半部分则显示多个歌曲专辑封面，可以进行切歌等操作。 QQ 音乐还适配了 iPhone Duo 的待机显示模式（帐篷模式），可以显示歌词等信息。 苹果营销负责人格雷格 · 乔斯维亚克（Greg Joswiak）今…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-04T06:49:58Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-9a1a949ddf9af291a232",
+      "title": "涵盖洗衣机、净化器、电动牙刷、音箱，卢伟冰预告 4 款小米科技家电旗舰本月见",
+      "published": "2026-12-04T02:49:58Z",
+      "company": "小米",
+      "companies": [
+        "小米"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/036/815.htm",
+      "summary": "IT之家 12 月 4 日消息，今天（4 日）上午，小米集团合伙人兼总裁、手机部总裁、小米品牌总经理卢伟冰在微博发文宣布，12 月准备了 4 款科技家电旗舰新品。 卢伟冰还分享了这些产品背后的“一些创新思考”，IT之家附上原文如下： 小米科技家电，新技术，新体验 家电是一个非常成熟的产业，但大家对美好生活的期待，一直在变化。技术在进步，生活方式在改变，但一些家电的使用体验，还没有跟上时代的脚步。 我认为，成熟行业的创新机会，不仅在于提升产品的性能上限，更在于突破产品的体验边界。 作为一家科技公司，小米始终从用户真实需求出发，通过技术、结构、形态和交互创新，突破既有产品方案的局限，持续创造新体验。 12 月给大家带来四款科技家电旗舰新品，分享一些新的探索。 米家洗衣机 Pro 热泵洗烘一体机 想要高品质热泵烘干，…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-04T06:49:58Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-140f341c4515a41e53d0",
+      "title": "特斯拉汽车充电站虚拟排队系统在美国实际投用遇阻，部分车主素质不佳导致插队问题频发",
+      "published": "2026-12-04T02:45:35Z",
+      "company": "特斯拉",
+      "companies": [
+        "特斯拉"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/036/814.htm",
+      "summary": "IT之家 12 月 4 日消息，随着节假日期间特斯拉超级充电站（Supercharger）客流量持续增加，部分热门站点经常出现车辆排队等候充电的情况。为缓解这一问题，特斯拉此前测试了一套虚拟排队系统，近期已将其推广至美国 300 多个充电站。不过，该系统在实际使用中暴露出不少问题，许多车主反映部分无良司机并不遵守虚拟队列顺序。 按照这套机制，车辆抵达繁忙的超级充电站后，系统会提示车主加入等候名单，并提供预计等待时间。轮到车主后，系统会指定一个充电车位，并要求其在 3 分钟内开始充电。如果车主需要更多时间，还可以额外申请 30 秒。 从设计思路来看，这套系统能够让车主不必在充电站内依次排队等待，理论上也有助于提高充电站的周转效率。不过，这一机制能否正常运作，很大程度上取决于所有司机是否遵守排队规则，而现实情况显然…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-04T06:49:58Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-2007458bba4c7d0b2c43",
+      "title": "17 天实现翻倍：全球超 40 万款 App 已为苹果首款折叠 iPhone Duo 适配优化",
+      "published": "2026-12-04T02:41:33Z",
+      "company": "苹果",
+      "companies": [
+        "苹果"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/036/813.htm",
+      "summary": "IT之家 12 月 4 日消息，苹果营销负责人格雷格 · 乔斯维亚克（Greg Joswiak）今日（12 月 4 日）通过个人账号，在 X 平台宣布全球已有超过 40 万款 App 已针对苹果首款折叠 iPhone Duo 适配优化。 IT之家附上相关时间节点信息如下： 时间苹果公布内容关键信息2026 年 9 月 9 日苹果发布 iPhone Duo苹果表示 iOS 27 专为 iPhone Duo 设计，苹果自家应用已针对该设备优化，并开放相关 SDK 与 Xcode 工具支持；设备将随 iOS 27.1 上市。2026 年 10 月 16 日开启预购iPhone Duo 于当日开始接受预订。2026 年 10 月 23 日正式发售iPhone Duo 正式上市，用户可开始使用针对该折叠屏形态优化的应用与…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-04T06:49:58Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-1608cee74e7ee0654315",
+      "title": "马斯克：特斯拉 Optimus 人形机器人预计 2027 年 Q4 规模化生产",
+      "published": "2026-12-04T02:27:40Z",
+      "company": "特斯拉",
+      "companies": [
+        "特斯拉"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [
+        "马斯克"
+      ],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/036/794.htm",
+      "summary": "IT之家 12 月 4 日消息，特斯拉 CEO 埃隆 · 马斯克于当地时间周四表示，他预计通用型 Optimus 人形机器人将在“大约一年后”上市。 马斯克在特斯拉 2026 年度股东大会上表示，从长远来看，Optimus 人形机器人预计将占特斯拉收入的 80%。“我认为这也是未来令人惊叹的一部分。谁不想拥有自己的个人 C-3PO 或 R2-D2 呢？我觉得每个人都会想要这样的东西，”他强调说。（IT之家注：C-3PO 和 R2-D2 都是《星球大战》中虚构的机器人） 马斯克强调，制造 Optimus 人形机器人比开发其原型要困难得多。他补充说，特斯拉预计在明年第四季度之前能够生产出功能完备的机器人，并投入大规模生产。 “实际上，Optimus 中的几乎所有部件都是全新的。这意味着我们要么自己生产这些部件，要么…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-04T06:49:58Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-8697089908f2c82596ed",
+      "title": "阿里开源 Qwen4-35B-A3B 模型：每次推理仅激活 3B，部分能力可媲美千亿参数 Qwen3.8-Flash",
+      "published": "2026-12-04T02:22:49Z",
+      "company": "阿里巴巴",
+      "companies": [
+        "阿里巴巴"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/036/777.htm",
+      "summary": "IT之家 12 月 4 日消息，阿里千问大模型今天（4 日）上午宣布正式开源 Qwen4-35B-A3B。其采用 Qwen4 新一代架构，原生多模态，支持百万上下文。 新模型性能增强，推理速度更快，每次推理仅激活 3B，部分能力即可媲美千亿参数的 Qwen3.8-Flash，并在大多数评测中超过了海外同等参数规模的 Inkling2 Mini 和稠密模型 Qwen3.8-27B 等热门中小尺寸模型。 根据介绍，Qwen4-35B-A3B 拥有更强的智能体能力，擅长处理各类专业知识领域工作，在长文档分析、实时高并发线上服务、企业知识库、端侧部署应用等诸多实用场景，均可胜任，量化版本新模型甚至可直接跑在单张显卡上。 Qwen4-35B-A3B 的模型权重已在魔搭社区和 Hugging Face 开源，IT之家附上相…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-04T06:49:58Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-111b2f5157f31655d232",
+      "title": "马斯克：特斯拉 FSD 全球付费用户达 170 万，已经接近实现“睡一觉就到目的地”",
+      "published": "2026-12-04T02:15:13Z",
+      "company": "特斯拉",
+      "companies": [
+        "特斯拉"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [
+        "马斯克"
+      ],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/036/758.htm",
+      "summary": "IT之家 12 月 4 日消息，据 notateslaapp 报道，特斯拉 CEO 埃隆 · 马斯克于当地时间周四在 2026 年年度股东大会上表示，特斯拉目前拥有超过 170 万已付费使用 FSD 功能的客户。 IT之家注意到，马斯克公布的数据与特斯拉在第三季度财报中所报告的数据一致：FSD 的活跃订阅用户数量达到了 174 万，这一数字包括了每月订阅用户以及直接购买该服务的人。第三季度，在北美交付的特斯拉新车中，有超过 75% 的用户都订阅了 FSD 服务。 与几个月前相比，这一进步非常显著。在第二季度末，特斯拉有约 148 万活跃的 FSD 用户，而 2021 年时这一数字仅为约 40 万付费用户。由于特斯拉在大多数市场取消了一次性购买模式，现在几乎所有新的 FSD 用户都是订阅用户。 “我们已经非常接近…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-04T06:49:58Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-b102ff38f545166a193b",
+      "title": "马斯克：特斯拉 FSD 有望本月在欧洲获得批准，希望中国也能在这个月获批",
+      "published": "2026-12-04T02:03:47Z",
+      "company": "特斯拉",
+      "companies": [
+        "特斯拉"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [
+        "马斯克"
+      ],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/036/749.htm",
+      "summary": "IT之家 12 月 4 日消息，据外媒 eletric-vehicles 报道，特斯拉 CEO 埃隆 · 马斯克于当地时间周四表示，预计欧盟和中国地区的监管机构将在本月批准 FSD 辅助驾驶系统。 “我们祈祷能够获得批准吧，不过我们认为很可能会得到欧洲的认可，”马斯克在美国得克萨斯州奥斯汀举行的特斯拉年度股东大会上说道。“希望整个欧盟都能通过 FSD 的批准，而在中国这边，也希望能在这个月得到批准。” 关于这两项批准的进展，马斯克并没有提供进一步的细节。 在欧盟范围内获得批准后，FSD 有望对所有 27 个成员国开放。目前，该系统已在其中 12 个成员国中使用。 报道提到，相关决策在欧盟的批准至少 15 个成员国投票赞成，而这些成员国所代表的选民比例必须达到欧盟总人口的 65%。下一次会议定于 12 月 15 …",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-04T06:49:58Z",
+      "kind": "rss",
+      "report_type": "unconfirmed"
+    },
+    {
+      "id": "rss-8a8b1d5f85f599fd427d",
+      "title": "2026 苹果年度 App 发布：AI 退居幕后，「古法手搓」获大奖",
+      "published": "2026-12-03T16:11:51Z",
+      "company": "苹果",
+      "companies": [
+        "苹果"
+      ],
+      "source": "爱范儿",
+      "source_id": "ifanr",
+      "publisher_id": "ifanr",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ifanr.com/1698237",
+      "summary": "AI 退居幕后，好设计依然是主角。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "summary_status": "source",
+      "fetched_at": "2026-12-04T06:49:58Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-4cb875fa8c036c79f5f0",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "published": "2026-12-03T14:00:00Z",
+      "company": "OpenAI",
+      "companies": [
+        "OpenAI"
+      ],
+      "source": "OpenAI 官方新闻",
+      "source_id": "openai",
+      "publisher_id": "openai",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "official_source",
+      "source_type": "official_rss",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+      "summary_status": "source",
+      "fetched_at": "2026-12-04T06:49:58Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-945434b71ed25cba0649",
+      "title": "How we measure alignment",
+      "published": "2026-12-03T12:00:00Z",
+      "company": "OpenAI",
+      "companies": [
+        "OpenAI"
+      ],
+      "source": "OpenAI 官方新闻",
+      "source_id": "openai",
+      "publisher_id": "openai",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "official_source",
+      "source_type": "official_rss",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+      "summary_status": "source",
+      "fetched_at": "2026-12-04T06:49:58Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-9b3f6c595ea618e47fe6",
+      "title": "刚刚！微信完美适配 iPhone Duo，终于没有「公摊面积」",
+      "published": "2026-12-03T11:58:40Z",
+      "company": "腾讯",
+      "companies": [
+        "腾讯",
+        "苹果"
+      ],
+      "source": "爱范儿",
+      "source_id": "ifanr",
+      "publisher_id": "ifanr",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ifanr.com/1698183",
+      "summary": "告别屏幕公摊 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "summary_status": "source",
+      "fetched_at": "2026-12-04T06:49:58Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-c937a5383b08eccd37ed",
+      "title": "刚刚，OpenAI、Anthropic罕见联手，八大巨头紧急呼吁升级密码体系",
+      "published": "2026-12-03T08:05:08Z",
+      "company": "OpenAI",
+      "companies": [
+        "OpenAI"
+      ],
+      "source": "爱范儿",
+      "source_id": "ifanr",
+      "publisher_id": "ifanr",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ifanr.com/1698121",
+      "summary": "从 HTTP 全面转向 HTTPS 花了整整十余年时间，留给人类的时间不多了。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "summary_status": "source",
+      "fetched_at": "2026-12-04T06:49:58Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-3e66faa090f5761e701a",
+      "title": "Pillsbury is rethinking access to its collective legal knowledge",
+      "published": "2026-12-03T08:00:00Z",
+      "company": "OpenAI",
+      "companies": [
+        "OpenAI"
+      ],
+      "source": "OpenAI 官方新闻",
+      "source_id": "openai",
+      "publisher_id": "openai",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "official_source",
+      "source_type": "official_rss",
+      "url": "https://openai.com/business/customer-stories/pillsbury",
+      "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+      "summary_status": "source",
+      "fetched_at": "2026-12-04T06:49:58Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
     {
       "id": "rss-b2216932331efe1a21e6",
       "title": "投掷燃烧瓶袭击特斯拉门店，俄勒冈州一男子认罪",
@@ -278,7 +791,7 @@
       "url": "https://www.ifanr.com/1698035",
       "summary": "编辑部的活现在都让它揽下来了 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-03T07:06:59Z",
+      "fetched_at": "2026-12-04T06:49:58Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -524,7 +1037,7 @@
       "url": "https://www.ifanr.com/1697716",
       "summary": "OpenAI 需要再创造一次 ChatGPT #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-03T07:06:59Z",
+      "fetched_at": "2026-12-04T06:49:58Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -547,7 +1060,7 @@
       "url": "https://www.ifanr.com/1697756",
       "summary": "戴字节眼镜，看 Seedance 短剧 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-03T07:06:59Z",
+      "fetched_at": "2026-12-04T06:49:58Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -569,7 +1082,7 @@
       "url": "https://openai.com/business/customer-stories/leave-a-nest",
       "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
       "summary_status": "source",
-      "fetched_at": "2026-12-03T07:06:59Z",
+      "fetched_at": "2026-12-04T06:49:58Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -591,7 +1104,7 @@
       "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
       "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
       "summary_status": "source",
-      "fetched_at": "2026-12-03T07:06:59Z",
+      "fetched_at": "2026-12-04T06:49:58Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -613,7 +1126,7 @@
       "url": "http://www.geekpark.net/news/374815",
       "summary": "作者｜陈方圆 编辑｜靖宇 破亿之后的新变化。 提起鸿蒙，很多人会先想到华为的技术攻坚。随着鸿蒙操作系统的发展，越来越多的开发者、企业和用户也开始参与进来。而当设备规模超过一亿台之后，这些参与者的投入有了哪些变化？ 目前，搭载鸿蒙的设备已超过一亿台，能用的应用和服务有 46 万个，全球注册开发者 1200 万。 华为轮值董事长徐直军今年 8 月曾公开表示，100 万用户，能验证系统底层能力；1000 万用户，能及时发现体验问题、快速提升体验；1 亿用户，就有了让开发者实现商业闭环的土壤。 横向对比，安卓从首款商用机到激活量破亿用了约两年八个月，iPhone 从开售到 iOS 设备销量破亿用了约三年，而鸿蒙从开启公测到终端破亿，用了约 25 个月。 用户规模的扩大，让开发者做出的应用有机会触达到更多的人和真实反馈，…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-03T07:06:59Z",
+      "fetched_at": "2026-12-04T06:49:58Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -635,7 +1148,7 @@
       "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
       "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
       "summary_status": "source",
-      "fetched_at": "2026-12-03T07:06:59Z",
+      "fetched_at": "2026-12-04T06:49:58Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -925,7 +1438,7 @@
       "url": "https://openai.com/index/expanding-our-salesforce-partnership",
       "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
       "summary_status": "source",
-      "fetched_at": "2026-12-03T07:06:59Z",
+      "fetched_at": "2026-12-04T06:49:58Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -947,7 +1460,7 @@
       "url": "https://openai.com/business/customer-stories/momentic",
       "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
       "summary_status": "source",
-      "fetched_at": "2026-12-03T07:06:59Z",
+      "fetched_at": "2026-12-04T06:49:58Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -969,7 +1482,7 @@
       "url": "https://openai.com/business/customer-stories/godaddy",
       "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
       "summary_status": "source",
-      "fetched_at": "2026-12-03T07:06:59Z",
+      "fetched_at": "2026-12-04T06:49:58Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -991,7 +1504,7 @@
       "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
       "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
       "summary_status": "source",
-      "fetched_at": "2026-12-03T07:06:59Z",
+      "fetched_at": "2026-12-04T06:49:58Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1013,7 +1526,7 @@
       "url": "https://openai.com/index/openai-aws-reinvent-2026",
       "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
       "summary_status": "source",
-      "fetched_at": "2026-12-03T07:06:59Z",
+      "fetched_at": "2026-12-04T06:49:58Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1057,7 +1570,7 @@
       "url": "http://www.geekpark.net/news/374731",
       "summary": "作者｜宇航猿 编辑｜靖宇 不久前，就在 ChatGPT 迎来四周岁生日的前夕，剑桥词典公布了 2026 年的年度词汇。最终当选的词令人有些意外，没有落在某个前沿技术术语上，直接给了一个最基础的单词： 「human」（人类）。 剑桥词典选出的年度词汇——人类｜图片来源：Cambridge Dictionary 词典编辑部给出的理由很扎实。随着人工智能深度渗透日常，人们在过去一年里开始高频使用「human-made」「human-generated」这类复合词。同时进入年度词汇短名单的，还有代表智能体的「agent」，和代表非数字模拟世界的「analogue」。 当机器的产出在越来越多维度上逼近甚至超过常人，全社会都在做同一件事，反复确认人与机器的边界究竟在哪里。 把日历翻回 2022 年 11 月 30 日。 4…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-03T07:06:59Z",
+      "fetched_at": "2026-12-04T06:49:58Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1348,7 +1861,7 @@
       "url": "http://www.geekpark.net/news/374702",
       "summary": "头图来源： AI 生成 4.19 亿 vs 3733 万，国内 AI 入口这一仗打到现在，正面战场的胜负已经没什么悬念。 据 QuestMobile 今年 9 月的数据，仅独立豆包 App 的月活就已达 4.19 亿，是第二名千问的 2.65 倍，第四名腾讯元宝的月活仅 3733 万，与豆包已不在同一量级。 在大众用户中，「有问题先问豆包」的行为惯性已经形成。靠同款产品正面追赶的窗口，基本关闭了。 但腾讯显然没打算认输。它只是换了一套打法，把突破口放在了元宝搜索上。 图片来源：元宝搜索 过去一个月，这条线的动作密度远超外界预期：先是 10 月下旬通过腾讯云对外开放 API，把搜索能力输出给全行业开发者；紧接着 11 月 11 日元宝搜索网页版上线，直接面向普通用户开放。而在微信生态内部，AI 搜索的渗透更早：读…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-03T07:06:59Z",
+      "fetched_at": "2026-12-04T06:49:58Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1700,7 +2213,7 @@
       "url": "https://openai.com/business/customer-stories/netomi-2026",
       "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
       "summary_status": "source",
-      "fetched_at": "2026-12-03T07:06:59Z",
+      "fetched_at": "2026-12-04T06:49:58Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1881,7 +2394,7 @@
       "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
       "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
       "summary_status": "source",
-      "fetched_at": "2026-12-03T07:06:59Z",
+      "fetched_at": "2026-12-04T06:49:58Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1903,7 +2416,7 @@
       "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
       "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
       "summary_status": "source",
-      "fetched_at": "2026-12-03T07:06:59Z",
+      "fetched_at": "2026-12-04T06:49:58Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -3296,808 +3809,6 @@
       "summary": "安全是个警钟长鸣的事情。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
       "fetched_at": "2026-11-28T12:56:35Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-5a2e57c51117d0fc743b",
-      "title": "全新梅赛德斯奔驰智混 CLA 上市：限时 19.9 万元起，配豆包 AI 与 Momenta 模型",
-      "published": "2026-11-27T06:31:38Z",
-      "company": "字节跳动",
-      "companies": [
-        "字节跳动"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/033/357.htm",
-      "summary": "IT之家 11 月 27 日消息，在 2026 广州车展上，全新梅赛德斯-奔驰智混 CLA 车型正式上市。新车推出两款车型，官方指导价为 22.9 万至 28.56 万元，限时专享价为 19.9 万至 24.56 万元。 新车延续纯电版 CLA 的设计风格，搭载奔驰全新 48 伏混合动力系统，并配备 Momenta R7 世界模型及豆包 AI 大模型。 外观方面，全新智混 CLA 基本延续纯电版车型的设计，采用轿跑车身轮廓和 GT 风格车尾，配备无框车门及隐藏式门把手。前脸采用封闭式星光矩阵格栅，内部设有 142 颗可独立点亮的星徽呼吸灯，格栅边框支持发光，中央三叉星徽也可点亮。新车前后灯组均融入三叉星徽元素，尾部采用贯穿式尾灯设计。 IT 注意到，新车还配备全景式天幕，官方称其可隔绝 99.9% 的紫外线和 …",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-11-27T08:21:45Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-03016fd519f752fae315",
-      "title": "华为星芒 OSTA O1 Pro 阔直板手机首销激活量曝光，开售三天约 4700 台",
-      "published": "2026-11-27T06:31:35Z",
-      "company": "华为",
-      "companies": [
-        "华为"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/033/356.htm",
-      "summary": "IT之家 11 月 27 日消息，博主 @数码闲聊站 今日发文爆料，某厂 O1 Pro（预计指华为星芒 OSTA O1 Pro）开售 3 天，首销激活销量约 4700 台（统计周期为 W47 | 11 月 16 日-11 月 22 日）。 参考IT之家此前报道，华为全新子品牌星芒于 11 月 20 日发布首款机型 OSTA O1 Pro，12GB+256GB 版本首发价 5499 元，顶配 16GB+1TB 首发 8799 元。这一定价与外界此前对子品牌“主打性价比”的预期形成落差。对此，星芒品牌总经理刘赫在微博评论区密集回应了网友质疑。 针对华为星芒 O1 Pro 定价 5499 元起引发的争议，华为星芒品牌总经理刘赫的回应是：“我宁愿先把产品做好一点…… 便宜未必是创新的方向。O1 Pro 是尝试新技术，在…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-11-27T08:21:45Z",
-      "kind": "rss",
-      "report_type": "unconfirmed"
-    },
-    {
-      "id": "rss-c3ce696c7dcc448c1c88",
-      "title": "荣威家越 07 纯电版上市：行业首搭豆包座舱助手，13.28 万元起",
-      "published": "2026-11-27T05:58:17Z",
-      "company": "字节跳动",
-      "companies": [
-        "字节跳动"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/033/348.htm",
-      "summary": "IT之家 11 月 27 日消息，在今天的广州车展发布会上，荣威家越 07 纯电版正式发布，官方指导价 13.28 至 14.98 万元。 该车全系标配 800V 碳化硅平台 + 651km 超长纯电续航 + 80.6kWh 大电池，电机峰值功率达 245kW，峰值扭矩达 430N·m ，零百加速 5.9 秒。 荣威家越 07 长宽高为 4900*1910*1745mm，轴距 2908mm，提供龙晶紫、玛瑙灰、宝石蓝、珍溪黑、钻石白、翡翠绿等宝石车色，可选绵云青空、坚果可可、云绒暖灰内饰色。 其车内还配有 AI 灵光氛围灯、双 15.6 英寸 2.5K 超清大屏。此次新车搭载 AI 极速制冰冷暖两用冰箱，可实现最快十分钟制冰。此外，新车前备箱容积 202L，后备箱容积 834L，还有一个 100L 的下沉储物空…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-11-27T08:21:45Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-763f95dd5e2e1664cc50",
-      "title": "华为 Mate X8 评测：终局之战",
-      "published": "2026-11-27T03:06:45Z",
-      "company": "华为",
-      "companies": [
-        "华为"
-      ],
-      "source": "爱范儿",
-      "source_id": "ifanr",
-      "publisher_id": "ifanr",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ifanr.com/1695642",
-      "summary": "七年之期已到…… #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-      "summary_status": "source",
-      "fetched_at": "2026-11-28T12:56:35Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-53bd80c98b2c3e8095c5",
-      "title": "华为 HarmonyOS 五大技术品牌公开，含鸿蒙星河互联、星盾安全、方舟引擎、小艺、空间计算",
-      "published": "2026-11-26T15:16:45Z",
-      "company": "华为",
-      "companies": [
-        "华为"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/033/130.htm",
-      "summary": "IT之家 11 月 26 日消息，在 2026 HarmonyOS 创新技术沟通会上，华为 HarmonyOS 五大技术品牌正式公开，含鸿蒙星河互联、鸿蒙星盾安全、方舟引擎、鸿蒙智能 & 小艺、鸿蒙空间计算。 据IT之家了解，华为鸿蒙 HarmonyOS 终端设备数在 11 月 24 日官宣破亿。同时，鸿蒙操作系统可获取的应用和服务超 46 万，注册开发者超 1,200 万。 华为官方表示，这标志着鸿蒙生态跨越规模临界点，进入发展新阶段，同时也是中国自主操作系统规模化应用的重要进展。",
-      "summary_status": "source",
-      "fetched_at": "2026-11-26T22:58:03Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-2bc2fcda38ba6d5a0e0a",
-      "title": "阿维塔陈卓：已有超过 5000 名华为员工自费成为阿维塔车主",
-      "published": "2026-11-26T15:01:49Z",
-      "company": "华为",
-      "companies": [
-        "华为"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/033/128.htm",
-      "summary": "IT之家 11 月 26 日现场消息，在今晚的 2026 华为乾崑生态大会上，阿维塔科技董事长陈卓登台，分享了与华为合作的历程。 陈卓在现场透露了一组数据：已有超过 5000 名华为员工自费成为阿维塔车主。 据IT之家了解，阿维塔 T09 旗舰 SUV 将于明日 10:20-10:40 在广州车展迎来中国首秀。新车由华为乾崑和阿维塔联合设计。",
-      "summary_status": "source",
-      "fetched_at": "2026-11-26T22:58:03Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-008d79b58fa661ba9886",
-      "title": "腾讯用 AI 挑战药物研发领域前沿难题：成果登 Nature，在减重降糖、肿瘤免疫方向完成验证",
-      "published": "2026-11-26T14:58:09Z",
-      "company": "腾讯",
-      "companies": [
-        "腾讯"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/033/125.htm",
-      "summary": "IT之家 11 月 26 日消息，腾讯今日宣布，11 月 25 日，腾讯生命科学实验室的一项 AI for Science 研究成果，正式以第一单位登上《Nature》主刊。 据介绍，腾讯用 AI 挑战了药物研发领域的一个前沿难题：高活性双靶点治疗性多肽的从头设计。通俗来说，就是不依赖已有的分子模板，从零开始设计一把能打开两把锁的“钥匙”，为复杂疾病的治疗提供新的可能。 围绕这个问题，团队经过长期探索，研发了 AI 平台 ORIDTP，将扩散生成模型、双目标强化学习、柔性多肽亲和力建模与生物学实验相结合，跑通了一套“计算设计 — 实验验证 — 反馈优化”的研发闭环。 ▲ ORIDTP 是一个用于设计高活性双靶点肽的 AI 平台 这让传统依赖大规模分子库盲筛的研发模式，转向 AI 驱动的小样本精准迭代。每轮实验仅…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-11-26T22:58:03Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-19fa13bc3bed251724cc",
-      "title": "华为：乾崑智驾和星驰辅助驾驶二者在具体功能和体验方面会有所差异",
-      "published": "2026-11-26T14:50:19Z",
-      "company": "华为",
-      "companies": [
-        "华为"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/033/124.htm",
-      "summary": "IT之家 11 月 26 日消息，在今晚的 2026 华为乾崑生态大会上，华为智能汽车解决方案 BU CEO 靳玉志正式发布了华为星驰辅助驾驶系统。 IT之家从华为官方了解到，星驰辅助驾驶与乾崑智驾技术同源、资源共享：将采用技术同源的 WEWA（世界引擎 + 世界行为模型）架构，共享乾崑智驾的云端算力和数据资源，此外还将遵从同一套研发流程与车规级质量管理体系。 华为表示，星驰辅助驾驶与乾崑智驾二者在具体功能和体验方面会有所差异，但安全算法、稳定性和可靠性不变。根据华为官方定义：乾崑智驾 ADS 历经 5 代演进，未来将主要面向自动驾驶；星驰专注于辅助驾驶，寓意“星耀千家，驰骋万里”。",
-      "summary_status": "source",
-      "fetched_at": "2026-11-26T22:58:03Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-1be267dc2def8c49bbec",
-      "title": "华为：从市场来看，对 L2 辅助驾驶的需求将长期存在",
-      "published": "2026-11-26T14:30:05Z",
-      "company": "华为",
-      "companies": [
-        "华为"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/033/118.htm",
-      "summary": "IT之家 11 月 26 日现场消息，在今晚的 2026 华为乾崑生态大会上，华为智能汽车解决方案 BU CEO 靳玉志正式发布了华为星驰辅助驾驶系统。 IT之家在大会现场了解到，华为星驰辅助驾驶与乾崑智驾技术同源、资源共享：将采用技术同源的 WEWA（世界引擎 + 世界行为模型）架构，共享乾崑智驾的云端算力和数据资源。 华为官方表示，从市场来看，对 L2 辅助驾驶的需求将长期存在。 根据规划，2027 年，超 10 款车型将搭载星驰辅助驾驶量产上市，品牌覆盖深蓝汽车、上汽通用五菱、广汽传祺、极狐、东风奕派。",
-      "summary_status": "source",
-      "fetched_at": "2026-11-26T22:58:03Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-a075691b5c3942f7049f",
-      "title": "消息称马斯克为采购存储芯片曾主动提出为三星工厂提供融资担保，被李在镕拒绝",
-      "published": "2026-11-26T14:19:27Z",
-      "company": "人物热点",
-      "companies": [
-        "人物热点"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [
-        "马斯克"
-      ],
-      "associated_companies": [
-        "特斯拉"
-      ],
-      "company_match_basis": "person_affiliation",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/033/116.htm",
-      "summary": "IT之家 11 月 26 日消息，据华尔街日报于当地时间 11 月 25 日报道，资本集团（Capital Group）投资组合经理卡尔 · 卡瓦贾（Carl Kawaja）回忆了他与马斯克就特斯拉存储芯片问题进行的一次交谈。 卡瓦贾称，马斯克表示他曾向三星提出长期芯片（IT之家注：根据原报道上下文，此处指存储芯片）采购承诺，结果三星会长李在镕却回答说，其他所有人都在向他提供同样的条件，你还能拿出什么别的筹码？ 而当马斯克随后提出为三星的新芯片工厂提供融资担保时，李在镕的回答依然是：其他所有人都在向他提供同样的条件，你还能拿出什么别的筹码？ 资本集团和三星拒绝置评。特斯拉未回应置评请求。 报道还提到，芯片买家正长期驻守在韩国，希望讨好三星和 SK 海力士。科技行业高管表示，一些人工智能巨头甚至将员工直接派驻在三…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-11-26T22:58:03Z",
-      "kind": "rss",
-      "report_type": "unconfirmed"
-    },
-    {
-      "id": "rss-81ecc5ee72735cef9c65",
-      "title": "中国汽车工业协会：今年前 3 个季度，搭载华为乾崑智驾 ADS 新车销量超 50 万台",
-      "published": "2026-11-26T14:18:57Z",
-      "company": "华为",
-      "companies": [
-        "华为"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/033/115.htm",
-      "summary": "IT之家 11 月 26 日消息，在今晚的 2026 华为乾崑生态大会上，华为公司高级副总裁、引望公司 CEO 靳玉志披露，截至 11 月 25 日，华为乾崑总搭载车型品牌数量 26 个，总搭载车型数量 62 款，华为智能汽车解决方案部件发货量超过 1 亿件。 IT之家注意到，华为官方今日披露了一组来自中国汽车工业协会的数据： 今年前 3 个季度，搭载华为乾崑智驾 ADS 的新车销量超过 50 万台，位列国内城区领航辅助市场份额的第一名。 此外，华为官网显示，华为乾崑智驾累计辅助驾驶里程已突破 183 亿 3979 万公里、搭载乾崑智驾车辆累计行驶总里程突破 508 亿 6757 万公里、乾崑智驾累计主动避免可能的碰撞超 718 万 0102 次（数据实时刷新中）。",
-      "summary_status": "source",
-      "fetched_at": "2026-11-26T22:58:03Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-98d79f9543238e77a076",
-      "title": "深蓝汽车成华为星驰首批合作伙伴，双 07 率先搭载全新辅助驾驶系统",
-      "published": "2026-11-26T13:55:59Z",
-      "company": "华为",
-      "companies": [
-        "华为"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/033/100.htm",
-      "summary": "IT之家 11 月 26 日现场消息，在今晚的 2026 华为乾崑生态大会上，华为智能汽车解决方案 BU CEO 靳玉志正式发布了华为星驰辅助驾驶系统。 深蓝汽车董事长邓承浩现场透露，全新深蓝 S07 AI 激光版和即将上市的全新深蓝 L07 AI 激光版是行业首批搭载华为星驰驾驶辅助解决方案的车型。 据介绍，这两台车是当前市面上唯一能体验星驰魅力的车型，当前已经硬件预埋，所有新老用户，明年都将通过 OTA 免费升级为正式的华为星驰智能驾驶辅助。 IT之家了解到，在明日的广州车展，全新深蓝 L07 AI 激光版将正式上市，全面承接华为星驰的最新成果，瞄准 15 万级智能辅助驾驶市场。 ▲ 全新深蓝 S07 AI 激光版",
-      "summary_status": "source",
-      "fetched_at": "2026-11-26T22:58:03Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-7725fab09f7da01d40cf",
-      "title": "手机一碰过闸：微信 iOS 端 8.0.80 版本上线 NFC 交通卡",
-      "published": "2026-11-26T13:39:43Z",
-      "company": "腾讯",
-      "companies": [
-        "腾讯",
-        "苹果"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/033/098.htm",
-      "summary": "IT之家 11 月 26 日消息，今年 10 月，微信 iOS 平台迎来了 8.0.80 正式版更新，官方更新日志为“解决了一些已知问题”。 IT之家在实测过程中发现，该版本微信在卡包中上线了 NFC 交通卡，宣称“无需找码，手机一碰秒过闸”。 需要注意的是，这张 NFC 交通卡东莞地铁、公交可用，开通需预充值 30 元，退卡时卡内余额可退。卡片添加后，无需联网和解锁屏幕，可快速过闸。 大家在IT之家微信号回复“微信”两字，即可获取当前最新官方内部版微信下载。 延伸阅读 NFC 交通卡本质上是一张写入手机安全芯片的虚拟交通卡，开通后由手机的 NFC 硬件模拟卡片信号完成刷卡扣费，微信主要提供开通与管理入口，实际刷卡时并不需要微信在前台运行，前提是手机支持并已开启 NFC 功能。 微信 NFC 交通卡此次支持的东…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-11-26T22:58:03Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-3a2fe81bc06de86ae85f",
-      "title": "小米人事调整曝光：王晓雁分管生态链部与大家电部",
-      "published": "2026-11-26T13:35:00Z",
-      "company": "小米",
-      "companies": [
-        "小米"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/033/097.htm",
-      "summary": "IT之家 11 月 26 日消息，据界面新闻今晚消息，小米集团发布最新人事任命，集团高级副总裁王晓雁分管生态链部、大家电部，向集团总裁卢伟冰汇报，同时继续兼任中国区总裁。 任命张雷担任生态链部总经理，向王晓雁汇报；张雷同时兼任武汉区域总部总经理，向集团副总裁刘伟汇报。 任命陈波担任可穿戴部总经理，向集团总裁、手机部总裁卢伟冰汇报。 接近小米的人士透露，此次调整与“人车家全生态”产品加速向渠道端汇聚有关，手机、汽车、生态链与大家电产品越来越多地进入同一批小米之家门店，融合大店数量持续增加，渠道端需要一个兼具新零售和全品类操盘经验的高管统一拉通产销，进一步释放人车家全生态产品的生态协同与新零售效率。 据IT之家此前报道，11 月 24 日，小米集团发布 2026 年 Q3 业绩，总营收 1072 亿元，经调整净利润…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-11-26T22:58:03Z",
-      "kind": "rss",
-      "report_type": "unconfirmed"
-    },
-    {
-      "id": "rss-4906a80b3b338dc53464",
-      "title": "Counterpoint：2026 年第三季度美国智能手机出货量同比下降 9%，苹果份额升至 57%",
-      "published": "2026-11-26T13:32:16Z",
-      "company": "苹果",
-      "companies": [
-        "苹果"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/033/093.htm",
-      "summary": "IT之家 11 月 26 日消息，根据 Counterpoint Research 最新发布的美国市场监测报告，2026 年第三季度（7 — 9 月），美国智能手机整体出货量同比下降 9%。全球存储芯片供应紧张、物料成本上升，对安卓阵营尤其是低端机型造成明显挤压，而苹果凭借较强韧性，将市场份额推高至 57%。 来源：Counterpoint Research 2026 年第三季度市场监测（由于四舍五入，百分比总和可能不等于 100%） Counterpoint Research 高级分析师 Emily Herbert 表示：零部件成本上升对美国智能手机市场产生了重大影响，存储价格上涨对安卓低端市场打击最大。在这一价格段，OEM 厂商在不提高售价或削减出货量的前提下，几乎没有空间消化更高的物料清单成本。 报告显示…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-11-26T22:58:03Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-56e5ca066488eef02996",
-      "title": "小米米家咖啡杯开启众筹：316L 不锈钢内胆 + 510mL 容量，59 元",
-      "published": "2026-11-26T12:55:15Z",
-      "company": "小米",
-      "companies": [
-        "小米"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/033/088.htm",
-      "summary": "IT之家 11 月 26 日消息，小米旗下米家咖啡杯现已在有品开启众筹（点此访问），该产品采用白色外观，拥有 510ml 大容量，支持 6 小时保温保冷，建议零售价 99 元，首发价 59 元。 该产品总容量为 510mL，适配主流咖啡饮品的大杯容量，外观采用简约圆筒造型，杯体外壳选用 304 不锈钢，杯身覆盖亲肤漆面，杯盖采用三头螺纹结构，旋转 90° 即可开合。杯体内胆上部设有内置 MAX 水位线，用于提示安全注水量，内胆采用食品接触用 316L 奥氏体不锈钢。 该产品采用多层复合隔热结构，号称在 20°C±2°C 室温条件下，可实现 6h 保温不低于 53°C 及 6h 保冷不高于 10°C。 IT之家附参数详情：",
-      "summary_status": "source",
-      "fetched_at": "2026-11-26T22:58:03Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-6584cb43010664de596d",
-      "title": "阿维塔 T09 旗舰 SUV 亮相华为乾崑生态大会，将于明日广州车展中国首秀",
-      "published": "2026-11-26T12:52:33Z",
-      "company": "华为",
-      "companies": [
-        "华为"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/033/086.htm",
-      "summary": "IT之家 11 月 26 日现场消息，阿维塔 T09 旗舰 SUV 今晚亮相华为乾崑生态大会，该车将于明日 10:20-10:40 在广州车展迎来中国首秀。 据IT之家此前报道，今年 10 月 12 日，阿维塔 T09 概念版迎来全球首秀。新车作为阿维塔与华为乾崑联合设计的首款高端旗舰车型，设计灵感源于 VISION XPECTRA，配备四激光雷达。 新车采用全新设计语言，晶钻阵列大灯搭配雕塑格栅，拥有“绛红”与“棉白”双拼车色；全新的 D 柱发光徽标与整体架构融为一体，车尾则配备修长的一体式晶钻尾灯。 新车内饰也迎来焕新升级，采用全新 Vortex 情感涡流设计，配备三联屏，互动屏幕向外拓展延伸至车门一体化布局，拓宽视觉边界的同时，也能让驾驶者可以用更好的视角看清信息。",
-      "summary_status": "source",
-      "fetched_at": "2026-11-26T22:58:03Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-c57d21c5c797710d828d",
-      "title": "华为乾崑 × 奕境汽车 × 宁德时代：全球首款智能换电车型官宣落地奕境品牌",
-      "published": "2026-11-26T12:39:19Z",
-      "company": "华为",
-      "companies": [
-        "华为"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/033/081.htm",
-      "summary": "IT之家 11 月 26 日现场消息，在今晚的 2026 华为乾崑生态大会上，奕境汽车董事长汪俊君宣布，华为乾崑 × 奕境汽车 × 宁德时代将共建新一代智能换电生态。 汪俊君还宣布，全球首款智能换电车型官宣落地奕境品牌。 据IT之家此前报道，10 月 19 日，华为乾崑智能汽车解决方案宣布，引望与宁德时代、时代电服开展智能换电合作，打造乾崑智驾完整智能充换电生态，引望智能技术有限公司与宁德时代新能源科技股份有限公司、时代电服科技有限公司将就新能源汽车智能换电生态开展全面合作。 在今晚的华为乾崑生态大会上，华为智能汽车解决方案 BU CEO 靳玉志正式官宣华为乾崑智驾 × 宁德时代巧克力换电达成合作，并发布了智能补能解决方案。智能补能解决方案支持智能补能体系，可提供电池安全服务： 智能补能体系 补能预约，一键直达…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-11-26T22:58:03Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-8c326340d1c4cc70aba5",
-      "title": "全球首款搭载华为乾崑和宁德时代换电轿跑：东风奕派 EP7 官宣明日首发亮相",
-      "published": "2026-11-26T12:24:31Z",
-      "company": "华为",
-      "companies": [
-        "华为"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/033/075.htm",
-      "summary": "IT之家 11 月 26 日消息，东风奕派刚刚发布预告，宣布全球首款搭载华为乾崑和宁德时代换电轿跑 —— 东风奕派 EP7 明日 9 点首发亮相。 据IT之家此前报道，东风奕派 EP7 采用全新设计语言，配备封闭式前格栅与星环式灯组，识别特征明确。车身侧面装配半隐藏式门把手以及双五辐轮圈。车尾搭载贯穿式尾灯，与前脸造型形成呼应。 规格方面，该车长宽高分别为 4910x1930x1478mm，轴距为 2920mm。车辆总质量为 2458kg，整备质量 2058kg。换电版本搭载由智新科技股份有限公司所生产型号为 TZ225XYH02 的单电机，最大功率为 215 千瓦。车辆匹配宁德时代（时代上汽）提供的磷酸铁锂电池组，支持换电模式。 而在今晚的 2026 华为乾崑生态大会上，华为智能汽车解决方案 BU CEO 靳…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-11-26T22:58:03Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-b2e03c33bfd81e7e11e9",
-      "title": "未来汽车可以自己去换电池！华为乾崑智驾与宁德时代巧克力换电打通，智能补能解决方案发布",
-      "published": "2026-11-26T12:18:17Z",
-      "company": "华为",
-      "companies": [
-        "华为"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/033/074.htm",
-      "summary": "IT之家 11 月 26 日现场消息，在今晚的 2026 华为乾崑生态大会上，华为智能汽车解决方案 BU CEO 靳玉志正式官宣华为乾崑智驾 × 宁德时代巧克力换电达成合作，并发布了智能补能解决方案。 IT之家从大会现场了解到，智能补能解决方案支持智能补能体系，可提供电池安全服务。 智能补能体系 补能预约，一键直达 园区内 / 跨园区代客补能 智能补能规划 电池安全服务 共建电池安全标准 双重 BMS 检验 + 四层安全防护 实时健康监测与故障诊断 宁德时代市场联席总裁杨峻提到，等以后到了自动驾驶时代，汽车还可以实现自己去换电补能，车主不用担心汽车没电的情况发生。",
-      "summary_status": "source",
-      "fetched_at": "2026-11-26T22:58:03Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-1847f41b9bb0e75de3dd",
-      "title": "华为乾崑 App 2.0 版本发布：新增一键智能报险功能、云瞰升级 3.0 支持双向实时对讲等",
-      "published": "2026-11-26T12:05:04Z",
-      "company": "华为",
-      "companies": [
-        "华为"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/033/072.htm",
-      "summary": "IT之家 11 月 26 日现场消息，在今晚的 2026 华为乾崑生态大会上，华为智能汽车解决方案 BU CEO 靳玉志发布了华为乾崑 App 2.0 版本。 据介绍，华为乾崑 App 2.0 版本提供云瞰、智能报险、AI 助手、云畅听、达人 Club、乾智驾公开赛、乾智驾学堂、用户共创等功能。 其中，云瞰升级至 3.0 版本，带来了远程回看、行车录像、远程查看、双向对讲等功能；新增智能报险功能，支持一键直连保司，3 分钟快速报险。 据IT之家了解，华为乾崑 App 是专为乾崑用户打造的交流互动平台，有社区、探索、ADS、展厅、爱车、商城六大核心板块；支持心愿单共创、答复车机语音助手反馈的问题、ADS 安全分析及 60+ 远控功能与数字钥匙，满足基本用车需求。",
-      "summary_status": "source",
-      "fetched_at": "2026-11-26T22:58:03Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-b0d14e74b1ee3419c98a",
-      "title": "靳玉志：华为乾崑总搭载 26 个品牌 62 款车型",
-      "published": "2026-11-26T12:02:34Z",
-      "company": "华为",
-      "companies": [
-        "华为"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/033/070.htm",
-      "summary": "IT之家 11 月 26 日现场消息，华为公司高级副总裁、引望公司 CEO 靳玉志在华为乾崑生态大会上披露，截至 11 月 25 日，华为乾崑总搭载车型品牌数量 26 个，总搭载车型数量 62 款，华为智能汽车解决方案部件发货量超过 1 亿件。 此外，乾崑智驾、鸿蒙座舱搭载量双双突破 200 万台，乾崑 App 用户超 280 万。今年前三季度乾崑 ADS 新车销量超 50 万台，城区领航辅助国内市场第一。 靳玉志明确乾崑智驾 ADS 5 为自动驾驶而来，可支撑 L3、L4 高阶自动驾驶落地，目前其云端算力达 60EFLOPS，累计辅助驾驶里程已突破 183 亿公里。 IT之家注意到，靳玉志此次还发布了辅助驾驶新品牌 ——“星驰”，预计明年有超过 10 款搭载星驰辅助驾驶的新车上市。据悉，星驰专注于辅助驾驶，寓…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-11-26T22:58:03Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-f973be14fb8cbf51c694",
-      "title": "OTA 实现一机六投：华为 XSCENE 车载激光投影官宣再升级，行业首创椅背精灵功能",
-      "published": "2026-11-26T11:56:04Z",
-      "company": "华为",
-      "companies": [
-        "华为"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/033/069.htm",
-      "summary": "IT之家 11 月 26 日现场消息，在今晚的 2026 华为乾崑生态大会上，华为智能汽车解决方案 BU CEO 靳玉志宣布，HUAWEI XSCENE 车载激光投影再升级，行业首创「椅背精灵」功能。 据介绍，HUAWEI XSCENE 车载激光投影「椅背精灵」支持上车尊享迎宾、行车信息常显、下车安全提醒。该功能已在全新一代问界 M9 车型上首发搭载。 靳玉志称，HUAWEI XSCENE 车载激光投影通过 OTA 实现了一机六投。 参考IT之家此前报道，HUAWEI XSCENE 车载激光投影此前已支持 5 种投影模式，分别为悬浮窗、单屏、双屏、全屏和露天影院。",
-      "summary_status": "source",
-      "fetched_at": "2026-11-26T22:58:03Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-e63730ee566904866d3a",
-      "title": "华为星驰辅助驾驶发布：与乾崑智驾技术同源、资源共享，明年超 10 款车型量产上市",
-      "published": "2026-11-26T11:43:27Z",
-      "company": "华为",
-      "companies": [
-        "华为"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/033/066.htm",
-      "summary": "IT之家 11 月 26 日现场消息，在今晚的 2026 华为乾崑生态大会上，华为智能汽车解决方案 BU CEO 靳玉志正式发布了华为星驰辅助驾驶。 IT之家在大会现场了解到，新版的华为星驰辅助驾驶将只专注于辅助驾驶领域，与面向自动驾驶的乾崑智驾技术同源（WEWA 架构）、资源共享（云端训练算力 | 高质量训练里程数据）、流程 & 质量（IPD 研发流程 | 车规质量管理体系）。 此外，靳玉志还宣布，2027 年，超 10 款车型将搭载星驰辅助驾驶量产上市，品牌覆盖深蓝汽车、上汽通用五菱、广汽传祺、极狐、东风奕派。",
-      "summary_status": "source",
-      "fetched_at": "2026-11-26T22:58:03Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-1c4134bc9e303c5791da",
-      "title": "首趟即可用：华为乾崑智驾车位到车位 3.0 功能官宣支持全国超 150 万园区",
-      "published": "2026-11-26T11:35:20Z",
-      "company": "华为",
-      "companies": [
-        "华为"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/033/063.htm",
-      "summary": "IT之家 11 月 26 日现场消息，在今晚的 2026 华为乾崑生态大会上，华为智能汽车解决方案 BU CEO 靳玉志宣布，华为乾崑智驾车位到车位 3.0 功能支持全国超 150 万园区。 靳玉志强调，华为乾崑智驾的车位到车位 3.0 功能任意车位到任意车位都可用，且无需记忆，陌生园区也可以用，宣传“首趟即可用”。 据IT之家此前报道，今年 8 月，华为乾崑智能汽车解决方案官方宣布，华为乾崑智驾车位到车位累计使用次数突破 1 亿次，辅助泊车累计使用突破 10 亿次。 华为乾崑智驾 ADS 5 各版本配置及对应核心功能如下： 硬件配置 华为乾崑智驾 ADS 5 ADS MaxADS ProADS SE激光雷达 896 线双光路图像级激光雷达舱内激光视觉 Limera—摄像头11 个11 个10 个毫米波雷达3 …",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-11-26T22:58:03Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-23225aca9d26cd8c6464",
-      "title": "iPhone 16 AI 功能宣传涉嫌画大饼，苹果在韩国遭正式调查",
-      "published": "2026-11-26T11:29:36Z",
-      "company": "苹果",
-      "companies": [
-        "苹果"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/033/059.htm",
-      "summary": "IT之家 11 月 26 日消息，苹果在韩国正面临一项正式调查，调查指控其 iPhone 16 的广告宣传就 Apple Intelligence 功能的可用性误导了消费者。 韩国公平交易委员会（FTC）的调查人员已将苹果及苹果韩国公司移交审查，称 Apple Intelligence 有多项功能未能按宣传兑现，包括 Genmoji、图像游乐场（Image Playground），以及 Siri 理解个人上下文和识别屏幕内容的能力。 这些指控的核心在于，苹果是否充分说明了哪些功能可用、其余功能何时推出。举例来说，FTC 的报告指出，Siri 的个人上下文能力曾被宣传为将于 2025 年 4 月初在韩国提供，但直到 2026 年 10 月才真正上线，晚了大约 18 个月。 据韩联社（Yonhap News Age…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-11-26T22:58:03Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-280500d4d37ac2c637cf",
-      "title": "横跨 L2、L3、L4：华为靳玉志重申乾崑智驾 HUAWEI ADS 5 为自动驾驶而来",
-      "published": "2026-11-26T11:16:48Z",
-      "company": "华为",
-      "companies": [
-        "华为"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/033/057.htm",
-      "summary": "IT之家 11 月 26 日现场消息，在今晚的 2026 华为乾崑生态大会上，华为智能汽车解决方案 BU CEO 靳玉志登台发表主题演讲。他重申，华为乾崑智驾 HUAWEI ADS 5 为自动驾驶而来。 据IT之家此前报道，去年 11 月，在华为乾崑生态大会上，靳玉志宣布：华为乾崑智驾 ADS 高速 L3 解决方案的商用之路即将启程，并公开了华为乾崑智驾 ADS 的 L3 专属人机交互页面。 今年 4 月 23 日晚，华为乾崑智驾 ADS 5 正式发布。算法层面，华为发布了面向自动驾驶的 AI 智能体 WEWA 2.0 架构。该架构在云端引入 Multi-Agent 博弈技术与在线强化学习机制；在车端应用了安全风险场技术进行实时安全评估，并通过 Driving Agent 模块完成出行任务的策略优化。 华为官方…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-11-26T22:58:03Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-087abdddcd249cd9beb8",
-      "title": "消息称华为引望将推出新的智驾品牌，在产品设计和价格带上与乾崑形成区隔",
-      "published": "2026-11-26T10:59:37Z",
-      "company": "华为",
-      "companies": [
-        "华为"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/033/051.htm",
-      "summary": "IT之家 11 月 26 日消息，据第一财经从知情人士处获悉，华为引望将推出新的智驾品牌。新品牌将在产品设计和价格带上和华为乾崑形成区隔。 据IT之家此前报道，2024 年 4 月，华为智能汽车解决方案发布以智能驾驶为核心的解决方案新品牌 —— 乾崑，与鸿蒙座舱一同作为华为智能汽车解决方案的两大核心品牌。 华为官网显示，华为乾崑智驾累计辅助驾驶里程已突破 183 亿公里、搭载乾崑智驾车辆累计行驶总里程突破 508 亿公里、乾崑智驾累计主动避免可能的碰撞超 718 万次（数据实时刷新中）。",
-      "summary_status": "source",
-      "fetched_at": "2026-11-26T22:58:03Z",
-      "kind": "rss",
-      "report_type": "unconfirmed"
-    },
-    {
-      "id": "rss-0b677b033af59c6f29e3",
-      "title": "OpenAI 再度抛出重要数学成果：宣称证明矩阵乘法指数为 9/4",
-      "published": "2026-11-26T10:52:40Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/033/050.htm",
-      "summary": "IT之家 11 月 26 日消息，OpenAI 本月 24 日再度抛出一项重要数学成果，宣称其已证明矩阵乘法指数 ω 恰好为 9/4。该企业已在今年 10 月证得 ω≤9/4，此次则证得 ω≥9/4，从而得到 ω=9/4。 矩阵乘法指数 ω 描述的是：当 n 足够大时，两个 n×n 矩阵相乘最优算法所需算术运算次数随 n 增长的渐进幂指数；更严格地说，ω 是所有可达复杂度指数的下确界。 矩阵乘法应用广泛，在机器学习、图像处理等领域都可以找到其身影。ω 不仅刻画矩阵乘法理论算法在渐进意义下的最优指数，也与其它一系列重要复杂度问题相关。 若 OpenAI 的证明无误，则： 对任意 X＞9/4，存在一种矩阵乘法算法及常数 CX＞0，使得对所有充分大的 n ，其算术运算次数不超过 Cx · nx； 对任意 Y＜9/4，…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-11-26T22:58:03Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-ddd02fa0d88f5c0a06f4",
-      "title": "鸿蒙智行官宣尊界汽车将亮相广州车展，消息称 SUV 车型会在“小黑屋”展示",
-      "published": "2026-11-26T10:44:40Z",
-      "company": "华为",
-      "companies": [
-        "华为"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/033/047.htm",
-      "summary": "IT之家 11 月 26 日消息，鸿蒙智行官方今日宣布，尊界汽车将亮相广州车展，包含尊界 S800 典藏大观、尊界 V800 和尊界 V680。地点位于广州琶洲广交会展馆 18-2 馆 18204 鸿蒙智行展台。 据IT之家此前报道，博主 @电车总裁 在 11 月 23 日发文透露，鸿蒙智行尊界 SUV 将亮相广州车展，不过该车预计是在“小黑屋”展示，仅部分受邀人士可提前参观。 今年 9 月，华为常务董事、产品投资评审委员会主任、终端 BG 董事长余承东现身合肥鸿蒙智行门店。 在接受门店工作人员提问时，余承东表示，这台新车“快了”，明年年初可能就要陆续上市，大概在 2、3 月份。他透露，尊界 SUV 非常非常高端。新车在外观、内饰、高级感、豪华配置、科技配置都是超乎想象的。",
-      "summary_status": "source",
-      "fetched_at": "2026-11-26T13:51:10Z",
-      "kind": "rss",
-      "report_type": "unconfirmed"
-    },
-    {
-      "id": "rss-d8cebbe4cb970a7eecb3",
-      "title": "华为乾崑智驾累计辅助驾驶里程突破 180 亿公里",
-      "published": "2026-11-26T10:14:51Z",
-      "company": "华为",
-      "companies": [
-        "华为"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/033/024.htm",
-      "summary": "IT之家 11 月 26 日现场消息，华为乾崑生态大会将于今晚举行。IT之家已前往大会现场，稍后将带来华为乾崑技术最新情报。 值得一提的是，在活动现场，华为竖起了一块大屏，实时展示了华为乾崑智驾累计辅助驾驶里程数 —— 目前已突破 183 亿公里。 华为官方表示，在辅助驾驶状态下，平均安全行驶里程是中国人驾平均值（推算）的 6 倍。 IT之家注意到，华为官网显示，华为乾崑智驾累计辅助驾驶里程已突破 183 亿 3979 万公里、搭载乾崑智驾车辆累计行驶总里程突破 508 亿 6757 万公里、乾崑智驾累计主动避免可能的碰撞超 718 万 0102 次（数据实时刷新中）。",
-      "summary_status": "source",
-      "fetched_at": "2026-11-26T13:51:10Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-f09a3668479df329afd2",
-      "title": "华为鸿蒙星河互联“碰哪传哪”揭秘：行业首创屏幕智感交互，三大技术协同工作",
-      "published": "2026-11-26T10:08:30Z",
-      "company": "华为",
-      "companies": [
-        "华为"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/032/996.htm",
-      "summary": "IT之家 11 月 26 日消息，去年 6 月，在 HDC 2025 主题演讲中，华为终端 BG 首席执行官何刚宣布 HarmonyOS 6 将推出全新“碰一碰”功能 —— 通过屏幕智感技术，华为手机用户只需轻贴电脑屏幕即可实现文件秒传，且支持碰哪里就传在哪里的效果。 在昨日下午的 HarmonyOS 创新技术沟通会上，华为 Fellow、HarmonyOS 首席架构师李世军揭秘了鸿蒙星河互联“碰哪传哪”功能背后的技术原理。 据介绍，华为鸿蒙电脑为实现设备融合感知，通过微电容测量、IMU、近距感知三大技术联合检测，行业首创屏幕智感交互，并带来了一碰传、键鼠共享、跨设备剪贴板、接续等功能。 IT之家注意到，华为还通过自研 HML 协议，构建了全场景资源调度中枢，实现了多对多对等通信（无需中转）、低时延（速率＞90…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-11-26T13:51:10Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-5dfc82fab9c6342c1dba",
-      "title": "ChatGPT即将到来的大更新，为何让老用户集体破防",
-      "published": "2026-11-26T09:51:52Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "爱范儿",
-      "source_id": "ifanr",
-      "publisher_id": "ifanr",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ifanr.com/1695589",
-      "summary": "20 美元的会员费，养不起一个全天候工作的 AI #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-      "summary_status": "source",
-      "fetched_at": "2026-11-27T08:21:45Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-103e06043e5ca9e94ed2",
-      "title": "版本推送时还有新功能：华为 WATCH GT 6 系列手表获“高血糖风险评估”下放",
-      "published": "2026-11-26T09:42:01Z",
-      "company": "华为",
-      "companies": [
-        "华为"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/032/979.htm",
-      "summary": "IT之家 11 月 26 日消息，本月早些时候，华为官方宣布，HUAWEI WATCH GT 6 系列手表推出鸿蒙 HarmonyOS 7.0.0.108 SP8 版本升级，开始分批推送给 6.1.0.117 SP6 / 6.1.0.118 SP10 / 7.0.0.107 SP7 / 7.0.0.107 SP10 / 7.0.0.107 SP13 版本上的用户。 在官方当时发布的更新日志中，新版本主要带来了手表支持微信来电接听和挂断、增强录音机同步能力，以及支持耳机与手表配对同步功能。 IT之家注意到，目前新版本已开启陆续推送，最新的更新日志显示，该款手表还下放了“高血糖风险评估”功能。完整更新日志如下： 新增 1.配对 HarmonyOS 7.0.0.115 及以上版本的手机，手表支持微信来电接听和挂断（请…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-11-26T13:51:10Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-393b8099614635c2c4df",
-      "title": "微信鸿蒙版 App 获 8.0.24.33 邀测升级",
-      "published": "2026-11-26T09:41:02Z",
-      "company": "华为",
-      "companies": [
-        "华为",
-        "腾讯"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/032/978.htm",
-      "summary": "IT之家 11 月 26 日消息，微信鸿蒙版 App 在华为应用市场（App Gallery）发布了 8.0.24.33 (8394785) 版本邀测升级（需收到短信通知后点击链接跳转安装），测试时间为 2026/11/26-2026/12/26。 和往常一样，本次更新的说明依旧为“修复了一些已知问题”。据博主 @伤心萨摩耶Ciuciu ，8.0.24 版本的微信新增了如下特性： 设置＞朋友权限变更为通讯录权限； 我＞收藏＞笔记点击右上角三点新增小图模式、大图模式切换； 视频号＞发起直播＞更多＞互动与变现新增奖品； 视频号评论区左上角新增问小微入口（逐步开放）； 发现＞直播预览界面支持长按直播预览卡片快捷转发给朋友或分享到朋友圈； 发现＞听一听＞搜索底部新增「按住问小微」，可按住提问、搜歌或搜音乐人（逐步开放）…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-11-26T13:51:10Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-a719f844b2011ea436f2",
-      "title": "欧洲最大卫星工厂落地比利时，挑战马斯克的星链",
-      "published": "2026-11-26T09:22:15Z",
-      "company": "人物热点",
-      "companies": [
-        "人物热点"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [
-        "马斯克"
-      ],
-      "associated_companies": [
-        "特斯拉"
-      ],
-      "company_match_basis": "person_affiliation",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/032/960.htm",
-      "summary": "IT之家 11 月 26 日消息，本周，欧洲规模最大的卫星工厂在比利时正式落成启用。这推动欧洲在挑战埃隆 · 马斯克（Elon Musk）旗下的星链（Starlink）、减少对美国太空基础设施依赖的道路上又向前迈进了一步。 比利时私营卫星制造商 Aerospacelab 今年 9 月获得一份价值 24 亿欧元（IT之家注：现汇率约合 175.4 亿元人民币）的合同，将负责制造欧盟 IRIS² 计划部署的 348 颗卫星中的 264 颗。IRIS² 正是欧盟为对标 SpaceX 旗下星链业务而推出的项目。 Aerospacelab 表示，该项目将“在 2030 年前构成欧洲自主、安全且具有韧性的连接基础设施的骨干”。自 11 月 30 日起，这座工厂将被命名为 Ectro。 这座位于比利时南部的新工厂采用椭圆形设…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-11-26T13:51:10Z",
       "kind": "rss",
       "report_type": "report"
     }
