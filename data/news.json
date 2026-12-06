@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-06T13:23:48Z",
-  "last_success_at": "2026-12-06T13:23:48Z",
+  "updated_at": "2026-12-06T21:49:40Z",
+  "last_success_at": "2026-12-06T21:49:40Z",
   "retention_days": 7,
   "sources": [
     {
@@ -16,10 +16,10 @@
       "publisher_id": "ithome",
       "status": "ok",
       "feed_items": 60,
-      "accepted": 3,
-      "skipped": 57,
-      "last_success_at": "2026-12-06T13:23:48Z",
-      "last_attempt_at": "2026-12-06T13:23:48Z"
+      "accepted": 7,
+      "skipped": 53,
+      "last_success_at": "2026-12-06T21:49:40Z",
+      "last_attempt_at": "2026-12-06T21:49:40Z"
     },
     {
       "id": "ifanr",
@@ -35,8 +35,8 @@
       "feed_items": 20,
       "accepted": 8,
       "skipped": 12,
-      "last_success_at": "2026-12-06T13:23:48Z",
-      "last_attempt_at": "2026-12-06T13:23:48Z"
+      "last_success_at": "2026-12-06T21:49:40Z",
+      "last_attempt_at": "2026-12-06T21:49:40Z"
     },
     {
       "id": "apple",
@@ -53,8 +53,8 @@
       "feed_items": 20,
       "accepted": 0,
       "skipped": 20,
-      "last_success_at": "2026-12-06T13:23:48Z",
-      "last_attempt_at": "2026-12-06T13:23:48Z"
+      "last_success_at": "2026-12-06T21:49:40Z",
+      "last_attempt_at": "2026-12-06T21:49:40Z"
     },
     {
       "id": "openai",
@@ -71,8 +71,8 @@
       "feed_items": 1447,
       "accepted": 17,
       "skipped": 1430,
-      "last_success_at": "2026-12-06T13:23:48Z",
-      "last_attempt_at": "2026-12-06T13:23:48Z"
+      "last_success_at": "2026-12-06T21:49:40Z",
+      "last_attempt_at": "2026-12-06T21:49:40Z"
     },
     {
       "id": "geekpark",
@@ -88,8 +88,8 @@
       "feed_items": 30,
       "accepted": 4,
       "skipped": 26,
-      "last_success_at": "2026-12-06T13:23:48Z",
-      "last_attempt_at": "2026-12-06T13:23:48Z"
+      "last_success_at": "2026-12-06T21:49:40Z",
+      "last_attempt_at": "2026-12-06T21:49:40Z"
     }
   ],
   "disabled_sources": [
@@ -172,6 +172,116 @@
   ],
   "news": [
     {
+      "id": "rss-a5ebf82a6ddfd9a19b6a",
+      "title": "古尔曼：苹果公司正内部讨论为人工智能助手打造应用商店",
+      "published": "2026-12-06T15:44:17Z",
+      "company": "苹果",
+      "companies": [
+        "苹果"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/037/793.htm",
+      "summary": "IT之家 12 月 6 日消息，彭博社记者马克 · 古尔曼今日发布新一期《Power On》，爆料称苹果公司正在进行关于为人工智能助手打造应用商店的内部讨论。其中一种设想是，当用户下载某个 iPhone 应用时，相关的智能助手也会自动安装到用户设备上 —— 就像现在的 iMessage 扩展功能一样。 IT之家从文中获悉，古尔曼提到，与 2007 年苹果为移动计算重新设计软件不同，公司内部似乎没有动力为这个新时代重新设计 iOS。相反，过去几年，苹果一直在现有基于应用的操作系统和界面中叠加人工智能技术和 Siri 助手功能，而非从根本上重新思考其软件以适应新的计算范式。 他认为，苹果有财务上的理由犹豫不决：颠覆应用以支持人工智能代理，可能会危及其每年超过 200 亿美元（IT之家注：现汇率约合 1,337.18…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-06T21:49:40Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-744233fbe3f69ce0a0f4",
+      "title": "古尔曼：苹果 2027 年初将优先更新平价产品线，iPhone 18、MacBook Air、MacBook Neo 等在列",
+      "published": "2026-12-06T15:39:20Z",
+      "company": "苹果",
+      "companies": [
+        "苹果"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/037/792.htm",
+      "summary": "IT之家 12 月 6 日消息，彭博社记者马克 · 古尔曼今天在最新一期《Power On》通讯中透露，苹果预计将在 2027 年第一季度优先更新平价产品线，为广大消费者带来 iPhone 18、MacBook Air、MacBook Neo 等新品。 古尔曼表示，苹果 2027 年将优先推出多款平价产品，率先登场的产品包括 iPhone 18、iPhone 18e、数字款 iPad、MacBook Air 和 MacBook Neo。WWDC 2027 临近时，部分定位更高端的产品才会发布。 同时古尔曼透露，iPhone Air 2 可能不会和其他 iPhone 新机同步推出，而是稍晚亮相。换句话说，苹果可能不会再春季集中发布 iPhone 新品，而是根据不同产品的目标消费群体，进一步分散发布时间。 IT之家…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-06T21:49:40Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-760ae539da61cba887ad",
+      "title": "古尔曼：苹果用蘑菇纤维开发新材料，计划取代 TechWoven 科技织物",
+      "published": "2026-12-06T15:28:46Z",
+      "company": "苹果",
+      "companies": [
+        "苹果"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/037/791.htm",
+      "summary": "IT之家 12 月 6 日消息，彭博社记者马克 · 古尔曼今日在新一期《Power On》通讯中透露，苹果在推出精织斜纹、科技织物后，仍在持续为 iPhone 配件探索皮革替代材料。 IT之家注：精织斜纹（FineWoven）是苹果 2023 年推出的一种合成材料，旨在取代皮革材质保护壳，但最终市场反响不佳。这款产品后来的继任者是科技织物（TechWoven），但实际表现仍然没有达到预期。 古尔曼表示，苹果位于美国科罗拉多州博尔德市的研究团队，正在研发一种以菌丝为基础的新材料。菌丝体是蘑菇等真菌的纤维结构，这种材料目前正在实验室中培育，苹果希望未来能够实现大规模量产。",
+      "summary_status": "source",
+      "fetched_at": "2026-12-06T21:49:40Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-0ef9b1e5283fb44911a0",
+      "title": "你的金币还有时间兑换：“微信支付有优惠”小程序关闭时间延期至 2027 年 2 月 28 日",
+      "published": "2026-12-06T14:07:08Z",
+      "company": "腾讯",
+      "companies": [
+        "腾讯"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/037/780.htm",
+      "summary": "IT之家 12 月 6 日消息，“微信支付有优惠”小程序今日更新《服务升级公告》，将关闭日期由 2026 年 12 月 31 日 0 时延期至 2027 年 2 月 28 日 0 时。 IT之家注意到，官方表示“微信支付有优惠”小程序原定 2026 年 12 月 31 日 0 时关闭。考虑到用户春节期间提现免费券、商家优惠券需求，该小程序关闭时间调整为 2027 年 2 月 28 日 0 时。 2027 年 2 月 28 日 0 时服务关闭前，已获得的金币仍可兑换奖品。关闭服务后，已获得的提现免费券、优惠券在有效期内仍可正常使用。 此外，该小程序的金币领取 / 赠送功能已经于 2026 年 5 月 11 日下线。 公开信息显示，「微信支付有优惠」小程序于 2020 年上线，旨在为用户提供支付累计金币换取提现免费…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-06T21:49:40Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-49eba266d85e3eafbc65",
+      "title": "2027 款岚图泰山 12 月 8 日上市：华为乾崑智驾 + 鸿蒙座舱，预售 43.99 万元",
+      "published": "2026-12-06T13:14:46Z",
+      "company": "华为",
+      "companies": [
+        "华为"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/037/769.htm",
+      "summary": "IT之家 12 月 6 日消息，岚图汽车 12 月 5 日宣布，2027 款岚图泰山车型将于 12 月 8 日正式上市。该车已经于广州车展开启预售，预售价 43.99 万元。 2027 款岚图泰山定位中式豪华大六座 SUV，采用 6 座布局，拥有 108L 电动前备厢，后排升级 LC 智能调光车窗，前排换用全新双联屏设计，搭载华为鸿蒙座舱 HarmonySpace 6。 2027 款岚图泰山的外观延续前代，前脸采用“天地鲲鹏”设计，拥有 588 片“龙鳞纹”展示东方美学。新车还搭载华为乾崑 896 线激光雷达、虎踞底盘，并采用华为乾崑智驾 HUAWEI ADS 系统。 新车标配 120kWh 宁德时代三元锂电池，CLTC 纯电续航 705km；标配虎踞智能底盘 A+ 三腔空悬 +EDC 魔毯 + 双向 16° …",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-06T21:49:40Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
       "id": "rss-986dc44177be57bfeb34",
       "title": "马斯克：Colossus 2 数据中心 IT 电力容量将在约 30 天内翻倍",
       "published": "2026-12-06T09:39:23Z",
@@ -193,7 +303,7 @@
       "url": "https://www.ithome.com/1/037/720.htm",
       "summary": "IT之家 12 月 6 日消息，马斯克在 X 上发文称，SpaceX 的 Colossus 2 数据中心 IT 电力容量将在约 30 天内增至目前的两倍。 根据其转发的消息，Colossus 2 目前是全球最大的 AI 数据中心，IT 电力容量达 1246 兆瓦，超过亚马逊位于新卡莱尔园区的 1037 兆瓦和 OpenAI 位于阿比林的“星际之门”数据中心的 824 兆瓦。 据此推算，Colossus 2 的 IT 电力容量届时将达到约 2.5 吉瓦（GW）。 美国田纳西河谷管理局（TVA）此前宣布，SpaceX 旗下 Colossus 2 数据中心已正式接入其电力网络。马斯克在 11 月 30 日表示，此次并网将为数据中心额外提供近 1 吉瓦电力。 IT之家注意到，马斯克上月曾表示，目前 SpaceX 每个月…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-06T13:23:48Z",
+      "fetched_at": "2026-12-06T21:49:40Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -215,7 +325,7 @@
       "url": "https://www.ithome.com/1/037/707.htm",
       "summary": "IT之家 12 月 6 日消息，12 月 6 日，腾讯云宣布，将在 2026 年 12 月 8 日 0 点对混元 3D 3.6（Hy3D 3.6）及混元 3D Texture（Hy3D Texture 3.6）相关接口的积分计费方式进行了梳理与优化。 IT之家从公告获悉，优化后，接口将支持按标准、高清、8K 超清三档分辨率分别计费，用户可根据业务场景按需选择。计费按用户所选档位执行，用量与档位一一对应。同时，腾讯云对各档位的积分档位做了动态的调整，标准与高清档位所需积分相应优化，整体更贴合实际用量。 本次调整仅涉及积分档位划分，不涉及积分单价，用户已享有的折扣与所购资源均按原规则继续生效，现有权益不受影响。 型功能版本（具体参数对应）调整前扣减积分调整后积分﻿Hy3D 3.6﻿单图生几何（image_base6…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-06T13:23:48Z",
+      "fetched_at": "2026-12-06T21:49:40Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -403,7 +513,7 @@
       "url": "https://www.ifanr.com/1698991",
       "summary": "人类原本为量子计算时代准备的安全方案，如今也因为 AI 的到来，不得不提前启用。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-06T13:23:48Z",
+      "fetched_at": "2026-12-06T21:49:40Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -559,7 +669,7 @@
       "url": "https://www.ifanr.com/1698898",
       "summary": "好底座托举好应用，好伙伴成就好生态，当每一份微光汇成星河，万千共建者正“在一起，向未来”，奔赴更广阔的鸿蒙新世界！ #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-06T13:23:48Z",
+      "fetched_at": "2026-12-06T21:49:40Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -781,7 +891,7 @@
       "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
       "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
       "summary_status": "source",
-      "fetched_at": "2026-12-06T13:23:48Z",
+      "fetched_at": "2026-12-06T21:49:40Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -803,7 +913,7 @@
       "url": "http://www.geekpark.net/news/374935",
       "summary": "作者｜万户 12 月 3 日，豆包工作在飞书上把「AI 同事」功能正式开放给所有飞书企业客户。9 月 15 日小范围发布的时候，这款产品还叫「豆包工作伙伴」，过去两个多月里已有千余家企业参与试用，并陆续入职元气森林、韵达、名创优品、博世中国等企业。 这也是在 Anthropic 推出团队智能体 Claude Tag、微软加码企业共用 Agent 之后，国内首个拥有独立身份的团队智能体。 和今年流行的各类个人助理类 Agent、bot 不同，这次上线的 AI 同事，是一个有自己工牌、部门和直属上级的独立员工，入职需要企业管理员审批。在国内企业办公协作里，AI Agent 第一次有了自己的独立身份。 为什么要费这么大周折，在公司里给 Agent 办一张「员工工牌」？ 过去两年，几乎所有用上 AI 的团队都卡在了类似…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-06T13:23:48Z",
+      "fetched_at": "2026-12-06T21:49:40Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1162,7 +1272,7 @@
       "url": "https://openai.com/index/expanding-ai-access-california-government",
       "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
       "summary_status": "source",
-      "fetched_at": "2026-12-06T13:23:48Z",
+      "fetched_at": "2026-12-06T21:49:40Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1904,7 +2014,7 @@
       "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
       "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
       "summary_status": "source",
-      "fetched_at": "2026-12-06T13:23:48Z",
+      "fetched_at": "2026-12-06T21:49:40Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1926,7 +2036,7 @@
       "url": "https://www.ifanr.com/1698237",
       "summary": "AI 退居幕后，好设计依然是主角。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-06T13:23:48Z",
+      "fetched_at": "2026-12-06T21:49:40Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1948,7 +2058,7 @@
       "url": "https://openai.com/business/customer-stories/intuit",
       "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
       "summary_status": "source",
-      "fetched_at": "2026-12-06T13:23:48Z",
+      "fetched_at": "2026-12-06T21:49:40Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1970,7 +2080,7 @@
       "url": "https://openai.com/index/how-we-measure-alignment",
       "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
       "summary_status": "source",
-      "fetched_at": "2026-12-06T13:23:48Z",
+      "fetched_at": "2026-12-06T21:49:40Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1993,7 +2103,7 @@
       "url": "https://www.ifanr.com/1698183",
       "summary": "告别屏幕公摊 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-06T13:23:48Z",
+      "fetched_at": "2026-12-06T21:49:40Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2015,7 +2125,7 @@
       "url": "https://www.ifanr.com/1698121",
       "summary": "从 HTTP 全面转向 HTTPS 花了整整十余年时间，留给人类的时间不多了。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-06T13:23:48Z",
+      "fetched_at": "2026-12-06T21:49:40Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2037,7 +2147,7 @@
       "url": "https://openai.com/business/customer-stories/pillsbury",
       "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
       "summary_status": "source",
-      "fetched_at": "2026-12-06T13:23:48Z",
+      "fetched_at": "2026-12-06T21:49:40Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2148,7 +2258,7 @@
       "url": "https://www.ifanr.com/1698035",
       "summary": "编辑部的活现在都让它揽下来了 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-06T13:23:48Z",
+      "fetched_at": "2026-12-06T21:49:40Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2394,7 +2504,7 @@
       "url": "https://www.ifanr.com/1697716",
       "summary": "OpenAI 需要再创造一次 ChatGPT #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-06T13:23:48Z",
+      "fetched_at": "2026-12-06T21:49:40Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2417,7 +2527,7 @@
       "url": "https://www.ifanr.com/1697756",
       "summary": "戴字节眼镜，看 Seedance 短剧 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-06T13:23:48Z",
+      "fetched_at": "2026-12-06T21:49:40Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2439,7 +2549,7 @@
       "url": "https://openai.com/business/customer-stories/leave-a-nest",
       "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
       "summary_status": "source",
-      "fetched_at": "2026-12-06T13:23:48Z",
+      "fetched_at": "2026-12-06T21:49:40Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2461,7 +2571,7 @@
       "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
       "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
       "summary_status": "source",
-      "fetched_at": "2026-12-06T13:23:48Z",
+      "fetched_at": "2026-12-06T21:49:40Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2483,7 +2593,7 @@
       "url": "http://www.geekpark.net/news/374815",
       "summary": "作者｜陈方圆 编辑｜靖宇 破亿之后的新变化。 提起鸿蒙，很多人会先想到华为的技术攻坚。随着鸿蒙操作系统的发展，越来越多的开发者、企业和用户也开始参与进来。而当设备规模超过一亿台之后，这些参与者的投入有了哪些变化？ 目前，搭载鸿蒙的设备已超过一亿台，能用的应用和服务有 46 万个，全球注册开发者 1200 万。 华为轮值董事长徐直军今年 8 月曾公开表示，100 万用户，能验证系统底层能力；1000 万用户，能及时发现体验问题、快速提升体验；1 亿用户，就有了让开发者实现商业闭环的土壤。 横向对比，安卓从首款商用机到激活量破亿用了约两年八个月，iPhone 从开售到 iOS 设备销量破亿用了约三年，而鸿蒙从开启公测到终端破亿，用了约 25 个月。 用户规模的扩大，让开发者做出的应用有机会触达到更多的人和真实反馈，…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-06T13:23:48Z",
+      "fetched_at": "2026-12-06T21:49:40Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2505,7 +2615,7 @@
       "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
       "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
       "summary_status": "source",
-      "fetched_at": "2026-12-06T13:23:48Z",
+      "fetched_at": "2026-12-06T21:49:40Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2795,7 +2905,7 @@
       "url": "https://openai.com/index/expanding-our-salesforce-partnership",
       "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
       "summary_status": "source",
-      "fetched_at": "2026-12-06T13:23:48Z",
+      "fetched_at": "2026-12-06T21:49:40Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2817,7 +2927,7 @@
       "url": "https://openai.com/business/customer-stories/momentic",
       "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
       "summary_status": "source",
-      "fetched_at": "2026-12-06T13:23:48Z",
+      "fetched_at": "2026-12-06T21:49:40Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2839,7 +2949,7 @@
       "url": "https://openai.com/business/customer-stories/godaddy",
       "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
       "summary_status": "source",
-      "fetched_at": "2026-12-06T13:23:48Z",
+      "fetched_at": "2026-12-06T21:49:40Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2861,7 +2971,7 @@
       "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
       "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
       "summary_status": "source",
-      "fetched_at": "2026-12-06T13:23:48Z",
+      "fetched_at": "2026-12-06T21:49:40Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2883,7 +2993,7 @@
       "url": "https://openai.com/index/openai-aws-reinvent-2026",
       "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
       "summary_status": "source",
-      "fetched_at": "2026-12-06T13:23:48Z",
+      "fetched_at": "2026-12-06T21:49:40Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2927,7 +3037,7 @@
       "url": "http://www.geekpark.net/news/374731",
       "summary": "作者｜宇航猿 编辑｜靖宇 不久前，就在 ChatGPT 迎来四周岁生日的前夕，剑桥词典公布了 2026 年的年度词汇。最终当选的词令人有些意外，没有落在某个前沿技术术语上，直接给了一个最基础的单词： 「human」（人类）。 剑桥词典选出的年度词汇——人类｜图片来源：Cambridge Dictionary 词典编辑部给出的理由很扎实。随着人工智能深度渗透日常，人们在过去一年里开始高频使用「human-made」「human-generated」这类复合词。同时进入年度词汇短名单的，还有代表智能体的「agent」，和代表非数字模拟世界的「analogue」。 当机器的产出在越来越多维度上逼近甚至超过常人，全社会都在做同一件事，反复确认人与机器的边界究竟在哪里。 把日历翻回 2022 年 11 月 30 日。 4…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-06T13:23:48Z",
+      "fetched_at": "2026-12-06T21:49:40Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -3218,7 +3328,7 @@
       "url": "http://www.geekpark.net/news/374702",
       "summary": "头图来源： AI 生成 4.19 亿 vs 3733 万，国内 AI 入口这一仗打到现在，正面战场的胜负已经没什么悬念。 据 QuestMobile 今年 9 月的数据，仅独立豆包 App 的月活就已达 4.19 亿，是第二名千问的 2.65 倍，第四名腾讯元宝的月活仅 3733 万，与豆包已不在同一量级。 在大众用户中，「有问题先问豆包」的行为惯性已经形成。靠同款产品正面追赶的窗口，基本关闭了。 但腾讯显然没打算认输。它只是换了一套打法，把突破口放在了元宝搜索上。 图片来源：元宝搜索 过去一个月，这条线的动作密度远超外界预期：先是 10 月下旬通过腾讯云对外开放 API，把搜索能力输出给全行业开发者；紧接着 11 月 11 日元宝搜索网页版上线，直接面向普通用户开放。而在微信生态内部，AI 搜索的渗透更早：读…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-06T13:23:48Z",
+      "fetched_at": "2026-12-06T21:49:40Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -3570,7 +3680,7 @@
       "url": "https://openai.com/business/customer-stories/netomi-2026",
       "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
       "summary_status": "source",
-      "fetched_at": "2026-12-06T13:23:48Z",
+      "fetched_at": "2026-12-06T21:49:40Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -3751,7 +3861,7 @@
       "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
       "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
       "summary_status": "source",
-      "fetched_at": "2026-12-06T13:23:48Z",
+      "fetched_at": "2026-12-06T21:49:40Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -3773,7 +3883,7 @@
       "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
       "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
       "summary_status": "source",
-      "fetched_at": "2026-12-06T13:23:48Z",
+      "fetched_at": "2026-12-06T21:49:40Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -3820,74 +3930,6 @@
       "summary": "IT之家 11 月 30 日消息，据《华尔街日报》报道，SpaceX 和特斯拉正接近达成一项协议，该协议将整合埃隆 · 马斯克的商业帝国，并成为有史以来最大的企业合并案。 据知情人士透露，这两家由马斯克执掌的公司正在商谈全股票合并方案，有可能在今年年底前或不久之后达成协议，不过知情人士也提醒，谈判也存在延期的可能性。 SpaceX 是全球规模最大的商业火箭发射商与卫星互联网运营商，估值约 1.8 万亿美元（IT之家注：现汇率约合 12.01 万亿元人民币）；特斯拉则是美国市值最高的车企，估值约 1.6 万亿美元（现汇率约合 10.68 万亿元人民币）。 马斯克认为两家公司业务重合度不断提升，在 AI 模型、芯片设计、数据中心，以及面向消费产品落地 AI 技术等方面深化协作，能够产生协同收益。分析师普遍认为这笔交…",
       "summary_status": "excerpt",
       "fetched_at": "2026-11-30T03:24:43Z",
-      "kind": "rss",
-      "report_type": "unconfirmed"
-    },
-    {
-      "id": "rss-e3a51dbe3d77ab2a3a4b",
-      "title": "OpenAI CEO 奥尔特曼被玩家恶搞进游戏：挨家挨户“偷”内存",
-      "published": "2026-11-29T15:03:27Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/034/243.htm",
-      "summary": "IT之家 11 月 29 日消息，据科技媒体 Tom's Hardware 昨天报道，玩家 CKx 最近在 itch.io 平台上架了《RAM Altman》游戏。你将在游戏中扮演 OpenAI CEO 萨姆 · 奥尔特曼的恶搞形象，挨家挨户偷走内存，目标是提高 RAM Altman 每个季度的业绩。 据介绍，这款游戏采用等距视角和像素美术风格，如果玩家被汽车撞到，就会掉落一部分内存，这些内存可能会被加入工会的地精偷走。 这款游戏还藏着许多小彩蛋和恶搞内容。例如玩家可以打开一台笔记本电脑、阅读服务条款并诱导用户同意捐出自己的内存，或者关掉智能冰箱上的广告、将所有受害者的照片上传到云端。 IT之家从原报道获悉，这款游戏的作者 CKx 承认自己在创作中使用了生成式 AI，甚至连游戏说明也采用了诙谐的写法：“所有内容…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-11-29T21:43:51Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-0763e264c6e46ee4ea81",
-      "title": "阿里 Qoder IDE V1.42 手机远程控制回归：手机能看进度、点确认、追加指令，目前仅支持 iOS",
-      "published": "2026-11-29T14:48:38Z",
-      "company": "阿里巴巴",
-      "companies": [
-        "阿里巴巴",
-        "苹果"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/034/241.htm",
-      "summary": "IT之家 11 月 29 日消息，阿里 Qoder 今日宣布，Qoder IDE V1.42 更新后，Qoder 移动端现在也可以远程遥控 IDE 里的任务了。离开电脑后，手机上随时能看进度、点确认、追加指令，也可以新建或停掉任务。 IT之家注：Qoder IDE 是阿里巴巴推出的 AI 编程 IDE，为 Qoder 产品矩阵的组成部分。 据介绍，之前 Qoder IDE 的移动端远程控制只做在 Quest 视窗里。Quest 视窗下线后，这项功能也就跟着下线了。这次 V1.42 把移动端远程控制重新加回 Qoder IDE。 把 Qoder IDE 升级到 V1.42、Qoder Mobile 升级到 1.48.0 及以上（目前仅支持 iOS），在 IDE「设置 > 移动端」里打开远程控制和保持唤醒就能用。",
-      "summary_status": "source",
-      "fetched_at": "2026-11-29T21:43:51Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-2e69733c9d8f5f21a0de",
-      "title": "12 月新机曝光：含 vivo S70 系列、小米 18、华为 nova 17 系列、荣耀 X90 Pro Max 等",
-      "published": "2026-11-29T14:06:02Z",
-      "company": "小米",
-      "companies": [
-        "小米",
-        "华为"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/034/230.htm",
-      "summary": "IT之家 11 月 29 日消息，博主 @体验more 今日曝光了预计将于 12 月发布的新款手机。 IT之家汇总如下： vivo S70 系列：骁龙 8s，90W 快充，LYT610 旗舰级潜望长焦，“闪光外挂”「人像套装」，田曦薇代言 小米 18：无背屏无防窥的小米 18 Pro 华为 nova 17 系列：麒麟 8 系 + 200MP 超大底影像 荣耀 X90 Pro Max：90W + 13300mAh 额定，电池容量再创新高 星芒 OSTA O1：7 英寸 1.5K 四微曲，麒麟 9020 系 OPPO A7 Ultra：12000mAh 级别大电池 一加 Turbo 7 系列：骁龙 8 Gen 5 + 全局 165Hz + 200MP 大底影像 REDMI Note 18 系列（大概率） 相关阅读：…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-11-29T21:43:51Z",
       "kind": "rss",
       "report_type": "unconfirmed"
     }
