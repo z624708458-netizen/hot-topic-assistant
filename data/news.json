@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-08T04:59:29Z",
-  "last_success_at": "2026-12-08T04:59:29Z",
+  "updated_at": "2026-12-08T18:14:45Z",
+  "last_success_at": "2026-12-08T18:14:45Z",
   "retention_days": 7,
   "sources": [
     {
@@ -16,10 +16,10 @@
       "publisher_id": "ithome",
       "status": "ok",
       "feed_items": 60,
-      "accepted": 15,
-      "skipped": 45,
-      "last_success_at": "2026-12-08T04:59:29Z",
-      "last_attempt_at": "2026-12-08T04:59:29Z"
+      "accepted": 18,
+      "skipped": 42,
+      "last_success_at": "2026-12-08T18:14:45Z",
+      "last_attempt_at": "2026-12-08T18:14:45Z"
     },
     {
       "id": "ifanr",
@@ -35,8 +35,8 @@
       "feed_items": 20,
       "accepted": 7,
       "skipped": 13,
-      "last_success_at": "2026-12-08T04:59:29Z",
-      "last_attempt_at": "2026-12-08T04:59:29Z"
+      "last_success_at": "2026-12-08T18:14:45Z",
+      "last_attempt_at": "2026-12-08T18:14:45Z"
     },
     {
       "id": "apple",
@@ -53,8 +53,8 @@
       "feed_items": 20,
       "accepted": 0,
       "skipped": 20,
-      "last_success_at": "2026-12-08T04:59:29Z",
-      "last_attempt_at": "2026-12-08T04:59:29Z"
+      "last_success_at": "2026-12-08T18:14:45Z",
+      "last_attempt_at": "2026-12-08T18:14:45Z"
     },
     {
       "id": "openai",
@@ -68,11 +68,11 @@
       "enabled": true,
       "publisher_id": "openai",
       "status": "ok",
-      "feed_items": 1447,
+      "feed_items": 1448,
       "accepted": 14,
-      "skipped": 1433,
-      "last_success_at": "2026-12-08T04:59:29Z",
-      "last_attempt_at": "2026-12-08T04:59:29Z"
+      "skipped": 1434,
+      "last_success_at": "2026-12-08T18:14:45Z",
+      "last_attempt_at": "2026-12-08T18:14:45Z"
     },
     {
       "id": "geekpark",
@@ -86,10 +86,10 @@
       "enabled": true,
       "status": "ok",
       "feed_items": 30,
-      "accepted": 3,
-      "skipped": 27,
-      "last_success_at": "2026-12-08T04:59:29Z",
-      "last_attempt_at": "2026-12-08T04:59:29Z"
+      "accepted": 2,
+      "skipped": 28,
+      "last_success_at": "2026-12-08T18:14:45Z",
+      "last_attempt_at": "2026-12-08T18:14:45Z"
     }
   ],
   "disabled_sources": [
@@ -171,6 +171,424 @@
     }
   ],
   "news": [
+    {
+      "id": "rss-d3d66b0f7a7e972db83d",
+      "title": "又一关键特性补齐：华为鸿蒙 HarmonyOS 7.0.0.130 版本新增“通过蓝牙共享网络”功能",
+      "published": "2026-12-08T15:41:05Z",
+      "company": "华为",
+      "companies": [
+        "华为"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/038/946.htm",
+      "summary": "IT之家 12 月 8 日消息，据华为官方团队“MateP 手机软件维护”披露，Mate XTs 非凡大师、Mate X7 系列、Mate 80 系列、Pura X Max 系列、Pura 90 系列机型 HarmonyOS 7.0.0.130 版本升级不限量开放，新增 AI 快捷栏等功能。 ▲ IT之家开箱：华为 Mate 80 Pro Max 风驰版图赏 IT之家在实测过程中发现，新版本又补齐了一项关键特性 —— 新增“通过蓝牙共享网络”功能。 该功能支持手机与其他设备在无 Wi‑Fi 或有线连接情况下共享互联网连接，只需双方开启蓝牙、完成配对，并在热点设备上启用“通过蓝牙共享网络”即可，可用于电脑 Wi‑Fi 故障、校园网限制、USB 驱动不可用等场景，适合轻量级上网需求。功能入口如下： 设置 → 移动网…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-08T18:14:45Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-abb1e0bfb0c3858a8b7f",
+      "title": "乘联分会数据披露：小米澎程 N90 汽车 11 月批发销量超两万辆",
+      "published": "2026-12-08T15:25:48Z",
+      "company": "小米",
+      "companies": [
+        "小米"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/038/942.htm",
+      "summary": "IT之家 12 月 8 日消息，乘联分会今日公布的 2026 年 11 月份全国乘用车市场分析报告显示，11 月乘用车批发销量超两万辆的车型有 28 个。其中新能源车型占绝对主力地位。 IT之家注意到，小米澎程 N90 汽车的 11 月批发销量超两万辆，达 20,038 辆。 据IT之家此前报道，小米汽车官方本月初宣布，2026 年 11 月，小米汽车交付量超过 50,000 台。今年 11 月底，在 2026 广州国际车展上，小米汽车副总裁李肖爽宣布，截至 11 月 26 日，小米澎程系列已交付超 6 万台。",
+      "summary_status": "source",
+      "fetched_at": "2026-12-08T18:14:45Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-37b834c3831a0e195594",
+      "title": "10:00 蹲点抢：淘宝至高 8888 元 12.12 红包首发， 200 淘金币人人有份",
+      "published": "2026-12-08T14:54:48Z",
+      "company": "阿里巴巴",
+      "companies": [
+        "阿里巴巴"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/038/937.htm",
+      "summary": "淘宝 12.12 无门槛红包至高 8888 元，12 月 9 日 10 点首发开抢，全天大加码：点此抽红包。 本次红包面额至高 8888 元，随机掉落 1212/66/5 元大额红包。 另外每人每天还可领 200 淘金币（相当于 2 元），当天 24 点前可用，中奖率 95% 起，至高 100000 金币。 京东 12.12 月黑风高夜 20:00 都是好价：点此前往主会场。",
+      "summary_status": "source",
+      "fetched_at": "2026-12-08T18:14:45Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-e40b82e33f1eecbb02ee",
+      "title": "华为星芒刘赫：收到意见持续改进，OSTA O1 Pro 本月将迎版本升级含 30+ 优化点",
+      "published": "2026-12-08T14:34:02Z",
+      "company": "华为",
+      "companies": [
+        "华为"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/038/925.htm",
+      "summary": "IT之家 12 月 8 日消息，华为 OSTA 星芒品牌总经理刘赫刚刚发文，谈及了星芒品牌及 OSTA O1 Pro 手机的后续安排和规划。他还表示，收到每一条意见，持续改进，包括自己也要接着努力。 大家好，星芒发布半个多月了。这段时间，不少朋友每天都在用小星芒，也收到了很多建议，哪里好用、哪里还不够顺手，怎么让 AI 成长的更快，如何让它更理解用户的个性化要求... 当然还有定价啊，品牌定位啊，AI 用着烧心不烧心啊，还有消费者觉得我看起来既不科技，也不帅气的... 总之，我们收到每一条意见，持续改进，包括我自己也要接着努力！ 在此，我们特别感谢第一批勇敢吃星芒“螃蟹”的先锋用户，不嫌弃不挑剔，给了我们远超预期的理解和包容！同时，我们确实在加班加点的升级迭代！12 月中下旬会迎来版本升级含 30+ 优化点，包…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-08T18:14:45Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-0fdf5801210f77775d66",
+      "title": "《最终幻想 14》游戏 Mac 版将原生支持苹果芯片，摆脱 Rosetta 2",
+      "published": "2026-12-08T13:49:30Z",
+      "company": "苹果",
+      "companies": [
+        "苹果"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/038/912.htm",
+      "summary": "IT之家 12 月 8 日消息，史克威尔艾尼克斯（SE）昨天在美国官网表示，《最终幻想 14》游戏 Mac 版将在未来原生支持苹果芯片。 SE 表示，目前 Mac 版《最终幻想 14》通过 Rosetta 2 转译工具运行。苹果已经宣布，未来的 macOS 28 系统将不再支持 Rosetta 2。 IT之家注意到，未来 SE 将更新《最终幻想 14》，使其无需依赖 Rosetta 2 便可原生运行。有关具体更新时间及其他细节，官方将在确定后尽快公布。",
+      "summary_status": "source",
+      "fetched_at": "2026-12-08T18:14:45Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-47aa9bb4393cb3dc56c1",
+      "title": "华为何刚：酷狗音乐鸿蒙特别版针对双折 / 大阔折机型，首发“蝰蛇智感外放功能”",
+      "published": "2026-12-08T13:49:29Z",
+      "company": "华为",
+      "companies": [
+        "华为"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/038/911.htm",
+      "summary": "IT之家 12 月 8 日消息，酷狗音乐今日宣布，酷狗 22 周年 · 鸿蒙特别版正式发布，用户可在华为应用市场 App Gallery 下载使用。 在酷狗音乐官方介绍中提到，新版酷狗音乐适配了华为折叠屏手机，支持外放智能调音功能。IT之家注意到，华为董事、终端 BG CEO 何刚今日发文透露了鸿蒙特别版酷狗音乐的更多信息： 酷狗音乐 22 周年的鸿蒙特别版上线了，融入 HarmonyOS 7 的沉浸光感特性后，歌手主页、专辑页、播放页都焕然一新。 这次鸿蒙特别版还专门针对双折叠和大阔折机型，首发了“蝰蛇智感外放功能”，不管是竖握、横放，还是半折立在桌上，手机会自动识别形态，把声音摆正、调出合适声场，带来沉浸听感。 相关阅读： 《酷狗音乐 22 周年 · 鸿蒙特别版正式发布：玻璃设计、全景声 3.0，适配华为折…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-08T18:14:45Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-9f5ea1fb027a01b2ea8a",
+      "title": "酷狗音乐 22 周年 · 鸿蒙特别版正式发布：玻璃设计、全景声 3.0，适配华为折叠屏手机",
+      "published": "2026-12-08T13:25:44Z",
+      "company": "华为",
+      "companies": [
+        "华为"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/038/905.htm",
+      "summary": "IT之家 12 月 8 日消息，酷狗音乐今日宣布，酷狗 22 周年 · 鸿蒙特别版正式发布，用户可在华为应用市场 App Gallery 下载使用。 据介绍，酷狗音乐 22 周年 · 鸿蒙特别版性能提升，响应更快、播放更流畅；采用玻璃设计，支持光感彩胶；内置全景声 3.0，提供 AI 大师调音；提供 3D 乐龄卡、收藏空间。 另外，新版酷狗音乐还适配了折叠屏手机，支持外放智能调音。 IT之家实测，酷狗音乐 22 周年 · 鸿蒙特别版采用沉浸光感设计，播放页唱片也融合了 HarmonyOS 7 的光感与玻璃特性。同时，歌单、专辑页也接入了沉浸光感。 作为参考，去年 11 月发布的华为 Mate 80 系列手机首发搭载鸿蒙 HarmonyOS 6 操作系统，并带来了全新沉浸光感视效，支持通透质感、灵动粒子、气态动效…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-08T18:14:45Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-d02eccef3643f0001141",
+      "title": "小米 REDMI 智能电视 2027 新机发布：55 英寸 2499 元，100 英寸 8999 元",
+      "published": "2026-12-08T13:24:32Z",
+      "company": "小米",
+      "companies": [
+        "小米"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/038/904.htm",
+      "summary": "IT之家 12 月 8 日消息，小米新上架了多款 REDMI 智能电视 2027 新品，IT之家汇总如下： 55 英寸 A Pro 55（L55RD-AP）：2499 元 75 英寸 A Pro 75（L75RD-AP）：4999 元 85 英寸 MAX85（L85RD-AP）：5099 元 100 英寸 MAX100（L100RD-AP）：8999 元 京东小米 REDMI 智能电视 MAX100 100 英寸 300Hz 高刷 64GB 小米澎湃 OS L100RD-AP 电视平板小米显示器家电 8999 元直达链接 这款电视主打 300Hz 疾速超高刷新率，支持电影级广色域、MEMC 运动补偿技术；搭载 5 核 A55 处理器、64GB 机身存储；预装小米澎湃 OS 4，支持 AI 真人交互，可与其他小米…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-08T18:14:45Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-cacf57cbf7dcf144d5ed",
+      "title": "华为陈海波解读鸿蒙终端数破亿信号：国产操作系统打破困境，用户与应用正步入良性循环",
+      "published": "2026-12-08T12:18:02Z",
+      "company": "华为",
+      "companies": [
+        "华为"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/038/892.htm",
+      "summary": "IT之家 12 月 8 日消息，中央广播电视总台 CCTV4 中文国际频道官方微博分享了主持人鲁健对话华为鸿蒙首席科学家、上海交通大学特聘教授陈海波的视频。 关于鸿蒙 HarmonyOS 终端突破一亿台释放出什么信号？陈海波解读，这代表着国产操作系统经受住了大规模用户检验，已打破传统操作系统“鸡生蛋、蛋生鸡”的困境，用户与应用正步入良性循环。 据IT之家此前报道，华为常务董事、产品投资评审委员会主任、终端 BG 董事长余承东在“鸿蒙生态集体大功连表彰大会”上发表讲话。他表示，鸿蒙要走向世界，成为源自中国的全球性操作系统生态。 最新数据显示，鸿蒙生态物联网设备规模现已突破 14.8 亿，搭载 HarmonyOS 5 / 6 / 7 的手机、平板和电脑设备数量突破 1.03 亿（截至 2026 年 12 月 2 日…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-08T18:14:45Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-6401bcaef623781fac23",
+      "title": "腾讯《王者荣耀》：已锁定未公开游戏内容泄露源头，将追究法律责任",
+      "published": "2026-12-08T11:55:21Z",
+      "company": "腾讯",
+      "companies": [
+        "腾讯"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/038/887.htm",
+      "summary": "IT之家 12 月 8 日消息，《王者荣耀》官方今日发布声明，称近期发现部分尚未公开的游戏内容遭到提前泄露，且相关信息中混杂着较多不实消息。官方表示，经过调查取证，已经锁定泄露源头，将严肃追究相关人员的法律责任。 官方在声明中指出，遭泄露的未公开内容目前仍处于打磨阶段，并不代表最终效果。此类泄露行为不仅可能影响玩家对游戏内容的真实体验与感受，还可能对相关内容后续上线节奏造成影响。 针对上述情况，《王者荣耀》表示，对游戏内容泄密行为始终采取零容忍态度，目前已完成相关调查取证并锁定泄露源头，将依法追究其法律责任，绝不姑息。 官方同时呼吁玩家以正式发布的信息为准，不转发、不扩散未经证实的内容及相关传言，并感谢玩家的理解与支持。 在评论区，王者荣耀发布涉事人道歉声明。涉事人在道歉信中称，其作为参与皮肤测试的客服员工，在…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-08T18:14:45Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-d35f707ee8dc045bbdd8",
+      "title": "OpenAI 承认矫枉过正，修复 ChatGPT 不愿主动称呼用户姓名的问题",
+      "published": "2026-12-08T11:43:31Z",
+      "company": "OpenAI",
+      "companies": [
+        "OpenAI"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/038/863.htm",
+      "summary": "IT之家 12 月 8 日消息，OpenAI 正在调整 ChatGPT 的回复方式，修复此前因“减少用户姓名使用频率”而出现的矫枉过正问题。 OpenAI 开发者 Justin Bleuel 今日在 X 上发文称，公司正在逐步推出一项修复，让 ChatGPT 能够在对话中重新自然地使用用户姓名。 今年 9 月，有部分用户抱怨，ChatGPT 几乎每次回复都会在开头称呼他们的名字，显得有些刻意。OpenAI 随后要求模型尽量避免使用用户姓名，但调整后的效果似乎走向了另一个极端。 11 月下旬 GPT-6.2 发布后，有 X 用户反映，即使 ChatGPT 已经记住自己的姓名和偏好设置，在连续进行的 6 次不同对话中，依然没有一次主动使用其姓名。Bleuel 特别感谢了这名用户指出相关问题。 Bleuel 表示，O…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-08T18:14:45Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-eb2d6fbd3eb07d06b6c8",
+      "title": "字节跳动宣布组织架构调整：CEO 梁汝波兼任大模型负责人，推动产品与技术职能化以适应 AI 快速发展带来的挑战",
+      "published": "2026-12-08T11:27:06Z",
+      "company": "字节跳动",
+      "companies": [
+        "字节跳动"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/038/841.htm",
+      "summary": "IT之家 12 月 8 日消息，字节跳动今日宣布进行新一轮组织架构调整。本轮调整在保持业务线相对独立的同时，进一步加强产品与技术驱动，推动产品与技术职能化，以适应 AI 技术快速发展带来的挑战。 此次调整涉及信息平台和 AI 两大业务领域。信息平台业务方面，字节跳动将抖音、TikTok、今日头条、番茄小说和红果短剧等产品的产品战略、研发及算法团队整合，分别由支颖、梁宇明和刘作涛负责。AI 业务方面，公司 CEO 梁汝波兼任大模型部门负责人，「创造力服务平台」负责人谭待则向梁汝波汇报。 具体来看，新成立的「产品战略」部门由支颖统筹各产品的业务规划。抖音和 TikTok 产品团队仍分别向北京字节跳动董事长张利东和 TikTok CEO 周受资汇报，同时虚线向支颖汇报；番茄小说、红果短剧和今日头条负责人张超转向支颖汇…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-08T18:14:45Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-7af2d25490b721afb839",
+      "title": "消息称特斯拉解散 4680 电池团队，人员分流至其他部门",
+      "published": "2026-12-08T11:21:42Z",
+      "company": "特斯拉",
+      "companies": [
+        "特斯拉"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/038/840.htm",
+      "summary": "IT之家 12 月 8 日消息，特斯拉负责电池生产的副总裁 Bonne Eggleston 大约一个月前离职，据“极片 Lab”公众号今日爆料，这名副总裁离职后没有继任者接替。同时，特斯拉撤销了独立的 4680 电池团队，该业务不再作为独立部门向马斯克汇报，相关人员划归制造高级副总裁朱晓彤、车辆工程副总裁 Lars Moravy 等管理。 IT之家从原报道获悉，Bonne 于 2017 年加入特斯拉。2024 年，Bonne 成为特斯拉早期三电负责人、4680 电池项目总负责人 Drew Baglino 的继任者，接手 4680 电池和电池材料部门，直接向马斯克汇报。 如今 Bonne 离职后，独立电池部门也随之解散。这意味着特斯拉对 4680 电池项目的重视程度已经发生了重大变化。",
+      "summary_status": "source",
+      "fetched_at": "2026-12-08T18:14:45Z",
+      "kind": "rss",
+      "report_type": "unconfirmed"
+    },
+    {
+      "id": "rss-7af24c98a9e8d1df40ba",
+      "title": "因苹果审核收紧：氛围编程平台 Anything 将于 12 月 11 日停止 AI 应用构建，明年 1 月关闭托管服务",
+      "published": "2026-12-08T11:12:10Z",
+      "company": "苹果",
+      "companies": [
+        "苹果"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/038/838.htm",
+      "summary": "IT之家 12 月 8 日消息，据 TechCrunch 报道，AI 氛围编程平台 Anything 现已向用户发送通知邮件，将于 12 月 11 日停止平台 AI 应用编辑 / 构建服务，并计划于 2027 年 1 月关闭托管服务。 Anything 此举与苹果持续收紧“氛围编程（Vibe Coding）”App Store 应用审核有关，虽然苹果并未明确禁止氛围编程应用上架 App Store，但对于能够下载或执行代码，从而引入新功能、改变自身或其他应用运行方式的软件，苹果一直持谨慎态度。苹果认为，这类机制可能被滥用，让应用在通过 App Store 审核后改变自身行为。 Anything 正是受到此次审核收紧影响的应用之一。该平台允许用户直接通过 iPhone 创建应用，在设备上预览运行效果，并在拥有苹果…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-08T18:14:45Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-4c5c4a6045b393753bcf",
+      "title": "QQ 鸿蒙版 App 发布 9.2.95 邀测升级，支持显示华为设备“小尾巴”",
+      "published": "2026-12-08T11:07:46Z",
+      "company": "华为",
+      "companies": [
+        "华为"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/038/836.htm",
+      "summary": "IT之家 12 月 8 日消息，QQ 鸿蒙版 App 今日在华为应用市场（App Gallery）发布了 9.2.95 (3744) 版本邀测升级（需收到短信通知后点击链接跳转安装），测试时间为 2026/12/8-2026/12/29。 此次更新，QQ 并未发布详细的测试说明，仅显示“修复一些已知体验问题”。IT之家实测，最新版本 QQ 已支持显示 HarmonyOS NEXT 系统的华为设备“小尾巴”（部分设备名需充值 SVIP 才能选择）。 此外，QQ 还支持了添加未登录的账号进行三方 App 登录功能。这意味着使用华为鸿蒙系统手机的游戏玩家，在切换账号时，无需再通过扫码或来回在 QQ App 登录不同 QQ 进行切换操作，可以在游戏登录环节就直接添加新账号。 目前 QQ 鸿蒙版已获 5.4 万个评分（评…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-08T18:14:45Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-7a2e7ec0756e51ab919a",
+      "title": "苹果欧洲首家开发者中心在德国柏林启用，帮助开发者提升应用设计、质量和性能",
+      "published": "2026-12-08T11:01:01Z",
+      "company": "苹果",
+      "companies": [
+        "苹果"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/038/835.htm",
+      "summary": "IT之家 12 月 8 日消息，苹果今日在德国柏林米特启用 Apple Developer Center，这是苹果在欧洲设立的首个开发者中心。欧洲各地开发者将能够在此接触苹果专家、参与相关活动，深入了解苹果最新的工具和技术。 据了解，该设施位于柏林米特区（IT之家注：Mitte），与位于库比蒂诺、上海、新加坡和班加罗尔的开发者中心齐名。该中心面向各个规模的团队，覆盖应用开发的各个阶段，重点帮助开发者提升应用的设计、质量和性能。 苹果 CEO 约翰 · 特努斯表示：“德国自 1981 年以来一直是苹果发展历程中的重要组成部分。我们很自豪能够与这里众多优秀的工程师、供应商和开发者合作。通过在柏林设立开发者中心，我们很高兴能够进一步加大对欧洲的投入。这里将成为开发者交流、实验和相互学习的场所。柏林是一座充满创造力与活…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-08T18:14:45Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-79488581a04cf8d27ccc",
+      "title": "iPhone 17 京东 4991 元，12.12 自营 PLUS 补贴后再破五千",
+      "published": "2026-12-08T10:46:56Z",
+      "company": "苹果",
+      "companies": [
+        "苹果"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/038/833.htm",
+      "summary": "iPhone 17 手机 256G 版官网售价 6799 元，今日京东联通自营直降至 5071 元。 PLUS 会员 20:00 可 2 积分抢兑 800-80 元券：点此兑换。 兑换 80 元券后，实付 4991 元近期自营好价。 京东 Apple iPhone 17256GB 国补后 5071 元直达链接",
+      "summary_status": "source",
+      "fetched_at": "2026-12-08T18:14:45Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-0a09db587421bc441214",
+      "title": "Sensor Tower：2026 年 11 月中国手游厂商全球吸金 19 亿美元，腾讯蝉联榜首、米哈游收入环比增长 78%",
+      "published": "2026-12-08T10:42:54Z",
+      "company": "腾讯",
+      "companies": [
+        "腾讯"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/038/831.htm",
+      "summary": "IT之家 12 月 8 日消息，Sensor Tower 数据显示，2026 年 11 月共有 35 家中国手游发行商入围全球手游发行商收入榜 TOP 100，合计收入约 19 亿美元（IT之家注：现汇率约合 126.91 亿元人民币），占全球 TOP 100 手游发行商收入的 39.5%。 腾讯、点点互动、柠檬微趣和网易稳居中国手游发行商全球收入榜前四。米哈游、灵犀互娱、鹰角网络、叠纸网络等厂商则凭借重点产品版本更新和节日活动实现收入增长。 IT之家注：该报告统计的是发行商收入，数据包含 App Store 和 Google Play 的综合预估值，不包括第三方 Android 应用商店。其中，中国大陆市场仅统计 iOS 端数据，相关预估值不代表发行商财务报表确认收入。 报告显示，腾讯 11 月全球手游收入环…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-08T18:14:45Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-9d9823e93f22dcd61429",
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "published": "2026-12-08T05:00:00Z",
+      "company": "OpenAI",
+      "companies": [
+        "OpenAI"
+      ],
+      "source": "OpenAI 官方新闻",
+      "source_id": "openai",
+      "publisher_id": "openai",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "official_source",
+      "source_type": "official_rss",
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+      "summary_status": "source",
+      "fetched_at": "2026-12-08T18:14:45Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
     {
       "id": "rss-6e15d45f2dca85533c31",
       "title": "原特斯拉高管孔艳双加入小米后职位确定，担任汽车销交服部零售运营部负责人",
@@ -400,7 +818,7 @@
       "url": "https://www.ifanr.com/1699414",
       "summary": "门店即认知 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-08T04:59:29Z",
+      "fetched_at": "2026-12-08T18:14:45Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -534,7 +952,7 @@
       "url": "https://www.ifanr.com/1699339",
       "summary": "好的 AI 视频模型，应该让创作回归快乐 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-08T04:59:29Z",
+      "fetched_at": "2026-12-08T18:14:45Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -820,7 +1238,7 @@
       "url": "https://www.ifanr.com/1699109",
       "summary": "App 时代过去，苹果需要再革命一次 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-08T04:59:29Z",
+      "fetched_at": "2026-12-08T18:14:45Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1041,7 +1459,7 @@
       "url": "https://www.ifanr.com/1699083",
       "summary": "打字体验堪比打地鼠 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-08T04:59:29Z",
+      "fetched_at": "2026-12-08T18:14:45Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1568,7 +1986,7 @@
       "url": "https://www.ifanr.com/1698991",
       "summary": "人类原本为量子计算时代准备的安全方案，如今也因为 AI 的到来，不得不提前启用。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-08T04:59:29Z",
+      "fetched_at": "2026-12-08T18:14:45Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1724,7 +2142,7 @@
       "url": "https://www.ifanr.com/1698898",
       "summary": "好底座托举好应用，好伙伴成就好生态，当每一份微光汇成星河，万千共建者正“在一起，向未来”，奔赴更广阔的鸿蒙新世界！ #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-08T04:59:29Z",
+      "fetched_at": "2026-12-08T18:14:45Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1946,7 +2364,7 @@
       "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
       "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
       "summary_status": "source",
-      "fetched_at": "2026-12-08T04:59:29Z",
+      "fetched_at": "2026-12-08T18:14:45Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1968,7 +2386,7 @@
       "url": "http://www.geekpark.net/news/374935",
       "summary": "作者｜万户 12 月 3 日，豆包工作在飞书上把「AI 同事」功能正式开放给所有飞书企业客户。9 月 15 日小范围发布的时候，这款产品还叫「豆包工作伙伴」，过去两个多月里已有千余家企业参与试用，并陆续入职元气森林、韵达、名创优品、博世中国等企业。 这也是在 Anthropic 推出团队智能体 Claude Tag、微软加码企业共用 Agent 之后，国内首个拥有独立身份的团队智能体。 和今年流行的各类个人助理类 Agent、bot 不同，这次上线的 AI 同事，是一个有自己工牌、部门和直属上级的独立员工，入职需要企业管理员审批。在国内企业办公协作里，AI Agent 第一次有了自己的独立身份。 为什么要费这么大周折，在公司里给 Agent 办一张「员工工牌」？ 过去两年，几乎所有用上 AI 的团队都卡在了类似…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-08T04:59:29Z",
+      "fetched_at": "2026-12-08T18:14:45Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2327,7 +2745,7 @@
       "url": "https://openai.com/index/expanding-ai-access-california-government",
       "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
       "summary_status": "source",
-      "fetched_at": "2026-12-08T04:59:29Z",
+      "fetched_at": "2026-12-08T18:14:45Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2487,7 +2905,7 @@
       "url": "https://www.ifanr.com/1699164",
       "summary": "狼真来了。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-08T04:59:29Z",
+      "fetched_at": "2026-12-08T18:14:45Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -3093,7 +3511,7 @@
       "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
       "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
       "summary_status": "source",
-      "fetched_at": "2026-12-08T04:59:29Z",
+      "fetched_at": "2026-12-08T18:14:45Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -3137,7 +3555,7 @@
       "url": "https://openai.com/business/customer-stories/intuit",
       "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
       "summary_status": "source",
-      "fetched_at": "2026-12-08T04:59:29Z",
+      "fetched_at": "2026-12-08T18:14:45Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -3159,7 +3577,7 @@
       "url": "https://openai.com/index/how-we-measure-alignment",
       "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
       "summary_status": "source",
-      "fetched_at": "2026-12-08T04:59:29Z",
+      "fetched_at": "2026-12-08T18:14:45Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -3226,7 +3644,7 @@
       "url": "https://openai.com/business/customer-stories/pillsbury",
       "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
       "summary_status": "source",
-      "fetched_at": "2026-12-08T04:59:29Z",
+      "fetched_at": "2026-12-08T18:14:45Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -3628,7 +4046,7 @@
       "url": "https://openai.com/business/customer-stories/leave-a-nest",
       "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
       "summary_status": "source",
-      "fetched_at": "2026-12-08T04:59:29Z",
+      "fetched_at": "2026-12-08T18:14:45Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -3650,7 +4068,7 @@
       "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
       "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
       "summary_status": "source",
-      "fetched_at": "2026-12-08T04:59:29Z",
+      "fetched_at": "2026-12-08T18:14:45Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -3672,7 +4090,7 @@
       "url": "http://www.geekpark.net/news/374815",
       "summary": "作者｜陈方圆 编辑｜靖宇 破亿之后的新变化。 提起鸿蒙，很多人会先想到华为的技术攻坚。随着鸿蒙操作系统的发展，越来越多的开发者、企业和用户也开始参与进来。而当设备规模超过一亿台之后，这些参与者的投入有了哪些变化？ 目前，搭载鸿蒙的设备已超过一亿台，能用的应用和服务有 46 万个，全球注册开发者 1200 万。 华为轮值董事长徐直军今年 8 月曾公开表示，100 万用户，能验证系统底层能力；1000 万用户，能及时发现体验问题、快速提升体验；1 亿用户，就有了让开发者实现商业闭环的土壤。 横向对比，安卓从首款商用机到激活量破亿用了约两年八个月，iPhone 从开售到 iOS 设备销量破亿用了约三年，而鸿蒙从开启公测到终端破亿，用了约 25 个月。 用户规模的扩大，让开发者做出的应用有机会触达到更多的人和真实反馈，…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-08T04:59:29Z",
+      "fetched_at": "2026-12-08T18:14:45Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -3694,7 +4112,7 @@
       "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
       "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
       "summary_status": "source",
-      "fetched_at": "2026-12-08T04:59:29Z",
+      "fetched_at": "2026-12-08T18:14:45Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -3984,7 +4402,7 @@
       "url": "https://openai.com/index/expanding-our-salesforce-partnership",
       "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
       "summary_status": "source",
-      "fetched_at": "2026-12-08T04:59:29Z",
+      "fetched_at": "2026-12-08T18:14:45Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -4006,7 +4424,7 @@
       "url": "https://openai.com/business/customer-stories/momentic",
       "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
       "summary_status": "source",
-      "fetched_at": "2026-12-08T04:59:29Z",
+      "fetched_at": "2026-12-08T18:14:45Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -4028,7 +4446,7 @@
       "url": "https://openai.com/business/customer-stories/godaddy",
       "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
       "summary_status": "source",
-      "fetched_at": "2026-12-08T04:59:29Z",
+      "fetched_at": "2026-12-08T18:14:45Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -4050,117 +4468,7 @@
       "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
       "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
       "summary_status": "source",
-      "fetched_at": "2026-12-08T04:59:29Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-0578a492dd719d534746",
-      "title": "OpenAI and AWS expand partnership at re:Invent",
-      "published": "2026-12-01T16:30:00Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "OpenAI 官方新闻",
-      "source_id": "openai",
-      "publisher_id": "openai",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "official_source",
-      "source_type": "official_rss",
-      "url": "https://openai.com/index/openai-aws-reinvent-2026",
-      "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
-      "summary_status": "source",
-      "fetched_at": "2026-12-08T04:59:29Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-ff289a65bdf63e468f79",
-      "title": "成交均价近 40 万元：鸿蒙智行官宣 2026 年 11 月交付 38,343 台",
-      "published": "2026-12-01T06:05:03Z",
-      "company": "华为",
-      "companies": [
-        "华为"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/035/007.htm",
-      "summary": "IT之家 12 月 1 日闪讯速报，鸿蒙智行刚刚官宣 2026 年 11 月交付 38,343 台，全系成交均价近 40 万元，累计交付达 163 万台，持续刷新中国新势力品牌交付速度纪录。 据IT之家今日早些时候报道，华为智选车产品总监（享界系列）彭磊今日发文，宣布鸿蒙智行享界 G9 在 11 月的 ToC 交付数据达到了 6084 辆，超过了月初制定的交付 5000 辆目标，成交均价超过 50 万元。 鸿蒙智行微博昨日宣布推出雪天服务保障活动。本次活动起止时间为 2026 年 12 月 2 日-2027 年 2 月 28 日，智界、享界、尊界、尚界车主可参与。 本次活动区域限定在黑龙江、吉林、辽宁、内蒙古、新疆、青海、甘肃、宁夏、西藏、河北、山东、山西、陕西。活动内容包括冬胎更换免收工时费、免费借用 7 天…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-01T06:49:36Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-98568dd46003948326fb",
-      "title": "Chatgpt 发布 4 周年：一次人类历史上最陡峭的技术加速",
-      "published": "2026-12-01T05:58:59Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "极客公园",
-      "source_id": "geekpark",
-      "publisher_id": "geekpark",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "http://www.geekpark.net/news/374731",
-      "summary": "作者｜宇航猿 编辑｜靖宇 不久前，就在 ChatGPT 迎来四周岁生日的前夕，剑桥词典公布了 2026 年的年度词汇。最终当选的词令人有些意外，没有落在某个前沿技术术语上，直接给了一个最基础的单词： 「human」（人类）。 剑桥词典选出的年度词汇——人类｜图片来源：Cambridge Dictionary 词典编辑部给出的理由很扎实。随着人工智能深度渗透日常，人们在过去一年里开始高频使用「human-made」「human-generated」这类复合词。同时进入年度词汇短名单的，还有代表智能体的「agent」，和代表非数字模拟世界的「analogue」。 当机器的产出在越来越多维度上逼近甚至超过常人，全社会都在做同一件事，反复确认人与机器的边界究竟在哪里。 把日历翻回 2022 年 11 月 30 日。 4…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-08T04:59:29Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-14c1204b56a15634479e",
-      "title": "小米蓝牙音箱 Max 发布：全新幻彩触控条、防尘防水，首发价 1199 元",
-      "published": "2026-12-01T05:46:07Z",
-      "company": "小米",
-      "companies": [
-        "小米"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/034/973.htm",
-      "summary": "IT之家 12 月 1 日消息，小米蓝牙音箱 Max 今日正式发布，首发到手价 1,199 元，现已开启预售，12 月 8 日全渠道开售。 小米蓝牙音箱 Max 宣称拥有 150W 旗舰音效，低音一键增强，搭载两个 30W 高音单元 + 一个 90W 低音单元，支持蓝牙 6.0 连接。 小米蓝牙音箱 Max 搭载全新幻彩触控条，滑动无极调光，缤纷色彩随心选，还支持 IP68 防尘防水。 小米蓝牙音箱 Max 搭载 9700mAh 电池，标称续航约 28 小时，支持 NFC 一触即连，以及 Auracast 互联，还支持 Type-C 有线连接播放。 IT之家附小米蓝牙音箱 Max 配置对比表如下： 京东小米蓝牙音箱 Max1199 元直达链接",
-      "summary_status": "source",
-      "fetched_at": "2026-12-01T06:49:36Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-0a20bee320a095a22005",
-      "title": "字节火山引擎推出新一代豆包语音合成模型 Seed TTS 3.0，三大能力全面升级",
-      "published": "2026-12-01T05:32:31Z",
-      "company": "字节跳动",
-      "companies": [
-        "字节跳动"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/034/953.htm",
-      "summary": "IT之家 12 月 1 日消息，字节旗下火山引擎今日宣布推出新一代豆包语音合成模型 Seed TTS 3.0。 围绕语音生成最核心的表现力、还原度与覆盖度，Seed TTS 3.0 在情感控制、声音复刻、多语种与方言支持三大能力上全面升级，原生支持 80+ 情感控制标签，提供 1,000+ 官方音色，覆盖 100+ 语种与 17 种中文方言。 目前，Seed TTS 3.0 已在即梦、剪映、LibTV、TapNow 等应用上线，API 已通过火山引擎对外开放。 Seed TTS 3.0 每百万字符 20 美元（IT之家注：现汇率约合 133.4 元人民币），折合每千字符约 1 毛 4 分，相当于生成一条 1 分钟的中文配音约 3 分 5 厘。 据火山引擎官方介绍，传统语音合成要做出理想的情绪效果，往往需要反复调…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-01T06:49:36Z",
+      "fetched_at": "2026-12-08T18:14:45Z",
       "kind": "rss",
       "report_type": "report"
     }
