@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-09T17:53:42Z",
-  "last_success_at": "2026-12-09T17:53:42Z",
+  "updated_at": "2026-12-10T07:35:59Z",
+  "last_success_at": "2026-12-10T07:35:59Z",
   "retention_days": 7,
   "sources": [
     {
@@ -16,10 +16,10 @@
       "publisher_id": "ithome",
       "status": "ok",
       "feed_items": 60,
-      "accepted": 13,
-      "skipped": 47,
-      "last_success_at": "2026-12-09T17:53:42Z",
-      "last_attempt_at": "2026-12-09T17:53:42Z"
+      "accepted": 12,
+      "skipped": 48,
+      "last_success_at": "2026-12-10T07:35:59Z",
+      "last_attempt_at": "2026-12-10T07:35:59Z"
     },
     {
       "id": "ifanr",
@@ -35,8 +35,8 @@
       "feed_items": 20,
       "accepted": 7,
       "skipped": 13,
-      "last_success_at": "2026-12-09T17:53:42Z",
-      "last_attempt_at": "2026-12-09T17:53:42Z"
+      "last_success_at": "2026-12-10T07:35:59Z",
+      "last_attempt_at": "2026-12-10T07:35:59Z"
     },
     {
       "id": "apple",
@@ -53,8 +53,8 @@
       "feed_items": 20,
       "accepted": 0,
       "skipped": 20,
-      "last_success_at": "2026-12-09T17:53:42Z",
-      "last_attempt_at": "2026-12-09T17:53:42Z"
+      "last_success_at": "2026-12-10T07:35:59Z",
+      "last_attempt_at": "2026-12-10T07:35:59Z"
     },
     {
       "id": "openai",
@@ -68,11 +68,11 @@
       "enabled": true,
       "publisher_id": "openai",
       "status": "ok",
-      "feed_items": 1451,
+      "feed_items": 1453,
       "accepted": 12,
-      "skipped": 1439,
-      "last_success_at": "2026-12-09T17:53:42Z",
-      "last_attempt_at": "2026-12-09T17:53:42Z"
+      "skipped": 1441,
+      "last_success_at": "2026-12-10T07:35:59Z",
+      "last_attempt_at": "2026-12-10T07:35:59Z"
     },
     {
       "id": "geekpark",
@@ -84,12 +84,11 @@
       "type": "media_rss",
       "publisher_id": "geekpark",
       "enabled": true,
-      "status": "ok",
-      "feed_items": 30,
-      "accepted": 3,
-      "skipped": 27,
+      "status": "error",
+      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>",
+      "accepted": 0,
       "last_success_at": "2026-12-09T17:53:42Z",
-      "last_attempt_at": "2026-12-09T17:53:42Z"
+      "last_attempt_at": "2026-12-10T07:35:59Z"
     }
   ],
   "disabled_sources": [
@@ -172,6 +171,322 @@
   ],
   "news": [
     {
+      "id": "rss-4a79a2dcaa4dbcb91864",
+      "title": "小米 18 标准版手机配置大汇总：6.4 英寸 LTPO RGB OLED 小直屏、骁龙 8EE6 芯片",
+      "published": "2026-12-10T07:01:56Z",
+      "company": "小米",
+      "companies": [
+        "小米"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/039/856.htm",
+      "summary": "IT之家 12 月 10 日消息，微博博主 @数码闲聊站 今日公布了小米 18 标准版手机的配置大汇总，该机将于今日 19:00 正式发布。 据介绍，这款手机采用 6.4 英寸 120Hz LTPO RGB OLED 小直屏，配备 M11 发光材料，支持 BT.2020 色域，0.99mm 四等边。 IT之家援引博主发文，该机搭载高通第六代骁龙 8 超级至尊版处理器，配备 7250mAh 电池，支持 100W 有线充电、50W 无线充电。后置主摄为 1/1.28 英寸 2 亿像素，3.2X 潜望长焦为 2 亿像素 1/1.56 英寸，超广角为 5000 万像素 17mm。 此外，该手机还拥有 7514 X 轴马达、3D 超声波指纹、IP68 防尘防水等外围配置。黑白配色为玻纤后盖，厚度 8.41mm，重 200…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-10T07:35:59Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-7fb6d135dd69a8cc2343",
+      "title": "抖音：全年累计处置 AI 侵权违规短视频、图集超 277 万条",
+      "published": "2026-12-10T06:32:43Z",
+      "company": "字节跳动",
+      "companies": [
+        "字节跳动"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/039/776.htm",
+      "summary": "IT之家 12 月 10 日消息，9 日下午，抖音黑板报通过官方公众号发布《抖音关于 AI 仿冒侵权公众人物的治理公告》称，近期，针对利用 AI 技术伪造、冒用公众人物肖像形象，虚构人物关系、编造虚假人设进行带货营销等典型侵权行为，平台开展了专项治理行动。 根据公告内容，2026 年以来，抖音持续加强对 AI 仿冒侵权内容的识别与处置能力，通过公众人物反馈与授权核实机制，针对利用深度合成技术伪造名人形象、虚构亲属关系进行带货营销等新型侵权问题，建立了主动排查、样本回扫与多场景联动治理机制，对高风险仿冒内容定期监测、批次化处理，形成“线索发现-样本回查-分批处置-账号处罚”的系统化治理体系。 在畅通当事人举报路径之外，平台还面向广大用户开设 AI 内容举报入口，受理 AI 恶搞他人肖像、AI 融脸制作剧集等线索，…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-10T07:35:59Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-e083b26378289ec4cffc",
+      "title": "以前买 Mac 交「苹果税」，现在买 Mac 避「AI 税」",
+      "published": "2026-12-10T06:20:18Z",
+      "company": "苹果",
+      "companies": [
+        "苹果"
+      ],
+      "source": "爱范儿",
+      "source_id": "ifanr",
+      "publisher_id": "ifanr",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ifanr.com/1699994",
+      "summary": "除了算力够用，更在于：端侧模型与真前沿的距离越来越近了。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "summary_status": "source",
+      "fetched_at": "2026-12-10T07:35:59Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-bbf7c6e38734a03a0790",
+      "title": "Omdia 称 MacBook Neo 撬动 2026Q3 美国 PC 市场，助推苹果登顶第一宝座",
+      "published": "2026-12-10T06:14:55Z",
+      "company": "苹果",
+      "companies": [
+        "苹果"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/039/767.htm",
+      "summary": "IT之家 12 月 10 日消息，市场调查机构 Omdia 昨日（12 月 9 日）发布博文，2026 年第三季度美国 PC 出货量（不含平板）为 1,530 万台，同比下降 13.6%。但受内存成本上涨推高售价影响，营收达 190 亿美元（IT之家注：现汇率约合 1,270.24 亿元人民币），逆势增长 17.0%。 Omdia 预测，2026 年美国 PC 出货量将下降 9.9%，2027 年再降 8.1%，年出货量跌破 6,000 万台，市场有望在 2028 年恢复增长。其中，2026 年第四季度预计下滑 20.2%，2027 年上半年下滑 15.7%。 报告指出，供应商优先保障 AI 数据中心需求，并将成本转嫁给 PC 厂商，是出货下滑的主因。在 2026 年第三季度低价 PC 受冲击最大，700 美元…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-10T07:35:59Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-2007a89dd048b816539d",
+      "title": "消息称小米正研发代号 Leeds 的新机，将首发高通 Firewheel AI 协处理器",
+      "published": "2026-12-10T04:49:20Z",
+      "company": "小米",
+      "companies": [
+        "小米"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/039/748.htm",
+      "summary": "IT之家 12 月 10 日消息，本月初，Notebookcheck 曾报道过高通正在研发代号为“Firewheel”的 CPN3050 芯片。这是一款专为手机打造的 AI 协处理器，配备了协同封装的内存，高通称其具备“HBM 级内部带宽”。当时还不知道哪些手机会采用这款芯片，但现在看来，小米似乎将成为首个吃螃蟹的厂商。 据 Notebookcheck 掌握的消息，小米正在研发一款代号为“Leeds”的新机，该机将搭载 Firewheel 协处理器与骁龙 8 Elite Extreme Gen 6 处理器。据悉，这将是首款使用该协处理器的智能手机。此外，一款面向全球市场的版本似乎也在筹备中，这表明小米对这款设备寄予厚望。 不过，“Leeds”最终将以什么命名上市目前尚不明确。小米尚未官宣符合上述描述的机型，目前…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-10T07:35:59Z",
+      "kind": "rss",
+      "report_type": "unconfirmed"
+    },
+    {
+      "id": "rss-bc11515d478047f5ee67",
+      "title": "鸿蒙智行尊界 V800/V680 发布 12 月 OTA 升级：新增手势泊出、自适应座椅侧翼等",
+      "published": "2026-12-10T04:05:01Z",
+      "company": "华为",
+      "companies": [
+        "华为"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/039/720.htm",
+      "summary": "IT之家 12 月 10 日消息，鸿蒙智行尊界今日公布 V800、V680 两款旗舰 MPV 的 12 月 OTA 升级内容，覆盖座舱舒享、沉浸影音、安全智控三部分。 座舱舒享方面，情绪能量舱（新增）由深度助眠升级为三种可选模式，分别是以 0.8Hz 节律引导的深度助眠、采用 12Hz Alpha 脑波音频脉冲的专注唤醒，以及将音乐节律与座椅按摩点位硬件级联动、以 70bpm 爵士律动联动的愉悦解压。 自适应座椅侧翼（新增）支持自适应联动，开启后侧翼自动贴合包裹身形。真木方向盘加热（优化）调整了加热策略，低温环境下升温更快、更均匀，并支持上车前通过 App 远程预热。 上述三项功能均标注适用于尊界 V800。 沉浸影音方面，5D 影院（新增）在华为视频观影时联动音响、氛围灯、空调、香氛与全主动悬架。官方称其可实…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-10T07:35:59Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-6d8991a4bf467e5cf48d",
+      "title": "探索小米汽车海外车险产品模式，法巴天星保险与天星数科、中国人保财险签约",
+      "published": "2026-12-10T04:02:28Z",
+      "company": "小米",
+      "companies": [
+        "小米"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/039/711.htm",
+      "summary": "IT之家 12 月 10 日消息，法巴天星保险公众号今天（10 日）上午发文宣布，北京法巴天星财产保险股份有限公司与小米旗下数字科技服务平台 —— 天星数科科技有限公司、中国人民财产保险股份有限公司签署战略合作协议。 IT之家从官方声明获悉，根据协议，三方将重点围绕以下几个方向推进合作： 深化车险生态协同：重点在于推动车险智能理赔服务落地。依托天星数科在小米科技生态与智能技术方面的积累，结合中国人保财险在车险承保、理赔服务方面的能力，推动车险智能理赔落地与保险服务的创新体验。 共建非车险创新与保障体系：围绕非车险创新探索、小米生态服务保障等，整合三方在产品设计、渠道服务能力、生态保障等方面的优势，为小米人车家全生态提供更全面、系统性的解决方案。 拓展海外车险与汽车延保服务：结合小米海外业务布局与三方在境外市场的…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-10T07:35:59Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-653644b022cbba5491e3",
+      "title": "特斯拉已向员工推送 FSD V15.1，Cybertruck、Model 3 获支持",
+      "published": "2026-12-10T03:53:04Z",
+      "company": "特斯拉",
+      "companies": [
+        "特斯拉"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/039/691.htm",
+      "summary": "IT之家 12 月 10 日消息，FSD v15 的推送范围将不再局限于 Model Y。特斯拉似乎已开始向内部员工推送 FSD v15.1 版本，并且该版本已经出现在了 Cybertruck 上。 一段已被删除的视频显示，FSD v15.1 正在一辆软件版本为 2026.44.25.5 的 Cybertruck 上运行。该版本融合了 FSD v15 与假日更新（Holiday Update），目前可能仅面向内部员工进行推送。 X 平台用户 @kalbojeff23 还分享了另一段视频，展示了 FSD v15 在他朋友的 Cybertruck 上运行的画面，让外界首次看到了 Cybertruck 上的实景视图效果。视频中，AI 生成的实景画面随着卡车在高速公路上行驶而实时变化，画面中的车辆模型也替换成了 Cyb…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-10T07:35:59Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-209a08e7e64faae20e65",
+      "title": "小米汽车联合育材堂成立先进材料与集成部件联合智创中心",
+      "published": "2026-12-10T03:42:06Z",
+      "company": "小米",
+      "companies": [
+        "小米"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/039/687.htm",
+      "summary": "IT之家 12 月 10 日消息，今天（10 日）上午，小米汽车官微宣布：近日，小米 X 育材堂的联合试验室 —— 先进材料与集成部件联合智创中心，在北京顺利完成签约及揭牌。 此前，小米汽车联合育材堂、东北大学，成功开发 2200MPa、2400MPa 小米超强钢，实现产学研深度协同创新。 根据官方声明，未来双方将进一步加强协同，从整车需求出发，共同开展材料研发、工艺开发和零部件验证，让新材料更好地应用于整车，兼顾安全与轻量化。“小米汽车与育材堂将持续携手深耕创新材料研发，把安全筑牢在整车底层。” 据IT之家此前报道，今年 3 月，2200MPa 小米超强钢荣获中国产学研合作促进会“科技创新成果一等奖”。这是小米汽车联合东北大学王国栋院士团队、育材堂联合攻关的材料创新成果。新一代 SU7“内嵌式防滚架”和四门防…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-10T07:35:59Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-289e2a658d2b1de07f01",
+      "title": "排放超标 19 倍：马斯克 AI 数据中心被爆严重污染环境，69 台燃气轮机“野蛮发电”",
+      "published": "2026-12-10T03:36:41Z",
+      "company": "人物热点",
+      "companies": [
+        "人物热点"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [
+        "马斯克"
+      ],
+      "associated_companies": [
+        "特斯拉"
+      ],
+      "company_match_basis": "person_affiliation",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/039/681.htm",
+      "summary": "IT之家 12 月 10 日消息，纽约时报发布博文，报道称全球首富埃隆 · 马斯克（Elon Musk）旗下 SpaceXSI 的 Colossus 2 数据中心存在巨大污染问题。 该报道援引 12 月 9 日发表于《美国国家科学院院刊》的研究，称美国麻省理工学院与非营利组织 Carbon Mapper 的研究人员利用美国宇航局 TEMPO 卫星数据，首次从太空角度测量数据中心配套燃气电厂的空气污染。IT之家附上相关图片如下： 研究报告聚焦 SpaceXSI 位于美国孟菲斯（Memphis）的 Colossus 2 数据中心，发现为其供电的燃气涡轮机群，排放出了大量污染烟柱。 卫星数据显示，涡轮机启动前该地区二氧化氮浓度较低，启动后烟柱不断扩大，八个月内扩散至居民区，并越过州界影响孟菲斯的社区和学校。 报道称为…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-10T07:35:59Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-e45b6c3dc3b0d91612d3",
+      "title": "“全民巨额收入”：马斯克升级 AI 愿景，未来人人都能过得比现在亿万富翁还好",
+      "published": "2026-12-10T03:13:56Z",
+      "company": "人物热点",
+      "companies": [
+        "人物热点"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [
+        "马斯克"
+      ],
+      "associated_companies": [
+        "特斯拉"
+      ],
+      "company_match_basis": "person_affiliation",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/039/671.htm",
+      "summary": "IT之家 12 月 10 日消息，科技媒体 Business Insider 昨日（12 月 9 日）发布博文，报道称全球首富埃隆 · 马斯克（Elon Musk）再度“升级”他对 AI 时代的预测，称未来将告别“全民高收入”（universal high income），迎来“全民巨额收入”（universal epic income）。 IT之家翻译马斯克推文内容如下： 我所说的超级智能和机器人技术能够实现全民巨额收入，是指每个人都能过上比当今任何亿万富翁都更好的生活！ 这就是我们推出 Grok 和 Optimus 的目标：创造一个你所热爱的未来。 “全民高收入”是马斯克在 2023 年提出的说法，他认为当时认为这比“全民基本收入”（universal basic income）更贴切。 本周接受播客主持人…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-10T07:35:59Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-cf9d00ac4cd01142d505",
+      "title": "豆包工作宣布面向全国教师赠送 6 个月会员，每人价值 1000 元",
+      "published": "2026-12-10T02:55:45Z",
+      "company": "字节跳动",
+      "companies": [
+        "字节跳动"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/039/666.htm",
+      "summary": "IT之家 12 月 10 日消息，豆包工作今日宣布，面向全国教师赠送 6 个月教师专属会员套餐，每人总价值 1000 元，完成身份认证即可领取。 据官方介绍，教师专属会员套餐包含两项权益： 每月 68 元标准套餐等额额度，用于支撑备课、教案、出题等日常教学任务； 每月价值超百元的创作额度包，包含 Seedance 视频创作与 Seedream 图片创作权益，可用于教学视频制作、课件配图素材生成等场景。 领取方式分为两种：个人认证可在豆包内发送口令“教师认证”，或扫描官方公众号公布的二维码，按页面指引完成认证；团体认证则通过扫描对应二维码、按页面指引完成。 同时，豆包工作教师工作台迎来升级，官方称其提供海量教学素材库，支持交互式课件、作业和作文批改、个性化出题等特色功能，并接入学科网、菁优网等教学资源。 IT之家…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-10T07:35:59Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-47d1405be42328d704f1",
+      "title": "Anthropic 联手 OpenAI 编写 WAG 标准，为 AI 智能体配“专属工作证”",
+      "published": "2026-12-10T02:53:31Z",
+      "company": "OpenAI",
+      "companies": [
+        "OpenAI"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/039/665.htm",
+      "summary": "IT之家 12 月 10 日消息，Anthropic 昨日（12 月 9 日）发布博文，宣布联合 OpenAI、Okta 等共同制定“工作负载授权授予”（WAG）标准。 这是一项基于 OAuth 的开放标准，相当于给每个 AI 智能体颁发短期的“专属工作证”，让其在访问各类工具和系统时，实现身份可追溯、权限可控。 IT之家注：WAG 全称为 Workload Authorization Grant，由 Anthropic、Okta、OpenAI、Ping、Defakto 等公司的工程师共同起草，已提交互联网工程任务组（IETF），目前进入草案（draft-carleton-workload-authz-grant）阶段。 Anthropic 指出过去的授权机制默认每个请求背后都有真人操作。一旦智能体替团队或企业…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-10T07:35:59Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-9aaa3714ce73d7126d38",
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "published": "2026-12-09T18:00:00Z",
+      "company": "OpenAI",
+      "companies": [
+        "OpenAI"
+      ],
+      "source": "OpenAI 官方新闻",
+      "source_id": "openai",
+      "publisher_id": "openai",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "official_source",
+      "source_type": "official_rss",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+      "summary_status": "source",
+      "fetched_at": "2026-12-10T07:35:59Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
       "id": "rss-8e6b1c07d0ac437b5810",
       "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
       "published": "2026-12-09T16:00:00Z",
@@ -189,7 +504,7 @@
       "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
       "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
       "summary_status": "source",
-      "fetched_at": "2026-12-09T17:53:42Z",
+      "fetched_at": "2026-12-10T07:35:59Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -542,7 +857,29 @@
       "url": "https://www.ifanr.com/1699948",
       "summary": "卡住苹果的，又是 AI #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-09T17:53:42Z",
+      "fetched_at": "2026-12-10T07:35:59Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-d07834eb3d561c9210d3",
+      "title": "How much water and electricity does AI use?",
+      "published": "2026-12-09T09:00:00Z",
+      "company": "OpenAI",
+      "companies": [
+        "OpenAI"
+      ],
+      "source": "OpenAI 官方新闻",
+      "source_id": "openai",
+      "publisher_id": "openai",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "official_source",
+      "source_type": "official_rss",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+      "summary_status": "source",
+      "fetched_at": "2026-12-10T07:35:59Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -564,7 +901,7 @@
       "url": "https://www.ifanr.com/1699637",
       "summary": "你的 AI 吃醋了 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-09T17:53:42Z",
+      "fetched_at": "2026-12-10T07:35:59Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -676,7 +1013,7 @@
       "url": "https://www.ifanr.com/1699718",
       "summary": "改图比生图更重要 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-09T17:53:42Z",
+      "fetched_at": "2026-12-10T07:35:59Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -901,7 +1238,7 @@
       "url": "https://openai.com/index/vulnerability-response-with-ai",
       "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
       "summary_status": "source",
-      "fetched_at": "2026-12-09T17:53:42Z",
+      "fetched_at": "2026-12-10T07:35:59Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1319,7 +1656,7 @@
       "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
       "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
       "summary_status": "source",
-      "fetched_at": "2026-12-09T17:53:42Z",
+      "fetched_at": "2026-12-10T07:35:59Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1341,7 +1678,7 @@
       "url": "https://openai.com/index/millennium-expands-openai-access",
       "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
       "summary_status": "source",
-      "fetched_at": "2026-12-09T17:53:42Z",
+      "fetched_at": "2026-12-10T07:35:59Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1574,7 +1911,7 @@
       "url": "https://www.ifanr.com/1699414",
       "summary": "门店即认知 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-09T17:53:42Z",
+      "fetched_at": "2026-12-10T07:35:59Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1708,7 +2045,7 @@
       "url": "https://www.ifanr.com/1699339",
       "summary": "好的 AI 视频模型，应该让创作回归快乐 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-09T17:53:42Z",
+      "fetched_at": "2026-12-10T07:35:59Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1994,7 +2331,7 @@
       "url": "https://www.ifanr.com/1699109",
       "summary": "App 时代过去，苹果需要再革命一次 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-09T17:53:42Z",
+      "fetched_at": "2026-12-10T07:35:59Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -3142,7 +3479,7 @@
       "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
       "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
       "summary_status": "source",
-      "fetched_at": "2026-12-09T17:53:42Z",
+      "fetched_at": "2026-12-10T07:35:59Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -3523,7 +3860,7 @@
       "url": "https://openai.com/index/expanding-ai-access-california-government",
       "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
       "summary_status": "source",
-      "fetched_at": "2026-12-09T17:53:42Z",
+      "fetched_at": "2026-12-10T07:35:59Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -4289,7 +4626,7 @@
       "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
       "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
       "summary_status": "source",
-      "fetched_at": "2026-12-09T17:53:42Z",
+      "fetched_at": "2026-12-10T07:35:59Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -4333,7 +4670,7 @@
       "url": "https://openai.com/business/customer-stories/intuit",
       "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
       "summary_status": "source",
-      "fetched_at": "2026-12-09T17:53:42Z",
+      "fetched_at": "2026-12-10T07:35:59Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -4355,7 +4692,7 @@
       "url": "https://openai.com/index/how-we-measure-alignment",
       "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
       "summary_status": "source",
-      "fetched_at": "2026-12-09T17:53:42Z",
+      "fetched_at": "2026-12-10T07:35:59Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -4422,434 +4759,10 @@
       "url": "https://openai.com/business/customer-stories/pillsbury",
       "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
       "summary_status": "source",
-      "fetched_at": "2026-12-09T17:53:42Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-b2216932331efe1a21e6",
-      "title": "投掷燃烧瓶袭击特斯拉门店，俄勒冈州一男子认罪",
-      "published": "2026-12-03T06:20:56Z",
-      "company": "特斯拉",
-      "companies": [
-        "特斯拉"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/036/251.htm",
-      "summary": "IT之家 12 月 3 日消息，美国司法部当地时间周三称，一名俄勒冈州男子对去年在塞勒姆特斯拉销售服务中心投掷莫洛托夫燃烧瓶的联邦纵火指控认罪。 43 岁的 Adam Matthew Lansky 承认了一项“企图纵火破坏跨州商业设施”的罪名。袭击发生在 2025 年 1 月 20 日凌晨，造成展厅和 7 辆车受损，其中一辆完全烧毁，特斯拉损失预估超过 50 万美元（IT之家注：现汇率约合 333.8 万元人民币）。 法庭文件显示，他凌晨 3:44 左右身着黑衣、遮挡面部，用折叠拖车运送预先做好的燃烧瓶抵达门店。他先向一辆 Cybertruck 投掷，接着攻击展厅与停车场其他车辆；发现一名顾客离开时，他放下点燃装置，并拿出一把看起来带消音器的 AR 风格步枪指向对方。之后他用石头砸破展厅窗户，把燃烧瓶扔进店内，…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-03T07:06:59Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-c612f518617d733db8d7",
-      "title": "2026 字节跳动奖学金名单公布：平均年龄 25 岁，每人 20 万元，首次出现一位本科生",
-      "published": "2026-12-03T05:46:36Z",
-      "company": "字节跳动",
-      "companies": [
-        "字节跳动"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/036/244.htm",
-      "summary": "IT之家 12 月 3 日消息，2026 字节跳动奖学金颁奖典礼于今日（12 月 3 日）在北京举行，24 位青年研究者获奖。 字节跳动奖学金今年继续加大对青年科研人才的支持力度，首次面向全球开放申请，吸引了来自 130 多所高校的 750 名同学报名。 经过多轮严格评审，最终获奖人数从去年的 20 位增至 24 位，其中包括 23 位博士生和 1 位本科生，这也是首次有本科生获得字节跳动奖学金。 本届获奖者平均年龄 25 岁，他们来自清华大学、北京大学、麻省理工学院、香港科技大学等 11 所高校，研究覆盖基础大模型、视觉智能、机器学习系统、具身智能、AI for Science、芯片等多个 AI 前沿方向。 IT之家从公告获悉，每位获奖同学及其导师，将分别获得 20 万元、10 万元科研奖金。",
-      "summary_status": "source",
-      "fetched_at": "2026-12-03T07:06:59Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-2b57454edb14d78339d7",
-      "title": "OpenAI、苹果、微软、Anthropic 等美国八巨头联合呼吁，尽快迁往 NIST 后量子密码标准",
-      "published": "2026-12-03T05:39:22Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI",
-        "苹果"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/036/243.htm",
-      "summary": "IT之家 12 月 3 日消息，Anthropic 官网于当地时间 12 月 2 日发布公告，亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI 和 Oracle 共同发布了一份联合声明： 强烈支持美国政府发布的指导方针，该指导方针呼吁各组织尽快采用美国国家标准与技术研究院（NIST）提出的后量子密码学标准中的算法，并尽快完成迁移工作。我们正在努力帮助各组织和政府在整个互联网领域实施这一变革。 IT之家注意到，美国国家安全局同日发布公告，建议立即转向后量子密码学技术，以保护国家安全系统。 美国国家安全局建议各国家安全系统企业的所有者、运营方和供应商立即加快转向后量子密码学技术的进程。延迟现代化改造会导致敏感信息泄露、成本增加，并破坏关键任务系统的正常运行。 Frontier SI …",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-03T07:06:59Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-c3637a7c0bc8f7e73341",
-      "title": "OpenAI 称 ChatGPT AI 周活用户超 12 亿，付费用户超过 1 亿",
-      "published": "2026-12-03T05:34:26Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/036/242.htm",
-      "summary": "IT之家 12 月 3 日消息，彭博社昨日（12 月 2 日）发布博文，报道称在拓展个人 AI 智能体的媒体吹风会上，OpenAI 公司表示 ChatGPT 周活跃用户已超过 12 亿（11 月本站已有报道），其中付费用户超过 1 亿。 OpenAI 公司于 2026 年 2 月宣布，ChatGPT 是用户开启 AI 体验的首选平台，周活跃用户数已突破 9 亿，个人订阅用户数也已超过 5,000 万，已有超过 900 万付费企业用户依赖 ChatGPT 开展工作。 ChatGPT 于 2022 年 11 月 30 日上线，5 天后宣布达到 100 万用户，2023 年 1 月被 UBS 估计拥有约 1 亿月活。IT之家查询相关资料，附上 OpenAI 公开披露的周活跃数据如下： 时间ChatGPT 周活跃用户2…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-03T07:06:59Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-f211d9e860337e98e29c",
-      "title": "入职要老板审批，上班是个「e 人」，豆包工作 AI 同事让我们离不开了",
-      "published": "2026-12-03T04:41:31Z",
-      "company": "字节跳动",
-      "companies": [
-        "字节跳动"
-      ],
-      "source": "爱范儿",
-      "source_id": "ifanr",
-      "publisher_id": "ifanr",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ifanr.com/1698035",
-      "summary": "编辑部的活现在都让它揽下来了 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-      "summary_status": "source",
-      "fetched_at": "2026-12-07T03:25:36Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-47bbf81ce0dca24205f5",
-      "title": "马斯克：SpaceX 发射了上万颗卫星还没有看到外星人踪迹，他们不来地球可能是嫌人类太原始",
-      "published": "2026-12-03T04:34:19Z",
-      "company": "人物热点",
-      "companies": [
-        "人物热点"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [
-        "马斯克"
-      ],
-      "associated_companies": [
-        "特斯拉"
-      ],
-      "company_match_basis": "person_affiliation",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/036/231.htm",
-      "summary": "IT之家 12 月 3 日消息，SpaceX 公司 CEO 埃隆 · 马斯克表示，他和他的团队并未发现任何关于外星生命存在的证据。 IT之家注意到，Tablet Magazine 于 12 月 1 日放出了一段采访视频，在谈到外星人相关话题时，马斯克表示，SpaceX 在轨道上有大约 11,000 颗卫星，但至今还没有一颗卫星需要改变飞行轨道以避免与外星飞船相撞。 马斯克猜测，外星人不来地球，也许是因为人类对他们来说“太原始了”。“所以我心想，唔…… 也许是他们行事极其隐秘，又或者，（跟我们接触）根本毫无意义。也许是我们太原始了，以至于他们不来我们这里。” 马斯克继续称：“又或许，他们在经过我们太阳系时，不经意瞥了我们几眼 —— 就像我们乘船在海上航行，经过一座住着黑猩猩的岛屿时，会不经意看上那么几眼一样。你可…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-03T07:06:59Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-b547366f456d6a2f7c0f",
-      "title": "特斯拉 FSD v15.0.2 开启推送，有望优化泊车功能",
-      "published": "2026-12-03T04:12:28Z",
-      "company": "特斯拉",
-      "companies": [
-        "特斯拉"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/036/228.htm",
-      "summary": "IT之家 12 月 3 日消息，特斯拉已提前开始推送 FSD（监督版）v15.0.2，该版本包含在软件更新 2026.38.6.12 中。 当地时间周二晚间，Teslascope 最先监测到佛罗里达一台 Model Y 长续航车型收到该固件；知名 FSD 测试者 Sawyer Merritt、Whole Mars Catalog 也在几分钟内确认自己的车辆开始下载该更新。首批推送以 Model Y 为主，保留了 v15.0.1 的核心功能：自行车架模式、测速摄像头自动减速、特斯拉实景视图（Reality View），同时加入车主期待的稳定性修复。 v15.0.2 属于 v15 的小版本迭代，官方更新说明跟 v15.0.1 基本一样，并未列出有什么新功能。 当地时间 12 月 1 日，特斯拉 FSD 工程师段菲尔…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-03T07:06:59Z",
-      "kind": "rss",
-      "report_type": "unconfirmed"
-    },
-    {
-      "id": "rss-d8de3dc4f67df22617e0",
-      "title": "豆包工作向企业开放“AI 同事”，支持团队共用智能体、协同开展工作",
-      "published": "2026-12-03T04:06:27Z",
-      "company": "字节跳动",
-      "companies": [
-        "字节跳动"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/036/224.htm",
-      "summary": "IT之家 12 月 3 日消息，今天（3 日）上午，豆包工作宣布向企业客户正式开放“AI 同事”功能。企业可在飞书中创建团队共用的 AI 智能体，让它以独立身份参与协作、执行任务。企业客户开通后，可获赠 14 天免费试用额度。 根据介绍，豆包工作 AI 同事由今年 9 月发布的“豆包工作伙伴”升级更名而来，是国内首个拥有独立身份和权限的团队智能体。它在飞书中有自己的姓名、部门和直属上级，经过审批后加入组织，可定制化授权，其核心目标不是服务个人，而是推动团队协作和完成任务。 作为团队共用的智能体，豆包工作 AI 同事 7 X 24 小时在线，团队成员可在群聊、文档和会议中直接向其分派任务。其能力覆盖跨群沟通，以及文档、表格、演示文稿、图片、视频及网页的生成与修改；在协作需要时，还可安排日程、参加会议、处理审批、收…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-03T07:06:59Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-b79a499bb5f3f6596fae",
-      "title": "OPPO 与阿里巴巴深化 AI 战略合作，小布助手已支持调用支付宝 200 项服务",
-      "published": "2026-12-03T04:01:15Z",
-      "company": "阿里巴巴",
-      "companies": [
-        "阿里巴巴"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/036/223.htm",
-      "summary": "IT之家 12 月 3 日消息，OPPO 与阿里巴巴今日宣布进一步深化战略合作。 OPPO 高级副总裁、首席产品官刘作虎，OPPO 副总裁、软件工程事业部总裁唐凯，OPPO 副总裁、互联网服务系统总裁赵梁，阿里巴巴集团董事兼首席执行官吴泳铭、阿里云智能集团资深副总裁兼公共云事业部总裁刘伟光、阿里云智能集团公共云事业部副总裁康敏等出席签约仪式。 目前，OPPO 与阿里已在模型、AI 云、AI 服务生态及企业 AI 提效等领域建立战略合作并取得一系列成果。此次深化合作后，双方将进一步探索在个人智能体、生态及企业应用等领域合作。 结合 OPPO 在终端 AI 与操作系统领域的技术积累，以及阿里巴巴的 AI 技术和内容服务生态优势，双方将共建开放的终端 AI 应用生态，探索多终端 AI 软硬件协同及智能体开放协作，推动…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-03T07:06:59Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-9a1ebfbb3083261886ee",
-      "title": "奕境曾清林官宣首款换电车型 2027 年推出，与华为乾崑、宁德时代共建新一代智能换电生态",
-      "published": "2026-12-03T03:55:20Z",
-      "company": "华为",
-      "companies": [
-        "华为"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/036/221.htm",
-      "summary": "IT之家 12 月 3 日消息，奕境汽车品牌总经理曾清林今日发文，宣布智能换电会落在奕境下一款车型上，按目前规划 2027 年会和大家见面。 前几天奕境发布了联合华为乾崑、宁德时代，三方共建的新一代智能换电生态计划，不少朋友在问，这套新的换电生态，新在哪里，跟大家聊聊我的理解。 目前智能辅助驾驶已经能实现车位到车位，可以说绝大多数场景已经接近 L3、L4 的能力（视系统商的能力）。但是还有小部分场景还需要人的干预，还不能实现全部场景的无人化。补能就是其中之一。 现在换电站的自动化已经很成熟，车开进去，能够自动完成换电。我们想再往前走一步，核心出发点，就是用智驾能力把补能环节做到完全的无人化。 第一步要实现的是，不用反复掏手机扫码，到车位就能直接补能。到了换电站不用下车，车停好，自动完成换电。或者人在附近办事，让…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-03T07:06:59Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-93d23e37f3bf56a24bb0",
-      "title": "苹果 iOS 输入法“文字恐怖谷”引热议，打出“学校”自动联想“贵阳市”",
-      "published": "2026-12-03T03:40:06Z",
-      "company": "苹果",
-      "companies": [
-        "苹果"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/036/215.htm",
-      "summary": "IT之家 12 月 3 日消息，有网友日前发现，使用苹果 iOS 自带输入法打字“学校”，会自动联想到“贵阳市”以及贵阳市的学校。今日上午，“iOS 输入法文字恐怖谷”登顶微博热搜。 IT之家测试，确实会出现这一情况，即使用户不在贵阳，也会出现相关联想。 据梨视频报道，苹果客服对此回应：通讯录如果存了这个学校，会优先显示，如果没有存过，也是苹果自带键盘，不是第三方键盘，那么一般是输入预测功能识别错误导致。 另据新浪科技报道，苹果官方技术支持客服称：“因为我们的 iCloud 运营的服务器也在贵州，所以说您去打入这个信息的时候，可能会弹出一些贵州的信息。”并表示，这是共性的设定问题。当问及是否会对设备造成损害，或带来隐私泄露问题，该客服予以否认。 苹果官网显示，苹果 iCloud 在中国大陆由云上贵州（云上艾珀（…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-03T07:06:59Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-70522fbe2ccfa86559ad",
-      "title": "小米 Xiaomi 智能音箱 2 Pro 上架：球形设计搭配全新陪伴屏，内置超级小爱专家模式",
-      "published": "2026-12-03T03:28:41Z",
-      "company": "小米",
-      "companies": [
-        "小米"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/036/194.htm",
-      "summary": "IT之家 12 月 3 日消息，今日 Xiaomi 智能音箱 2 Pro 上架小米官方商城开启预约，该产品以“超级小爱灵活控家，精致好看家中百搭”为定位，在外观设计、声学架构、智能交互及全屋控制能力等方面实现全面升级。Xiaomi 智能音箱 2 Pro 有望同小米 18 标准版在本月一同发布。 Xiaomi 智能音箱 2 Pro 采用极简球形设计，搭配全新陪伴屏，兼具实用性与装饰感。机身采用纳米级 UV 金属漆工艺，搭配肤感保护层，触感细腻温润，可优雅融入多种家居风格。官方还同步推出了选购配件 ——Xiaomi 智能音箱 2 Pro 支架，采用简约设计，让摆放更加优雅。 音箱内置超过 50 款丰富风格的屏保，涵盖时钟、音乐律动及萌宠表情等多种类型，时钟表盘可随心切换，待机状态下亦可作为家居装饰。音乐播放时，屏幕…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-03T07:06:59Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-7be91218629529825161",
-      "title": "前 OpenAI 研究员阿申布伦纳预警“人工超级智能”：明年或是“还算正常”的最后一年",
-      "published": "2026-12-03T02:38:02Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/036/130.htm",
-      "summary": "IT之家 12 月 3 日消息，当地时间 11 月 30 日，据英国《独立报》报道，前 OpenAI 研究员利奥波德 · 阿申布伦纳提出了一项颇具争议的预测：人工智能的飞速发展，可能导致全球资产价值蒸发 500 万亿美元（IT之家注：现汇率约合 3,337.5 万亿元人民币），房地产和黄金价格也将大幅下跌。 当地时间 11 月 24 日，阿申布伦纳在致旗下对冲基金“态势感知”投资者的信中警告，全球严重低估了“人工超级智能（artificial superintelligence）”即将到来的影响。这封信长达 167 页，其中更是直言不讳地预测：2027 年或许将是最后一个还算正常的年份。 他预测，到明年年底，AI 模型将能够通过递归式自我改进（RSI）自动完成 95% 的 AI 研究工作，并借此超越人类智能。 …",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-03T07:06:59Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-6df7bea5b5c49492ccc7",
-      "title": "OpenAI 盯上 AI 智能体商店，Cowboy Labs 成潜在收购目标",
-      "published": "2026-12-03T02:33:14Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/036/128.htm",
-      "summary": "IT之家 12 月 3 日消息，科技媒体 The Information 今天（12 月 3 日）发布博文，援引多位知情人士消息，OpenAI 公司正在洽购 AI 智能体初创公司 Cowboy Labs，从而加速 AI 智能体商店布局。 IT之家查询公开资料，Cowboy Labs 成立于 2025 年 11 月，于上月（2026 年 11 月）结束隐身状态，同时完成 500 万美元（IT之家注：现汇率约合 3,337.5 万元人民币）种子轮融资。该公司运营着一个面向开发者的智能体交易市场。开发者可在该平台上构建、运行并出售自己开发的 AI 智能体，用户则能够浏览、调用相关智能体服务。 Cowboy Labs 官网截图 该公司重点布局 AI 智能体的安全通信与数据存储能力。当用户调用平台上的智能体时，系统会在隔…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-03T07:06:59Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-1263a399a4bf35adfef9",
-      "title": "小米 18 标准版真机外观首发：简洁白色机身，小米史上最强标准版影像系统",
-      "published": "2026-12-03T02:29:11Z",
-      "company": "小米",
-      "companies": [
-        "小米"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/036/126.htm",
-      "summary": "IT之家 12 月 3 日现场消息，小米今日举行小米 18 影像沟通会，详细介绍了新机的影像软硬件配置。 IT之家现已拿到小米 18 标准版真机，为大家第一时间带来真机外观图： 小米 18 标准版采用了类似小米 15 的设计，机身左上角的圆角矩形镜头模组微微凸起，LEICA 字样格外醒目，搭配洁白温润的后盖，从背面看起来还是很简洁的。 根据沟通会介绍，小米 18 带来小米史上最强标准版影像系统：先进徕卡光学、徕卡 2 亿大底主摄、首次搭载徕卡 2 亿大底潜望长焦，更有广受好评的“传奇一瞬”。 从机身正面来看，小米 18 采用顶部居中打孔屏，屏幕四角采用大圆角设计，整体边框控制还是不错的。 小米 18 的侧边采用了直角中框，搭配小倒角防止硌手。这个角度也能看到相机 Deco 的凸起程度不是很高，而且与机身之间有一…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-03T07:06:59Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-579c888632d2ace81b6c",
-      "title": "ChatGPT 四岁了，OpenAI 却迎来最糟糕的一年",
-      "published": "2026-12-03T01:46:47Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "爱范儿",
-      "source_id": "ifanr",
-      "publisher_id": "ifanr",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ifanr.com/1697716",
-      "summary": "OpenAI 需要再创造一次 ChatGPT #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-      "summary_status": "source",
-      "fetched_at": "2026-12-06T21:49:40Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-ab7d8d46fc3d74b48963",
-      "title": "「豆包版 Vision Pro」发布，能超越苹果吗？",
-      "published": "2026-12-03T01:00:50Z",
-      "company": "字节跳动",
-      "companies": [
-        "字节跳动",
-        "苹果"
-      ],
-      "source": "爱范儿",
-      "source_id": "ifanr",
-      "publisher_id": "ifanr",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ifanr.com/1697756",
-      "summary": "戴字节眼镜，看 Seedance 短剧 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-      "summary_status": "source",
-      "fetched_at": "2026-12-06T21:49:40Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-cb268dfcb2ffdabc133d",
-      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-      "published": "2026-12-02T20:00:00Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "OpenAI 官方新闻",
-      "source_id": "openai",
-      "publisher_id": "openai",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "official_source",
-      "source_type": "official_rss",
-      "url": "https://openai.com/business/customer-stories/leave-a-nest",
-      "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
-      "summary_status": "source",
-      "fetched_at": "2026-12-09T17:53:42Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-b29cd02dde08de0185eb",
-      "title": "The demand for frontier intelligence",
-      "published": "2026-12-02T20:00:00Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "OpenAI 官方新闻",
-      "source_id": "openai",
-      "publisher_id": "openai",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "official_source",
-      "source_type": "official_rss",
-      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-      "summary_status": "source",
-      "fetched_at": "2026-12-09T17:53:42Z",
+      "fetched_at": "2026-12-10T07:35:59Z",
       "kind": "rss",
       "report_type": "report"
     }
   ],
-  "collection_status": "ok"
+  "collection_status": "partial"
 }
