@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-10T07:35:59Z",
-  "last_success_at": "2026-12-10T07:35:59Z",
+  "updated_at": "2026-12-11T01:30:19Z",
+  "last_success_at": "2026-12-11T01:30:19Z",
   "retention_days": 7,
   "sources": [
     {
@@ -16,10 +16,10 @@
       "publisher_id": "ithome",
       "status": "ok",
       "feed_items": 60,
-      "accepted": 12,
-      "skipped": 48,
-      "last_success_at": "2026-12-10T07:35:59Z",
-      "last_attempt_at": "2026-12-10T07:35:59Z"
+      "accepted": 13,
+      "skipped": 47,
+      "last_success_at": "2026-12-11T01:30:19Z",
+      "last_attempt_at": "2026-12-11T01:30:19Z"
     },
     {
       "id": "ifanr",
@@ -33,10 +33,10 @@
       "publisher_id": "ifanr",
       "status": "ok",
       "feed_items": 20,
-      "accepted": 7,
-      "skipped": 13,
-      "last_success_at": "2026-12-10T07:35:59Z",
-      "last_attempt_at": "2026-12-10T07:35:59Z"
+      "accepted": 6,
+      "skipped": 14,
+      "last_success_at": "2026-12-11T01:30:19Z",
+      "last_attempt_at": "2026-12-11T01:30:19Z"
     },
     {
       "id": "apple",
@@ -53,8 +53,8 @@
       "feed_items": 20,
       "accepted": 0,
       "skipped": 20,
-      "last_success_at": "2026-12-10T07:35:59Z",
-      "last_attempt_at": "2026-12-10T07:35:59Z"
+      "last_success_at": "2026-12-11T01:30:19Z",
+      "last_attempt_at": "2026-12-11T01:30:19Z"
     },
     {
       "id": "openai",
@@ -68,11 +68,11 @@
       "enabled": true,
       "publisher_id": "openai",
       "status": "ok",
-      "feed_items": 1453,
+      "feed_items": 1457,
       "accepted": 12,
-      "skipped": 1441,
-      "last_success_at": "2026-12-10T07:35:59Z",
-      "last_attempt_at": "2026-12-10T07:35:59Z"
+      "skipped": 1445,
+      "last_success_at": "2026-12-11T01:30:19Z",
+      "last_attempt_at": "2026-12-11T01:30:19Z"
     },
     {
       "id": "geekpark",
@@ -85,10 +85,10 @@
       "publisher_id": "geekpark",
       "enabled": true,
       "status": "error",
-      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>",
+      "error": "The read operation timed out",
       "accepted": 0,
       "last_success_at": "2026-12-09T17:53:42Z",
-      "last_attempt_at": "2026-12-10T07:35:59Z"
+      "last_attempt_at": "2026-12-11T01:30:19Z"
     }
   ],
   "disabled_sources": [
@@ -171,6 +171,425 @@
   ],
   "news": [
     {
+      "id": "rss-4e29ad4c6382813a52ee",
+      "title": "华为首款动态血糖仪“维感 G1”开售：16 天持续监测，限时优惠价 299 元",
+      "published": "2026-12-11T00:55:32Z",
+      "company": "华为",
+      "companies": [
+        "华为"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/040/240.htm",
+      "summary": "IT之家 12 月 11 日消息，华为首款动态血糖仪“华为维感 G1”今日 10:08 正式开售，建议零售价 329 元，限时优惠价 299 元。 华为维感 G1 采用隐藏针一体式免组装设计，助针器与发射器集成于一体，开盖后只需一贴一压即可完成佩戴，无需用户额外组装；该产品支持蓝牙 5.3 和低功耗蓝牙，兼容 HarmonyOS 3.0 及以上、Android 9.0 及以上 iOS 13.0 及以上系统。 据介绍，其传感器直径仅 2.08 厘米，轻至 1.5 克，薄至 2.9 毫米，隐蔽性佳，日常佩戴几乎无感，支持洗澡、游泳等场景使用。该产品已通过 NMPA 第三类医疗器械注册认证，四家权威医院临床试验 MARD 值 7.06%，准确度业界领先。 该产品佩戴完成 30 分钟初始化后开始出值，出值间隔为 1 分…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-11T01:30:19Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-eb7e33be1a78e2c0519d",
+      "title": "卢伟冰：小米 18 手机开售 4 小时，销量超过上代同期 28 小时",
+      "published": "2026-12-11T00:36:14Z",
+      "company": "小米",
+      "companies": [
+        "小米"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/040/231.htm",
+      "summary": "IT之家 12 月 11 日消息，小米集团合伙人、总裁，手机部总裁，小米品牌总经理卢伟冰今日宣布，小米 18 开售 4 小时，销量超过上代同期 28 小时。 据IT之家此前报道，小米 18 手机昨晚正式发布，该机搭载第六代骁龙 8 至尊版处理器、徕卡“双 2 亿”影像系统，定价 5,499 元起、国补到手价 4,999 元起。 12GB+256GB：定价 5,499 元、国补到手价 4,999 元 12GB+512GB：定价 5,999 元、首销优惠价 5,799 元、首销优惠 + 国补价 5,299 元 16GB+512GB：定价 6,499 元、首销优惠价 6,299 元 16GB+1TB：定价 7,499 元",
+      "summary_status": "source",
+      "fetched_at": "2026-12-11T01:30:19Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-4dc3751cdb0a7e0fdcd7",
+      "title": "小米 REDMI Pad 3 平板渲染图首曝：10000mAh 电池，3 种配色抢先看",
+      "published": "2026-12-11T00:10:08Z",
+      "company": "小米",
+      "companies": [
+        "小米"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/040/225.htm",
+      "summary": "IT之家 12 月 11 日消息，科技媒体 YtechB 昨日（12 月 10 日）发布博文，分享了一组渲染图，展示了小米 REDMI Pad 3 平板，并首次曝光了银色、灰色和粉色 3 种配色。 小米 REDMI Pad 3 平板近期已通过印度标准局（BIS）机构认证，显示该平板会推出 WiFi 和 LTE 两个版本。 爆料称，该平板将搭载 10000mAh 大电池，支持 15W 充电，最高配备 8GB 内存和 256GB 存储，并具备 IP52 级防尘防水能力。 外观方面，根据曝光的渲染图，小米 REDMI Pad 3 平板沿用前代设计，机身背部仍为单摄方案，摄像头位于一条竖向长条形模组内，并带有 AI Camera 标识。 渲染图仅展示了机身正面、背面和侧面，未显示顶部和底部边缘，因此充电接口、3.5mm…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-11T01:30:19Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-9054d6a19661a95c2ee7",
+      "title": "OpenAI 砸重金扩充 IPO 筹备团队，有关岗位最高可获 32.5 万美元基本薪酬",
+      "published": "2026-12-10T23:14:59Z",
+      "company": "OpenAI",
+      "companies": [
+        "OpenAI"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/040/211.htm",
+      "summary": "IT之家 12 月 11 日消息，据《商业内幕》今天（11 日）凌晨报道，OpenAI 开始扩充 IPO 筹备团队，为预计明年启动的上市计划铺路。 当地时间 9 日，OpenAI 在招聘页面发布了两个投资者关系岗位，分别负责个人投资者关系，以及机构投资者和华尔街其他人士的沟通工作。 新招聘人员上岗后将立即投入高压的 IPO 筹备工作。OpenAI 计划于 2027 年上市，且必须在竞争对手实力强劲、现金消耗巨大的情况下，说服投资者认可公司的财务实力。 两个岗位的基本薪酬最高均为 32.5 万美元（IT之家注：现汇率约合 217.3 万元人民币），另有股权激励。 迄今为止，OpenAI 的 CFO 萨拉 · 弗莱尔一直是公司 IPO 筹备工作的主要对外代表。就在 11 月，她聘请了简 · 彭纳出任投资者关系主管。…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-11T01:30:19Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-748c63b96d1ac552a18e",
+      "title": "苹果打造冬季主题微缩村庄模型，汇集旗下 Apple TV 30 部影视经典场景",
+      "published": "2026-12-10T22:55:57Z",
+      "company": "苹果",
+      "companies": [
+        "苹果"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/040/206.htm",
+      "summary": "IT之家 12 月 11 日消息，苹果近日委托微缩模型工作室 David Miniatures Studios 制作了一座冬季主题微缩村庄，融入了 Apple TV 平台旗下 30 部电视剧和电影中的经典场景元素。 据报道，这座微缩村庄收录了多部 Apple TV 热门作品中的场景，例如《Widow’s Bay》中的灯塔、《羊毛战记（Silo）》中的地下入口舱门、《Pluribus》中女主角 Carol 居住的尽头路住宅区、《足球教练（Ted Lasso）》中的酒吧、《杀手机器人（Murderbot）》的小型人偶、《人生切割术（Severance）》的办公室、《早间新闻（The Morning Show》》中的角色场景等。 目前，David Miniatures Studios 已在官网公布更多现场照片，供观众…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-11T01:30:19Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-c3cc38414a8482595e66",
+      "title": "苹果 HomeView 智能家居显示屏获推 27.3 版本系统更新：新增 Soundscapes 环境音应用、第三方 AI 应用支持等功能",
+      "published": "2026-12-10T22:50:09Z",
+      "company": "苹果",
+      "companies": [
+        "苹果"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/040/205.htm",
+      "summary": "IT之家 12 月 11 日消息，苹果今天面向旗下智能家居显示屏 HomeView 推出 27.3 版本系统更新，新增 Soundscapes 环境音应用、第三方 AI 应用支持等功能，同时进一步增强 Siri 的智能家居控制能力，并修复了大量与 Siri 相关的问题。 根据苹果公布的更新说明，新版系统新增 Soundscapes 应用，用户可以播放森林、壁炉、海洋、雨声、溪流等环境音，营造不同的居家氛围。 此外，目前 HomeView 已支持通过 CarPlay 使用 Claude、Gemini 和 ChatGPT 等第三方 AI 应用。不过，用户需要确保配对的 iPhone 已升级至 iOS 27.3，目前该版本系统仅向测试用户开放，预计将于下周正式推送。 苹果还允许用户直接从主屏幕移除应用，并进一步扩展 …",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-11T01:30:19Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-8c800f20de07fa401b0a",
+      "title": "消息称苹果正开发两种版本 iPhone 20 Pro 机型：标准版沿用现有屏幕设计、高端版采用四曲面技术",
+      "published": "2026-12-10T22:45:11Z",
+      "company": "苹果",
+      "companies": [
+        "苹果"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/040/204.htm",
+      "summary": "IT之家 12 月 11 日消息，据韩媒 ETNews 援引供应链消息人士称，苹果目前正在开发两种版本的 iPhone 20 Pro 机型，一种版本采用全新的四曲面屏幕技术，实现近乎无边框的视觉效果；另外一种版本则继续沿用现有屏幕设计。 报道称，这两种设计的机型在屏幕尺寸及其他硬件规格方面基本相同，主要区别在于屏幕边框设计。苹果之所以考虑同时推出两种版本，是担心并非所有 iPhone Pro 用户都愿意为更昂贵的全新外观设计支付额外费用。 目前，苹果尚未确定这些产品最终采用何种命名方式，例如是否会将高端版本命名为 iPhone Ultra，或者将普通版机型定名为“iPhone 19 Pro”、四曲面版本机型定名为“iPhone 20 Pro”。如果相应消息属实，苹果未来整个 iPhone 产品线的规划也将面临更…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-11T01:30:19Z",
+      "kind": "rss",
+      "report_type": "unconfirmed"
+    },
+    {
+      "id": "rss-ef7fa67875979a76dc7e",
+      "title": "海内外同芯：曝华为 Pura X Max 阔折叠手机全球版搭载麒麟 9030 Pro 芯片",
+      "published": "2026-12-10T15:56:04Z",
+      "company": "华为",
+      "companies": [
+        "华为"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/040/197.htm",
+      "summary": "IT之家 12 月 10 日消息，华为今日在海外市场推出 Pura X Max 阔折叠手机的全球版。 华为全球官网显示，这款手机预装 EMUI 16.0 系统，单 SIM 卡和双 SIM 卡型号均支持 5G 通信，并提供冰晶白、午夜黑、波尔多红等配色，但处理器等信息配置暂未公布。 综合外媒 GSMArena 和 Notebookcheck 报道，华为 Pura X Max 阔折叠手机全球版也搭载了麒麟 9030 Pro 处理器。相比麒麟 9020 处理器，其 CPU 性能提升 25 %、GPU 性能提升 40 %、NPU 性能提升 70 %。 参考IT之家今日早些时候报道，华为 Pura X Max 内屏为 7.7 英寸，分辨率为 1828 × 2584，支持 120Hz 高刷；外屏尺寸为 5.4 英寸，分辨率…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-11T01:30:19Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-aac57a2731dae43134c4",
+      "title": "华为小艺输入法安装量突破 1 亿次，成为首款“破亿”鸿蒙应用",
+      "published": "2026-12-10T15:44:38Z",
+      "company": "华为",
+      "companies": [
+        "华为"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/040/195.htm",
+      "summary": "IT之家 12 月 10 日消息，华为鸿蒙 HarmonyOS 系统的应用市场（App Gallery）数据显示，小艺输入法累计安装量已突破 1 亿次，成为首款“破亿”鸿蒙应用。 官方介绍显示，小艺输入法是由华为开发的免费的键盘应用，全面支持 26 键、9 键、笔画、双拼、五笔输入；语音转文字，识别准确率高达 98%；手写输入，支持自由写、多字叠写、多字连写；拍摄输入，拍照识别文字让用户快速输入；拼音云输入，从云端匹配候选词。 据IT之家此前报道，华为常务董事、产品投资评审委员会主任、终端 BG 董事长余承东在“鸿蒙生态集体大功连表彰大会”上发表讲话。他表示，鸿蒙要走向世界，成为源自中国的全球性操作系统生态。 最新数据显示，鸿蒙生态物联网设备规模现已突破 14.8 亿，搭载 HarmonyOS 5 / 6 / …",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-11T01:30:19Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-cc8ebe209ad5134f292f",
+      "title": "华为 MatePad Pro Max 平板推鸿蒙 7“130”补丁升级，新增三分屏窗口功能",
+      "published": "2026-12-10T15:38:51Z",
+      "company": "华为",
+      "companies": [
+        "华为"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/040/193.htm",
+      "summary": "IT之家 12 月 10 日消息，据用户反馈，华为 MatePad Pro Max 平板今日推送了鸿蒙 HarmonyOS 7.0.0.130 SP9 Patch06 补丁包升级。 更新日志显示，该补丁包罕见地带来了一项新功能 —— 三分屏窗口，可并列打开三个应用同时进行多项任务。 IT之家附三分屏窗口效果如下： 据华为官方描述，三分屏窗口功能可通过分屏方式开启或通过唤醒小艺开启。进入三分屏窗口后，可实现全屏窗口、替换窗口、切换全景多窗、调节窗口比例、保存组合、调整窗口位置、关闭窗口等操作，并支持在应用间拖拽图片、文字或文档。",
+      "summary_status": "source",
+      "fetched_at": "2026-12-11T01:30:19Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-9d3f3fdf059f8935d1c6",
+      "title": "AI 购物也能货比三家：苹果 Siri 联合创始人拟制定 AI 购物智能体开放协议，希望能帮消费者争取到最优惠的价格",
+      "published": "2026-12-10T15:26:51Z",
+      "company": "苹果",
+      "companies": [
+        "苹果"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/040/189.htm",
+      "summary": "IT之家 12 月 10 日消息，Siri 联合创始人汤姆 · 格鲁伯（Tom Gruber）正与 AI 企业家本 · 维戈达（Ben Vigoda）合作成立非营利组织 Agentic Ecommerce Commons，计划制定一套面向 AI 购物智能体的开放通信协议，希望让 AI 智能体在网购过程中更好地维护消费者利益，帮助用户识别虚假商品信息、筛选可靠商家并争取更合适的交易条件。 据《连线》（WIRED）当地时间 12 月 9 日报道，随着 AI 智能体逐渐具备自主搜索商品、比较价格乃至完成购买的能力，格鲁伯认为，消费者需要关注一个问题：这些 AI 智能体究竟代表谁的利益？ 他指出，现有 AI 服务背后的商业模式可能影响商品推荐结果。例如，Meta 和 OpenAI 均拥有广告业务，理论上可能存在通过商业…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-11T01:30:19Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-7c508b66f4e6062a3fc1",
+      "title": "微信鸿蒙电脑版 App 发布 4.1.13.7 版本更新，支持语音输入文字、群接龙等功能",
+      "published": "2026-12-10T15:19:26Z",
+      "company": "华为",
+      "companies": [
+        "华为",
+        "腾讯"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/040/188.htm",
+      "summary": "IT之家 12 月 10 日消息，据用户反馈，微信鸿蒙电脑版 App 今日发布了 4.1.13.7 正式版更新。 IT之家附微信鸿蒙电脑版 App 主要新功能如下： 支持语音输入文字； 可发送语音消息； 图片视频发送后可合并展示； 支持群接龙； 表情可以预览动态效果； 在单聊中邀请人时可分享聊天记录； 在发消息时，支持边写边译为指定的语言； 消息可连续翻译； 一次发出的多条消息可以同时撤回； 删除联系人时可保留聊天记录； 在视频或语音通话中，可以接听新的通话； 朋友圈评论可使用表情和图片； 自己的朋友圈相册可以跳转到指定日期； 可滚动截图等。 大家在IT之家微信号回复“微信”两字，即可获取当前最新官方内部版微信下载。",
+      "summary_status": "source",
+      "fetched_at": "2026-12-11T01:30:19Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-8204e82013cef83897de",
+      "title": "在安卓手机 App 里运行苹果 iOS 27 系统：不用刷机、最高 120 帧，开源项目 iDroid 狂揽近 4k Star",
+      "published": "2026-12-10T15:14:00Z",
+      "company": "苹果",
+      "companies": [
+        "苹果"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/040/185.htm",
+      "summary": "IT之家 12 月 10 日消息，今年 11 月，一款名为“Andarium”软件短暂上架苹果 App Store，可以在 iPhone 和 iPad 上直接运行安卓虚拟机并安装 App。 现在，“Andarium”的反向版本来了！ 一个名为“iDroid”的开源项目本周上架了 GitHub，目前已狂揽 3.9k Star，它的功能就是在安卓系统中原生运行未经修改的 iOS 系统。 根据项目介绍，iDroid 就是一个普通 App，点开它，真正的 iOS 不到一分钟启动到主屏幕。 安卓手机不需要解锁 BL、不刷第三方 ROM、不 root、不清数据，iDroid 和其他 App 一样，打开它就进入 iOS；切走就回到安卓，iOS 在后台继续运行。 具体原理方面，该项目没有使用模拟器，安卓手机和 iPhone 用…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-11T01:30:19Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-41662e5aecd5b067d63c",
+      "title": "Investing in San Francisco",
+      "published": "2026-12-10T15:00:00Z",
+      "company": "OpenAI",
+      "companies": [
+        "OpenAI"
+      ],
+      "source": "OpenAI 官方新闻",
+      "source_id": "openai",
+      "publisher_id": "openai",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "official_source",
+      "source_type": "official_rss",
+      "url": "https://openai.com/index/investing-in-san-francisco-housing",
+      "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+      "summary_status": "source",
+      "fetched_at": "2026-12-11T01:30:19Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-cf030aa2cfc262793e89",
+      "title": "Honoring human rights defenders",
+      "published": "2026-12-10T14:00:00Z",
+      "company": "OpenAI",
+      "companies": [
+        "OpenAI"
+      ],
+      "source": "OpenAI 官方新闻",
+      "source_id": "openai",
+      "publisher_id": "openai",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "official_source",
+      "source_type": "official_rss",
+      "url": "https://openai.com/index/honoring-human-rights-defenders",
+      "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+      "summary_status": "source",
+      "fetched_at": "2026-12-11T01:30:19Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-2695daaabfea6dd70f3a",
+      "title": "5499 元起，小米 18 标准版来了：双 2 亿影像下放，电池比 Pro 还大",
+      "published": "2026-12-10T13:27:00Z",
+      "company": "小米",
+      "companies": [
+        "小米"
+      ],
+      "source": "爱范儿",
+      "source_id": "ifanr",
+      "publisher_id": "ifanr",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ifanr.com/1700258",
+      "summary": "「标准版 Pro」 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "summary_status": "source",
+      "fetched_at": "2026-12-11T01:30:19Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-262bf506e3e1dae9622e",
+      "title": "Additional privacy information for Australian users",
+      "published": "2026-12-10T12:00:00Z",
+      "company": "OpenAI",
+      "companies": [
+        "OpenAI"
+      ],
+      "source": "OpenAI 官方新闻",
+      "source_id": "openai",
+      "publisher_id": "openai",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "official_source",
+      "source_type": "official_rss",
+      "url": "https://openai.com/policies/au-privacy-information",
+      "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+      "summary_status": "source",
+      "fetched_at": "2026-12-11T01:30:19Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-fe88a4e4479a15c07afe",
+      "title": "前 iOS 灵魂设计师，正在为 AI 重新发明手机",
+      "published": "2026-12-10T08:32:57Z",
+      "company": "苹果",
+      "companies": [
+        "苹果"
+      ],
+      "source": "爱范儿",
+      "source_id": "ifanr",
+      "publisher_id": "ifanr",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ifanr.com/1700177",
+      "summary": "先造一颗恒星，再造一群行星 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "summary_status": "source",
+      "fetched_at": "2026-12-11T01:30:19Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-4009cd96dd7293702503",
+      "title": "Reconstructing molecular structures with AI",
+      "published": "2026-12-10T08:00:00Z",
+      "company": "OpenAI",
+      "companies": [
+        "OpenAI"
+      ],
+      "source": "OpenAI 官方新闻",
+      "source_id": "openai",
+      "publisher_id": "openai",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "official_source",
+      "source_type": "official_rss",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+      "summary_status": "source",
+      "fetched_at": "2026-12-11T01:30:19Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
       "id": "rss-4a79a2dcaa4dbcb91864",
       "title": "小米 18 标准版手机配置大汇总：6.4 英寸 LTPO RGB OLED 小直屏、骁龙 8EE6 芯片",
       "published": "2026-12-10T07:01:56Z",
@@ -232,7 +651,7 @@
       "url": "https://www.ifanr.com/1699994",
       "summary": "除了算力够用，更在于：端侧模型与真前沿的距离越来越近了。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-10T07:35:59Z",
+      "fetched_at": "2026-12-11T01:30:19Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -482,7 +901,7 @@
       "url": "https://openai.com/index/violence-interventions-in-chatgpt",
       "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
       "summary_status": "source",
-      "fetched_at": "2026-12-10T07:35:59Z",
+      "fetched_at": "2026-12-11T01:30:19Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -504,7 +923,7 @@
       "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
       "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
       "summary_status": "source",
-      "fetched_at": "2026-12-10T07:35:59Z",
+      "fetched_at": "2026-12-11T01:30:19Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -857,7 +1276,7 @@
       "url": "https://www.ifanr.com/1699948",
       "summary": "卡住苹果的，又是 AI #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-10T07:35:59Z",
+      "fetched_at": "2026-12-11T01:30:19Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -879,7 +1298,7 @@
       "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
       "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
       "summary_status": "source",
-      "fetched_at": "2026-12-10T07:35:59Z",
+      "fetched_at": "2026-12-11T01:30:19Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -901,7 +1320,7 @@
       "url": "https://www.ifanr.com/1699637",
       "summary": "你的 AI 吃醋了 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-10T07:35:59Z",
+      "fetched_at": "2026-12-11T01:30:19Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1013,7 +1432,7 @@
       "url": "https://www.ifanr.com/1699718",
       "summary": "改图比生图更重要 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-10T07:35:59Z",
+      "fetched_at": "2026-12-11T01:30:19Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1238,7 +1657,7 @@
       "url": "https://openai.com/index/vulnerability-response-with-ai",
       "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
       "summary_status": "source",
-      "fetched_at": "2026-12-10T07:35:59Z",
+      "fetched_at": "2026-12-11T01:30:19Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1656,7 +2075,7 @@
       "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
       "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
       "summary_status": "source",
-      "fetched_at": "2026-12-10T07:35:59Z",
+      "fetched_at": "2026-12-11T01:30:19Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1678,7 +2097,7 @@
       "url": "https://openai.com/index/millennium-expands-openai-access",
       "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
       "summary_status": "source",
-      "fetched_at": "2026-12-10T07:35:59Z",
+      "fetched_at": "2026-12-11T01:30:19Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -3479,7 +3898,7 @@
       "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
       "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
       "summary_status": "source",
-      "fetched_at": "2026-12-10T07:35:59Z",
+      "fetched_at": "2026-12-11T01:30:19Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -3860,7 +4279,7 @@
       "url": "https://openai.com/index/expanding-ai-access-california-government",
       "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
       "summary_status": "source",
-      "fetched_at": "2026-12-10T07:35:59Z",
+      "fetched_at": "2026-12-11T01:30:19Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -4607,161 +5026,6 @@
       "fetched_at": "2026-12-04T06:49:58Z",
       "kind": "rss",
       "report_type": "unconfirmed"
-    },
-    {
-      "id": "rss-d5586bff1aad9fb6a4c5",
-      "title": "Sierra completes 3 months of work in 2 days with Codex",
-      "published": "2026-12-04T00:00:00Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "OpenAI 官方新闻",
-      "source_id": "openai",
-      "publisher_id": "openai",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "official_source",
-      "source_type": "official_rss",
-      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
-      "summary_status": "source",
-      "fetched_at": "2026-12-10T07:35:59Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-8a8b1d5f85f599fd427d",
-      "title": "2026 苹果年度 App 发布：AI 退居幕后，「古法手搓」获大奖",
-      "published": "2026-12-03T16:11:51Z",
-      "company": "苹果",
-      "companies": [
-        "苹果"
-      ],
-      "source": "爱范儿",
-      "source_id": "ifanr",
-      "publisher_id": "ifanr",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ifanr.com/1698237",
-      "summary": "AI 退居幕后，好设计依然是主角。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-      "summary_status": "source",
-      "fetched_at": "2026-12-07T15:11:01Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-4cb875fa8c036c79f5f0",
-      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "published": "2026-12-03T14:00:00Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "OpenAI 官方新闻",
-      "source_id": "openai",
-      "publisher_id": "openai",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "official_source",
-      "source_type": "official_rss",
-      "url": "https://openai.com/business/customer-stories/intuit",
-      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-      "summary_status": "source",
-      "fetched_at": "2026-12-10T07:35:59Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-945434b71ed25cba0649",
-      "title": "How we measure alignment",
-      "published": "2026-12-03T12:00:00Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "OpenAI 官方新闻",
-      "source_id": "openai",
-      "publisher_id": "openai",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "official_source",
-      "source_type": "official_rss",
-      "url": "https://openai.com/index/how-we-measure-alignment",
-      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
-      "summary_status": "source",
-      "fetched_at": "2026-12-10T07:35:59Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-9b3f6c595ea618e47fe6",
-      "title": "刚刚！微信完美适配 iPhone Duo，终于没有「公摊面积」",
-      "published": "2026-12-03T11:58:40Z",
-      "company": "腾讯",
-      "companies": [
-        "腾讯",
-        "苹果"
-      ],
-      "source": "爱范儿",
-      "source_id": "ifanr",
-      "publisher_id": "ifanr",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ifanr.com/1698183",
-      "summary": "告别屏幕公摊 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-      "summary_status": "source",
-      "fetched_at": "2026-12-07T15:11:01Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-c937a5383b08eccd37ed",
-      "title": "刚刚，OpenAI、Anthropic罕见联手，八大巨头紧急呼吁升级密码体系",
-      "published": "2026-12-03T08:05:08Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "爱范儿",
-      "source_id": "ifanr",
-      "publisher_id": "ifanr",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ifanr.com/1698121",
-      "summary": "从 HTTP 全面转向 HTTPS 花了整整十余年时间，留给人类的时间不多了。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-      "summary_status": "source",
-      "fetched_at": "2026-12-07T03:25:36Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-3e66faa090f5761e701a",
-      "title": "Pillsbury is rethinking access to its collective legal knowledge",
-      "published": "2026-12-03T08:00:00Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "OpenAI 官方新闻",
-      "source_id": "openai",
-      "publisher_id": "openai",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "official_source",
-      "source_type": "official_rss",
-      "url": "https://openai.com/business/customer-stories/pillsbury",
-      "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
-      "summary_status": "source",
-      "fetched_at": "2026-12-10T07:35:59Z",
-      "kind": "rss",
-      "report_type": "report"
     }
   ],
   "collection_status": "partial"
