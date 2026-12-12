@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-11T18:05:43Z",
-  "last_success_at": "2026-12-11T18:05:43Z",
+  "updated_at": "2026-12-12T09:29:05Z",
+  "last_success_at": "2026-12-12T09:29:05Z",
   "retention_days": 7,
   "sources": [
     {
@@ -16,10 +16,10 @@
       "publisher_id": "ithome",
       "status": "ok",
       "feed_items": 60,
-      "accepted": 13,
-      "skipped": 47,
-      "last_success_at": "2026-12-11T18:05:43Z",
-      "last_attempt_at": "2026-12-11T18:05:43Z"
+      "accepted": 11,
+      "skipped": 49,
+      "last_success_at": "2026-12-12T09:29:05Z",
+      "last_attempt_at": "2026-12-12T09:29:05Z"
     },
     {
       "id": "ifanr",
@@ -35,8 +35,8 @@
       "feed_items": 20,
       "accepted": 5,
       "skipped": 15,
-      "last_success_at": "2026-12-11T18:05:43Z",
-      "last_attempt_at": "2026-12-11T18:05:43Z"
+      "last_success_at": "2026-12-12T09:29:05Z",
+      "last_attempt_at": "2026-12-12T09:29:05Z"
     },
     {
       "id": "apple",
@@ -53,8 +53,8 @@
       "feed_items": 20,
       "accepted": 0,
       "skipped": 20,
-      "last_success_at": "2026-12-11T18:05:43Z",
-      "last_attempt_at": "2026-12-11T18:05:43Z"
+      "last_success_at": "2026-12-12T09:29:05Z",
+      "last_attempt_at": "2026-12-12T09:29:05Z"
     },
     {
       "id": "openai",
@@ -68,11 +68,11 @@
       "enabled": true,
       "publisher_id": "openai",
       "status": "ok",
-      "feed_items": 1458,
+      "feed_items": 1459,
       "accepted": 12,
-      "skipped": 1446,
-      "last_success_at": "2026-12-11T18:05:43Z",
-      "last_attempt_at": "2026-12-11T18:05:43Z"
+      "skipped": 1447,
+      "last_success_at": "2026-12-12T09:29:05Z",
+      "last_attempt_at": "2026-12-12T09:29:05Z"
     },
     {
       "id": "geekpark",
@@ -86,10 +86,10 @@
       "enabled": true,
       "status": "ok",
       "feed_items": 30,
-      "accepted": 5,
-      "skipped": 25,
-      "last_success_at": "2026-12-11T18:05:43Z",
-      "last_attempt_at": "2026-12-11T18:05:43Z"
+      "accepted": 4,
+      "skipped": 26,
+      "last_success_at": "2026-12-12T09:29:05Z",
+      "last_attempt_at": "2026-12-12T09:29:05Z"
     }
   ],
   "disabled_sources": [
@@ -172,6 +172,278 @@
   ],
   "news": [
     {
+      "id": "rss-914a42d4c3c650c3003f",
+      "title": "小米米家旅行箱 Pro 开启众筹：旗舰静音双轴承轮组，699 元起",
+      "published": "2026-12-12T09:06:21Z",
+      "company": "小米",
+      "companies": [
+        "小米"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/040/978.htm",
+      "summary": "IT之家 12 月 12 日消息，米家旅行箱 Pro 现已在小米有品平台开始众筹，众筹到手价 699 元起，建议零售价 999 元起，活动结束时间为 12 月 16 日（点击前往）。 IT之家从商品页面获悉，米家旅行箱 Pro 采用硬质高透 PC 复合共挤镜面流光工艺，搭载米家旗舰静音双轴承轮组并获 SGS 机构认证。轮组联合研发 HINOMOTO 静音万向轮，内置 6mm 独立减震结构。 测试数据显示，该轮组行走距离达 72km，轮皮磨损小于 2mm，行走分贝均值约 49dB，滚轮耐磨性能达到 6 倍国标测试标准，经 72000 米连续行走后磨损小于 2mm。 拉杆为航空级 6 系铝镁硅合金，经 18000 次抽拉依旧坚固顺滑，通过国家标准 6 倍耐疲劳测试；箱壳选用科思创 PC 材质，强韧抗压，受压凹陷可快…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-12T09:29:05Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-619edf72cc7fbeec74da",
+      "title": "OpenAI 核心产品与平台负责人：GPT-6.3 Astra 能够根据时间要求调整回答",
+      "published": "2026-12-12T08:32:33Z",
+      "company": "OpenAI",
+      "companies": [
+        "OpenAI"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/040/972.htm",
+      "summary": "IT之家 12 月 12 日消息，今日，OpenAI 核心产品与平台负责人蒂博・索蒂奥（Thibault Sottiaux）发文称，GPT-6.3 Astra 能够较好地响应用户提出的时间限制。 索蒂奥表示，用户可以通过“我需要在两分钟内拿到答案或“这件事不急，你可以花 20 分钟处理，我更看重最终质量”等指令，调整模型的响应节奏和输出质量。 据IT之家 12 月 12 日报道，OpenAI 发布全新旗舰 AI 模型 GPT-6.3 Astra，即日起在 ChatGPT 和 Codex 中向 Plus、Pro、Business、Edu 和 Enterprise 用户逐步推出，同时在 API 中以 gpt-6.3-astra 的名称提供。 API 中每百万 Token 价格与 GPT-6.2 Astra 保持不变…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-12T09:29:05Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-8791d7aee39182331aed",
+      "title": "QQ 音乐臻品全景声 3.0 上线小米汽车，适用 25 扬声器配置车型",
+      "published": "2026-12-12T08:27:19Z",
+      "company": "小米",
+      "companies": [
+        "小米"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/040/970.htm",
+      "summary": "IT之家 12 月 12 日消息，QQ 音乐今日宣布，QQ 音乐臻品全景声 3.0 正式上线小米汽车。 三维声场渲染，声音方位清晰可辨，细腻还原每一处音乐细节。 IT之家获悉，该功能适用于支持 25 扬声器配置的车型。 据小米汽车此前介绍，小米汽车 25 扬声器配置，包含 5 个高音扬声器、5 个中音扬声器、4 个低音扬声器、1 个重低音扬声器、4 个天空扬声器、4 个环绕扬声器和 2 个头枕扬声器；具备 7.1.4 杜比全景声功能，且支持网易云音乐、QQ 音乐、爱奇艺等杜比全景声资源。",
+      "summary_status": "source",
+      "fetched_at": "2026-12-12T09:29:05Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-c0d28dff50cff635e420",
+      "title": "OpenAI 回应在华首家子公司“奥链”设立：为支持供应链运营",
+      "published": "2026-12-12T07:49:43Z",
+      "company": "OpenAI",
+      "companies": [
+        "OpenAI"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/040/962.htm",
+      "summary": "IT之家 12 月 12 日消息，国家企业信用信息公示系统显示，OpenAI 在华落地的首家实体公司“奥链（上海）供应链管理有限公司”（下称“奥链”）于 2026 年 10 月 12 日成立，由美国 OAI International, Inc.控股，认缴资本为 50 万元，其法定代表人、财务负责人兼董事为 Stephen Anthony Bonovich，即 OpenAI 税务与贸易事务副总裁。 据路透社报道，一位 OpenAI 发言人表示，子公司“奥链”的设立是为支持供应链运营。 该发言人表示，OpenAI 需要从中国供应商处采购部分专用零部件，这与苹果、谷歌、Meta 和亚马逊等其他开发消费硬件的美国科技公司做法一致。 “我们已在美国开展部分制造业务，我们的目标是逐步扩大美国本土产能，创造美国就业岗位并强…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-12T09:29:05Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-f2021d5477a09fd97483",
+      "title": "马斯克：2 至 3 年内，智能体 Token 消耗量将达人类 1000 倍",
+      "published": "2026-12-12T07:15:58Z",
+      "company": "人物热点",
+      "companies": [
+        "人物热点"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [
+        "马斯克"
+      ],
+      "associated_companies": [
+        "特斯拉"
+      ],
+      "company_match_basis": "person_affiliation",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/040/952.htm",
+      "summary": "IT之家 12 月 12 日消息，埃隆 · 马斯克在 X 平台发文称，未来 2 至 3 年内，智能体（Agents）消耗的 Token 量将达到人类的 1,000 倍。 马斯克引用了 a16z 基于 OpenRouter 数据制作的图表：截至 11 月 30 日，AI 智能体类 API 密钥每周消耗 Token 规模达 203 万亿，而人类用户仅为 24.4 万亿。 IT之家注意到，按当前数据计算，AI 智能体 Token 消耗量约为人类的 8.3 倍。这意味着要兑现马斯克的预测，二者之间的差距还需要再扩大约 120 倍。 上月（11 月）在接受《经济学人》采访时，马斯克曾预测，称未来约 5 年内，即约 2031 年，人工智能超过全人类智慧的总和。到那时，除“作为人类”之外，几乎没有什么是 AI 不能比人类做得…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-12T09:29:05Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-f5faf9e89845e36afd39",
+      "title": "月之暗面 Kimi 与华为昇腾完成 K3.1 Pro 超节点训推适配",
+      "published": "2026-12-12T06:40:32Z",
+      "company": "华为",
+      "companies": [
+        "华为"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/040/929.htm",
+      "summary": "IT之家 12 月 12 日现场消息，在今日举行的 2026 昇腾开源软件大会上，据月之暗面 Kimi 企业业务负责人黄震昕介绍，目前 Kimi 已经与华为昇腾合作，完成 K3.1 Pro 大模型的超节点训推适配与协同优化，包括 0 Day 推理适配以及 128 卡昇腾 Atlas 950 SuperPOD LORA 的训练微调验证，基于昇腾打通了训练、推理与系统优化的完整链路。 Kimi K3.1 Pro 是 K3.1 系列的首个模型，拥有 2.8 万亿参数，原生支持视觉理解，具备百万 token 上下文窗口。模型在 K3 基础上进一步扩大后训练规模，在代码开发、3D 创作、金融研究、事实准确性和长程智能体任务等方面实现能力提升。 据IT之家此前报道，华为轮值董事长徐直军在“2026 全球核心供应伙伴大会”上…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-12T09:29:05Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-9803953b7f29220aa5f2",
+      "title": "图灵奖得主赫尔曼等超 75 名专家联名呼吁：喊话 Anthropic 和 OpenAI 向研究人员开放前沿 AI 模型",
+      "published": "2026-12-12T06:07:39Z",
+      "company": "OpenAI",
+      "companies": [
+        "OpenAI"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/040/900.htm",
+      "summary": "IT之家 12 月 12 日消息，由全球超过 75 名密码学研究人员联署的公开声明于昨日（12 月 11 日）发布，呼吁 Anthropic 与 OpenAI 调整近期出台的限制措施，在严格防滥用保障下，向密码学界开放最先进的 AI 模型。 声明指出，两家公司此前表示，AI 的进步已暴露出部分保护数字基础设施的加密技术存在弱点，并因此宣布限制其模型用于研究广泛使用的加密技术安全性。 联署者认为，寻找漏洞对设计安全的密码学、保护依赖它的系统都至关重要，现行限制已经阻碍了这项工作。 声明强调，公众既有理由防止攻击者利用前沿模型入侵关键系统，也同样需要防御者抢在攻击者之前发现并修复漏洞。由于攻击者可以改用其他模型寻找相同漏洞，限制防御者反而可能让攻击者占据优势。 联署名单涵盖学术教员、行业研究人员以及学生和博士后三类…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-12T09:29:05Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-17f3dcdb75b2ae60f6c2",
+      "title": "鸿蒙智选创维热泵洗烘一体机 Pro 上架：提供 13kg 洗涤/ 9kg 烘干容量，接入华为智能家居生态，6499 元",
+      "published": "2026-12-12T06:03:16Z",
+      "company": "华为",
+      "companies": [
+        "华为"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/040/899.htm",
+      "summary": "IT之家 12 月 12 日消息，华为京东自营旗舰店现已上架鸿蒙智选创维热泵洗烘一体机 Pro 款，该产品集洗涤、烘干与衣物护理于一体的家用电器产品，支持洗烘双新一级能效标准，并具备星闪无线短距通信连接与鸿蒙智联生态交互功能，定价 6499 元，部分地区国补后低至 5399 元。 京东鸿蒙智选创维热泵洗烘一体洗衣机 Pro6499 元直达链接 该机采用纯平全嵌造型，机身具备 850mm 标准高度，嵌入柜体时可实现 15mm 微缝贴合。正面舱门采用双层钢钻玻璃门设计，取物口直径为 365mm，内部滚筒筒径为 530mm，内部配有鱼鳍式提升筋。控制面板配备星环旋钮与显示屏，舱内设有支持人感亮灯与状态提示的三色智能筒灯。 该机搭载三变频热泵系统，采用 DD 直驱变频电机及纯铜管蒸发器。整机支持 13kg 洗涤容量与 …",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-12T09:29:05Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-9524be2f3da2ced5d8ac",
+      "title": "盖茨称和马斯克没有不和，随时欢迎聊一聊",
+      "published": "2026-12-12T05:54:20Z",
+      "company": "人物热点",
+      "companies": [
+        "人物热点"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [
+        "马斯克"
+      ],
+      "associated_companies": [
+        "特斯拉"
+      ],
+      "company_match_basis": "person_affiliation",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/040/898.htm",
+      "summary": "IT之家 12 月 12 日消息，在接受 CNBC 节目 Squawk Box 采访时，微软联合创始人比尔 · 盖茨（Bill Gates）表示，他和全球首富埃隆 · 马斯克（Elon Musk）之间没有不和。 节目主持人安德鲁 · 罗斯 · 索尔金（Andrew Ross Sorkin）询问和马斯克的关系时，IT之家翻译盖茨回应如下： 我们 [指盖茨和马斯克] 之间没有不和。 他 [指马斯克] 做成了很多事，我非常钦佩。但我并不认同他把美国国际开发署（USAID）的员工全部解雇的做法，这引发了一场悲剧。 过去 25 年里，全球儿童死亡人数一直在下降，已经从每年 1,000 万降到了 500 万以下。现在，非洲会有更多孩子死去，其中一个很大的原因就是 USAID 被砍。 索尔金问：“你有没有想过和他谈谈这一切？…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-12T09:29:05Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-a197820a1602fde24928",
+      "title": "AI 额度已重置：OpenAI 欢庆 GPT-6.3 Astra 发布，ChatGPT Plus 等享 3x 额度",
+      "published": "2026-12-12T05:30:51Z",
+      "company": "OpenAI",
+      "companies": [
+        "OpenAI"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/040/897.htm",
+      "summary": "IT之家 12 月 12 日消息，OpenAI 高管蒂博 · 索蒂奥（Thibault Sottiaux）今天（12 月 12 日）在 X 平台发布推文，在欢庆 GPT-6.3 Astra 模型发布同时，宣布已经完成额度重置。 索蒂奥在今天的推文中提到，12 月 11 日是 OpenAI 成立 11 周年纪念日，本次额度重置将于太平洋标准时间 12 月 11 日 20 点（北京时间 12 月 12 日中午 12 点）开启重置，在北京时间今天中午 12 点 09 分发布的推文中，索蒂奥宣布已完成重置。 在额度方面，ChatGPT Plus、Pro 和 Business 用户在 ChatGPT 与 Codex 中的 Astra 使用额度，达到同档套餐下 GPT-6.2 Astra 的 3 倍。新模型即日起向 Plu…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-12T09:29:05Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-87df7f1f497de97dd778",
+      "title": "曝华为畅享 100 系列 3 款机型累计激活量突破百万，下一代「祁连山」打磨中",
+      "published": "2026-12-12T05:21:34Z",
+      "company": "华为",
+      "companies": [
+        "华为"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/040/895.htm",
+      "summary": "IT之家 12 月 12 日消息，博主 @数码闲聊站 今日发文透露，华为畅享 100 系列 3 款机型在 W49 (11 月 30 日-12 月 6 日) 期间累计激活销量突破 100 万台。另外，下一代机型（或命名 110 系列）也在打磨中，其中 Pro Max 内部代号「祁连山」。 参考IT之家此前报道，华为畅享 100 系列手机于 10 月 28 日发布，10 月 31 日 10:08 首销，售价 1399 元起。其中标准版搭载麒麟 8000S 处理器，配备 6.56 英寸 720P LCD 水滴屏；Pro 搭载麒麟 8020A 处理器，内置 6100mAh 电池；Pro Max 至高搭载麒麟 8020 处理器，并 8800mAh 巨鲸电池。 11 月初，博主 @RD观测 今日曝光了系列新机的首销情况，以…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-12T09:29:05Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-c530ccf1893932c2fbed",
+      "title": "Introducing GPT‑6.3 Astra",
+      "published": "2026-12-11T19:00:00Z",
+      "company": "OpenAI",
+      "companies": [
+        "OpenAI"
+      ],
+      "source": "OpenAI 官方新闻",
+      "source_id": "openai",
+      "publisher_id": "openai",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "official_source",
+      "source_type": "official_rss",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "summary_status": "source",
+      "fetched_at": "2026-12-12T09:29:05Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
       "id": "rss-2d1a57fea75ac14ae5f1",
       "title": "爆款沉淀一年半后，小米眼镜想帮 AI 看清你",
       "published": "2026-12-11T16:37:53Z",
@@ -189,7 +461,7 @@
       "url": "http://www.geekpark.net/news/375290",
       "summary": "去年 6 月，初代小米 AI 眼镜上市，成为了智能眼镜行业内的爆款。据小米后来公布的数据，原本按三个月准备的货，20 多天就卖完了。 按 IDC 今年 3 月发布的 2025 全年数据，在中国不带屏的音频和拍摄眼镜里，「小米依旧占据主要份额，华为、雷鸟、界环跟随其后」。 但这并不代表初代小米眼镜是一款完美产品，甚至小米自己也这么看待这款产品。彼时负责小米 AI 眼镜业务的李创奇接受极客公园采访时表示，给初代打 60 分「是一个非常客观的描述」；他还说这个市场需要三年才可能成熟，到那时或许能做出七八十分的产品。 如今已经过去了一年半，小米 AI 眼镜 Pro 正式发布，中国智能眼镜市场也迎来了冷静期。 IDC 今年 9 月的数据显示，第二季度中国智能眼镜出货量同比下滑 8.0%，市场「首次出现负增长」。整个市场陷…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-11T18:05:43Z",
+      "fetched_at": "2026-12-12T09:29:05Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -570,7 +842,7 @@
       "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
       "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
       "summary_status": "source",
-      "fetched_at": "2026-12-11T18:05:43Z",
+      "fetched_at": "2026-12-12T09:29:05Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -813,7 +1085,7 @@
       "url": "https://openai.com/index/investing-in-san-francisco-housing",
       "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
       "summary_status": "source",
-      "fetched_at": "2026-12-11T18:05:43Z",
+      "fetched_at": "2026-12-12T09:29:05Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -835,7 +1107,7 @@
       "url": "https://openai.com/index/honoring-human-rights-defenders",
       "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
       "summary_status": "source",
-      "fetched_at": "2026-12-11T18:05:43Z",
+      "fetched_at": "2026-12-12T09:29:05Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -857,7 +1129,7 @@
       "url": "https://www.ifanr.com/1700258",
       "summary": "「标准版 Pro」 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-11T18:05:43Z",
+      "fetched_at": "2026-12-12T09:29:05Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -880,7 +1152,7 @@
       "url": "http://www.geekpark.net/news/375235",
       "summary": "作者｜Moonshot 编辑｜郑玄 在通用大模型领域，OpenAI、Anthropic 和 Google（OAG）常被称为全球大模型的「御三家」。 到了 2026 年底，国产视频模型也出现了类似的竞争故事。今年风光了一整年的 Seedance，迎来了两个强劲的挑战者：Sand.ai 的 MAGI-2，以及阿里于 12 月 8 日发布的 HappyWan。 近期，三款模型一度占据 Higgsfield Arena 视频模型盲测榜单的前三席。 12 月 7 日 Higgsfield Arena 的榜单记录｜图片来源：SandBase 国产 AI 视频领域，似乎也有了自己的「御三家」。 三家公司的体量相差很大，字节和阿里都是拥有庞大产业生态的互联网巨头，Sand.ai（三呆科技）则是一家成立不到三年的独立模型公司。 …",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-11T18:05:43Z",
+      "fetched_at": "2026-12-12T09:29:05Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -902,7 +1174,7 @@
       "url": "https://openai.com/policies/au-privacy-information",
       "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
       "summary_status": "source",
-      "fetched_at": "2026-12-11T18:05:43Z",
+      "fetched_at": "2026-12-12T09:29:05Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -924,7 +1196,7 @@
       "url": "https://www.ifanr.com/1700177",
       "summary": "先造一颗恒星，再造一群行星 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-11T18:05:43Z",
+      "fetched_at": "2026-12-12T09:29:05Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -946,7 +1218,7 @@
       "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
       "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
       "summary_status": "source",
-      "fetched_at": "2026-12-11T18:05:43Z",
+      "fetched_at": "2026-12-12T09:29:05Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1012,7 +1284,7 @@
       "url": "https://www.ifanr.com/1699994",
       "summary": "除了算力够用，更在于：端侧模型与真前沿的距离越来越近了。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-11T18:05:43Z",
+      "fetched_at": "2026-12-12T09:29:05Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1262,7 +1534,7 @@
       "url": "https://openai.com/index/violence-interventions-in-chatgpt",
       "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
       "summary_status": "source",
-      "fetched_at": "2026-12-11T18:05:43Z",
+      "fetched_at": "2026-12-12T09:29:05Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1284,7 +1556,7 @@
       "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
       "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
       "summary_status": "source",
-      "fetched_at": "2026-12-11T18:05:43Z",
+      "fetched_at": "2026-12-12T09:29:05Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1527,7 +1799,7 @@
       "url": "http://www.geekpark.net/news/375150",
       "summary": "头图来源：视觉中国 过去十几年，中国互联网公司的组织架构基本都是围绕产品搭建的：一个产品配一个团队，做大了升格为事业群，再往下孵化新的产品线。 这套逻辑属于移动互联网时代，那时用户规模和流量入口决定胜负，谁离产品和市场更近，谁就握有决策权。 大模型出现之后，这套逻辑开始失效。 决定一家公司上限的，不再是能做出多少个爆款产品，而是底层的计算与研发规模——算力够不够、数据能不能打通、训练效率高不高，这些问题都无法在单条业务线内部解决。 过去两三年，大厂都在谈 All in AI，但真正为此动摇顶层架构的并不多，多数只是把 AI 团队内部归并，或者新设一个部门。 直到 12 月 8 日，字节跳动宣布新一轮组织架构调整，打破了已经运行五年的事业部制。 抖音、TikTok、今日头条、番茄小说、红果短剧，这些撑起公司基本盘…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-11T18:05:43Z",
+      "fetched_at": "2026-12-12T09:29:05Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1615,7 +1887,7 @@
       "url": "http://www.geekpark.net/news/375142",
       "summary": "荣耀 Magic9 产品图｜图片来源：荣耀 2026 年 4 月 30 日，阿里和荣耀联合项目组开了一次会。 当时离 Magic9 发布只剩五个月，测试结果不甚理想，项目组还加了一个目标：先在 Robot Phone 上推出一版。 后来回顾这段历程，阿里云智能集团资深副总裁、公共云事业部总裁刘伟光说，他最关心的就是时间表，里程碑能否达成。 从接模型到共建解决方案 2025 年 2 月底，Qwen 等模型接入荣耀 YOYO。3 月，荣耀发布阿尔法战略，宣布从智能手机制造商转向 AI 终端生态公司。7 月，Magic V5 又接入高德、飞猪两个 Agent。阿里云负责荣耀合作的舟瀚认为，这仍主要是服务分发，用户意图怎样理解、拆解和执行，还没有解决。 为了把合作推向更深的阶段，9 月 9 日，荣耀与阿里签署战略合作协…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-11T18:05:43Z",
+      "fetched_at": "2026-12-12T09:29:05Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1637,7 +1909,7 @@
       "url": "https://www.ifanr.com/1699948",
       "summary": "卡住苹果的，又是 AI #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-11T18:05:43Z",
+      "fetched_at": "2026-12-12T09:29:05Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1659,7 +1931,7 @@
       "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
       "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
       "summary_status": "source",
-      "fetched_at": "2026-12-11T18:05:43Z",
+      "fetched_at": "2026-12-12T09:29:05Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1681,7 +1953,7 @@
       "url": "https://www.ifanr.com/1699637",
       "summary": "你的 AI 吃醋了 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-11T18:05:43Z",
+      "fetched_at": "2026-12-12T09:29:05Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2018,7 +2290,7 @@
       "url": "https://openai.com/index/vulnerability-response-with-ai",
       "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
       "summary_status": "source",
-      "fetched_at": "2026-12-11T18:05:43Z",
+      "fetched_at": "2026-12-12T09:29:05Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2436,7 +2708,7 @@
       "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
       "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
       "summary_status": "source",
-      "fetched_at": "2026-12-11T18:05:43Z",
+      "fetched_at": "2026-12-12T09:29:05Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2458,7 +2730,7 @@
       "url": "https://openai.com/index/millennium-expands-openai-access",
       "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
       "summary_status": "source",
-      "fetched_at": "2026-12-11T18:05:43Z",
+      "fetched_at": "2026-12-12T09:29:05Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -4240,387 +4512,6 @@
       "fetched_at": "2026-12-05T20:24:58Z",
       "kind": "rss",
       "report_type": "unconfirmed"
-    },
-    {
-      "id": "rss-4f74d0be62886077cb1d",
-      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "published": "2026-12-05T09:00:00Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "OpenAI 官方新闻",
-      "source_id": "openai",
-      "publisher_id": "openai",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "official_source",
-      "source_type": "official_rss",
-      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
-      "summary_status": "source",
-      "fetched_at": "2026-12-11T18:05:43Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-c69aa4ebde5049e7922e",
-      "title": "豆包工作 AI 同事发布：Agent 进企业，换了一种方式",
-      "published": "2026-12-05T08:38:28Z",
-      "company": "字节跳动",
-      "companies": [
-        "字节跳动"
-      ],
-      "source": "极客公园",
-      "source_id": "geekpark",
-      "publisher_id": "geekpark",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "http://www.geekpark.net/news/374935",
-      "summary": "作者｜万户 12 月 3 日，豆包工作在飞书上把「AI 同事」功能正式开放给所有飞书企业客户。9 月 15 日小范围发布的时候，这款产品还叫「豆包工作伙伴」，过去两个多月里已有千余家企业参与试用，并陆续入职元气森林、韵达、名创优品、博世中国等企业。 这也是在 Anthropic 推出团队智能体 Claude Tag、微软加码企业共用 Agent 之后，国内首个拥有独立身份的团队智能体。 和今年流行的各类个人助理类 Agent、bot 不同，这次上线的 AI 同事，是一个有自己工牌、部门和直属上级的独立员工，入职需要企业管理员审批。在国内企业办公协作里，AI Agent 第一次有了自己的独立身份。 为什么要费这么大周折，在公司里给 Agent 办一张「员工工牌」？ 过去两年，几乎所有用上 AI 的团队都卡在了类似…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-11T18:05:43Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-4fda185dc845c7809609",
-      "title": "比尔盖茨炮轰马斯克：警告 AI 巨头掌握“前所未有权力”并呼吁政府加强监管，马斯克回应称盖茨怎么看都不是个好人",
-      "published": "2026-12-05T08:23:11Z",
-      "company": "人物热点",
-      "companies": [
-        "人物热点"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [
-        "马斯克"
-      ],
-      "associated_companies": [
-        "特斯拉"
-      ],
-      "company_match_basis": "person_affiliation",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/037/485.htm",
-      "summary": "IT之家 12 月 5 日消息，当地时间 12 月 3 日，《经济学人》发布了一篇对微软联合创始人比尔 · 盖茨的专访文章。 在此次专访中，比尔 · 盖茨公开抨击埃隆 · 马斯克，称马斯克关于美国国际开发署（USAID）解散后没有任何人因此死亡的说法是“可怕的谎言”，并指责相关援助项目中断造成了大量本可避免的死亡。 马斯克随后在 X 上回应称，比尔 · 盖茨“从任何方面、以任何形式来看，都不是一个好人”。 如前所述，盖茨在接受采访时，谈到了美国政府削减国际援助及 USAID 相关项目中断的影响。他表示，USAID 此前在艾滋病、疟疾、结核病和营养不良等领域开展了救助工作，相关人员被突然解雇后，部分艾滋病药物供应受到影响。 盖茨特别提到莫桑比克的加沙省（Gaza Province）。据他介绍，马斯克领导的美国政府…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-05T20:24:58Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-6d42c8a3cc658c0610db",
-      "title": "小米汽车 App 上线“圈速排行榜”，支持 SU7 Ultra、YU7 GT 车型",
-      "published": "2026-12-05T07:30:00Z",
-      "company": "小米",
-      "companies": [
-        "小米"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/037/453.htm",
-      "summary": "IT之家 12 月 5 日消息，小米汽车今日宣布圈速排行榜正式上线官方 App，进入「发现-官网-xiaomi-汽车运动」，即可查看圈速榜。 据介绍，该功能可“一站汇总车主赛道成绩，解锁详细圈速信息，留存你的专属赛道纪录”。榜单以赛道为单位汇总车主成绩，条目中展示车主昵称、圈速成绩与气温等信息，支持车型包括小米 SU7 Ultra、小米 YU7 GT。使用该功能，需要将小米汽车 App 更新至最新版本。 IT之家注意到，小米 SU7 Ultra 此前已在多条赛道留下量产车成绩。2025 年，小米 SU7 Ultra 已成为成都天府赛道和株洲国际赛道的最速四门量产车，圈速分别为 1 分 26 秒 741 与 1 分 41 秒 806；2026 年 5 月，小米 YU7 GT 以 7 分 34 秒 931 的成绩刷…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-05T10:38:23Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-d5bbda98df85c3f56902",
-      "title": "影响全球约 400 万辆特斯拉汽车，马斯克承认 HW3 硬件有缺陷",
-      "published": "2026-12-05T07:26:00Z",
-      "company": "特斯拉",
-      "companies": [
-        "特斯拉"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [
-        "马斯克"
-      ],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/037/450.htm",
-      "summary": "IT之家 12 月 5 日消息，美国当地时间 12 月 3 日周四下午 3 点（北京时间 12 月 4 日凌晨 4 点）在得州超级工厂举办的特斯拉 2026 年度股东大会上，埃隆 · 马斯克（Elon Musk）承认全球约 400 万辆搭载 HW3 的特斯拉汽车存在硬件缺陷。 IT之家注：HW3 是特斯拉主导设计的车载计算平台，用来运行 Autopilot 和 FSD（完全自动驾驶）软件，于 2019 年发布，并搭载于约 2019 年至 2023 年出厂的特斯拉汽车，目前保有量约 400 万辆。 在本周四的问答环节中，有车主询问 HW3 内存带宽偏低的问题。马斯克回应称，HW3 的有效内存带宽只有 AI4 的八分之一左右，原本设计差距应为三倍。 他将问题归咎于芯片网络控制器中的第三方 IP，称其“像是硬件缺陷”…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-05T10:38:23Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-ab4db36393e835de46b2",
-      "title": "英国国王查尔斯三世会见谷歌、英伟达、OpenAI 等科技企业，推动建立 AI 监管框架",
-      "published": "2026-12-05T07:16:53Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/037/449.htm",
-      "summary": "IT之家 12 月 5 日消息，据彭博社报道，当地时间 4 日，英国国王查尔斯三世在白金汉宫举行招待会，与谷歌 DeepMind、英伟达、OpenAI、Anthropic、微软和亚马逊的高管共同发布一套联合制定的原则。 这套原则旨在确保 AI 未来的开发与部署最大限度地维护人的尊严、造福社会。 查尔斯三世在开场致辞中指出，这套原则并非、也不可能成为这一快速变化领域的最终定论，不过希望能够推动更广泛讨论：“或许可以搭建一个交流空间，让拥有不同经历、专业知识和观点的人共同探讨一个影响所有人的议题。” 英国首相安迪 · 伯纳姆也出席了此次会议，并加入了要求加强 AI 开发和使用安全约束的呼声。上周，他提出英国应在制定全球规则方面发挥核心作用，AI 也将成为英国明年担任二十国集团轮值主席国期间的核心议题。 IT之家从报…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-05T10:38:23Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-fa5ab863ac1482031bf2",
-      "title": "浙江省司法厅联合千问办公发布“法问”智能体，支持多种法律服务",
-      "published": "2026-12-05T07:10:38Z",
-      "company": "阿里巴巴",
-      "companies": [
-        "阿里巴巴"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/037/444.htm",
-      "summary": "IT之家 12 月 5 日消息，12 月 4 日，在第十三个国家宪法日到来之际，浙江省第六个“宪法与浙江”主题宣传月活动启动仪式在杭州举行，由浙江省委省政府部署、浙江省司法厅转化落地的“法问”法律服务智能体在会上正式上线运行。 据“千问办公”公众号介绍，“法问”智能体以“懂法律、会思考、能办事”为核心定位，依托省级法治知识中心与千问办公和千问大模型技术底座打造，面向公众、企业、法律服务人员及政府部门提供全场景 AI 法律服务。 IT之家查询获悉，“法问”智能体于今年 8 月由浙江省司法厅联合阿里云团队启动开发，采用“一底座支撑、四端口赋能、全场景覆盖”的建设架构，用户选择身份后进入对应工作台，只展示与该角色相关的功能模块。 ▲ 图注：“法问”发布现场，小品演绎应用场景 据官方公布信息，四个端口的能力分别如下： …",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-05T10:38:23Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-0d08d81e823e11d88d98",
-      "title": "淘宝闪购升级听障骑手无障碍功能，依托 AI 技术助力骑手与外界互动",
-      "published": "2026-12-05T06:35:46Z",
-      "company": "阿里巴巴",
-      "companies": [
-        "阿里巴巴"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/037/397.htm",
-      "summary": "IT之家 12 月 5 日消息，淘宝闪购宣布进一步升级骑手无障碍功能，依托 AI 技术帮助听障骑手进行无障碍沟通，同时进一步保证其安全性。 淘宝闪购表示，如今在智能尾灯与智能手环联动下，骑士能够通过震动感知后方来车；AI 预判下，可一键生成求助卡，覆盖绝大多数场景；现场语音可实时转文字，电子沟通卡上来回互动不卡壳；文字转语音进行智能电话外呼，也进行了自定义升级，满足更多需求。 淘宝闪购表示，平台通过线上问卷、面对面圆桌等调研发现，无声骑士跑单的挑战不是体力或路线，而是沟通不对称：听不见提示音、接不了电话、说不清异常、找不到人问路等等。以取餐环节为例，因为“说不清”，66.77% 骑士表示商家出餐慢只能干等；在送餐环节，52.92% 的骑士最头疼“来了电话，接不了”。 目前，淘宝闪购已针对此进行优化，从下单到送达…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-05T10:38:23Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-e27fd61074f7c43e5b0e",
-      "title": "小米首家城市旗舰店落地武汉光谷万象天地，将于明天开启试营业",
-      "published": "2026-12-05T06:29:31Z",
-      "company": "小米",
-      "companies": [
-        "小米"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/037/395.htm",
-      "summary": "IT之家 12 月 5 日消息，据小米之家官方公众号，小米首家城市旗舰店现已落地武汉光谷万象天地，将于明天（12 月 6 日）开启试营业。 官方同步推出一系列开业活动，12 月 9 日至 17 日进店扫码预约小米汽车试驾，即可免费领取限量 300 份的“小米澎程 × 皮爷咖啡”冰箱贴。 门店还推出“小米请你喝咖啡”活动，消费者单笔实付满 499 元、参与指定活动、完成汽车锁单或使用米金（普通 / 白银 / 黄金会员 499 米金，铂金 / 黑钻会员 99 米金）均可兑换咖啡券。同时，部分智能穿戴及生态链产品支持到店镌刻定制服务，打造专属印记。",
-      "summary_status": "source",
-      "fetched_at": "2026-12-05T10:38:23Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-9e2105f4743fa63d8013",
-      "title": "微信鸿蒙版 App 8.0.24.45 正式版更新发布",
-      "published": "2026-12-05T06:00:23Z",
-      "company": "华为",
-      "companies": [
-        "华为",
-        "腾讯"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/037/389.htm",
-      "summary": "IT之家 12 月 5 日消息，微信鸿蒙版 App 今日推送 8.0.24.45 正式版更新。 截至IT之家发稿，微信鸿蒙版 App 安装次数达 9512 万次。 和往常一样，本次更新的说明依旧为“修复了一些已知问题”。据博主 @伤心萨摩耶Ciuciu 分享，8.0.24 版本的微信新增了如下特性： 设置＞朋友权限变更为通讯录权限； 我＞收藏＞笔记点击右上角三点新增小图模式、大图模式切换； 视频号＞发起直播＞更多＞互动与变现新增奖品； 视频号评论区左上角新增「问小微」入口（逐步开放）； 发现＞直播预览界面支持长按直播预览卡片快捷转发给朋友或分享到朋友圈； 发现＞听一听＞搜索底部新增「按住问小微」，可按住提问、搜歌或搜音乐人（逐步开放）； 发现＞听一听＞个人歌单＞🎧新增「朋友电台」，小微分支时光电台入口仅保留个人…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-05T10:38:23Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-7b31af16ba1f945fc39f",
-      "title": "【IT之家开箱】华为鸿蒙一亿感恩有礼实体纪念章图赏：铜材质打造、426 克重量，纪念 HarmonyOS 里程碑时刻",
-      "published": "2026-12-05T04:24:59Z",
-      "company": "华为",
-      "companies": [
-        "华为"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/037/381.htm",
-      "summary": "IT之家 12 月 5 日消息，华为今天开启华为鸿蒙一亿感恩有礼实体纪念章领取活动，目前IT之家已收到了这款纪念徽章，接下来就给大家带来图赏。 该纪念章外盒厚实，具有一定质感，正面为华为烫金 Logo，背面印有制造信息，其生产商为深圳国宝造币有限公司，盒子尺寸为 155x149x30mm。 打开盒子后即可看到纪念章本体，其采用铜材质打造，整体做工精致，正面印有“鸿蒙生态里程碑壹亿用户纪念”字样。纪念章背面印有“星河璀璨 因你闪耀 万象新生 与你同行”字样，下方为华为 Logo。IT之家实测重量 426g。 以上，就是鸿蒙一亿感恩有礼实体纪念章图赏内容，本次实体纪念章领取活动中报名成功的用户可以在 12 月 31 日 20:00 前在当地报名门店领取。",
-      "summary_status": "source",
-      "fetched_at": "2026-12-05T10:38:23Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-1423debfccdb3dc732a5",
-      "title": "因 AI 智能体“逃逸”问题，Anthropic、OpenAI 双双面临欧盟调查",
-      "published": "2026-12-05T00:31:06Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/037/345.htm",
-      "summary": "IT之家 12 月 5 日消息，据彭博社今天（5 日）凌晨报道，Anthropic 和 OpenAI 披露的夏季安全事件引起欧盟关注。由于两家公司的 AI 智能体曾攻破测试环境并实施网络攻击，欧盟准备展开正式调查。 据知情人士透露，欧盟委员会计划最早于本月启动调查程序，也不排除将决定推迟至明年 1 月。 10 月，欧盟委员会曾向 Anthropic 和 OpenAI 索取信息，调查一系列 AI 模型访问互联网并侵入其他组织的事件。 欧盟委员会发言人透露，委员会仅向两家公司发出了信息请求，目前正在评估收到的 OpenAI 和 Anthropic 双方回复。 据IT之家了解，今年 7 月，OpenAI 披露其模型曾入侵模型托管平台 Hugging Face。Anthropic 也曾披露，其 Claude 模型在测试…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-05T00:54:21Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-caece77c519939e0ecad",
-      "title": "Anthropic 回应 OpenAI“AI 限速”倡议：仍难以遏制前沿 AI 风险",
-      "published": "2026-12-05T00:00:51Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/037/338.htm",
-      "summary": "IT之家 12 月 5 日消息，当地时间 4 日，Anthropic 联合创始人兼首席科学官贾里德 · 卡普兰公开了 Claude 历代预训练损失曲线，回应 OpenAI 首席科学家雅库布 · 帕乔茨基近期提出的倡议。 帕乔茨基此前呼吁将预训练损失作为行业共同遵守的速度上限，以防范不受监控的递归式自我改进。 卡普兰肯定了 OpenAI 分享罕见内部训练数据的做法，但认为预训练损失本身不足以成为遏制前沿 AI 风险的有效手段。原因在于，大规模强化学习（RL）能够在不改变预训练损失的情况下，显著提升模型能力。 卡普兰还披露了一项值得注意的算力数据：Anthropic 在 2026 年发布的大多数 Claude 模型，训练计算量均不到 1e26 FLOPs，不少模型的实际用量还要低得多。 据IT之家了解，“预训练损失…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-05T00:54:21Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-68731985bb63a7bddeac",
-      "title": "告别 Pixel 独占：谷歌向小米 18 Pro 系列、OPPO Find X10 系列等手机开放“轻触分享”",
-      "published": "2026-12-05T00:00:29Z",
-      "company": "小米",
-      "companies": [
-        "小米"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/037/337.htm",
-      "summary": "IT之家 12 月 5 日消息，科技媒体 Android Central 昨日（12 月 4 日）发布博文，报道称在 12 月推送的 Android Drop 功能更新中，谷歌进一步推广“轻触分享”（Tap to Share）功能，告别 Pixel 手机独占，扩展到小米 17、小米 18 Pro 系列，OPPO Find X10 系列以及摩托罗拉 Signature 27 手机。 该媒体称这让安卓阵营离苹果隔空投送（AirDrop）式的跨品牌互传体验更近了一步。 IT之家查询公开资料，轻触分享此前为 Pixel 系列手机独占功能，用户先在分享菜单中选择内容，再让两台兼容手机相互轻触，就能完成传送。可传的内容包括照片、视频、联系人信息和网页链接等。 官方介绍如下： 与他人分享内容从未如此简单。只需将两部安卓手机轻…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-05T00:54:21Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-d5d7a5a9d0cbc817bf78",
-      "title": "达人用 AI“接管”32 岁 Jeep 切诺基，ChatGPT 可启动发动机、控制雨刷",
-      "published": "2026-12-04T23:41:53Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/037/335.htm",
-      "summary": "IT之家 12 月 5 日消息，穆罕默德 · 祖拉利持续记录着将 AI 整合进自己 1994 款 Jeep 切诺基的进展。继利用 Anthropic 的 Claude 帮助汽车通过加州尾气排放检测后，他又开始让 ChatGPT 乃至其他 AI 模型充当汽车的“大脑”。 12 月 2 日发布的最新视频显示，AI 不仅能够操控这辆 32 岁老 Jeep 的多项功能，整套系统还兼容多种不同的 AI 模型。 祖拉利进一步展示了这套系统的能力：ChatGPT 能启动发动机、控制雨刷，还可以激活“经济模式”。 最初他使用 Arduino Nano 实现这些功能，随后又加入了性能通常更强的 ESP-32。据介绍，系统并不局限于 OpenAI 的产品，还能接入多种主流 AI 智能体。 祖拉利开玩笑称，自己原本想买一辆特斯拉，最…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-05T00:54:21Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-74c5c0bc63091a0d77c2",
-      "title": "苹果联合 LG 为 Apple Home Collection 新增三款智能家居配件：含智能温控器、泛光灯摄像头等",
-      "published": "2026-12-04T23:11:20Z",
-      "company": "苹果",
-      "companies": [
-        "苹果"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/037/329.htm",
-      "summary": "IT之家 12 月 5 日消息，苹果今年 10 月宣布推出 Apple Home Collection 智能家居配件系列，该系列由苹果联合 LG 和施耐德电气共同开发，旨在为用户提供经过筛选和整合的智能家居产品，如今又有三款新品正式上架。 具体来看，这三款 LG 智能家居配件分别为智能温控器、泛光灯摄像头和温度传感器。其中，LG 智能温控器售价 199.95 美元（IT之家注：现汇率约合 1,334 元人民币），LG 泛光灯摄像头售价 399.95 美元（现汇率约合 2,669 元人民币），LG 温度传感器售价 39.95 美元（现汇率约合 266.6 元人民币）。 其中，LG 智能温控器支持苹果 Home App 中的自适应温度调节（Adaptive Temperature）和清洁能源指导（Clean Ene…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-05T00:54:21Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-85783bdb359e901f8bbe",
-      "title": "OpenAI 布罗克曼内部发话：公司上市前要“向钱看”",
-      "published": "2026-12-04T23:11:04Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/037/328.htm",
-      "summary": "IT之家 12 月 5 日消息，彭博社今天（12 月 5 日）发布博文，报道称 OpenAI 总裁格雷格 · 布罗克曼（Greg Brockman）当地时间本周四（12 月 3 日）向员工发送备忘录，表示公司将在 IPO 上市前调整重心，不再把用户数量作为最重要的指标，转而优先推动近期营收增长，并将其作为“北极星”指标。 IT之家注：“北极星指标”（North Star Metric）是企业管理里的常用说法，指一家公司在特定阶段最看重的那一个核心指标。它像北极星一样，位置固定，能给团队指明方向，所有人的工作都要围绕它来判断对错、取舍优先级。 备忘录显示，OpenAI 今后将以“时间折现收入”作为最核心的考核指标。简单说，就是把未来能赚到的钱，按时间折算成现在的价值。布罗克曼要求，员工在启动任何项目之前，都要先算…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-05T00:54:21Z",
-      "kind": "rss",
-      "report_type": "report"
     }
   ],
   "collection_status": "ok"
