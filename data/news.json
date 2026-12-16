@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-16T13:29:11Z",
-  "last_success_at": "2026-12-16T13:29:11Z",
+  "updated_at": "2026-12-16T22:10:50Z",
+  "last_success_at": "2026-12-16T22:10:50Z",
   "retention_days": 7,
   "sources": [
     {
@@ -16,10 +16,10 @@
       "publisher_id": "ithome",
       "status": "ok",
       "feed_items": 60,
-      "accepted": 11,
-      "skipped": 49,
-      "last_success_at": "2026-12-16T13:29:11Z",
-      "last_attempt_at": "2026-12-16T13:29:11Z"
+      "accepted": 9,
+      "skipped": 51,
+      "last_success_at": "2026-12-16T22:10:50Z",
+      "last_attempt_at": "2026-12-16T22:10:50Z"
     },
     {
       "id": "ifanr",
@@ -35,8 +35,8 @@
       "feed_items": 20,
       "accepted": 5,
       "skipped": 15,
-      "last_success_at": "2026-12-16T13:29:11Z",
-      "last_attempt_at": "2026-12-16T13:29:11Z"
+      "last_success_at": "2026-12-16T22:10:50Z",
+      "last_attempt_at": "2026-12-16T22:10:50Z"
     },
     {
       "id": "apple",
@@ -53,8 +53,8 @@
       "feed_items": 20,
       "accepted": 0,
       "skipped": 20,
-      "last_success_at": "2026-12-16T13:29:11Z",
-      "last_attempt_at": "2026-12-16T13:29:11Z"
+      "last_success_at": "2026-12-16T22:10:50Z",
+      "last_attempt_at": "2026-12-16T22:10:50Z"
     },
     {
       "id": "openai",
@@ -68,11 +68,11 @@
       "enabled": true,
       "publisher_id": "openai",
       "status": "ok",
-      "feed_items": 1471,
-      "accepted": 20,
-      "skipped": 1451,
-      "last_success_at": "2026-12-16T13:29:11Z",
-      "last_attempt_at": "2026-12-16T13:29:11Z"
+      "feed_items": 1472,
+      "accepted": 19,
+      "skipped": 1453,
+      "last_success_at": "2026-12-16T22:10:50Z",
+      "last_attempt_at": "2026-12-16T22:10:50Z"
     },
     {
       "id": "geekpark",
@@ -88,7 +88,7 @@
       "error": "HTTP Error 403: Forbidden",
       "accepted": 0,
       "last_success_at": "2026-12-14T06:24:05Z",
-      "last_attempt_at": "2026-12-16T13:29:11Z"
+      "last_attempt_at": "2026-12-16T22:10:50Z"
     }
   ],
   "disabled_sources": [
@@ -171,6 +171,72 @@
   ],
   "news": [
     {
+      "id": "rss-437957a9e11cf0049bcd",
+      "title": "消息称 OpenAI 上市前寻求扩大信贷额度，遭部分银行抵制",
+      "published": "2026-12-16T15:32:48Z",
+      "company": "OpenAI",
+      "companies": [
+        "OpenAI"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/043/180.htm",
+      "summary": "IT之家 12 月 16 日消息，据路透社今日援引知情人士消息，OpenAI 寻求在 IPO（首次公开募股）前获得更多信贷支持，但遭到部分银行抵制。 两名知情人士透露，OpenAI 近几周已接洽多家银行，希望扩大循环信贷额度。该公司曾在今年 3 月表示，该笔信贷额度已增至 52 亿美元（IT之家注：现汇率约合 348.78 亿元人民币）左右，提供银行包括摩根大通、花旗集团、高盛和摩根士丹利等。 部分银行对该计划表达担忧，随着投资者对长距离盈利企业愈发谨慎，这些银行也不愿进一步增加对 OpenAI 的风险敞口。 据悉，投资者们一直担心 OpenAI、甲骨文和软银等企业的盈利能力、现金流和债务可持续性。整个秋季，这些担忧重挫了 AI 概念股的价格，抹去了纳指 2026 年以来的全部涨幅。 OpenAI、摩根大通、高…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-16T22:10:50Z",
+      "kind": "rss",
+      "report_type": "unconfirmed"
+    },
+    {
+      "id": "rss-94762cf68ca1a71d9263",
+      "title": "鸿蒙也有安卓模拟器：Ohdroid 登陆华为应用市场，microG 和 Magisk 开箱即用",
+      "published": "2026-12-16T14:23:40Z",
+      "company": "华为",
+      "companies": [
+        "华为"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/043/156.htm",
+      "summary": "IT之家 12 月 16 日消息，今年 11 月，一款名为“Andarium”软件上架了苹果 App Store 平台，支持在 iPhone 和 iPad 上运行 Android 应用，引发网络热议。不过开发者 xieyi 随后发文，表示 Andarium 已被苹果从 App Store 下架，后续该应用只能通过 GitHub 更新，以侧载方式安装。 在 iOS 端玩法受限的同时，IT之家注意到，一款名为“Ohdroid”的应用最近登陆了鸿蒙系统的华为应用市场 App Gallery。这款 Ohdroid 功能与 Andarium 极为相似： 是在手机上运行完整的 Android 环境的应用，内置 LineageOS 24（Android 17），基于开源 Kernarium 项目。像普通应用一样启动后，即可使…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-16T22:10:50Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-726aa24a8e6249fab375",
+      "title": "苹果与美光扩大合作：斥资约 85 亿美元采购首个美国制造 LPDDR5X 内存，用于其自研 5G 基带",
+      "published": "2026-12-16T14:19:10Z",
+      "company": "苹果",
+      "companies": [
+        "苹果"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/043/155.htm",
+      "summary": "IT之家 12 月 16 日消息，苹果与美光科技今晚宣布达成一系列战略协议，扩大双方长期合作。 首先，双方将共同开发用于苹果自研 5G 蜂窝调制解调器的内存解决方案，并计划由美光位于美国弗吉尼亚州马纳萨斯的工厂负责生产。 根据苹果官方公告，此次合作涉及约 85 亿美元（IT之家注：现汇率约合 570.12 亿元人民币）的直接财务承诺，主要用于采购美光生产的内存产品。 此次合作的内存产品将采用美光 1α 制程技术，使用 LPDDR5X 低功耗内存。苹果表示，这将是美国本土首次生产 LPDDR5X 内存，也是目前美国本土制造的最先进的低功耗 DRAM 产品。 美光生产工作预计于 2028 年启动，并持续至 2030 年之后。美光计划追加超过 10 亿美元（现汇率约合 67.07 亿元人民币）投资，扩大马纳萨斯工厂的…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-16T22:10:50Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
       "id": "rss-54272c46c350a6ff49f9",
       "title": "广汽埃安 Ray7 702 后驱 EMB 宁德版上市：华为智擎全栈技术赋能，限时价 13.47 万元",
       "published": "2026-12-16T12:51:25Z",
@@ -188,7 +254,7 @@
       "url": "https://www.ithome.com/1/043/139.htm",
       "summary": "IT之家 12 月 16 日消息，广汽埃安 Ray7 702 后驱 EMB 宁德版今晚正式上市，售价 14.38 万元，上市限时价 13.47 万元。 官方称新车获华为智擎全栈技术赋能，搭载 HUAWEI DriveONE 多合一电驱、EMB 全电线控制动、芯片级驱制融合架构、iTrack 智能扭矩控制四大技术。 IT之家获悉，新车长宽高分别为 4960/1900/1460mm，轴距 2920mm；搭载宁德时代整包电池，采用弹匣电池 2.0 技术，CLTC 纯电续航 702km； 新车悬架形式为前双叉臂独立悬架、后五连杆独立悬架；后置电机最大功率 180kW，峰值扭矩 235N·m，0-100km/h 加速 6.9 秒。 车内配备 8.8 英寸仪表 + 15.6 英寸中控屏的组合，内置高通骁龙 8295P 座舱…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-16T13:29:11Z",
+      "fetched_at": "2026-12-16T22:10:50Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -210,7 +276,7 @@
       "url": "https://www.ithome.com/1/043/130.htm",
       "summary": "IT之家 12 月 16 日消息，华为昇腾官方今日宣布，清程极智联合昇腾发布基于昇腾 950DT 的 DeepSeek 超高速推理方案。 该方案在一台搭载 8 张昇腾 950DT 加速卡的服务器上部署 DeepSeek-V4.1-Flash 大模型，面向单用户单请求提供推理服务。 清程极智称，在文本生成场景下输出速度最高可达 1321 Token/s，在面向智能体任务的 AgentX 测试中平均输出速度为 843 Token/s，刷新国内算力运行数千亿参数旗舰大模型的单请求生成速度记录。 国内算力优化多聚焦 Prefill 预填充阶段，Decode 解码阶段成为瓶颈。随着 Token 需求增长，使用国内算力提供高性能 Decode 服务成为待解决问题。 清程极智介绍，超高速推理场景生成一个 Token 的时间不…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-16T13:29:11Z",
+      "fetched_at": "2026-12-16T22:10:50Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -232,7 +298,7 @@
       "url": "https://www.ithome.com/1/043/119.htm",
       "summary": "IT之家 12 月 16 日消息，据 Axios 今日报道，美国四名州检察长联合提起联邦诉讼，指控多家 AI 企业明知其正在开发的产品存在安全隐患，仍持续推进相关技术研发，并要求法院暂时叫停新一代 AI 模型的训练和开发工作。 此次诉讼由两名共和党籍和两名民主党籍州检察长共同发起，分别是罗得岛州检察长彼得・内罗尼亚（Peter Neronha）、新墨西哥州检察长劳尔・托雷斯（Raúl Torrez）、肯塔基州检察长拉塞尔・科尔曼（Russell Coleman）以及新罕布什尔州检察长约翰・福梅拉（John Formella）。 诉讼针对的企业包括 OpenAI、Anthropic、谷歌、Meta 和 SpaceX 等。诉讼重点并非目前用户普遍使用的聊天机器人，而是这些企业正在研发中的前沿 AI 模型。 此次诉讼…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-16T13:29:11Z",
+      "fetched_at": "2026-12-16T22:10:50Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -254,7 +320,7 @@
       "url": "https://www.ithome.com/1/043/090.htm",
       "summary": "IT之家 12 月 16 日消息，工信部于 12 月 11 日发布公示，宣布《信息技术程序设计语言 Rust 编码规则》等 8 项电子行业标准完成编制，自当日起公开征求报批意见，公示期至 2027 年 1 月 9 日。 报批稿显示，该标准由全国信息技术标准化技术委员会（SAC / TC28）提出并归口，起草单位包括华为技术有限公司、中国电子技术标准化研究院、南京大学、统信软件、麒麟软件、浙江大学等。 标准规定了 Rust 的标识符命名、格式与注释、数据类型、表达式与流程控制、函数、泛型与特型、出错处理、模块、宏，以及安全相关编码规则，适用于 Rust 程序的设计、开发和测试。 该标准与《信息技术程序设计语言 Rust 项目构建指南》为配套标准，前者规范源代码编写要求，后者提出项目构建流程与配置建议，共同为 Ru…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-16T13:29:11Z",
+      "fetched_at": "2026-12-16T22:10:50Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -276,7 +342,7 @@
       "url": "https://www.ithome.com/1/043/083.htm",
       "summary": "IT之家 12 月 16 日消息，据 Electrek 当地时间 12 月 15 日报道，特斯拉向美国国家公路交通安全管理局（NHTSA）提交的事故报告显示，在今年 10 月发生在美国佛罗里达州的一起致命事故中，涉事车辆的驾驶辅助系统在事故发生前 30 秒内处于启用状态。 该起事故发生于当地时间 10 月 31 日，地点位于佛罗里达州沃卢西亚县德莱昂斯普林斯附近的 40 号州道。当时，一辆向西行驶的 2024 款 Model Y 向道路右侧偏移，驾驶员随后向左猛打方向，导致车辆越过道路中线，与一辆迎面驶来的 2025 款雪佛兰 Silverado 皮卡相撞。 佛罗里达州公路巡警表示，Model Y 内共有 6 人，包括 4 名儿童。此次事故造成一名 12 岁男孩死亡，另外 3 名儿童及特斯拉副驾受重伤。特斯拉驾…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-16T13:29:11Z",
+      "fetched_at": "2026-12-16T22:10:50Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -298,7 +364,7 @@
       "url": "https://www.ithome.com/1/043/077.htm",
       "summary": "IT之家 12 月 16 日消息，今日有用户发现，小米汽车与特来电的合作充电站已经在小米汽车 App 充电地图中上线，目前仅在北京和上海两地开通 7 个站点，其名称均带有“小米合作充电站（邀请体验）”字样。 如图所示，北京地区列出大兴区滨河公园南区停车场、通州区通朝大街及通州区太玉园 3 座站点，最大充电功率均为 480kW，价格区间为 0.92 元 / 度至 0.99 元 / 度。 上海地区列出浦发惠南第 30 检测站、张江中兴智慧园液冷超充站及虹桥梦百合大厦 3 座站点，最大功率分别为 720kW、720kW 和 600kW。 IT之家注意到，这些站点均标注“优选”“特来电”“充电权益卡”标签，部分同时提供超充、快充与慢充。即插即充（车辆插入充电枪后自动完成鉴权并启动充电的功能）在北京、上海部分站点可用。 …",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-16T13:29:11Z",
+      "fetched_at": "2026-12-16T22:10:50Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -632,7 +698,29 @@
       "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
       "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
       "summary_status": "source",
-      "fetched_at": "2026-12-16T13:29:11Z",
+      "fetched_at": "2026-12-16T22:10:50Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-620dd4cd8a62a45fc010",
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "published": "2026-12-16T00:00:00Z",
+      "company": "OpenAI",
+      "companies": [
+        "OpenAI"
+      ],
+      "source": "OpenAI 官方新闻",
+      "source_id": "openai",
+      "publisher_id": "openai",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "official_source",
+      "source_type": "official_rss",
+      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+      "summary_status": "source",
+      "fetched_at": "2026-12-16T22:10:50Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -852,7 +940,7 @@
       "url": "https://openai.com/index/dynamic-weird-machine-programming",
       "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
       "summary_status": "source",
-      "fetched_at": "2026-12-16T13:29:11Z",
+      "fetched_at": "2026-12-16T22:10:50Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -874,7 +962,7 @@
       "url": "https://openai.com/index/the-judgement-bubble",
       "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
       "summary_status": "source",
-      "fetched_at": "2026-12-16T13:29:11Z",
+      "fetched_at": "2026-12-16T22:10:50Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -962,7 +1050,7 @@
       "url": "https://www.ifanr.com/1701630",
       "summary": "终于来了！ #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-16T13:29:11Z",
+      "fetched_at": "2026-12-16T22:10:50Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -984,7 +1072,7 @@
       "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
       "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
       "summary_status": "source",
-      "fetched_at": "2026-12-16T13:29:11Z",
+      "fetched_at": "2026-12-16T22:10:50Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1007,7 +1095,7 @@
       "url": "https://www.ifanr.com/1701296",
       "summary": "奥特曼甚至不需要赢得操作系统战争，就有机会赢得操作系统之上的入口战争。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-16T13:29:11Z",
+      "fetched_at": "2026-12-16T22:10:50Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1029,7 +1117,7 @@
       "url": "https://www.ifanr.com/1701566",
       "summary": "成也隐私，败也隐私 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-16T13:29:11Z",
+      "fetched_at": "2026-12-16T22:10:50Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1051,7 +1139,7 @@
       "url": "https://openai.com/index/enterprise-ai-in-2027",
       "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
       "summary_status": "source",
-      "fetched_at": "2026-12-16T13:29:11Z",
+      "fetched_at": "2026-12-16T22:10:50Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1139,7 +1227,7 @@
       "url": "https://www.ifanr.com/1701040",
       "summary": "坚持理念，也要提速 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-16T13:29:11Z",
+      "fetched_at": "2026-12-16T22:10:50Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1383,7 +1471,7 @@
       "url": "https://www.ifanr.com/1701279",
       "summary": "一个 DeepSeek 已经足够让世界惊讶，而中国 AI 更大的想象空间，在于源源不断地创造出比今天的 DeepSeek 更强大的模型。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-16T13:29:11Z",
+      "fetched_at": "2026-12-16T22:10:50Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1405,7 +1493,7 @@
       "url": "https://openai.com/index/norad-tracks-santa-2026",
       "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
       "summary_status": "source",
-      "fetched_at": "2026-12-16T13:29:11Z",
+      "fetched_at": "2026-12-16T22:10:50Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1427,7 +1515,7 @@
       "url": "https://openai.com/index/meet-skydive",
       "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
       "summary_status": "source",
-      "fetched_at": "2026-12-16T13:29:11Z",
+      "fetched_at": "2026-12-16T22:10:50Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1449,7 +1537,7 @@
       "url": "https://openai.com/index/is-insurance-the-answer",
       "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
       "summary_status": "source",
-      "fetched_at": "2026-12-16T13:29:11Z",
+      "fetched_at": "2026-12-16T22:10:50Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1471,7 +1559,7 @@
       "url": "https://openai.com/index/preserving-human-understanding",
       "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
       "summary_status": "source",
-      "fetched_at": "2026-12-16T13:29:11Z",
+      "fetched_at": "2026-12-16T22:10:50Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1913,7 +2001,7 @@
       "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
       "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
       "summary_status": "source",
-      "fetched_at": "2026-12-16T13:29:11Z",
+      "fetched_at": "2026-12-16T22:10:50Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1935,7 +2023,7 @@
       "url": "https://openai.com/business/customer-stories/mixi-codex",
       "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
       "summary_status": "source",
-      "fetched_at": "2026-12-16T13:29:11Z",
+      "fetched_at": "2026-12-16T22:10:50Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1957,7 +2045,7 @@
       "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
       "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
       "summary_status": "source",
-      "fetched_at": "2026-12-16T13:29:11Z",
+      "fetched_at": "2026-12-16T22:10:50Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2793,7 +2881,7 @@
       "url": "https://openai.com/index/introducing-gpt-6-3-astra",
       "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
       "summary_status": "source",
-      "fetched_at": "2026-12-16T13:29:11Z",
+      "fetched_at": "2026-12-16T22:10:50Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -3196,7 +3284,7 @@
       "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
       "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
       "summary_status": "source",
-      "fetched_at": "2026-12-16T13:29:11Z",
+      "fetched_at": "2026-12-16T22:10:50Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -3439,7 +3527,7 @@
       "url": "https://openai.com/index/investing-in-san-francisco-housing",
       "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
       "summary_status": "source",
-      "fetched_at": "2026-12-16T13:29:11Z",
+      "fetched_at": "2026-12-16T22:10:50Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -3461,7 +3549,7 @@
       "url": "https://openai.com/index/honoring-human-rights-defenders",
       "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
       "summary_status": "source",
-      "fetched_at": "2026-12-16T13:29:11Z",
+      "fetched_at": "2026-12-16T22:10:50Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -3528,7 +3616,7 @@
       "url": "https://openai.com/policies/au-privacy-information",
       "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
       "summary_status": "source",
-      "fetched_at": "2026-12-16T13:29:11Z",
+      "fetched_at": "2026-12-16T22:10:50Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -3572,7 +3660,7 @@
       "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
       "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
       "summary_status": "source",
-      "fetched_at": "2026-12-16T13:29:11Z",
+      "fetched_at": "2026-12-16T22:10:50Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -3867,249 +3955,6 @@
       "summary": "IT之家 12 月 10 日消息，Anthropic 昨日（12 月 9 日）发布博文，宣布联合 OpenAI、Okta 等共同制定“工作负载授权授予”（WAG）标准。 这是一项基于 OAuth 的开放标准，相当于给每个 AI 智能体颁发短期的“专属工作证”，让其在访问各类工具和系统时，实现身份可追溯、权限可控。 IT之家注：WAG 全称为 Workload Authorization Grant，由 Anthropic、Okta、OpenAI、Ping、Defakto 等公司的工程师共同起草，已提交互联网工程任务组（IETF），目前进入草案（draft-carleton-workload-authz-grant）阶段。 Anthropic 指出过去的授权机制默认每个请求背后都有真人操作。一旦智能体替团队或企业…",
       "summary_status": "excerpt",
       "fetched_at": "2026-12-10T07:35:59Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-9aaa3714ce73d7126d38",
-      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "published": "2026-12-09T18:00:00Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "OpenAI 官方新闻",
-      "source_id": "openai",
-      "publisher_id": "openai",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "official_source",
-      "source_type": "official_rss",
-      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-      "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
-      "summary_status": "source",
-      "fetched_at": "2026-12-16T13:29:11Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-8e6b1c07d0ac437b5810",
-      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "published": "2026-12-09T16:00:00Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "OpenAI 官方新闻",
-      "source_id": "openai",
-      "publisher_id": "openai",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "official_source",
-      "source_type": "official_rss",
-      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-      "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
-      "summary_status": "source",
-      "fetched_at": "2026-12-16T13:29:11Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-b6860ffdee2408654c51",
-      "title": "华为 Mate 90 系列手机通过 OpenHarmony 7.0 Release 兼容性测试，有望近期再推“136”版本更新",
-      "published": "2026-12-09T15:59:09Z",
-      "company": "华为",
-      "companies": [
-        "华为"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/039/550.htm",
-      "summary": "IT之家 12 月 9 日消息，开源鸿蒙官网显示，华为 Mate 90 系列手机通过 OpenHarmony 7.0 Release 兼容性测试。 相关页面显示，此次通过认证的华为 Mate 90 / 90 Pro / 90 Pro Max 典藏版 / 90 RS 手机的软件版本号为“7.0.0.136”，暗示系列机型下次更新将推送“136”版本。 据IT之家此前报道，华为 Mate 90 系列手机已开启鸿蒙 HarmonyOS 7.0.0.130 SP10 版本升级。系统包大小约 4.75GB，带来了轮班制闹钟、图库图片新增八种字体样式等功能。此次通过 OpenHarmony 7.0 Release 测试认证，或暗示新机将在近期再迎一次大版本升级。",
-      "summary_status": "source",
-      "fetched_at": "2026-12-09T17:53:42Z",
-      "kind": "rss",
-      "report_type": "unconfirmed"
-    },
-    {
-      "id": "rss-c57967ab16b0966f924b",
-      "title": "华为智选车产品总监彭磊宣布享界 G9 冲进 50 万级 SUV 销量前三，将推“开门红”版本升级",
-      "published": "2026-12-09T15:52:09Z",
-      "company": "华为",
-      "companies": [
-        "华为"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/039/548.htm",
-      "summary": "IT之家 12 月 9 日消息，华为智选车产品总监（享界系列）彭磊今日发文宣布，享界 G9 成为 50 万以上不分能源形式 SUV 的 TOP3。 彭磊分享的销量数据显示，在该销量榜中，问界 M9 以 8548 台位列第一、蔚来 ES9 则以 6406 台位居第二。鸿蒙智行享界 G9 位列第三，销量为 6084 台。 IT之家注意到，彭磊还预告享界 G9 将推出“开门红”版本（根据过往推送经验来看，预计会在新年前后发布）。另外，他透露该车 12 月第一周交付了 1255 辆。 作为参考，12 月 8 日上午，享界汽车宣布：鸿蒙智行首款科技豪华硬派 SUV—— 享界 G9 的累计交付量突破 10000 台。该车已于今年 8 月上市发布，首发搭载鸿蒙智行智能全地形系统、800V 全主动可断开稳定杆、自适应牙嵌式差速…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-09T17:53:42Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-1c7c7128c6414d418442",
-      "title": "苹果印度海得拉巴首家 Apple Store 明日开业，iPhone、iPad、Mac 专属壁纸已上线",
-      "published": "2026-12-09T15:04:39Z",
-      "company": "苹果",
-      "companies": [
-        "苹果"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/039/542.htm",
-      "summary": "IT之家 12 月 9 日消息，苹果公司今日宣布，位于印度海得拉巴 Lake Shore 购物中心的新零售店 Apple Kukatpally 将于当地时间 12 月 10 日下午 5 时正式开业。 这是苹果在海得拉巴开设的首家 Apple Store，也是其在印度开设的第七家零售店。 为庆祝新店开业，苹果推出了 Mac、iPad 和 iPhone 专属壁纸，同时提供一组可用于信息等应用的主题贴纸。苹果还在 Apple Music 上推出了 Apple Kukatpally 专属歌单。 苹果表示，Apple Kukatpally 将设有 Genius Bar 天才吧，为用户提供技术支持，同时配备专门的 Apple Pickup 取货区域，方便消费者领取通过苹果在线商店下单的商品。 门店还将提供免费的 Today…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-09T17:53:42Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-0edded8d6ff2c13943b9",
-      "title": "华为星芒 OSTA O1 Pro 手机推鸿蒙 HarmonyOS 7.0.0.130 升级，新增轮班制闹钟、尊享音质模式等",
-      "published": "2026-12-09T14:50:31Z",
-      "company": "华为",
-      "companies": [
-        "华为"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/039/538.htm",
-      "summary": "IT之家 12 月 9 日消息，华为星芒 OSTA O1 Pro 手机已开启鸿蒙 HarmonyOS 7.0.0.130 SP9 版本升级，包体大小约 5.24GB。据介绍，本次更新时钟支持轮班制闹钟，同时新增智感畅行模式等功能。 IT之家附华为星芒 OSTA O1 Pro 手机本次更新内容如下： 时钟 新增轮班制闹钟，支持根据不同班次情况自定义闹钟，起床闹钟设置更便捷。 音频 声音设置新增尊享音质模式，将为您带来更优质的音效体验（设置 > 声音和振动 > 音质 > 尊享模式）。 情景模式 新增智感畅行模式，支持智能路况提醒、通话自动免提、智能延迟熄屏等功能，还能设置触发条件自动生效该模式，让出行工作更智能（设置 > 情景模式 > 智感畅行）。 应用 优化部分应用的使用体验。 需要注意的是，华为目前常采用分批的…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-09T17:53:42Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-1d982a9216913bd9f5c8",
-      "title": "Nothing Phone (3) 手机新增隔空投送支持，可与苹果 iPhone 等设备互传文件",
-      "published": "2026-12-09T14:48:22Z",
-      "company": "苹果",
-      "companies": [
-        "苹果"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/039/536.htm",
-      "summary": "IT之家 12 月 9 日消息，Nothing 近日在官方社区确认，Nothing Phone (3) 手机现已获得隔空投送互联功能，软件更新计划从今天（12 月 9 日）开始陆续推送。 IT之家了解到，Nothing Phone (3) 如今可以和苹果 iPhone、iPad 和 Mac 双向传输文件，无需任何第三方应用程序。只要接收文件的苹果设备将隔空投送权限设置为“所有人，10 分钟”，用户就可以直接通过安卓系统的 Quick Share 分享照片、视频和其他文件。 遗憾的是，目前只有 Phone 3 能够获得这项升级。Nothing 表示，这么做的原因是只有部分芯片支持，如果未来有更多芯片加入支持，他们将持续关注。",
-      "summary_status": "source",
-      "fetched_at": "2026-12-09T17:53:42Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-c86347bd4de51423a43f",
-      "title": "罗福莉公开 MiMiMo 技术：7000 亿参数模型仅增加 0.74% 参数量，小米 MiMo-V3 开源前还有更多基础研究成果发布",
-      "published": "2026-12-09T14:45:45Z",
-      "company": "小米",
-      "companies": [
-        "小米"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/039/535.htm",
-      "summary": "IT之家 12 月 9 日消息，小米 MiMo 大模型负责人罗福莉今日发文，介绍了即将应用于 MiMo-V3 的全新 MiMiMo 技术。 该技术基于 HySparse2 架构，通过循环执行部分模型层，并让两次执行共享部分参数，在增加计算深度的同时控制参数规模。 罗福莉还表示，在 MiMo-V3 开源发布之前，小米团队还将公布更多基础研究成果。IT之家后续将保持关注。 根据小米团队于当地时间 12 月 8 日发布在 arXiv 上的论文《Scaling Looped Language Models: Regularization and Efficiency in Depth》（循环语言模型的规模化：深度方向上的正则化与效率），MiMiMo 将循环机制扩展到了约 7000 亿参数的混合专家（MoE）语言模型。 …",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-09T17:53:42Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-b6685280f5ed2173f222",
-      "title": "三星再投广告，嘲讽苹果 iPhone Duo“内屏出线”",
-      "published": "2026-12-09T14:31:39Z",
-      "company": "苹果",
-      "companies": [
-        "苹果"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/039/533.htm",
-      "summary": "IT之家 12 月 9 日消息，据科技媒体 Android Headlines 今天报道，三星在印尼市场投放了一段宣传视频，暗中嘲讽苹果 iPhone Duo 折叠手机的内屏故障。 IT之家了解到，视频中 Galaxy Z Fold 8 和 iPhone Duo 并排放在一起，场景看起来像是某种音乐会或类似活动的场地。两部手机都被放在观众席，不断进行折叠和展开操作。 接着，Galaxy Z Fold 8 一直能正常折叠，而 iPhone Duo 却遇上了内屏出线的情况。视频结尾，三星还打出了宣传语：“8 年创新，始终突破极限。” 这则视频完全符合三星一贯的作风。该公司从不避讳拿苹果开玩笑，而 iPhone Duo 遇到的问题更是让三星有了更多发挥空间。",
-      "summary_status": "source",
-      "fetched_at": "2026-12-09T17:53:42Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-2b92e398aba19ace4f78",
-      "title": "不只 iPhone Duo：王乐官宣小米汽车 App 适配 Xiaomi 18 Fold 中折叠手机",
-      "published": "2026-12-09T14:19:36Z",
-      "company": "小米",
-      "companies": [
-        "小米",
-        "苹果"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/039/530.htm",
-      "summary": "IT之家 12 月 9 日消息，小米汽车 App 今日在 iOS 端推出 2.11.2 版本升级，宣布适配苹果 iPhone Duo 机型。小米工作人员 @笋寸 刚刚分享了小米汽车 App 适配 iPhone Duo 后的效果。 小米公司应用软件部总监王乐今日宣布，小米汽车 App 也适配了 18 Fold 中折叠手机。王乐还分享了新版 App 的适配效果（购车页面）。 博主 @程千帆- 分享了小米汽车 App 在小米 18 Fold 上的车控页面截图。从画面可以看到，在 18 Fold 上，小米汽车 App 依旧为悬浮底栏设计，并未如 iPhone Duo 一样采用侧边栏方案。 小米 18 Fold 中折叠手机发布于 9 月 7 日，首发玄戒 O3 芯片，配备 5.38″ 外屏 +7.58″ 内屏，并后置徕卡…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-09T17:53:42Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-e4eb57e0ba84518ec2b7",
-      "title": "谷歌推出企业版 Gemini 智能体：支持 OpenAI、Anthropic 模型，可自动选择底层 AI",
-      "published": "2026-12-09T14:08:12Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/039/527.htm",
-      "summary": "IT之家 12 月 9 日消息，谷歌面向企业用户推出的 Gemini 智能体于当地时间 12 月 9 日在全球正式推出。除了可以使用谷歌模型，用户还可以调用 OpenAI 和 Anthropic 的模型。 Gemini 智能体于今年 10 月首次公布，它可以在云端处理多步骤任务，员工合上笔记本电脑后，智能体仍会在云端继续工作。谷歌将该智能体直接嵌入 Workspace（谷歌的办公协作套件，包括 Gmail、文档、表格等应用）。该智能体还能连接 Microsoft 365、Salesforce、Slack 等企业软件。 模型方面，OpenAI 模型将从下周开始以预览形式提供。同时可用的还有谷歌自家的 Gemini 模型和 Anthropic Claude 模型。智能体可以根据任务自动选择使用哪个模型。 谷歌云 A…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-09T17:53:42Z",
       "kind": "rss",
       "report_type": "report"
     }
