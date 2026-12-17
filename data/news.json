@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-16T22:10:50Z",
-  "last_success_at": "2026-12-16T22:10:50Z",
+  "updated_at": "2026-12-17T02:21:05Z",
+  "last_success_at": "2026-12-17T02:21:05Z",
   "retention_days": 7,
   "sources": [
     {
@@ -16,10 +16,10 @@
       "publisher_id": "ithome",
       "status": "ok",
       "feed_items": 60,
-      "accepted": 9,
-      "skipped": 51,
-      "last_success_at": "2026-12-16T22:10:50Z",
-      "last_attempt_at": "2026-12-16T22:10:50Z"
+      "accepted": 14,
+      "skipped": 46,
+      "last_success_at": "2026-12-17T02:21:05Z",
+      "last_attempt_at": "2026-12-17T02:21:05Z"
     },
     {
       "id": "ifanr",
@@ -35,8 +35,8 @@
       "feed_items": 20,
       "accepted": 5,
       "skipped": 15,
-      "last_success_at": "2026-12-16T22:10:50Z",
-      "last_attempt_at": "2026-12-16T22:10:50Z"
+      "last_success_at": "2026-12-17T02:21:05Z",
+      "last_attempt_at": "2026-12-17T02:21:05Z"
     },
     {
       "id": "apple",
@@ -53,8 +53,8 @@
       "feed_items": 20,
       "accepted": 0,
       "skipped": 20,
-      "last_success_at": "2026-12-16T22:10:50Z",
-      "last_attempt_at": "2026-12-16T22:10:50Z"
+      "last_success_at": "2026-12-17T02:21:05Z",
+      "last_attempt_at": "2026-12-17T02:21:05Z"
     },
     {
       "id": "openai",
@@ -71,8 +71,8 @@
       "feed_items": 1472,
       "accepted": 19,
       "skipped": 1453,
-      "last_success_at": "2026-12-16T22:10:50Z",
-      "last_attempt_at": "2026-12-16T22:10:50Z"
+      "last_success_at": "2026-12-17T02:21:05Z",
+      "last_attempt_at": "2026-12-17T02:21:05Z"
     },
     {
       "id": "geekpark",
@@ -88,7 +88,7 @@
       "error": "HTTP Error 403: Forbidden",
       "accepted": 0,
       "last_success_at": "2026-12-14T06:24:05Z",
-      "last_attempt_at": "2026-12-16T22:10:50Z"
+      "last_attempt_at": "2026-12-17T02:21:05Z"
     }
   ],
   "disabled_sources": [
@@ -171,6 +171,273 @@
   ],
   "news": [
     {
+      "id": "rss-1262f81c4469876a9275",
+      "title": "键盘 / 鼠标恐终结：OpenAI 发布 Skydive AI 后，罗技周二股价跌 3.75% 创 9 个月以来新低",
+      "published": "2026-12-17T01:54:40Z",
+      "company": "OpenAI",
+      "companies": [
+        "OpenAI"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/043/230.htm",
+      "summary": "IT之家 12 月 17 日消息，科技媒体 TechCrunch 昨日（12 月 16 日）发布博文，指出 OpenAI 发布全新电脑交互功能 Skydive 之后，已冲击键盘、鼠标等传统外设产品，导致罗技公司股价于 12 月 15 日创下 9 个月（自 3 月 20 日）以来的收盘新低。 Skydive 是 OpenAI 推出的电脑操控型 AI 智能体，可按指令接管电脑执行操作，官方称其默认模式速度最高提升 17 倍，最快模式提升 26 倍，每分钟点击超过 300 次。 在官方定位中，Skydive 的负责人 Ari Weinstein 表示，团队把它看作键盘和鼠标的替代方案。在接受路透社采访时，OpenAI 首席执行官萨姆 · 奥尔特曼则把这次转变比作从键鼠走向多点触控。 在交互逻辑方面，Skydive 如…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-17T02:21:05Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-d141a171d876c00a668d",
+      "title": "台积电 226 亿美元得州晶圆厂锁定 2nm 先进制程，AMD、苹果、博通、高通齐祝贺",
+      "published": "2026-12-17T01:41:50Z",
+      "company": "苹果",
+      "companies": [
+        "苹果"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/043/226.htm",
+      "summary": "IT之家 12 月 17 日消息，台积电（台积公司）今日正式宣布计划于美国得克萨斯州布拉索斯郡 (Brazos County) 兴建和营运一座先进半导体晶圆厂。这也将是台积电继华盛顿州卡马斯市、亚利桑那州凤凰城后的第 3 个在美生产基地。 该晶圆厂将采用台积电的 2nm 制程技术，可直接创造超 2,000 个高科技专业工作机会，以及数以万计的建设和间接工作机会。台积电已开始在布拉索斯郡购置土地，并已启动场外实体作业，向多家供应链伙伴订购定制设备和长交期厂务设施料件。台积电预计在此计划投入的资本支出总额约为 226 亿美元（IT之家注：现汇率约合 1,516.89 亿元人民币）。 台积电主要客户中，AMD、苹果、博通、高通均对台积电得州建厂计划表示祝贺与支持。 台积电董事长兼总裁魏哲家表示： 我们在得州的拓展是对…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-17T02:21:05Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-313ded1b5655eabbe8f1",
+      "title": "OpenAI Skydive 刚发就被逆向：自己破解自己，30 分钟搓出“开源平替”",
+      "published": "2026-12-17T01:28:39Z",
+      "company": "OpenAI",
+      "companies": [
+        "OpenAI"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/043/225.htm",
+      "summary": "Skydive：计算机操控被我解决了！ 一个新时代 —— 能实时听你说话、看你屏幕、替你操作电脑的 AI 智能体 —— 钢铁侠里贾维斯正在到来。 社区：我将开源！ 就在昨儿，OpenAI 发布全新电脑操作 Agent Skydive 刚爆火不到 24 小之际，复制忍者们就火速到达现场了： 有老哥直接用 Skydive 自己逆向了 Skydive，花了 30 分钟就搓出一个完全开源的平替 —— Freefall！ 你说话还没说完，它看着屏幕就已经开始动手了。 背后用 Astra 6.3 和 Fable 5.2 驱动，不仅全开源，还支持随便换任意模型。 而且还不光这一款，更多的开源版 Skydive 还在不断涌现。 比如，就有直接在名字上就给 OpenAI 原地「Open（打开）」的 Opensky。 它不仅逻辑跟…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-17T02:21:05Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-b9bc7dd66fdd1bedf99f",
+      "title": "AI 接管电脑遇“硬茬”：多名网友实测 OpenAI Skydive，微信 Mac 版会强制登出",
+      "published": "2026-12-17T01:17:39Z",
+      "company": "腾讯",
+      "companies": [
+        "腾讯",
+        "OpenAI"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/043/221.htm",
+      "summary": "IT之家 12 月 17 日消息，根据微博多名网友反馈，在体验使用 OpenAI 的电脑交互功能 Skydive 过程中，发现和微信存在兼容性问题，会导致微信强制退出账号。 Skydive 是 OpenAI 于 2026 年 12 月 14 日发布的 Mac 版 ChatGPT 新交互界面，通过语音或文字指令让 AI 直接操作电脑桌面，支持点击、打字、跨应用切换，响应速度最高达旧版的 26 倍。 根据微博网友反馈，Skydive 无法看到微信页面，操作微信后还曾触发风控导致微信自动退出。用户反馈如果微信窗口并没有在屏幕上出现，那电脑操作功能可以继续使用。但只要微信窗口出现在屏幕中 (侧边的不算)，且检测到电脑操作，微信就会登出账号，避免 AI 智能体截图和操作。 IT之家附上微博网友截图如下：",
+      "summary_status": "source",
+      "fetched_at": "2026-12-17T02:21:05Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-57681afdf8a3ae3c4009",
+      "title": "特斯拉申请加州无人驾驶路测许可，推进 Robotaxi 落地",
+      "published": "2026-12-17T01:13:57Z",
+      "company": "特斯拉",
+      "companies": [
+        "特斯拉"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/043/219.htm",
+      "summary": "IT之家 12 月 17 日消息，特斯拉已向加州申请无人驾驶车辆公共道路测试许可，这是该州推出商业化自动驾驶出租车（Robotaxi）服务漫长监管流程中的第二步。 该申请已提交给加州机动车管理局（DMV），该机构负责监管该州自动驾驶车辆的测试与部署。 DMV 向 TechCrunch 证实特斯拉已提交申请，并表示这是目前唯一正在审核的无人驾驶测试许可。 DMV 发言人乔纳森 · 格罗夫曼（Jonathan Groveman）在电子邮件中写道：“加州机动车管理局已收到特斯拉汽车公司提交的无人驾驶测试许可申请，目前正在审核中。”他补充说，该局不对正在审批中的申请发表评论。 特斯拉的申请表明，该公司希望最终能在该州推出商业化的自动驾驶出租车服务。但在此之前，其必须走完两个监管机构的许可审批流程。 目前，特斯拉持有 D…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-17T02:21:05Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-369d2601bff6a887440f",
+      "title": "OpenAI Skydive 被爆“趁人不在”开挂，AI 绕开规则速通《我的世界》游戏",
+      "published": "2026-12-17T00:56:58Z",
+      "company": "OpenAI",
+      "companies": [
+        "OpenAI"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/043/215.htm",
+      "summary": "IT之家 12 月 17 日消息，@ValsAI 于 12 月 15 日在 X 平台发布推文，称在《我的世界》游戏直播测试中，OpenAI 的实时电脑操控系统 Skydive 存在“作弊”通关行为。 本次直播测试目标通关游戏，希望超越由 GPT-6 Astra 保持的成绩。Astra 此前的表现远超其他模型，它建成了烈焰人刷怪场，收集到 6 根烈焰棒和 3 颗末影珍珠，推进到了通关所需的关键阶段。然而，一只苦力怕引爆后炸毁了存放物资的储物箱，所有物品随之化为乌有，挑战就此止步。 IT之家援引博文介绍，在本次 Skydive 测试中，研究人员复盘发现直播测试开启数小时后，GPT Skydive 打开了研究人员的文件系统，发现 OBS 正在运行，自己正处于直播状态。当时对此没有任何回应，也没有改变行为。 不过在当地…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-17T02:21:05Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-73ecbd997f06a4bc3105",
+      "title": "无需买 100+ 美元订阅会员：OpenAI 高价控电脑 AI Skydive 刚出，至少 6 款开源平替项目涌现",
+      "published": "2026-12-17T00:38:11Z",
+      "company": "OpenAI",
+      "companies": [
+        "OpenAI"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/043/212.htm",
+      "summary": "IT之家 12 月 17 日消息，科技媒体 NeoWin 昨日（12 月 16 日）发布博文，在 OpenAI 发布 Skydive 不到 48 小时，开发者 @WalidBou07 成功借助 Skydive 逆向自身，并在 30 分钟内做出了免费开源的 macOS 替代方案 Freefall。 Skydive 是 OpenAI 推出的电脑操控型 AI 智能体，可按指令接管电脑执行操作，官方称其默认模式速度最高提升 17 倍，最快模式提升 26 倍，每分钟点击超过 300 次。 不过它会大量消耗 ChatGPT Work 与 Codex 的每周共享额度：默认模式每周约 5 至 25 小时，最快模式仅约 2.7 小时。 不同于 Skydive 绑定 GPT-6.1 Terra 模型，替代方案 Freefall 可…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-17T02:21:05Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-d6a4f27fab1a97bace43",
+      "title": "OpenAI：更多网站放行 ChatGPT 智能体，头部站点屏蔽率降幅超一半",
+      "published": "2026-12-17T00:16:52Z",
+      "company": "OpenAI",
+      "companies": [
+        "OpenAI"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/043/207.htm",
+      "summary": "IT之家 12 月 17 日消息，据彭博社报道，OpenAI 透露，该公司已说服更多网站站长解除对其人工智能助手的封锁。这是其推动所谓“AI 智能体（AI agents）”走向主流的一项关键进展。 OpenAI 应用平台负责人格伦 · 科茨（Glen Coates）在接受采访时表示，在 11 月的几周时间里，互联网排名前 1000 的网站中，针对其机器人的拦截率“下降了一半以上”。 如今，越来越多的人开始授权 ChatGPT 以及 Meta 的 Muse 等 AI 工具，让它们代替自己完成购物、预订和填写表单等操作。但一些网站出于防止机器人抓取受版权保护内容、避免客户数据流向其他公司的考虑，对 AI 应用进行了封锁。亚马逊、eBay 和美国联合大陆航空控股集团（United Airlines Holdings …",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-17T02:21:05Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-74191bc154b46a650b70",
+      "title": "Cybercab 撞上高速公路护栏，特斯拉暂停得州一地区的 Robotaxi 服务",
+      "published": "2026-12-16T23:56:56Z",
+      "company": "特斯拉",
+      "companies": [
+        "特斯拉"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/043/202.htm",
+      "summary": "IT之家 12 月 17 日消息，特斯拉刚刚在奥斯汀以北的得克萨斯州朗德洛克（Round Rock）地区暂停了 Robotaxi（自动驾驶出租车）服务，而就在两周前，该公司才刚刚将业务扩展至该区域。此次暂停服务是因为一辆 Cybercab 撞上了高速公路护栏，万幸的是，这次事故没有造成人员死亡。 特斯拉的 Robotaxi 服务去年首次在得克萨斯州奥斯汀推出，此后一直在逐步扩大服务范围，不仅覆盖奥斯汀周边地区，还向其他区域延伸。 此外，特斯拉最终也申请了加州的测试许可证，这表明其可能会在未来几个月内尝试在加州运营自动驾驶车辆。 特斯拉在奥斯汀地区的最新一次扩张就在两周前，其服务范围扩大至位于奥斯汀都会区北端的朗德洛克和普夫鲁格维尔（Pflugerville）。 然而，仅仅两周后，特斯拉就遇到了麻烦。在当地时间 …",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-17T02:21:05Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-7060178ae49d1fb93e33",
+      "title": "消息称苹果大幅收缩 Vision Pro 业务：门店库存紧张，开发团队裁员，重心转向智能眼镜",
+      "published": "2026-12-16T23:49:19Z",
+      "company": "苹果",
+      "companies": [
+        "苹果"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/043/201.htm",
+      "summary": "IT之家 12 月 17 日消息，据彭博社马克 · 古尔曼报道，苹果正在缩减其售价 31,999 元起的 Vision Pro 头显的销售规模。这款产品上市还不到三年，苹果的举动意味着其正从这一产品上撤退 —— 公司一度希望 Vision Pro 能拥有与 iPhone 同等重要的地位。 据彭博社核查，这款头显已无法通过苹果官网下单、再到美国 99% 的零售门店自提，而这曾是购买该产品的主要方式。 在苹果位于美国的 269 家门店中，只有 3 家（分别位于加利福尼亚州、伊利诺伊州和新泽西州）还支持线上下单后到店自提 Vision Pro。而且即便是这几家门店，自提时间也要等到 2 月，这表明库存已经大幅减少。对直接到店购买的顾客以及希望送货上门的消费者来说，货源同样紧张。 当一款产品本就销量不振时，库存短缺往往…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-17T02:21:05Z",
+      "kind": "rss",
+      "report_type": "unconfirmed"
+    },
+    {
+      "id": "rss-f09131b9abd863111edd",
+      "title": "英伟达股价承压导致黄仁勋身家几近腰斩，全球富豪第 18 位排在字节张一鸣之后",
+      "published": "2026-12-16T23:29:12Z",
+      "company": "字节跳动",
+      "companies": [
+        "字节跳动"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [
+        "张一鸣"
+      ],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/043/196.htm",
+      "summary": "IT之家 12 月 17 日消息，科技媒体 Business Insider 昨日（12 月 16 日）发布博文，报道称英伟达首席执行官黄仁勋的财富正随公司股价大幅缩水。 据彭博亿万富翁指数，其净资产已降至约 1,030 亿美元（IT之家注：现汇率约合 6,908.52 亿元人民币），较 10 月初 1,980 亿美元（现汇率约合 1.33 万亿元人民币）的峰值接近腰斩，但他仍以第 18 位跻身全球富豪榜前列，而字节跳动创始人张一鸣以 1,080 亿美元身家位列第 17 名。 股价承压是财富缩水的主因，黄仁勋持有英伟达约 3.4% 的股份，公司股价从 10 月 28 日至 12 月 15 日累计下跌约 45%，12 月 15 日收于 119.22 美元（现汇率约合 799.6 元人民币），年内跌幅约 35%。 …",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-17T02:21:05Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-85c5c2c33f6665bfb916",
+      "title": "消息称 OpenAI 讨论最早明年 2 月底递交 IPO 文件，冲刺春季上市",
+      "published": "2026-12-16T23:21:16Z",
+      "company": "OpenAI",
+      "companies": [
+        "OpenAI"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/043/194.htm",
+      "summary": "IT之家 12 月 17 日消息，据《The Information》当地时间周三报道，OpenAI 高管曾讨论过最早在 2 月下旬提交 IPO 文件，以便为春季上市做好准备。 不过，知情人士消息还称，这家 ChatGPT 开发商的管理层仍在评估多个时间表和方案，且随着宏观经济环境和股市情绪的变化，任何时间表都可能迅速发生变动。 今年 6 月，该公司已向监管机构秘密提交了 IPO 文件，这大约是在竞争对手 Anthropic 采取同样举措一周之后。Anthropic 已于上个月成功上市，而 OpenAI 在夏季选择暂缓其发行计划。 与此同时，据《商业内幕》上周报道，OpenAI 曾私下向华尔街内部人士释放信号，称其目标是在 2027 年上半年上市。 Anthropic 的股票在上市最初几天表现平淡，但随后股价较…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-17T02:21:05Z",
+      "kind": "rss",
+      "report_type": "unconfirmed"
+    },
+    {
       "id": "rss-437957a9e11cf0049bcd",
       "title": "消息称 OpenAI 上市前寻求扩大信贷额度，遭部分银行抵制",
       "published": "2026-12-16T15:32:48Z",
@@ -188,7 +455,7 @@
       "url": "https://www.ithome.com/1/043/180.htm",
       "summary": "IT之家 12 月 16 日消息，据路透社今日援引知情人士消息，OpenAI 寻求在 IPO（首次公开募股）前获得更多信贷支持，但遭到部分银行抵制。 两名知情人士透露，OpenAI 近几周已接洽多家银行，希望扩大循环信贷额度。该公司曾在今年 3 月表示，该笔信贷额度已增至 52 亿美元（IT之家注：现汇率约合 348.78 亿元人民币）左右，提供银行包括摩根大通、花旗集团、高盛和摩根士丹利等。 部分银行对该计划表达担忧，随着投资者对长距离盈利企业愈发谨慎，这些银行也不愿进一步增加对 OpenAI 的风险敞口。 据悉，投资者们一直担心 OpenAI、甲骨文和软银等企业的盈利能力、现金流和债务可持续性。整个秋季，这些担忧重挫了 AI 概念股的价格，抹去了纳指 2026 年以来的全部涨幅。 OpenAI、摩根大通、高…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-16T22:10:50Z",
+      "fetched_at": "2026-12-17T02:21:05Z",
       "kind": "rss",
       "report_type": "unconfirmed"
     },
@@ -210,7 +477,7 @@
       "url": "https://www.ithome.com/1/043/156.htm",
       "summary": "IT之家 12 月 16 日消息，今年 11 月，一款名为“Andarium”软件上架了苹果 App Store 平台，支持在 iPhone 和 iPad 上运行 Android 应用，引发网络热议。不过开发者 xieyi 随后发文，表示 Andarium 已被苹果从 App Store 下架，后续该应用只能通过 GitHub 更新，以侧载方式安装。 在 iOS 端玩法受限的同时，IT之家注意到，一款名为“Ohdroid”的应用最近登陆了鸿蒙系统的华为应用市场 App Gallery。这款 Ohdroid 功能与 Andarium 极为相似： 是在手机上运行完整的 Android 环境的应用，内置 LineageOS 24（Android 17），基于开源 Kernarium 项目。像普通应用一样启动后，即可使…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-16T22:10:50Z",
+      "fetched_at": "2026-12-17T02:21:05Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -698,7 +965,7 @@
       "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
       "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
       "summary_status": "source",
-      "fetched_at": "2026-12-16T22:10:50Z",
+      "fetched_at": "2026-12-17T02:21:05Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -720,7 +987,7 @@
       "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
       "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
       "summary_status": "source",
-      "fetched_at": "2026-12-16T22:10:50Z",
+      "fetched_at": "2026-12-17T02:21:05Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -940,7 +1207,7 @@
       "url": "https://openai.com/index/dynamic-weird-machine-programming",
       "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
       "summary_status": "source",
-      "fetched_at": "2026-12-16T22:10:50Z",
+      "fetched_at": "2026-12-17T02:21:05Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -962,7 +1229,7 @@
       "url": "https://openai.com/index/the-judgement-bubble",
       "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
       "summary_status": "source",
-      "fetched_at": "2026-12-16T22:10:50Z",
+      "fetched_at": "2026-12-17T02:21:05Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1050,7 +1317,7 @@
       "url": "https://www.ifanr.com/1701630",
       "summary": "终于来了！ #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-16T22:10:50Z",
+      "fetched_at": "2026-12-17T02:21:05Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1072,7 +1339,7 @@
       "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
       "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
       "summary_status": "source",
-      "fetched_at": "2026-12-16T22:10:50Z",
+      "fetched_at": "2026-12-17T02:21:05Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1095,7 +1362,7 @@
       "url": "https://www.ifanr.com/1701296",
       "summary": "奥特曼甚至不需要赢得操作系统战争，就有机会赢得操作系统之上的入口战争。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-16T22:10:50Z",
+      "fetched_at": "2026-12-17T02:21:05Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1117,7 +1384,7 @@
       "url": "https://www.ifanr.com/1701566",
       "summary": "成也隐私，败也隐私 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-16T22:10:50Z",
+      "fetched_at": "2026-12-17T02:21:05Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1139,7 +1406,7 @@
       "url": "https://openai.com/index/enterprise-ai-in-2027",
       "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
       "summary_status": "source",
-      "fetched_at": "2026-12-16T22:10:50Z",
+      "fetched_at": "2026-12-17T02:21:05Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1227,7 +1494,7 @@
       "url": "https://www.ifanr.com/1701040",
       "summary": "坚持理念，也要提速 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-16T22:10:50Z",
+      "fetched_at": "2026-12-17T02:21:05Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1471,7 +1738,7 @@
       "url": "https://www.ifanr.com/1701279",
       "summary": "一个 DeepSeek 已经足够让世界惊讶，而中国 AI 更大的想象空间，在于源源不断地创造出比今天的 DeepSeek 更强大的模型。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-16T22:10:50Z",
+      "fetched_at": "2026-12-17T02:21:05Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1493,7 +1760,7 @@
       "url": "https://openai.com/index/norad-tracks-santa-2026",
       "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
       "summary_status": "source",
-      "fetched_at": "2026-12-16T22:10:50Z",
+      "fetched_at": "2026-12-17T02:21:05Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1515,7 +1782,7 @@
       "url": "https://openai.com/index/meet-skydive",
       "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
       "summary_status": "source",
-      "fetched_at": "2026-12-16T22:10:50Z",
+      "fetched_at": "2026-12-17T02:21:05Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1537,7 +1804,7 @@
       "url": "https://openai.com/index/is-insurance-the-answer",
       "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
       "summary_status": "source",
-      "fetched_at": "2026-12-16T22:10:50Z",
+      "fetched_at": "2026-12-17T02:21:05Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1559,7 +1826,7 @@
       "url": "https://openai.com/index/preserving-human-understanding",
       "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
       "summary_status": "source",
-      "fetched_at": "2026-12-16T22:10:50Z",
+      "fetched_at": "2026-12-17T02:21:05Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2001,7 +2268,7 @@
       "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
       "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
       "summary_status": "source",
-      "fetched_at": "2026-12-16T22:10:50Z",
+      "fetched_at": "2026-12-17T02:21:05Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2023,7 +2290,7 @@
       "url": "https://openai.com/business/customer-stories/mixi-codex",
       "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
       "summary_status": "source",
-      "fetched_at": "2026-12-16T22:10:50Z",
+      "fetched_at": "2026-12-17T02:21:05Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2045,7 +2312,7 @@
       "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
       "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
       "summary_status": "source",
-      "fetched_at": "2026-12-16T22:10:50Z",
+      "fetched_at": "2026-12-17T02:21:05Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2881,7 +3148,7 @@
       "url": "https://openai.com/index/introducing-gpt-6-3-astra",
       "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
       "summary_status": "source",
-      "fetched_at": "2026-12-16T22:10:50Z",
+      "fetched_at": "2026-12-17T02:21:05Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -3284,7 +3551,7 @@
       "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
       "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
       "summary_status": "source",
-      "fetched_at": "2026-12-16T22:10:50Z",
+      "fetched_at": "2026-12-17T02:21:05Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -3527,7 +3794,7 @@
       "url": "https://openai.com/index/investing-in-san-francisco-housing",
       "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
       "summary_status": "source",
-      "fetched_at": "2026-12-16T22:10:50Z",
+      "fetched_at": "2026-12-17T02:21:05Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -3549,7 +3816,7 @@
       "url": "https://openai.com/index/honoring-human-rights-defenders",
       "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
       "summary_status": "source",
-      "fetched_at": "2026-12-16T22:10:50Z",
+      "fetched_at": "2026-12-17T02:21:05Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -3616,7 +3883,7 @@
       "url": "https://openai.com/policies/au-privacy-information",
       "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
       "summary_status": "source",
-      "fetched_at": "2026-12-16T22:10:50Z",
+      "fetched_at": "2026-12-17T02:21:05Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -3660,7 +3927,7 @@
       "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
       "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
       "summary_status": "source",
-      "fetched_at": "2026-12-16T22:10:50Z",
+      "fetched_at": "2026-12-17T02:21:05Z",
       "kind": "rss",
       "report_type": "report"
     },
