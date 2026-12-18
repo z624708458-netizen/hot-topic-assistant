@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-17T21:59:59Z",
-  "last_success_at": "2026-12-17T21:59:59Z",
+  "updated_at": "2026-12-18T01:28:37Z",
+  "last_success_at": "2026-12-18T01:28:37Z",
   "retention_days": 7,
   "sources": [
     {
@@ -16,10 +16,10 @@
       "publisher_id": "ithome",
       "status": "ok",
       "feed_items": 60,
-      "accepted": 9,
-      "skipped": 51,
-      "last_success_at": "2026-12-17T21:59:59Z",
-      "last_attempt_at": "2026-12-17T21:59:59Z"
+      "accepted": 11,
+      "skipped": 49,
+      "last_success_at": "2026-12-18T01:28:37Z",
+      "last_attempt_at": "2026-12-18T01:28:37Z"
     },
     {
       "id": "ifanr",
@@ -35,8 +35,8 @@
       "feed_items": 20,
       "accepted": 3,
       "skipped": 17,
-      "last_success_at": "2026-12-17T21:59:59Z",
-      "last_attempt_at": "2026-12-17T21:59:59Z"
+      "last_success_at": "2026-12-18T01:28:37Z",
+      "last_attempt_at": "2026-12-18T01:28:37Z"
     },
     {
       "id": "apple",
@@ -53,8 +53,8 @@
       "feed_items": 20,
       "accepted": 0,
       "skipped": 20,
-      "last_success_at": "2026-12-17T21:59:59Z",
-      "last_attempt_at": "2026-12-17T21:59:59Z"
+      "last_success_at": "2026-12-18T01:28:37Z",
+      "last_attempt_at": "2026-12-18T01:28:37Z"
     },
     {
       "id": "openai",
@@ -69,10 +69,10 @@
       "publisher_id": "openai",
       "status": "ok",
       "feed_items": 1474,
-      "accepted": 17,
-      "skipped": 1457,
-      "last_success_at": "2026-12-17T21:59:59Z",
-      "last_attempt_at": "2026-12-17T21:59:59Z"
+      "accepted": 16,
+      "skipped": 1458,
+      "last_success_at": "2026-12-18T01:28:37Z",
+      "last_attempt_at": "2026-12-18T01:28:37Z"
     },
     {
       "id": "geekpark",
@@ -88,7 +88,7 @@
       "error": "HTTP Error 403: Forbidden",
       "accepted": 0,
       "last_success_at": "2026-12-14T06:24:05Z",
-      "last_attempt_at": "2026-12-17T21:59:59Z"
+      "last_attempt_at": "2026-12-18T01:28:37Z"
     }
   ],
   "disabled_sources": [
@@ -171,6 +171,208 @@
   ],
   "news": [
     {
+      "id": "rss-d7c4c99df37e1550a008",
+      "title": "美国孩子的圣诞节礼物：马斯克宣布每人一股 SpaceX 股票将在节前几天发放，价值约 150 美元",
+      "published": "2026-12-18T01:04:36Z",
+      "company": "人物热点",
+      "companies": [
+        "人物热点"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [
+        "马斯克"
+      ],
+      "associated_companies": [
+        "特斯拉"
+      ],
+      "company_match_basis": "person_affiliation",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/043/821.htm",
+      "summary": "IT之家 12 月 18 日消息，SpaceX CEO 埃隆 · 马斯克（Elon Musk）今日在社交平台 X 上宣布，他向美国儿童赠送的每人一股 SpaceX 股票将在圣诞节前几天发放。 按照 SpaceX 最新收盘价计算，每名符合条件的儿童将获得价值 152.41 美元（IT之家注：现汇率约合 1,023 元人民币）的股票。 对于这一“圣诞节礼物”，评论区网友也制作了马斯克戴着圣诞帽发礼物的表情包。 当地时间 12 月 16 日，SpaceX 宣布，公司 CEO 埃隆 · 马斯克获得股份禁售期豁免，可以从个人持股中拿出一部分股票，向每名拥有“特朗普账户”且符合条件的儿童赠送一股。 据悉，马斯克所持公司股份原本要到 2027 年年中才能解除禁售限制，但承销商高盛同意给予豁免，允许马斯克向今年 12 月 31…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-18T01:28:37Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-47197b708aa4f1dc86cf",
+      "title": "特斯拉上架 Roadster 主题卫衣，袖子印有“会飞的跑车”腾空图案",
+      "published": "2026-12-18T00:49:14Z",
+      "company": "特斯拉",
+      "companies": [
+        "特斯拉"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/043/819.htm",
+      "summary": "IT之家 12 月 18 日消息，特斯拉官方商店昨日（12 月 17 日）上架名为 Roadster Launch Hoodie 的全新连帽卫衣，以特斯拉新一代 Roadster 跑车的发布为主题，售价 95 美元（IT之家注：现汇率约合 637.7 元人民币）。 该连帽卫衣正面印有 Roadster 字样，袖子上印有 Roadster 腾空飞跃的图案。官方商品页称其采用 68% 棉与 32% 聚酯纤维的绒面面料，并建议搭配 Roadster 帽子。特斯拉官方商店的服饰类目还有 Roadster 帽子，售价 40 美元（现汇率约合 268.5 元人民币）。 IT之家查询特斯拉中国官方商店，暂未发现这款主题的连帽卫衣。 特斯拉第二代 Roadster 于 2026 年 10 月 15 日在 SpaceX 位于得州…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-18T01:28:37Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-5c91991d1980a8d51a2b",
+      "title": "安卓版 OpenAI Skydive 登场：0.1 秒听懂指令，AI 可看菜单找最便宜拉面",
+      "published": "2026-12-18T00:35:17Z",
+      "company": "OpenAI",
+      "companies": [
+        "OpenAI"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/043/817.htm",
+      "summary": "IT之家 12 月 18 日消息，开发者保罗 · 罗森（Paolo Rosson）昨日（12 月 17 日）在 X 平台发布推文，展示了在三星 Galaxy Z Fold8 折叠手机上，成功复刻了 OpenAI 的 Skydive 核心交互功能，实现完全本地化的语音控制体验。 Skydive 是 OpenAI 推出的电脑操控型 AI 智能体，可按指令接管电脑执行操作，官方称其默认模式速度最高提升 17 倍，最快模式提升 26 倍，每分钟点击超过 300 次。 在体验方面，根据开发者分享的演示视频，该语音控制安卓智能体会优先读取安卓系统现有的界面结构信息，直接识别并激活控件。只有遇到无法通过这些数据解读的界面后，才会调用 AI 视觉分析。 在开发方面，该安卓智能体应用借助 Claude Opus 5.5 开发，语…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-18T01:28:37Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-23c3d32df449cd513bc5",
+      "title": "开发者成功在苹果 iPhone SE 上运行 iOS 6.1.4：支持 GPU Metal 加速、已放出快捷安装工具",
+      "published": "2026-12-18T00:18:11Z",
+      "company": "苹果",
+      "companies": [
+        "苹果"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/043/812.htm",
+      "summary": "IT之家 12 月 18 日消息，开发者 Snowdev9909 宣布成功令苹果 iPhone SE 运行 iOS 6.1.4 系统，并实现 GPU Metal 加速，该项目目前已发布在 GitHub，支持 Linux 和 macOS 平台，用户可以自行通过快捷工具将 iOS 6 安装到 iPhone SE 上，IT之家附地址（https://github.com/KiwiOnGit/SkeuseManager）。 据介绍，该项目并非直接将 iPhone 5 的 iOS 6 固件移植到 iPhone SE，而是采用了经过大幅修改的 iPhone SE iOS 10.2.1 内核，并搭配从 iPhone 5 的 iOS 6 系统中移植、修改的用户态组件实现。 同时，该系统当前需要通过有线启动（Tethered B…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-18T01:28:37Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-5a96ce3912fc4b9df635",
+      "title": "消息称因开发延期及供应链问题，OpenAI 智能音箱产品推迟至明年 3 月后发布",
+      "published": "2026-12-18T00:04:21Z",
+      "company": "OpenAI",
+      "companies": [
+        "OpenAI"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/043/809.htm",
+      "summary": "IT之家 12 月 18 日消息，据外媒 The Information 今日援引一名知情人士的消息报道，由于产品开发延期及供应链原因，OpenAI 已推迟旗下智能音箱的发布时间，新产品最早可能要到 2027 年 3 月或 4 月才能推出。 过去一年多以来，外界一直有消息称 OpenAI 正在开发一款智能音箱，其预计采用类似甜甜圈的造型，尺寸“与冰球相近”，交互方式类似 ChatGPT 移动应用中的语音模式，但能够调用更先进的模型，实现更加丰富的交互体验，预计售价将超过 300 美元（IT之家注：现汇率约合 2,014 元人民币）。 外媒此次还援引另一名消息人士信息，透露 OpenAI CEO 山姆 · 奥尔特曼和总裁格雷格 · 布罗克曼一直在推动员工加快相应产品开发进度，希望尽早将设备推向市场，以便收集用户反…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-18T01:28:37Z",
+      "kind": "rss",
+      "report_type": "unconfirmed"
+    },
+    {
+      "id": "rss-5e14793183a99bdcbfe4",
+      "title": "10 月已修复：专家披露苹果 iPhone 摄像头隐私漏洞，绿灯不亮照样录",
+      "published": "2026-12-17T23:42:56Z",
+      "company": "苹果",
+      "companies": [
+        "苹果"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/043/804.htm",
+      "summary": "IT之家 12 月 18 日消息，安全研究员穆斯塔法 · 卡拉普（Mustafa Calap）于 12 月 15 日公开研究，披露了苹果已于今年 10 月修复的安全漏洞细节。 该漏洞追踪编号为 CVE-2026-86990，根源来自苹果 CoreMedia 框架（负责处理音视频）。卡拉普用一个没有任何特殊权限的沙盒测试应用做了演示，显示在未经用户许可的情况下，应用可以获取实时摄像头画面，并且不会点亮隐私指示灯。 IT之家附上相关图片如下： 苹果已在 10 月 26 日发布的 iOS 27.2 中修复该漏洞，并同时为 iOS / iPadOS 26.7.2、18.7.11、macOS Tahoe 26.7.2 及 visionOS 27.2 等版本推送了补丁。 卡拉普 8 月 15 日向苹果报告漏洞，12 月 1…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-18T01:28:37Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-c39c8f1d68101dd84986",
+      "title": "本地跑大模型提速 1.6 倍：谷歌联手英伟达、苹果、英特尔，打通全平台 AI 算力",
+      "published": "2026-12-17T23:24:32Z",
+      "company": "苹果",
+      "companies": [
+        "苹果"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/043/801.htm",
+      "summary": "IT之家 12 月 18 日消息，谷歌开发者博客昨日（12 月 17 日）发布博文，宣布携手英伟达、苹果、英特尔公司，增强跨平台端侧推理运行时 LiteRT，从而让 Gemma 4 在电脑上跑得更快、更省电。 IT之家注：LiteRT 是 Google AI Edge 推出的跨平台端侧推理运行时，能让 AI 模型不必依赖云端，直接在手机、电脑等设备上运行。 LiteRT 与芯片厂商合作，新增了三个桌面加速后端。开发者通过同一套可移植 API 调用它们，不用做厂商专属改写，也不用手动构建引擎。 后端硬件主要成绩TensorRT RTX英伟达 RTX 显卡在 RTX 5080 上，64k 上下文的预填充比 llama.cpp 快 1.6 倍，解码快 1.4 倍，最高支持 256k 上下文Core AI苹果神经网络引…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-18T01:28:37Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-1131aa666bd09d948765",
+      "title": "苹果 iPad mini（A20 Pro）获 iFixit 5 分可维修性评分",
+      "published": "2026-12-17T23:03:08Z",
+      "company": "苹果",
+      "companies": [
+        "苹果"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/043/797.htm",
+      "summary": "IT之家 12 月 18 日消息，维修机构 iFixit 现已发布了苹果 iPad mini（A20 Pro）的完整拆解报告，尽管 iPad 系列过去在 iFixit 的可维修性评分中表现不佳，但这款新品通过改进内部结构和零部件布局，在一定程度上改进了可维修性，最终获得了 5 分（满分 10 分）的评分，被 iFixit 评价为“相当不错”。 在拆解过程中，iFixit 的 Sam Goldheart 首先对屏幕周围进行加热，以软化固定胶，再将屏幕取下。随后，她拆除数颗十字螺丝和固定支架，断开屏幕排线。 Sam Goldheart 指出，iPad mini 使用的屏幕胶更接近 iMac 上采用的泡棉胶，在正确分离后能够较为完整地剥离。 在拆除主板屏蔽罩并断开电池后，Sam Goldheart 依次拆下 USB-…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-18T01:28:37Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-fda5e77b95c4148ff870",
+      "title": "iPhone 6s Plus / XS Max 两款手机被苹果列入“停产”产品",
+      "published": "2026-12-17T22:41:22Z",
+      "company": "苹果",
+      "companies": [
+        "苹果"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/043/793.htm",
+      "summary": "IT之家 12 月 18 日消息，根据最新更新的支持文档，苹果公司于昨日（12 月 17 日）正式将 iPhone 6s Plus 和 iPhone XS Max 两款机型正式列入其停产（Obsolete）产品列表。 根据苹果官网介绍，停产产品是指苹果停止发售之日起已超过 7 年的产品。苹果会停止为停产产品提供一切硬件服务，服务提供商也无法为停产产品订购部件。 公开信息显示，iPhone 6s Plus 于 2015 年与 iPhone 6s 一同发布。随着 iPhone XS 系列上市，该机型在美国市场停止销售，但在部分国家地区，苹果一直将其作为低价机型销售至 2019 年。 而 iPhone XS Max 于 2018 年 9 月推出，一年后停产，但此后仍通过经销商渠道继续销售。 值得注意的是，尺寸更小的 …",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-18T01:28:37Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
       "id": "rss-87588e29dd0215bb9508",
       "title": "Global post-election report",
       "published": "2026-12-17T17:00:00Z",
@@ -188,7 +390,7 @@
       "url": "https://openai.com/index/global-post-election-report",
       "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
       "summary_status": "source",
-      "fetched_at": "2026-12-17T21:59:59Z",
+      "fetched_at": "2026-12-18T01:28:37Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -210,7 +412,7 @@
       "url": "https://www.ithome.com/1/043/782.htm",
       "summary": "IT之家 12 月 17 日消息，小米澎湃 OS 4.0.100.1 Beta 测试版已推送，新增录屏上岛、信号堆叠、应用多音量改版、三方密码管理器、相册切换浏览顺序等，更新机型包括 Xiaomi 18 Fold、Xiaomi 18 Pro Max、REDMI K100 Pro Max 等。 ▲ IT之家实拍：小米 18 Fold 折叠屏手机体验 IT之家注意到，在更新该版本后，小米 18 Fold 中折叠手机的「传奇一瞬」和「调色盘」功能上线。 新增“传奇一瞬”模式，直出相机级质感与景深虚化，还可以在相册后期处理获得更极致的表现，让每张照片拥有独特的氛围与质感。 新增调色盘，支持更多参数项调节（影调、饱和度、色温及柔光等），可导入和分享滤镜配方，轻松打造专属影像表达。 根据规划，待正式版系统发布后，上述两项功…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-17T21:59:59Z",
+      "fetched_at": "2026-12-18T01:28:37Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -232,7 +434,7 @@
       "url": "https://www.ithome.com/1/043/754.htm",
       "summary": "IT之家 12 月 17 日消息，小米智能生态今日宣布米家旅行箱 Pro 全渠道开售，新品首发价 799 元起。此前，这款产品在小米有品进行过众筹活动。 IT之家从商品页面获悉，米家旅行箱 Pro 采用硬质高透 PC 复合共挤镜面流光工艺，搭载米家旗舰静音双轴承轮组并获 SGS 机构认证。轮组联合研发 HINOMOTO 静音万向轮，内置 6mm 独立减震结构。 测试数据显示，该轮组行走距离达 72km，轮皮磨损小于 2mm，行走分贝均值约 49dB，滚轮耐磨性能达到 6 倍国标测试标准。 拉杆为航空级 6 系铝镁硅合金，经 18000 次抽拉依旧坚固顺滑，通过国家标准 6 倍耐疲劳测试；箱壳选用科思创 PC 材质，强韧抗压，受压凹陷可快速回弹。 内衬采用桃皮绒抑菌面料，抑菌率达 99%，可抑制大肠杆菌、金黄色葡…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-17T21:59:59Z",
+      "fetched_at": "2026-12-18T01:28:37Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -791,7 +993,7 @@
       "url": "https://openai.com/business/customer-stories/perfectted",
       "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
       "summary_status": "source",
-      "fetched_at": "2026-12-17T21:59:59Z",
+      "fetched_at": "2026-12-18T01:28:37Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1413,7 +1615,7 @@
       "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
       "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
       "summary_status": "source",
-      "fetched_at": "2026-12-17T21:59:59Z",
+      "fetched_at": "2026-12-18T01:28:37Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1435,7 +1637,7 @@
       "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
       "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
       "summary_status": "source",
-      "fetched_at": "2026-12-17T21:59:59Z",
+      "fetched_at": "2026-12-18T01:28:37Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1655,7 +1857,7 @@
       "url": "https://openai.com/index/dynamic-weird-machine-programming",
       "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
       "summary_status": "source",
-      "fetched_at": "2026-12-17T21:59:59Z",
+      "fetched_at": "2026-12-18T01:28:37Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1677,7 +1879,7 @@
       "url": "https://openai.com/index/the-judgement-bubble",
       "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
       "summary_status": "source",
-      "fetched_at": "2026-12-17T21:59:59Z",
+      "fetched_at": "2026-12-18T01:28:37Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1765,7 +1967,7 @@
       "url": "https://www.ifanr.com/1701630",
       "summary": "终于来了！ #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-17T21:59:59Z",
+      "fetched_at": "2026-12-18T01:28:37Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1787,7 +1989,7 @@
       "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
       "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
       "summary_status": "source",
-      "fetched_at": "2026-12-17T21:59:59Z",
+      "fetched_at": "2026-12-18T01:28:37Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1810,7 +2012,7 @@
       "url": "https://www.ifanr.com/1701296",
       "summary": "奥特曼甚至不需要赢得操作系统战争，就有机会赢得操作系统之上的入口战争。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-17T21:59:59Z",
+      "fetched_at": "2026-12-18T01:28:37Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1832,7 +2034,7 @@
       "url": "https://www.ifanr.com/1701566",
       "summary": "成也隐私，败也隐私 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-17T21:59:59Z",
+      "fetched_at": "2026-12-18T01:28:37Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1854,7 +2056,7 @@
       "url": "https://openai.com/index/enterprise-ai-in-2027",
       "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
       "summary_status": "source",
-      "fetched_at": "2026-12-17T21:59:59Z",
+      "fetched_at": "2026-12-18T01:28:37Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2208,7 +2410,7 @@
       "url": "https://openai.com/index/norad-tracks-santa-2026",
       "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
       "summary_status": "source",
-      "fetched_at": "2026-12-17T21:59:59Z",
+      "fetched_at": "2026-12-18T01:28:37Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2230,7 +2432,7 @@
       "url": "https://openai.com/index/meet-skydive",
       "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
       "summary_status": "source",
-      "fetched_at": "2026-12-17T21:59:59Z",
+      "fetched_at": "2026-12-18T01:28:37Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2252,7 +2454,7 @@
       "url": "https://openai.com/index/is-insurance-the-answer",
       "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
       "summary_status": "source",
-      "fetched_at": "2026-12-17T21:59:59Z",
+      "fetched_at": "2026-12-18T01:28:37Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2274,7 +2476,7 @@
       "url": "https://openai.com/index/preserving-human-understanding",
       "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
       "summary_status": "source",
-      "fetched_at": "2026-12-17T21:59:59Z",
+      "fetched_at": "2026-12-18T01:28:37Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2716,7 +2918,7 @@
       "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
       "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
       "summary_status": "source",
-      "fetched_at": "2026-12-17T21:59:59Z",
+      "fetched_at": "2026-12-18T01:28:37Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2738,7 +2940,7 @@
       "url": "https://openai.com/business/customer-stories/mixi-codex",
       "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
       "summary_status": "source",
-      "fetched_at": "2026-12-17T21:59:59Z",
+      "fetched_at": "2026-12-18T01:28:37Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2760,7 +2962,7 @@
       "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
       "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
       "summary_status": "source",
-      "fetched_at": "2026-12-17T21:59:59Z",
+      "fetched_at": "2026-12-18T01:28:37Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -3596,7 +3798,7 @@
       "url": "https://openai.com/index/introducing-gpt-6-3-astra",
       "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
       "summary_status": "source",
-      "fetched_at": "2026-12-17T21:59:59Z",
+      "fetched_at": "2026-12-18T01:28:37Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -3912,182 +4114,6 @@
       "summary": "IT之家 12 月 11 日消息，尼日利亚、埃塞俄比亚、加纳、斐济、斯里兰卡和赞比亚六个国家的边境管理系统曝出严重安全漏洞，导致全球数百万旅客的护照、签证及个人信息面临泄露风险。 受影响人员中包括 OpenAI CEO 萨姆 · 奥尔特曼（Sam Altman）、微软联合创始人比尔 · 盖茨、英国哈里王子、马克龙、莫迪等政商界人士。 据 WIRED 当地时间 12 月 10 日报道，独立网络安全研究员 Eaton Zveare 在调查中发现，上述国家的护照、签证及移民管理系统存在安全缺陷。攻击者无需注册账号或进行身份验证，就可能访问系统后台，获取大量旅客个人信息，部分系统甚至允许未经授权的用户批准或拒绝签证申请、修改签证有效期，以及查看安全监控名单。 科技媒体 TechCrunch 进一步指出，这些漏洞主要存在…",
       "summary_status": "excerpt",
       "fetched_at": "2026-12-11T18:05:43Z",
-      "kind": "rss",
-      "report_type": "unconfirmed"
-    },
-    {
-      "id": "rss-4e29ad4c6382813a52ee",
-      "title": "华为首款动态血糖仪“维感 G1”开售：16 天持续监测，限时优惠价 299 元",
-      "published": "2026-12-11T00:55:32Z",
-      "company": "华为",
-      "companies": [
-        "华为"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/040/240.htm",
-      "summary": "IT之家 12 月 11 日消息，华为首款动态血糖仪“华为维感 G1”今日 10:08 正式开售，建议零售价 329 元，限时优惠价 299 元。 华为维感 G1 采用隐藏针一体式免组装设计，助针器与发射器集成于一体，开盖后只需一贴一压即可完成佩戴，无需用户额外组装；该产品支持蓝牙 5.3 和低功耗蓝牙，兼容 HarmonyOS 3.0 及以上、Android 9.0 及以上 iOS 13.0 及以上系统。 据介绍，其传感器直径仅 2.08 厘米，轻至 1.5 克，薄至 2.9 毫米，隐蔽性佳，日常佩戴几乎无感，支持洗澡、游泳等场景使用。该产品已通过 NMPA 第三类医疗器械注册认证，四家权威医院临床试验 MARD 值 7.06%，准确度业界领先。 该产品佩戴完成 30 分钟初始化后开始出值，出值间隔为 1 分…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-11T01:30:19Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-eb7e33be1a78e2c0519d",
-      "title": "卢伟冰：小米 18 手机开售 4 小时，销量超过上代同期 28 小时",
-      "published": "2026-12-11T00:36:14Z",
-      "company": "小米",
-      "companies": [
-        "小米"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/040/231.htm",
-      "summary": "IT之家 12 月 11 日消息，小米集团合伙人、总裁，手机部总裁，小米品牌总经理卢伟冰今日宣布，小米 18 开售 4 小时，销量超过上代同期 28 小时。 据IT之家此前报道，小米 18 手机昨晚正式发布，该机搭载第六代骁龙 8 至尊版处理器、徕卡“双 2 亿”影像系统，定价 5,499 元起、国补到手价 4,999 元起。 12GB+256GB：定价 5,499 元、国补到手价 4,999 元 12GB+512GB：定价 5,999 元、首销优惠价 5,799 元、首销优惠 + 国补价 5,299 元 16GB+512GB：定价 6,499 元、首销优惠价 6,299 元 16GB+1TB：定价 7,499 元",
-      "summary_status": "source",
-      "fetched_at": "2026-12-11T01:30:19Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-4dc3751cdb0a7e0fdcd7",
-      "title": "小米 REDMI Pad 3 平板渲染图首曝：10000mAh 电池，3 种配色抢先看",
-      "published": "2026-12-11T00:10:08Z",
-      "company": "小米",
-      "companies": [
-        "小米"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/040/225.htm",
-      "summary": "IT之家 12 月 11 日消息，科技媒体 YtechB 昨日（12 月 10 日）发布博文，分享了一组渲染图，展示了小米 REDMI Pad 3 平板，并首次曝光了银色、灰色和粉色 3 种配色。 小米 REDMI Pad 3 平板近期已通过印度标准局（BIS）机构认证，显示该平板会推出 WiFi 和 LTE 两个版本。 爆料称，该平板将搭载 10000mAh 大电池，支持 15W 充电，最高配备 8GB 内存和 256GB 存储，并具备 IP52 级防尘防水能力。 外观方面，根据曝光的渲染图，小米 REDMI Pad 3 平板沿用前代设计，机身背部仍为单摄方案，摄像头位于一条竖向长条形模组内，并带有 AI Camera 标识。 渲染图仅展示了机身正面、背面和侧面，未显示顶部和底部边缘，因此充电接口、3.5mm…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-11T01:30:19Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-e81222d1930030d56abf",
-      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-      "published": "2026-12-11T00:00:00Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "OpenAI 官方新闻",
-      "source_id": "openai",
-      "publisher_id": "openai",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "official_source",
-      "source_type": "official_rss",
-      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
-      "summary_status": "source",
-      "fetched_at": "2026-12-17T21:59:59Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-9054d6a19661a95c2ee7",
-      "title": "OpenAI 砸重金扩充 IPO 筹备团队，有关岗位最高可获 32.5 万美元基本薪酬",
-      "published": "2026-12-10T23:14:59Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/040/211.htm",
-      "summary": "IT之家 12 月 11 日消息，据《商业内幕》今天（11 日）凌晨报道，OpenAI 开始扩充 IPO 筹备团队，为预计明年启动的上市计划铺路。 当地时间 9 日，OpenAI 在招聘页面发布了两个投资者关系岗位，分别负责个人投资者关系，以及机构投资者和华尔街其他人士的沟通工作。 新招聘人员上岗后将立即投入高压的 IPO 筹备工作。OpenAI 计划于 2027 年上市，且必须在竞争对手实力强劲、现金消耗巨大的情况下，说服投资者认可公司的财务实力。 两个岗位的基本薪酬最高均为 32.5 万美元（IT之家注：现汇率约合 217.3 万元人民币），另有股权激励。 迄今为止，OpenAI 的 CFO 萨拉 · 弗莱尔一直是公司 IPO 筹备工作的主要对外代表。就在 11 月，她聘请了简 · 彭纳出任投资者关系主管。…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-11T01:30:19Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-748c63b96d1ac552a18e",
-      "title": "苹果打造冬季主题微缩村庄模型，汇集旗下 Apple TV 30 部影视经典场景",
-      "published": "2026-12-10T22:55:57Z",
-      "company": "苹果",
-      "companies": [
-        "苹果"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/040/206.htm",
-      "summary": "IT之家 12 月 11 日消息，苹果近日委托微缩模型工作室 David Miniatures Studios 制作了一座冬季主题微缩村庄，融入了 Apple TV 平台旗下 30 部电视剧和电影中的经典场景元素。 据报道，这座微缩村庄收录了多部 Apple TV 热门作品中的场景，例如《Widow’s Bay》中的灯塔、《羊毛战记（Silo）》中的地下入口舱门、《Pluribus》中女主角 Carol 居住的尽头路住宅区、《足球教练（Ted Lasso）》中的酒吧、《杀手机器人（Murderbot）》的小型人偶、《人生切割术（Severance）》的办公室、《早间新闻（The Morning Show》》中的角色场景等。 目前，David Miniatures Studios 已在官网公布更多现场照片，供观众…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-11T01:30:19Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-c3cc38414a8482595e66",
-      "title": "苹果 HomeView 智能家居显示屏获推 27.3 版本系统更新：新增 Soundscapes 环境音应用、第三方 AI 应用支持等功能",
-      "published": "2026-12-10T22:50:09Z",
-      "company": "苹果",
-      "companies": [
-        "苹果"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/040/205.htm",
-      "summary": "IT之家 12 月 11 日消息，苹果今天面向旗下智能家居显示屏 HomeView 推出 27.3 版本系统更新，新增 Soundscapes 环境音应用、第三方 AI 应用支持等功能，同时进一步增强 Siri 的智能家居控制能力，并修复了大量与 Siri 相关的问题。 根据苹果公布的更新说明，新版系统新增 Soundscapes 应用，用户可以播放森林、壁炉、海洋、雨声、溪流等环境音，营造不同的居家氛围。 此外，目前 HomeView 已支持通过 CarPlay 使用 Claude、Gemini 和 ChatGPT 等第三方 AI 应用。不过，用户需要确保配对的 iPhone 已升级至 iOS 27.3，目前该版本系统仅向测试用户开放，预计将于下周正式推送。 苹果还允许用户直接从主屏幕移除应用，并进一步扩展 …",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-11T01:30:19Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-8c800f20de07fa401b0a",
-      "title": "消息称苹果正开发两种版本 iPhone 20 Pro 机型：标准版沿用现有屏幕设计、高端版采用四曲面技术",
-      "published": "2026-12-10T22:45:11Z",
-      "company": "苹果",
-      "companies": [
-        "苹果"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/040/204.htm",
-      "summary": "IT之家 12 月 11 日消息，据韩媒 ETNews 援引供应链消息人士称，苹果目前正在开发两种版本的 iPhone 20 Pro 机型，一种版本采用全新的四曲面屏幕技术，实现近乎无边框的视觉效果；另外一种版本则继续沿用现有屏幕设计。 报道称，这两种设计的机型在屏幕尺寸及其他硬件规格方面基本相同，主要区别在于屏幕边框设计。苹果之所以考虑同时推出两种版本，是担心并非所有 iPhone Pro 用户都愿意为更昂贵的全新外观设计支付额外费用。 目前，苹果尚未确定这些产品最终采用何种命名方式，例如是否会将高端版本命名为 iPhone Ultra，或者将普通版机型定名为“iPhone 19 Pro”、四曲面版本机型定名为“iPhone 20 Pro”。如果相应消息属实，苹果未来整个 iPhone 产品线的规划也将面临更…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-11T01:30:19Z",
       "kind": "rss",
       "report_type": "unconfirmed"
     }
