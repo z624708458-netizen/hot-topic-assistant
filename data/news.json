@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-18T01:28:37Z",
-  "last_success_at": "2026-12-18T01:28:37Z",
+  "updated_at": "2026-12-18T08:09:25Z",
+  "last_success_at": "2026-12-18T08:09:25Z",
   "retention_days": 7,
   "sources": [
     {
@@ -16,10 +16,10 @@
       "publisher_id": "ithome",
       "status": "ok",
       "feed_items": 60,
-      "accepted": 11,
-      "skipped": 49,
-      "last_success_at": "2026-12-18T01:28:37Z",
-      "last_attempt_at": "2026-12-18T01:28:37Z"
+      "accepted": 13,
+      "skipped": 47,
+      "last_success_at": "2026-12-18T08:09:25Z",
+      "last_attempt_at": "2026-12-18T08:09:25Z"
     },
     {
       "id": "ifanr",
@@ -33,10 +33,10 @@
       "publisher_id": "ifanr",
       "status": "ok",
       "feed_items": 20,
-      "accepted": 3,
-      "skipped": 17,
-      "last_success_at": "2026-12-18T01:28:37Z",
-      "last_attempt_at": "2026-12-18T01:28:37Z"
+      "accepted": 1,
+      "skipped": 19,
+      "last_success_at": "2026-12-18T08:09:25Z",
+      "last_attempt_at": "2026-12-18T08:09:25Z"
     },
     {
       "id": "apple",
@@ -53,8 +53,8 @@
       "feed_items": 20,
       "accepted": 0,
       "skipped": 20,
-      "last_success_at": "2026-12-18T01:28:37Z",
-      "last_attempt_at": "2026-12-18T01:28:37Z"
+      "last_success_at": "2026-12-18T08:09:25Z",
+      "last_attempt_at": "2026-12-18T08:09:25Z"
     },
     {
       "id": "openai",
@@ -71,8 +71,8 @@
       "feed_items": 1474,
       "accepted": 16,
       "skipped": 1458,
-      "last_success_at": "2026-12-18T01:28:37Z",
-      "last_attempt_at": "2026-12-18T01:28:37Z"
+      "last_success_at": "2026-12-18T08:09:25Z",
+      "last_attempt_at": "2026-12-18T08:09:25Z"
     },
     {
       "id": "geekpark",
@@ -88,7 +88,7 @@
       "error": "HTTP Error 403: Forbidden",
       "accepted": 0,
       "last_success_at": "2026-12-14T06:24:05Z",
-      "last_attempt_at": "2026-12-18T01:28:37Z"
+      "last_attempt_at": "2026-12-18T08:09:25Z"
     }
   ],
   "disabled_sources": [
@@ -170,6 +170,301 @@
     }
   ],
   "news": [
+    {
+      "id": "rss-7899370c49c831263def",
+      "title": "奕境 X9 两个月累计交付破万台：满配华为乾崑全栈智能，27.98 万元起",
+      "published": "2026-12-18T07:59:00Z",
+      "company": "华为",
+      "companies": [
+        "华为"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/044/140.htm",
+      "summary": "IT之家 12 月 18 日消息，奕境汽车今日宣布，自 10 月 18 日批量交付起，奕境 X9 累计交付破 10000 台。 连续两月霸榜 30-40 万增程大型 SUV NO.1 连续两月荣获 30 万以上增程全品类车型 NO.3 据IT之家此前报道，9 月 24 日，奕境 X9 增程版车型上市，限时优惠价 27.98 万-35.98 万元；11 月 27 日，奕境 X9 纯电版车型上市，限时优惠价 27.98 万元-31.98 万元。 奕境 X9 长 5301mm、宽 2015mm、高 1820mm，轴距为 3120mm；号称满配华为乾崑全栈智能，拥有华为乾崑智驾、鸿蒙座舱、华为乾崑赤兔平台、华为乾崑车载光、华为乾崑车云、华为鲸鳍通信加持。 延伸阅读 公开信息显示，奕境汽车是东风汽车与华为乾崑全栈原生融合…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-18T08:09:25Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-e1039f0d2061275a91bb",
+      "title": "美国 425 亿美元宽带计划陷争议：民主党议员质疑政府偏袒马斯克 SpaceX、要求商务部 1 月 4 日前答复",
+      "published": "2026-12-18T07:53:05Z",
+      "company": "人物热点",
+      "companies": [
+        "人物热点"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [
+        "马斯克"
+      ],
+      "associated_companies": [
+        "特斯拉"
+      ],
+      "company_match_basis": "person_affiliation",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/044/121.htm",
+      "summary": "IT之家 12 月 18 日消息，据路透社，美国 13 名民主党参议员当地时间 12 月 17 日致信美国商务部长霍华德・卢特尼克及国家电信和信息管理局（NTIA）局长阿丽埃尔・罗斯，质疑美国政府一项总额 425 亿美元（IT之家注：现汇率约合 2,853.03 亿元人民币）的宽带建设计划多次修改规则，涉嫌偏袒马斯克旗下 SpaceX。 这封联名信由参议员玛丽亚・坎特韦尔和民主党参议院领袖查克・舒默牵头，另外 11 名民主党参议员参与联署。议员们要求卢特尼克和罗斯在 2027 年 1 月 4 日前提交书面答复，解释政府对宽带公平、接入和部署计划（BEAD）的规则调整，以及 SpaceX 获得特殊安排的原因。 此次争议的焦点是 NTIA 于 11 月 23 日批准的一份特殊示范协议。根据相关安排，SpaceX 放…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-18T08:09:25Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-657e2d6e7a98d129ed22",
+      "title": "消息称某 7 英寸新机搭载 2K+185Hz 同档最强屏，预计为小米 REDMI Turbo 6 Pro Max",
+      "published": "2026-12-18T07:41:40Z",
+      "company": "小米",
+      "companies": [
+        "小米"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/044/088.htm",
+      "summary": "IT之家 12 月 18 日消息，博主 @数码闲聊站 今日爆料某子系 7 英寸新机部分规格，评论区网友推测为小米 REDMI Turbo 6 Pro Max。 据其爆料，该机搭载 7 英寸 2K 超高刷大屏，搭载“天玑 9 次次旗舰芯增强版”处理器，内置百瓦万级大电池，支持 3D 超声波指纹、金属中框、满级防水，工程机提供 8GB/12GB/16GB 版本，顶配为 16+512GB 版本。外观方面，新机提供黑 / 白 / 蓝 / 红配色，采用简约风设计。 此外，他还在评论区提到，新机搭载 2K+185Hz 同档最强屏。 该博主此前曾爆料，某厂子系测试了 4 台 7 英寸大屏 + 万级大电池，包含有 2nm 旗舰机，预计明年上半年都能见到。当时，外界推测该系列机型为小米 REDMI 旗下。 目前在售的旗舰手机中，…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-18T08:09:25Z",
+      "kind": "rss",
+      "report_type": "unconfirmed"
+    },
+    {
+      "id": "rss-a27f5469ff19d7643d68",
+      "title": "46mm 教育优惠 2398 元：苹果 Apple Watch Series 12 国补京东直降",
+      "published": "2026-12-18T07:33:12Z",
+      "company": "苹果",
+      "companies": [
+        "苹果"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/044/069.htm",
+      "summary": "苹果 Apple Watch Series 12 开售于 2026 年 9 月，铝金属 GPS 款定价如下： 42mm 定价 2999 元，教育优惠 2699 元。 46mm 定价 3399 元，教育优惠 3099 元。 京东年末教育优惠版 46mm 直降至 2398 元（0 点抢券），需使用搭载 iOS 27 系统的 iPhone 激活签收哦： 京东 Apple Watch Series 1246 毫米 0 点抢券教育优惠 2398 元领 200 元券 42mm 版直接下单即可，券后 2209 元： 京东 Apple Watch Series 1242mm 教育优惠 2209 元领 100 元券 Apple Watch Series 12 搭载全新健康感测系统和 S11 芯片，采用更大面积的光学心率传感器，可…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-18T08:09:25Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-6fc1a82306a64dde5d3f",
+      "title": "CounterPoint：2026Q3 Anthropic 以 45.6% 份额领跑全球大模型营收，单用户月收入约为 OpenAI 的 7 倍",
+      "published": "2026-12-18T07:26:54Z",
+      "company": "OpenAI",
+      "companies": [
+        "OpenAI"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/044/058.htm",
+      "summary": "IT之家 12 月 18 日消息，CounterPoint 发布 2026 年第三季度全球大模型应用与收入概览，梳理了全球主流大模型厂商的收入份额与月活用户规模表现。 各服务提供商的营收份额 (%)2026 年第一季度2026 年第二季度2026 年第三季度OpenAI35.5%25.6%26.8%Anthropic29.3%44.4%45.8%*Gemini19.1%14.5%12.3%Microsoft9.0%7.5%6.8%Meta0.0%0.0%0.1%ByteDance1.4%2.3%2.0%Alibaba0.8%1.3%1.7%Baidu0.3%0.3%0.3%DeepSeek0.1%0.1%0.4%Tencent0.2%0.2%0.3%xAI (Grok)1.4%1.3%1.0%Perplexit…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-18T08:09:25Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-33d3724c97aca0aa151c",
+      "title": "华为“阔家族”出货量曝光：Pura X View 阔直板上市百天破 200 万台，大小阔折叠累计约 360 万台",
+      "published": "2026-12-18T07:21:27Z",
+      "company": "华为",
+      "companies": [
+        "华为"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/044/046.htm",
+      "summary": "IT之家 12 月 18 日消息，@数码闲聊站 分享了截至 12 月 18 日华为“阔家族”的 sell in 出货量：Pura X View 阔直板上市 100 天，出货量突破 200 万台；Pura X Max 大阔折、Pura X 小阔折两款手机，累计出货量约为 360 万台。 华为 Pura X View 于 9 月 9 日开启首销，搭载麒麟 9030S 处理器，售价 5999 元起。其核心亮点就是这块比例为 16:9.5 的 6.39 英寸 2232 × 1320 分辨率屏幕，四等边黑边宽度均为 1.05mm，屏占比达 96.1%。 华为 Pura X Max 于 4 月 25 日开售，全系搭载麒麟 9030 Pro 旗舰处理器、预装 HarmonyOS 系统，定价 10,999 元起。该机还面向海外…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-18T08:09:25Z",
+      "kind": "rss",
+      "report_type": "unconfirmed"
+    },
+    {
+      "id": "rss-2984310abbb6a7cccee6",
+      "title": "官方安全团队回应“AI 攻破安卓版微信”：已全量修复，请大家放心使用",
+      "published": "2026-12-18T07:09:44Z",
+      "company": "腾讯",
+      "companies": [
+        "腾讯"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/044/024.htm",
+      "summary": "IT之家 12 月 18 日消息，凤凰网财经今天（12 月 18 日）报道，针对安卓版微信漏洞，微信安全团队回应称在 10 月初收到报告，并快速完成全量修复，用户无需进行任何操作，请大家放心使用。 多伦多大学公民实验室（The Citizen Lab）于 12 月 17 日发布深度安全研究报告，披露称商业间谍软件供应商 Candiru 借助 AI，针对安卓版微信（Wechat）客户端，开发了一套零点击远程代码执行（RCE）漏洞利用链，代号为“BADFRIEND”。 攻击链共六步，涉及微信服务器端的两个漏洞和安卓客户端的四个漏洞。攻击者先在头像链接中植入非法引号，再通过好友请求触发 XML 属性注入，进而引发 SQL 注入。 随后，攻击者借助路径遍历漏洞和哈希校验逻辑漏洞，向微信植入恶意版本的 XWeb 组件。其…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-18T08:09:25Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-e512d4e6cb28ff95d08d",
+      "title": "特斯拉高管朱晓彤减持 32970 股，套现超 1200 万美元",
+      "published": "2026-12-18T05:37:01Z",
+      "company": "特斯拉",
+      "companies": [
+        "特斯拉"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/043/987.htm",
+      "summary": "IT之家 12 月 18 日消息，当地时间 12 月 16 日，特斯拉汽车业务高级副总裁朱晓彤向美国 SEC 提交 Form 4 高管持股变动披露文件。文件显示，其在 12 月 14 日完成一笔期权行权与股票卖出组合交易。 具体来看，朱晓彤于 12 月 14 日行使了 50,000 股非合格股票期权，行权价格为每股 143.61 美元。同日，其在公开市场分两笔卖出合计 32,970 股： 其中 19,970 股由个人直接卖出，加权均价约 363.70 美元； 另外 13,000 股通过其间接持有的英属维尔京群岛主体 Magical Blake Global Limited 卖出，加权均价约 366.15 美元。 两笔卖出交易的加权均价约 364.67 美元，合计套现约 1,202.30 万美元（IT之家注：现汇…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-18T08:09:25Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-8fb0e4c40b53325ed222",
+      "title": "Grok AI 迎来“下饺子”式更新：马斯克剧透三连发，4.8 下周登场",
+      "published": "2026-12-18T05:10:06Z",
+      "company": "人物热点",
+      "companies": [
+        "人物热点"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [
+        "马斯克"
+      ],
+      "associated_companies": [
+        "特斯拉"
+      ],
+      "company_match_basis": "person_affiliation",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/043/981.htm",
+      "summary": "IT之家 12 月 18 日消息，全球首富埃隆 · 马斯克（Elon Musk）今天（12 月 18 日）在 X 平台发布推文，称参数规模在 1.7 万亿模型目前正处于强化学习阶段，将于下周以 Grok 4.8 的名义发布。 马斯克称该模型虽然没有达到业内领先水平，但相比较 Grok 4.7 会有明显改进。IT之家曾于 12 月 15 日报道，马斯克称其是其迄今最强大模型，性能大幅超越 2.5 万亿参数的 Grok 模型。 马斯克还在推文中预告称 SpaceXSI 正在训练“循环”版 Grok 模型，共有 1.8 万亿参数，预估将于下周完成强化学习训练，并计划在未来 3~4 周时间内以 Grok 4.9 版本发布。 IT之家注：推文中的 looped 是指 Loop Transformer，是让同一组 Tran…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-18T08:09:25Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-1cb756bd0c1879cb923e",
+      "title": "ChatGPT 智能体 Dots 登陆苹果 Apple Watch",
+      "published": "2026-12-18T04:11:31Z",
+      "company": "OpenAI",
+      "companies": [
+        "OpenAI",
+        "苹果"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/043/973.htm",
+      "summary": "IT之家 12 月 18 日消息，今年 9 月，OpenAI 推出新型常驻 AI 智能体 Dots，可全天候为用户工作。本月早些时候，Dots 向全球 ChatGPT Plus 订阅用户开放，个人 AI 智能体的最低使用成本也从每月 200 美元（IT之家注：现汇率约合 1,343 元人民币）降至 20 美元（现汇率约合 134.3 元人民币）。 今天（18 日）上午，OpenAI 宣布为 Dots 带来多项更新，重点改善苹果生态用户的使用体验。 具体来看，OpenAI 将面向 Apple Watch 用户推送全新的 ChatGPT 应用。用户抬起手腕就能查看 dot 发来的消息、向 dot 发送消息，甚至直接与 dot 语音聊天。iPhone 上的 ChatGPT 和 Dots 也将新增对四款苹果原生应用的支…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-18T08:09:25Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-723018acbe395b6d0d07",
+      "title": "比 Siri 好用：iPhone 版 Skydive AI 智能体 Poki 登场，动嘴就能刷小红书",
+      "published": "2026-12-18T03:52:01Z",
+      "company": "苹果",
+      "companies": [
+        "苹果"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/043/939.htm",
+      "summary": "IT之家 12 月 18 日消息，开发者 @openmys 今天（12 月 18 日）在 X 平台发布推文，宣布开源 Poki 智能体项目，是一款在 iPhone 上运行的开源智能体项目，可以完成当前 Siri 无法做到的任务。 推文称，Poki 支持实时语音控制（无需语音 API）、持续屏幕感知、在你说话的同时还能点击和滑动浏览真实的 iOS 应用，在视频演示中可以通过语言方式刷 Instagram 和小红书。 @openmys 名为 JosephZhou 周瑟夫，目前在深圳创业。IT之家发稿前，Poki 项目在 GitHub 平台斩获 2.6k 星标（Star），以及 363 个 Fork 分叉，主打让 AI 智能体像真人一样操作 iPhone。 开发者称 OpenAI 为 Mac 开发了 Skydive，…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-18T08:09:25Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-2e030b9380e0c3c1760b",
+      "title": "时隔五年 HUAWEI 标回归：中国电信天翼终端麦芒 50 开售，麒麟 8020 加 8800mAh 电池，2599 元起",
+      "published": "2026-12-18T03:50:44Z",
+      "company": "华为",
+      "companies": [
+        "华为"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/043/937.htm",
+      "summary": "IT之家 12 月 18 日消息，中国电信天翼终端旗下麦芒 50 手机现已正式发售，机身背面除了麦芒品牌标识，重新出现了“HUAWEI”标识，定价 2599 元起，国补到手价 2209.15 元起。 256GB 版本 2599 元，国补到手价 2209.15 元 512GB 版本 3099 元，国补到手价 2634.15 元 京东麦芒 50 手机 2599 元直达链接 配置方面，该机搭载麒麟 8020 处理器，内置 8800mAh 电池，支持星辰防诈功能，预装 HarmonyOS 系统，获得双五星耐摔认证。此外，新机还将提供曜金黑、寰宇红、雪域白三款配色。 值得一提的是，此次麦芒 50 的背板上，“HUAWEI”标正式回归。参考IT之家此前报道，麦芒是中国电信于 2013 年联合华为、腾讯推出的“年轻手机”品牌…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-18T08:09:25Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-44e80cdae3f94e870f73",
+      "title": "AI 原生汽车“超级具身智能”登场：首款“纯血豆包车型”赛力斯赛豆科技 AIVA ME7 官宣“生命进化日”活动 12 月 21 日举办",
+      "published": "2026-12-18T03:45:33Z",
+      "company": "字节跳动",
+      "companies": [
+        "字节跳动"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/043/936.htm",
+      "summary": "IT之家 12 月 18 日消息，火山引擎和赛力斯投资的赛豆科技 AIVA 宣布，将于 12 月 21 日 14:00 举行“AIVA 生命进化日”活动，并预告将跟随影视飓风走近 AIVA ME7 背后的技术，展示其所称的“超级具身智能”如何改变汽车。 公开信息显示，AIVA 是赛豆科技于今年 6 月发布的汽车品牌，定位“AI 先锋生态出行品牌”，ME7 为其首款量产车型。 在本次技术活动预热之前，AIVA ME7 已于 12 月 16 日亮相火山引擎 FORCE 原动力大会，成为豆包座舱助手双擎版的首搭车型。该方案新增端侧 AI 引擎，包含豆包端侧语音模型和多模态模型，与云端 AI 引擎协同工作，让座舱能够结合车内外环境理解用户需求，汽车可以与人对话，能扫码支付，用影像记录生活，车辆能为露营提供电力，理解用户…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-18T08:09:25Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
     {
       "id": "rss-d7c4c99df37e1550a008",
       "title": "美国孩子的圣诞节礼物：马斯克宣布每人一股 SpaceX 股票将在节前几天发放，价值约 150 美元",
@@ -390,7 +685,7 @@
       "url": "https://openai.com/index/global-post-election-report",
       "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
       "summary_status": "source",
-      "fetched_at": "2026-12-18T01:28:37Z",
+      "fetched_at": "2026-12-18T08:09:25Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -993,7 +1288,7 @@
       "url": "https://openai.com/business/customer-stories/perfectted",
       "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
       "summary_status": "source",
-      "fetched_at": "2026-12-18T01:28:37Z",
+      "fetched_at": "2026-12-18T08:09:25Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1150,6 +1445,28 @@
       "summary": "IT之家 12 月 16 日消息，苹果与美光科技今晚宣布达成一系列战略协议，扩大双方长期合作。 首先，双方将共同开发用于苹果自研 5G 蜂窝调制解调器的内存解决方案，并计划由美光位于美国弗吉尼亚州马纳萨斯的工厂负责生产。 根据苹果官方公告，此次合作涉及约 85 亿美元（IT之家注：现汇率约合 570.12 亿元人民币）的直接财务承诺，主要用于采购美光生产的内存产品。 此次合作的内存产品将采用美光 1α 制程技术，使用 LPDDR5X 低功耗内存。苹果表示，这将是美国本土首次生产 LPDDR5X 内存，也是目前美国本土制造的最先进的低功耗 DRAM 产品。 美光生产工作预计于 2028 年启动，并持续至 2030 年之后。美光计划追加超过 10 亿美元（现汇率约合 67.07 亿元人民币）投资，扩大马纳萨斯工厂的…",
       "summary_status": "excerpt",
       "fetched_at": "2026-12-16T22:10:50Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-e6c08b8709e0bbbff6c4",
+      "title": "股票跌了氛围灯自动变绿！赛豆 AIVA ME7 首秀，豆包把整个生态塞进了座舱",
+      "published": "2026-12-16T13:56:01Z",
+      "company": "字节跳动",
+      "companies": [
+        "字节跳动"
+      ],
+      "source": "爱范儿",
+      "source_id": "ifanr",
+      "publisher_id": "ifanr",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ifanr.com/1702442",
+      "summary": "含豆量最高的车。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "summary_status": "source",
+      "fetched_at": "2026-12-18T08:09:25Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1615,7 +1932,7 @@
       "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
       "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
       "summary_status": "source",
-      "fetched_at": "2026-12-18T01:28:37Z",
+      "fetched_at": "2026-12-18T08:09:25Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1637,7 +1954,7 @@
       "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
       "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
       "summary_status": "source",
-      "fetched_at": "2026-12-18T01:28:37Z",
+      "fetched_at": "2026-12-18T08:09:25Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1857,7 +2174,7 @@
       "url": "https://openai.com/index/dynamic-weird-machine-programming",
       "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
       "summary_status": "source",
-      "fetched_at": "2026-12-18T01:28:37Z",
+      "fetched_at": "2026-12-18T08:09:25Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1879,7 +2196,7 @@
       "url": "https://openai.com/index/the-judgement-bubble",
       "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
       "summary_status": "source",
-      "fetched_at": "2026-12-18T01:28:37Z",
+      "fetched_at": "2026-12-18T08:09:25Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1989,7 +2306,7 @@
       "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
       "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
       "summary_status": "source",
-      "fetched_at": "2026-12-18T01:28:37Z",
+      "fetched_at": "2026-12-18T08:09:25Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2056,7 +2373,7 @@
       "url": "https://openai.com/index/enterprise-ai-in-2027",
       "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
       "summary_status": "source",
-      "fetched_at": "2026-12-18T01:28:37Z",
+      "fetched_at": "2026-12-18T08:09:25Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2410,7 +2727,7 @@
       "url": "https://openai.com/index/norad-tracks-santa-2026",
       "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
       "summary_status": "source",
-      "fetched_at": "2026-12-18T01:28:37Z",
+      "fetched_at": "2026-12-18T08:09:25Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2432,7 +2749,7 @@
       "url": "https://openai.com/index/meet-skydive",
       "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
       "summary_status": "source",
-      "fetched_at": "2026-12-18T01:28:37Z",
+      "fetched_at": "2026-12-18T08:09:25Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2454,7 +2771,7 @@
       "url": "https://openai.com/index/is-insurance-the-answer",
       "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
       "summary_status": "source",
-      "fetched_at": "2026-12-18T01:28:37Z",
+      "fetched_at": "2026-12-18T08:09:25Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2476,7 +2793,7 @@
       "url": "https://openai.com/index/preserving-human-understanding",
       "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
       "summary_status": "source",
-      "fetched_at": "2026-12-18T01:28:37Z",
+      "fetched_at": "2026-12-18T08:09:25Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2918,7 +3235,7 @@
       "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
       "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
       "summary_status": "source",
-      "fetched_at": "2026-12-18T01:28:37Z",
+      "fetched_at": "2026-12-18T08:09:25Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2940,7 +3257,7 @@
       "url": "https://openai.com/business/customer-stories/mixi-codex",
       "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
       "summary_status": "source",
-      "fetched_at": "2026-12-18T01:28:37Z",
+      "fetched_at": "2026-12-18T08:09:25Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2962,7 +3279,7 @@
       "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
       "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
       "summary_status": "source",
-      "fetched_at": "2026-12-18T01:28:37Z",
+      "fetched_at": "2026-12-18T08:09:25Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -3798,7 +4115,7 @@
       "url": "https://openai.com/index/introducing-gpt-6-3-astra",
       "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
       "summary_status": "source",
-      "fetched_at": "2026-12-18T01:28:37Z",
+      "fetched_at": "2026-12-18T08:09:25Z",
       "kind": "rss",
       "report_type": "report"
     },
