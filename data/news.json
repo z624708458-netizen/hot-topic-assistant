@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-20T04:53:44Z",
-  "last_success_at": "2026-12-20T04:53:44Z",
+  "updated_at": "2026-12-20T12:05:53Z",
+  "last_success_at": "2026-12-20T12:05:53Z",
   "retention_days": 7,
   "sources": [
     {
@@ -16,10 +16,10 @@
       "publisher_id": "ithome",
       "status": "ok",
       "feed_items": 60,
-      "accepted": 15,
-      "skipped": 45,
-      "last_success_at": "2026-12-20T04:53:44Z",
-      "last_attempt_at": "2026-12-20T04:53:44Z"
+      "accepted": 8,
+      "skipped": 52,
+      "last_success_at": "2026-12-20T12:05:53Z",
+      "last_attempt_at": "2026-12-20T12:05:53Z"
     },
     {
       "id": "ifanr",
@@ -35,8 +35,8 @@
       "feed_items": 20,
       "accepted": 4,
       "skipped": 16,
-      "last_success_at": "2026-12-20T04:53:44Z",
-      "last_attempt_at": "2026-12-20T04:53:44Z"
+      "last_success_at": "2026-12-20T12:05:53Z",
+      "last_attempt_at": "2026-12-20T12:05:53Z"
     },
     {
       "id": "apple",
@@ -53,8 +53,8 @@
       "feed_items": 20,
       "accepted": 0,
       "skipped": 20,
-      "last_success_at": "2026-12-20T04:53:44Z",
-      "last_attempt_at": "2026-12-20T04:53:44Z"
+      "last_success_at": "2026-12-20T12:05:53Z",
+      "last_attempt_at": "2026-12-20T12:05:53Z"
     },
     {
       "id": "openai",
@@ -71,8 +71,8 @@
       "feed_items": 1481,
       "accepted": 22,
       "skipped": 1459,
-      "last_success_at": "2026-12-20T04:53:44Z",
-      "last_attempt_at": "2026-12-20T04:53:44Z"
+      "last_success_at": "2026-12-20T12:05:53Z",
+      "last_attempt_at": "2026-12-20T12:05:53Z"
     },
     {
       "id": "geekpark",
@@ -85,10 +85,10 @@
       "publisher_id": "geekpark",
       "enabled": true,
       "status": "error",
-      "error": "HTTP Error 403: Forbidden",
+      "error": "<urlopen error timed out>",
       "accepted": 0,
       "last_success_at": "2026-12-14T06:24:05Z",
-      "last_attempt_at": "2026-12-20T04:53:44Z"
+      "last_attempt_at": "2026-12-20T12:05:53Z"
     }
   ],
   "disabled_sources": [
@@ -170,6 +170,183 @@
     }
   ],
   "news": [
+    {
+      "id": "rss-3e1ac51ec4a502e08423",
+      "title": "OpenAI 被曝面临更严苛的融资条件，贷款期限由 5 年缩短至 3 年",
+      "published": "2026-12-20T11:19:40Z",
+      "company": "OpenAI",
+      "companies": [
+        "OpenAI"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/044/808.htm",
+      "summary": "IT之家 12 月 20 日消息，当地时间 12 月 20 日，据金融时报报道，由于亏损和支出不断膨胀，OpenAI 正面临更严苛的融资条件。 OpenAI 计划到 2030 年在芯片、算力和基础设施方面投入 6,000 亿美元（IT之家注：现汇率约合 4.03 万亿元人民币）。截至 9 月底，其资产负债表上的现金及现金等价物约为 1,300 亿美元（现汇率约合 8,727.55 亿元人民币），但预计今年将亏损约 450 亿美元（现汇率约合 3,021.07 亿元人民币）。因此，该公司不得不依赖贷款方、风险投资机构和战略合作伙伴来为其增长提供资金。 据知情人士透露，那些考虑向 OpenAI 提供更多贷款的机构要求获得更优惠的条款，例如缩短融资合同期限，以便在 OpenAI 未来再次陷入财务困境时保护自身利益。 …",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-20T12:05:53Z",
+      "kind": "rss",
+      "report_type": "unconfirmed"
+    },
+    {
+      "id": "rss-5c7773b518cdf263c562",
+      "title": "微信整治账号名称信息乱象：今年处置账号近 10 万个，涉及仿冒官方机构等",
+      "published": "2026-12-20T08:20:30Z",
+      "company": "腾讯",
+      "companies": [
+        "腾讯"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/044/771.htm",
+      "summary": "IT之家 12 月 20 日消息，据“微信珊瑚安全”公众号 12 月 18 日发文，为进一步整治账号名称信息乱象，倡导创作者主动规范账号注册和认证行为，对于名称冒充、身份伪装、夹带违规信息、名称信息黑灰产等问题，平台在前期假冒仿冒账号治理工作基础上，将进一步从严处置相关违规账号和内容。 近期针对相关问题平台持续开展专项治理，今年以来，处置账号 98052 个，关闭账号 2950 个。其中账号“****** 大赛线上报名”等，涉及仿冒官方机构，使公众产生错误认知；账号“** 资讯中心”等，涉及使用具有新闻媒体属性表述，营造权威信息假象；账号“法律 **”等，涉及未经认证加注头衔，仿造权威专业形象；账号“新 ***32 点抗”等，涉及夹带违规信息，均予以清空资料信息、禁言、封号等处置。 平台提醒各位创作者，针对假冒…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-20T12:05:53Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-2fca54ef9a4fbe65c5b3",
+      "title": "谷歌财经应用登陆 iOS 平台，提供 AI 驱动的金融问答功能",
+      "published": "2026-12-20T07:06:09Z",
+      "company": "苹果",
+      "companies": [
+        "苹果"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/044/723.htm",
+      "summary": "IT之家 12 月 20 日消息，谷歌本周（12 月 17 日）宣布，谷歌财经（Google Finance）应用程序现已在全球范围登陆 iOS 平台。借助这款全新应用，用户可以更便捷地随时掌握市场动态。 IT之家了解到，这款应用可以让用户立即了解突发新闻及自选行情变化。并借助交互式图表和“关键时刻”功能，深入解析股价波动背后的原因。 同时，该应用还可创建或修改投资组合，集中查看持仓情况，数据将在网页版和移动版间无缝同步。用户还可以清晰了解资产配置、持仓集中度风险以及每日涨跌情况。 此外，用户还可以围绕金融领域提出问题，然后 AI 会生成回答并给出网页链接，深入分析市场趋势、对比不同股票，了解与自身投资组合相关的背景信息。",
+      "summary_status": "source",
+      "fetched_at": "2026-12-20T12:05:53Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-7b55d4d8fada56b75a61",
+      "title": "美国券商 Robinhood 推出智能体交易功能，支持 ChatGPT、Muse、Grok Bot 等",
+      "published": "2026-12-20T06:49:52Z",
+      "company": "OpenAI",
+      "companies": [
+        "OpenAI"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/044/716.htm",
+      "summary": "IT之家 12 月 20 日消息，美国互联网券商 Robinhood 本周（12 月 17 日）宣布在 Muse、ChatGPT 和 Grok Bot 中推出智能体交易。用户可将自己的智能体连接到 Robinhood MCP（模型上下文协议）服务器，用于研究资产、分析投资组合或支出、提议或发起交易等。 据介绍，用户只需要在移动端或桌面端 App 进入 Robinhood Muse 连接器、ChatGPT 插件或 Grok Bot 插件，然后按照提示完成操作，整个过程最快不到一分钟。 Robinhood 表示，其 MCP 交易功能的设计核心是让客户掌握控制权，IT之家附详情如下： 交易只能在专用账户中进行。该账户与客户投资组合的其他资产相互独立，智能体只能使用存入隔离账户的资金。 通过 Robinhood Mus…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-20T12:05:53Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-0a91b315e1151a6292fa",
+      "title": "华境 S 汽车全系累计交付突破 5 万台，标配华为乾崑智驾 ADS Pro",
+      "published": "2026-12-20T06:02:03Z",
+      "company": "华为",
+      "companies": [
+        "华为"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/044/710.htm",
+      "summary": "IT之家 12 月 20 日消息，华境汽车官方宣布，华境 S 汽车全系累计交付突破 5 万台。 参考IT之家此前报道，华境 S 全系标配华为乾崑智驾 ADS Pro 增强版与鸿蒙座舱。该车已于 5 月 8 日正式上市，长 5235mm / 宽 1999mm / 高 1800mm，轴距 3105mm。9 月 12 日，华境 S 宣布新增 4 款配置（主要在鸿蒙座舱方面迎来升级），全系超级置换价 14.98 万元-19.68 万元。 本月 18 日，华境 S 五座版上市。新车搭载灵犀动力 3.0 插混系统，全系标配华为乾崑智驾 ADS 5 Pro、鸿蒙座舱、华为乾崑车云和宁德时代电芯，并提供后排一键纯平功能，官方指导价 18.68 万元起、超级置换价 17.68 万元起。",
+      "summary_status": "source",
+      "fetched_at": "2026-12-20T12:05:53Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-7b65d71a873d3d15f371",
+      "title": "国产修仙游戏《黄天逆途》称获得腾讯投资：正着手扩充开发团队、官方建议玩家“按两年时间等待”",
+      "published": "2026-12-20T05:22:46Z",
+      "company": "腾讯",
+      "companies": [
+        "腾讯"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/044/708.htm",
+      "summary": "IT之家 12 月 20 日消息，国产修仙题材单机游戏《黄天逆途》开发团队望虚社今日发布公告，宣布此前曾经筹备的众筹正式取消。团队最终敲定与腾讯合作，目前已经获得腾讯投资。目前望虚社正在着手扩充团队，但不会盲目扩大规模。 对于游戏的发售时间，官方建议玩家以“两年”为预期，若能提前完成则算惊喜，若需要更长时间也希望玩家能够理解，团队将继续打磨作品，不会为了赶进度而牺牲游戏品质。 公开信息显示，《黄天逆途》是一款使用虚幻 5 引擎开发的买断制俯视角游戏，以 ARPG 玩法为主、肉鸽要素为辅。玩家将扮演“域外天魔”陆沉，在天道陨落后的神北行洲展开冒险。",
+      "summary_status": "source",
+      "fetched_at": "2026-12-20T12:05:53Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-9171eb1c19d95c557197",
+      "title": "小米 SU7 Ultra Extreme 现身北京通州亦庄经开区，消息称纽北赛道成绩明年公布",
+      "published": "2026-12-20T05:21:40Z",
+      "company": "小米",
+      "companies": [
+        "小米"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/044/707.htm",
+      "summary": "IT之家 12 月 20 日消息，博主 @尊川川 今日发文透露，小米 SU7 Ultra Extreme 现身北京通州亦庄经开区。 有网友询问该车成绩是否要明年才公布，博主回复：“是的。”外媒 Carscoops 此前报道，他们的摄影团队拍下了小米 SU7 Ultra Xtreme 的无伪装照片，该车有望在德国纽博格林赛道上创造新的电动车圈速纪录。由此来看，该车纽北赛道成绩将在明年公布。 另据IT之家 11 月 25 日报道，工信部发布了第 414 批《道路机动车辆生产企业及产品公告》新产品公示，新一代小米 SU7 Ultra 完成申报。 该车采用三电机四驱布局，前电机峰值功率 288kW，左右后电机峰值功率均为 425kW，系统综合最大功率达 1138kW，对应的最高车速为 318km/h。电池方面，车辆搭载…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-20T12:05:53Z",
+      "kind": "rss",
+      "report_type": "unconfirmed"
+    },
+    {
+      "id": "rss-22f5dd6afe17b194f9be",
+      "title": "小米汽车官宣 HyperOS 1.20 智能座舱升级，新增支付宝车载助手、支持腾讯云游戏等",
+      "published": "2026-12-20T04:43:42Z",
+      "company": "小米",
+      "companies": [
+        "小米",
+        "腾讯"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/044/703.htm",
+      "summary": "IT之家 12 月 20 日消息，本月 12 日，小米汽车官方宣布，SU7&YU7 OTA 1.20 开启全量推送。本次升级覆盖领航辅助、泊车体验、iPhone 数字钥匙、音效设置等多项功能。 小米汽车官方今日发文，补充了本次升级在智能座舱方面的更多功能细节，包括支持下载腾讯云游戏、上线支付宝车载助手等，同时汽水音乐歌词也已登陆小米天际屏。 关于 HyperOS 1.20 更新内容可以参考IT之家此前报道。数据显示，2026 年 11 月，小米汽车交付量超过 50000 台。今年第三季度，小米新能源汽车及 AI 等创新业务收入 239 亿元，季度内完成纯电、增程双系列布局。",
+      "summary_status": "source",
+      "fetched_at": "2026-12-20T12:05:53Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
     {
       "id": "rss-e253c858e16de775398e",
       "title": "再传尚界退出鸿蒙智行，华为智选车产品总监回应“确实是造谣”",
@@ -298,7 +475,7 @@
       "url": "https://www.ifanr.com/1702743",
       "summary": "数学进入了一个新纪元。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-20T04:53:44Z",
+      "fetched_at": "2026-12-20T12:05:53Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1036,7 +1213,7 @@
       "url": "https://www.ifanr.com/1702719",
       "summary": "当 AI 有了眼睛和耳朵，一块屏幕也就不再是人与 AI 交流的必需品。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-20T04:53:44Z",
+      "fetched_at": "2026-12-20T12:05:53Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1256,7 +1433,7 @@
       "url": "https://openai.com/index/human-oversight-of-ai-research",
       "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
       "summary_status": "source",
-      "fetched_at": "2026-12-20T04:53:44Z",
+      "fetched_at": "2026-12-20T12:05:53Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1300,7 +1477,7 @@
       "url": "https://www.ifanr.com/1702504",
       "summary": "与不确定性共处 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-20T04:53:44Z",
+      "fetched_at": "2026-12-20T12:05:53Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1388,7 +1565,7 @@
       "url": "https://openai.com/index/how-we-built-intelligent-ui",
       "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
       "summary_status": "source",
-      "fetched_at": "2026-12-20T04:53:44Z",
+      "fetched_at": "2026-12-20T12:05:53Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1410,7 +1587,7 @@
       "url": "https://openai.com/index/introducing-gpt-live-1-2",
       "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
       "summary_status": "source",
-      "fetched_at": "2026-12-20T04:53:44Z",
+      "fetched_at": "2026-12-20T12:05:53Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1841,7 +2018,7 @@
       "url": "https://openai.com/index/market-beyond-your-means",
       "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
       "summary_status": "source",
-      "fetched_at": "2026-12-20T04:53:44Z",
+      "fetched_at": "2026-12-20T12:05:53Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1863,7 +2040,7 @@
       "url": "https://openai.com/business/customer-stories/qodo",
       "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
       "summary_status": "source",
-      "fetched_at": "2026-12-20T04:53:44Z",
+      "fetched_at": "2026-12-20T12:05:53Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1885,7 +2062,7 @@
       "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
       "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
       "summary_status": "source",
-      "fetched_at": "2026-12-20T04:53:44Z",
+      "fetched_at": "2026-12-20T12:05:53Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1907,7 +2084,7 @@
       "url": "https://openai.com/index/faster-inference-with-etched",
       "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
       "summary_status": "source",
-      "fetched_at": "2026-12-20T04:53:44Z",
+      "fetched_at": "2026-12-20T12:05:53Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2017,7 +2194,7 @@
       "url": "https://openai.com/index/global-post-election-report",
       "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
       "summary_status": "source",
-      "fetched_at": "2026-12-20T04:53:44Z",
+      "fetched_at": "2026-12-20T12:05:53Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2620,7 +2797,7 @@
       "url": "https://openai.com/business/customer-stories/perfectted",
       "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
       "summary_status": "source",
-      "fetched_at": "2026-12-20T04:53:44Z",
+      "fetched_at": "2026-12-20T12:05:53Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2798,7 +2975,7 @@
       "url": "https://www.ifanr.com/1702442",
       "summary": "含豆量最高的车。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-20T04:53:44Z",
+      "fetched_at": "2026-12-20T12:05:53Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -3264,7 +3441,7 @@
       "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
       "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
       "summary_status": "source",
-      "fetched_at": "2026-12-20T04:53:44Z",
+      "fetched_at": "2026-12-20T12:05:53Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -3286,7 +3463,7 @@
       "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
       "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
       "summary_status": "source",
-      "fetched_at": "2026-12-20T04:53:44Z",
+      "fetched_at": "2026-12-20T12:05:53Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -3506,7 +3683,7 @@
       "url": "https://openai.com/index/dynamic-weird-machine-programming",
       "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
       "summary_status": "source",
-      "fetched_at": "2026-12-20T04:53:44Z",
+      "fetched_at": "2026-12-20T12:05:53Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -3528,7 +3705,7 @@
       "url": "https://openai.com/index/the-judgement-bubble",
       "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
       "summary_status": "source",
-      "fetched_at": "2026-12-20T04:53:44Z",
+      "fetched_at": "2026-12-20T12:05:53Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -3638,7 +3815,7 @@
       "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
       "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
       "summary_status": "source",
-      "fetched_at": "2026-12-20T04:53:44Z",
+      "fetched_at": "2026-12-20T12:05:53Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -3705,7 +3882,7 @@
       "url": "https://openai.com/index/enterprise-ai-in-2027",
       "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
       "summary_status": "source",
-      "fetched_at": "2026-12-20T04:53:44Z",
+      "fetched_at": "2026-12-20T12:05:53Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -4059,7 +4236,7 @@
       "url": "https://openai.com/index/norad-tracks-santa-2026",
       "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
       "summary_status": "source",
-      "fetched_at": "2026-12-20T04:53:44Z",
+      "fetched_at": "2026-12-20T12:05:53Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -4081,7 +4258,7 @@
       "url": "https://openai.com/index/meet-skydive",
       "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
       "summary_status": "source",
-      "fetched_at": "2026-12-20T04:53:44Z",
+      "fetched_at": "2026-12-20T12:05:53Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -4103,7 +4280,7 @@
       "url": "https://openai.com/index/is-insurance-the-answer",
       "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
       "summary_status": "source",
-      "fetched_at": "2026-12-20T04:53:44Z",
+      "fetched_at": "2026-12-20T12:05:53Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -4125,7 +4302,7 @@
       "url": "https://openai.com/index/preserving-human-understanding",
       "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
       "summary_status": "source",
-      "fetched_at": "2026-12-20T04:53:44Z",
+      "fetched_at": "2026-12-20T12:05:53Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -4567,7 +4744,7 @@
       "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
       "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
       "summary_status": "source",
-      "fetched_at": "2026-12-20T04:53:44Z",
+      "fetched_at": "2026-12-20T12:05:53Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -4589,7 +4766,7 @@
       "url": "https://openai.com/business/customer-stories/mixi-codex",
       "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
       "summary_status": "source",
-      "fetched_at": "2026-12-20T04:53:44Z",
+      "fetched_at": "2026-12-20T12:05:53Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -4611,7 +4788,7 @@
       "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
       "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
       "summary_status": "source",
-      "fetched_at": "2026-12-20T04:53:44Z",
+      "fetched_at": "2026-12-20T12:05:53Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -4680,164 +4857,6 @@
       "fetched_at": "2026-12-13T15:55:38Z",
       "kind": "rss",
       "report_type": "report"
-    },
-    {
-      "id": "rss-f0b96a97af35ac59b6cc",
-      "title": "消息称华为 Pura X Max 阔折叠手机销量突破 130 万台，定价 10,999 元起",
-      "published": "2026-12-13T10:50:22Z",
-      "company": "华为",
-      "companies": [
-        "华为"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/041/229.htm",
-      "summary": "IT之家 12 月 13 日消息，长期关注国内手机市场份额的博主 @RD观测 今日分享了华为折叠屏手机的销量情况：截至 2026 W48（IT之家注：11 月 23 日-11 月 29 日），华为 Pura X Max 约 72.49 万台、Pura X Max 典藏版约 60.99 万台。 从数据来看，华为 Pura X Max 系列大阔折叠手机的总销量已破 133 万台。值得一提的是，普通版已与典藏版拉开 11 万台的差距（典藏版的销量此前长期高于普通版，在 W40 时期，普通版完成反超）。 参考IT之家此前报道，华为 Pura X Max 已于今年 4 月 25 日 10:08 开售，全系搭载麒麟 9030 Pro 旗舰处理器、预装 HarmonyOS 系统，定价 10,999 元起。本月早些时候，该机已…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-13T15:55:38Z",
-      "kind": "rss",
-      "report_type": "unconfirmed"
-    },
-    {
-      "id": "rss-6c527fe27b92ec4a23af",
-      "title": "消息称小米 18 Fold 中折叠手机销量约 13.05 万台",
-      "published": "2026-12-13T10:49:02Z",
-      "company": "小米",
-      "companies": [
-        "小米"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/041/228.htm",
-      "summary": "IT之家 12 月 13 日消息，据长期关注国内手机市场份额的数码博主 @RD观测 透露，截至 2026 年第 48 周（11 月 23 日-11 月 29 日），小米 18 Fold 中折叠手机销量约 13.05 万台。 IT之家了解到，小米 18 Fold 中折叠手机发布于 9 月 7 日，首发玄戒 O3 芯片，配备 5.38″ 外屏 +7.58″ 内屏，并后置徕卡专业三摄，最新售价 11999 元起。 在 9 月 23 日的小米秋季新品发布会上，小米集团合伙人 / 总裁、手机部总裁、小米品牌总经理卢伟冰宣布，小米 18 Fold 中折叠手机首销零售量同比上代大折叠增长 300%。",
-      "summary_status": "source",
-      "fetched_at": "2026-12-13T15:55:38Z",
-      "kind": "rss",
-      "report_type": "unconfirmed"
-    },
-    {
-      "id": "rss-1205f878e8c6cb392e3e",
-      "title": "腾讯 WorkBuddy：教师认证奖励从 1000 积分升级至 2000 积分",
-      "published": "2026-12-13T09:07:08Z",
-      "company": "腾讯",
-      "companies": [
-        "腾讯"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/041/195.htm",
-      "summary": "IT之家 12 月 13 日消息，今年 9 月，腾讯 WorkBuddy 推出教师积分福利，通过“中国教师”小程序完成认证的各级各类学校在职教师，即可免费领取 1000 积分。 腾讯 WorkBuddy 今日宣布，即日起，认证奖励将从 1000 积分升级至 2000 积分，同时活动计划将持续至 2027 年 3 月 31 日，具体以活动页面为准。首次领取限量 100 万份，先到先得。 IT之家注意到，对于已经领过 1000 积分的老师，用原领取账号登录，进入活动页点击“立即领取”，可再领 1000 积分。不用重新认证，原积分用完或过期了也能补领。补领不占名额。 相关阅读： 《腾讯 WorkBuddy 教育公益版上线：全国教师每人每月可领 2000 积分，能连续领 1 年》 《腾讯张军：在职老师和高校大学生完成身…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-13T15:55:38Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-e3758927cc7306c76d9a",
-      "title": "仙工智能叶杨笙：具身智能不等“ChatGPT 时刻”，先把机器人放进真实场景",
-      "published": "2026-12-13T08:51:38Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/041/190.htm",
-      "summary": "IT之家 12 月 13 日消息，在 GEIA 中国具身智能与人形机器人创新周上，仙工智能联合创始人叶杨笙在具身智能模型与数据论坛，发表主题演讲《加速场景部署，不再等待具身智能的 ChatGPT 时刻》。 IT之家注：“ChatGPT 时刻”原指 2022 年 11 月底 ChatGPT 发布后带来的爆发式突破，如今常用来比喻某个 AI 细分赛道从技术探索跨入规模化应用的关键拐点。 据介绍，过去几年，行业一直在期待具身智能迎来自己的 ChatGPT 时刻。随着通用大模型在视觉理解、空间推理和长程任务规划等方面不断突破，这一时刻似乎正在临近。 叶杨笙表示，不必等待具身智能的“ChatGPT 时刻”，关键是把模型能力变成真实作业能力；模型越强，越要打通底层控制、现场响应与长程规划。按其判断，具身智能竞争不只在模型，…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-13T15:55:38Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-202e3b288a07ff80850d",
-      "title": "马斯克：手动驾驶燃油车就像骑马时用翻盖手机，自动驾驶电动汽车将承担约 100% 行驶里程",
-      "published": "2026-12-13T07:29:42Z",
-      "company": "人物热点",
-      "companies": [
-        "人物热点"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [
-        "马斯克"
-      ],
-      "associated_companies": [
-        "特斯拉"
-      ],
-      "company_match_basis": "person_affiliation",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/041/173.htm",
-      "summary": "IT之家 12 月 13 日消息，特斯拉 CEO 埃隆・马斯克今日在 X 平台回应一位博主关于 Cybercab 的帖子时表示，手动驾驶燃油车就像骑马时用翻盖手机，完全自动驾驶的电动汽车将承担约 100% 的行驶里程。 该博主在 X 发帖称，Cybercab 将让拥有私家车这件事显得很不划算，无需车贷、保险、加油、找车位与维保，每天花在开车上的一小时将变成自由时间，安全性约为人类驾驶员的十倍。 马斯克回应称：“正如我多年前所说，手动驾驶燃油车就像骑马时用翻盖手机。完全自动驾驶的电动汽车将承担约 100% 的行驶里程。显然如此。” IT之家注意到，马斯克在特斯拉 2019 年度股东大会上首次提出这一比喻，称未来购买没有自动驾驶能力的燃油汽车，就像是今天有人骑马并使用翻盖手机。 2025 年 12 月 17 日，马…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-13T15:55:38Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-407d5dc8f9c38686d42a",
-      "title": "软通动力联合华为发布首个基于 MindAgent 的智能体一体机",
-      "published": "2026-12-13T07:25:42Z",
-      "company": "华为",
-      "companies": [
-        "华为"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/041/172.htm",
-      "summary": "IT之家 12 月 13 日消息，2026 昇腾开源软件大会昨日（12 日）召开。软通动力联合华为发布首个基于 MindAgent 的智能体一体机 —— 软通动力智能体一体机。 ▲ 华为边缘计算和一体机开发部长张俊怡（右）、软通动力副总裁于涛（左） IT之家注：MindAgent 是华为推出的企业级 Agent 使能套件，基于 JiuwenAgentOS 构建。 华为称 MindAgent 把通用能力提前做好，企业和伙伴无需耗费大量时间精力投入重复建设，只需围绕真实业务流程做定制、对接和验证，就能快速赋能业务，实现 AI 提效落地。 软通动力宣称，该一体机并非仅仅是一台“装了大模型”的智算服务器，而是一个可直接上岗的智能体运行环境。据介绍，软通动力智能体一体机构成如下： 基础设施层：软通华方基于昇腾 950 系…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-13T15:55:38Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-fdda9dfe9b0676dcbb77",
-      "title": "消息称小米 5C 充电桩已开启站点实装，现场照曝光",
-      "published": "2026-12-13T07:24:39Z",
-      "company": "小米",
-      "companies": [
-        "小米"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/041/171.htm",
-      "summary": "IT之家 12 月 13 日消息，今年 11 月底，博主 @神店通缉令 发文透露，小米要自己建 5C 充电桩。博主还曝光了小米 5C 充电桩的工厂实物图。从图片来看，小米 5C 充电桩采用白色机身 + 柱体设计，正面印有小米的品牌标识，同时标注了“5C”和“800A”字样。 据网友“皮皮虾谈恋爱”分享，小米 5C 充电桩已开启站点实装。该网友还透露了实物情况： 看了一下就是把以前这个位置两个特来电的桩换了一下而已，铭牌也还是特来电。 据IT之家此前报道，早在 2024 年 3 月的小米汽车上市发布会上，小米创办人、董事长兼 CEO 雷军就表示要建设小米超级充电站，采用 600kW 液冷超充方案，首批规划城市包括北京、上海和杭州（逐步建设）。 同年 8 月，在直播活动中，小米创始人、董事长兼 CEO 雷军表示，虽…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-13T15:55:38Z",
-      "kind": "rss",
-      "report_type": "unconfirmed"
     }
   ],
   "collection_status": "partial"
