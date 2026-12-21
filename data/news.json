@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-20T21:31:43Z",
-  "last_success_at": "2026-12-20T21:31:43Z",
+  "updated_at": "2026-12-21T01:13:55Z",
+  "last_success_at": "2026-12-21T01:13:55Z",
   "retention_days": 7,
   "sources": [
     {
@@ -16,10 +16,10 @@
       "publisher_id": "ithome",
       "status": "ok",
       "feed_items": 60,
-      "accepted": 5,
-      "skipped": 55,
-      "last_success_at": "2026-12-20T21:31:43Z",
-      "last_attempt_at": "2026-12-20T21:31:43Z"
+      "accepted": 8,
+      "skipped": 52,
+      "last_success_at": "2026-12-21T01:13:55Z",
+      "last_attempt_at": "2026-12-21T01:13:55Z"
     },
     {
       "id": "ifanr",
@@ -33,10 +33,10 @@
       "publisher_id": "ifanr",
       "status": "ok",
       "feed_items": 20,
-      "accepted": 4,
-      "skipped": 16,
-      "last_success_at": "2026-12-20T21:31:43Z",
-      "last_attempt_at": "2026-12-20T21:31:43Z"
+      "accepted": 3,
+      "skipped": 17,
+      "last_success_at": "2026-12-21T01:13:55Z",
+      "last_attempt_at": "2026-12-21T01:13:55Z"
     },
     {
       "id": "apple",
@@ -53,8 +53,8 @@
       "feed_items": 20,
       "accepted": 0,
       "skipped": 20,
-      "last_success_at": "2026-12-20T21:31:43Z",
-      "last_attempt_at": "2026-12-20T21:31:43Z"
+      "last_success_at": "2026-12-21T01:13:55Z",
+      "last_attempt_at": "2026-12-21T01:13:55Z"
     },
     {
       "id": "openai",
@@ -69,10 +69,10 @@
       "publisher_id": "openai",
       "status": "ok",
       "feed_items": 1481,
-      "accepted": 22,
-      "skipped": 1459,
-      "last_success_at": "2026-12-20T21:31:43Z",
-      "last_attempt_at": "2026-12-20T21:31:43Z"
+      "accepted": 19,
+      "skipped": 1462,
+      "last_success_at": "2026-12-21T01:13:55Z",
+      "last_attempt_at": "2026-12-21T01:13:55Z"
     },
     {
       "id": "geekpark",
@@ -88,7 +88,7 @@
       "error": "HTTP Error 403: Forbidden",
       "accepted": 0,
       "last_success_at": "2026-12-14T06:24:05Z",
-      "last_attempt_at": "2026-12-20T21:31:43Z"
+      "last_attempt_at": "2026-12-21T01:13:55Z"
     }
   ],
   "disabled_sources": [
@@ -171,6 +171,98 @@
   ],
   "news": [
     {
+      "id": "rss-4e001cf478f541c909d5",
+      "title": "马斯克解释 Grok Bot 如何利用用户数据：重在收集失败案例",
+      "published": "2026-12-21T00:21:55Z",
+      "company": "人物热点",
+      "companies": [
+        "人物热点"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [
+        "马斯克"
+      ],
+      "associated_companies": [
+        "特斯拉"
+      ],
+      "company_match_basis": "person_affiliation",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/044/865.htm",
+      "summary": "IT之家 12 月 21 日消息，当地时间 12 月 20 日，埃隆 · 马斯克（Elon Musk）在社交平台 X 上发文，进一步解释了 AI 智能体 Grok Bot 利用用户数据进行训练的目的。他表示，开发团队最需要的是 Grok Bot 犯错或未能完成任务的案例，以便找出问题并加以修复。 IT之家注意到，马斯克将这一过程与特斯拉的 FSD 系统作了类比。他写道：“我们不需要再收集 100 万个 AI 或超级智能（SI）能够全部处理正确的简单案例。” 在他看来，要让 Grok Bot 变得更好，关键在于弄清楚它在哪些情况下会出错，以及为什么没能完成用户交代的任务。 特斯拉此前披露，其 FSD 系统会利用庞大车队积累的真实道路行驶数据，筛选出罕见且复杂的驾驶场景进行针对性训练，例如超车时旁边车辆突然打开车门…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-21T01:13:55Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-ea41ebfce0f40b5d6d43",
+      "title": "nxnative 让 Switch 游戏在苹果 Mac 上原生运行，已有 68 款 Switch 2 游戏完成测试",
+      "published": "2026-12-21T00:05:11Z",
+      "company": "苹果",
+      "companies": [
+        "苹果"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/044/863.htm",
+      "summary": "IT之家 12 月 21 日消息，今年 10 月，一款名为 nxnative 的开源项目问世，可以让任天堂 Switch 游戏在苹果自研芯片上原生运行，无需模拟 Switch 的 CPU。 IT之家注意到，据社区维护的兼容性追踪网站显示，该项目目前已测试 684 款游戏，涵盖两代任天堂 Switch 主机。其 GitHub 代码仓库列出了 68 款已在 Mac 上进行测试的 Switch 2 游戏。 其中就包括《马力欧卡丁车世界》。在一台搭载 M6 芯片、配备 16GB 内存的 Mac 上，该游戏在蘑菇杯首场比赛中的帧率达到了 60fps。 较早推出的苹果芯片似乎也能应付部分任天堂新作。在多轮每次持续 5 分钟的测试中，《咚奇刚蕉力全开》在 M4 Pro 芯片上能够以 60fps 运行，仅在画面较为复杂的场景中…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-21T01:13:55Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-425e319d4ba55158c523",
+      "title": "烧几万美元 Token 就能写出华为鸿蒙系统？李楠放话后“认错”，改口费用需要大约 221 万美元",
+      "published": "2026-12-21T00:03:04Z",
+      "company": "华为",
+      "companies": [
+        "华为"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/044/861.htm",
+      "summary": "IT之家 12 月 21 日消息，本月 18 日，Angry Miao 创始人、前魅族科技 CMO 李楠在微博放话，称现今自己烧个几万美金的 Token 就能写出鸿蒙系统。他认为：“模型，已经吞噬了软件。鸿蒙的研发投入，其实就是前几年技术人员的福利吧。鸿蒙的价值还是在华为的手机还能卖。” 李楠还指出，写个 OS 不难，但是软件工程和生态建设存在巨大挑战。他以阿里云 OS 为例，认为当年该系统的研发投入并不小，但在生态建设上的投入相对不足。 IT之家注意到，12 月 20 日凌晨，李楠“认错”并改口：“我说几万美金可以重写鸿蒙这事情，我错了…… 这数字其实破绽很大，是我纯拍脑袋蒙的。”他称，自己让 Gemini 根据开源鸿蒙的代码量算了一下重写系统的费用，得到的答案大概是 221 万美元（IT之家注：现汇率约合 …",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-21T01:13:55Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-c82fce4c2ab1136f198a",
+      "title": "苹果再向监管低头：明年 iOS 将在日本市场向第三方配件开放通知回复、近距离配对等功能",
+      "published": "2026-12-20T23:21:07Z",
+      "company": "苹果",
+      "companies": [
+        "苹果"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/044/850.htm",
+      "summary": "IT之家 12 月 21 日消息，据外媒 9to5Mac 报道，苹果正在扩大 iOS 系统对第三方智能穿戴设备的支持范围，计划于 2027 年在日本开放通知回复、近距离配对和 Wi-Fi 凭证共享等功能，让其他厂商的智能手表及配件也能使用此前主要面向苹果自家设备开放的系统能力。 苹果此前多次因平台开放程度问题与监管机构发生争议，其中欧盟曾要求苹果开放 iOS 系统，以改善第三方配件的兼容性。日本公平交易委员会（JFTC）也通过监管措施，推动苹果调整相关软件政策。 2025 年 7 月，日本公平交易委员会制定相关框架，要求苹果允许第三方应用商店进入 iOS 平台，同时推动苹果向第三方厂商开放更多硬件及操作系统功能。相关要求随后纳入《移动软件竞争法》（MSCA）。 日本公平交易委员会于 12 月正式发布 MSCA …",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-21T01:13:55Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
       "id": "rss-ffe35b66deac6d765840",
       "title": "新款小米 SU7 Ultra 动力信息曝光：最大续航 630km，综合功率 1138kW",
       "published": "2026-12-20T15:02:51Z",
@@ -188,7 +280,7 @@
       "url": "https://www.ithome.com/1/044/838.htm",
       "summary": "IT之家 12 月 20 日消息，工信部 12 月 16 日公布减免车辆购置税的新能源汽车车型目录（第三十八批），其中出现了新款小米 SU7 Ultra 的身影。 目录显示该车型搭载了 93.7kWh 电池包，纯电续航申报了 475km、506km、530km、555km、616km、630km 多个版本，整车整备质量 2380kg 或 2375kg。 在此之前，该车已经出现在工信部发布第 414 批《道路机动车辆生产企业及产品公告》新产品公示。车长区间为 5086mm - 5315mm，车宽为 1970mm 或 2014mm，车高为 1465mm 或 1509mm，轴距固定为 3000mm。 IT之家注意到，该车采用三电机四驱布局，前电机峰值功率 288kW，左右后电机峰值功率均为 425kW，系统综合最大功…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-20T21:31:43Z",
+      "fetched_at": "2026-12-21T01:13:55Z",
       "kind": "rss",
       "report_type": "unconfirmed"
     },
@@ -210,7 +302,7 @@
       "url": "https://www.ithome.com/1/044/816.htm",
       "summary": "华为 Pura X View 阔直板手机官方定价 5999 元起，京东自营预售支持 500 元国补，实付 5499 元起 + 12 期免息。 今日京东全颜色、全容量大补货，大部分地区支持次日达： 京东 HUAWEI Pura X View12GB+512GB6999 元直达链接京东 HUAWEI Pura X View12GB+256GB 零度白国补后 5499 元直达链接 目前仅限 12GB+256GB 支持国补，其他版本暂不支持。 京东 HUAWEI Pura X View12GB+512GB6999 元直达链接",
       "summary_status": "source",
-      "fetched_at": "2026-12-20T21:31:43Z",
+      "fetched_at": "2026-12-21T01:13:55Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -232,7 +324,7 @@
       "url": "https://www.ithome.com/1/044/814.htm",
       "summary": "IT之家 12 月 20 日消息，据微博博主“熊猫很秃然” 12 月 18 日发帖爆料，国内厂商小米将是下一个搭载 3D 人脸识别的厂商；博主同时称，首款机型不属于小米数字系列。 爆料细节方面，在回复网友“明年能见到吗”的提问时，博主回复“可以”；在另一则回复中表示“我只知道第一款不是数字系列”。至于新机归属哪条产品线、3D 人脸采用屏下方案还是可见传感器，以及相关技术规格，博主均未披露。 IT之家注意到，小米此前采用 3D 结构光方案的机型为 2018 年推出的小米 8 透明探索版，该机采用编码结构光方案，是首款支持 Face ID 人脸解锁的安卓手机，此后小米旗舰机型未延续该方案。当时报道另称，OVM（OPPO、vivo、小米）在 2027-2028 年节点可能有机型搭载 3D 人脸识别，目前尚无确定机型。…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-20T21:31:43Z",
+      "fetched_at": "2026-12-21T01:13:55Z",
       "kind": "rss",
       "report_type": "unconfirmed"
     },
@@ -254,7 +346,7 @@
       "url": "https://www.ithome.com/1/044/808.htm",
       "summary": "IT之家 12 月 20 日消息，当地时间 12 月 20 日，据金融时报报道，由于亏损和支出不断膨胀，OpenAI 正面临更严苛的融资条件。 OpenAI 计划到 2030 年在芯片、算力和基础设施方面投入 6,000 亿美元（IT之家注：现汇率约合 4.03 万亿元人民币）。截至 9 月底，其资产负债表上的现金及现金等价物约为 1,300 亿美元（现汇率约合 8,727.55 亿元人民币），但预计今年将亏损约 450 亿美元（现汇率约合 3,021.07 亿元人民币）。因此，该公司不得不依赖贷款方、风险投资机构和战略合作伙伴来为其增长提供资金。 据知情人士透露，那些考虑向 OpenAI 提供更多贷款的机构要求获得更优惠的条款，例如缩短融资合同期限，以便在 OpenAI 未来再次陷入财务困境时保护自身利益。 …",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-20T21:31:43Z",
+      "fetched_at": "2026-12-21T01:13:55Z",
       "kind": "rss",
       "report_type": "unconfirmed"
     },
@@ -541,7 +633,7 @@
       "url": "https://www.ifanr.com/1702743",
       "summary": "数学进入了一个新纪元。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-20T21:31:43Z",
+      "fetched_at": "2026-12-21T01:13:55Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1279,7 +1371,7 @@
       "url": "https://www.ifanr.com/1702719",
       "summary": "当 AI 有了眼睛和耳朵，一块屏幕也就不再是人与 AI 交流的必需品。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-20T21:31:43Z",
+      "fetched_at": "2026-12-21T01:13:55Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1499,7 +1591,7 @@
       "url": "https://openai.com/index/human-oversight-of-ai-research",
       "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
       "summary_status": "source",
-      "fetched_at": "2026-12-20T21:31:43Z",
+      "fetched_at": "2026-12-21T01:13:55Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1543,7 +1635,7 @@
       "url": "https://www.ifanr.com/1702504",
       "summary": "与不确定性共处 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-20T21:31:43Z",
+      "fetched_at": "2026-12-21T01:13:55Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1631,7 +1723,7 @@
       "url": "https://openai.com/index/how-we-built-intelligent-ui",
       "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
       "summary_status": "source",
-      "fetched_at": "2026-12-20T21:31:43Z",
+      "fetched_at": "2026-12-21T01:13:55Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1653,7 +1745,7 @@
       "url": "https://openai.com/index/introducing-gpt-live-1-2",
       "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
       "summary_status": "source",
-      "fetched_at": "2026-12-20T21:31:43Z",
+      "fetched_at": "2026-12-21T01:13:55Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2084,7 +2176,7 @@
       "url": "https://openai.com/index/market-beyond-your-means",
       "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
       "summary_status": "source",
-      "fetched_at": "2026-12-20T21:31:43Z",
+      "fetched_at": "2026-12-21T01:13:55Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2106,7 +2198,7 @@
       "url": "https://openai.com/business/customer-stories/qodo",
       "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
       "summary_status": "source",
-      "fetched_at": "2026-12-20T21:31:43Z",
+      "fetched_at": "2026-12-21T01:13:55Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2128,7 +2220,7 @@
       "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
       "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
       "summary_status": "source",
-      "fetched_at": "2026-12-20T21:31:43Z",
+      "fetched_at": "2026-12-21T01:13:55Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2150,7 +2242,7 @@
       "url": "https://openai.com/index/faster-inference-with-etched",
       "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
       "summary_status": "source",
-      "fetched_at": "2026-12-20T21:31:43Z",
+      "fetched_at": "2026-12-21T01:13:55Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2260,7 +2352,7 @@
       "url": "https://openai.com/index/global-post-election-report",
       "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
       "summary_status": "source",
-      "fetched_at": "2026-12-20T21:31:43Z",
+      "fetched_at": "2026-12-21T01:13:55Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2863,7 +2955,7 @@
       "url": "https://openai.com/business/customer-stories/perfectted",
       "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
       "summary_status": "source",
-      "fetched_at": "2026-12-20T21:31:43Z",
+      "fetched_at": "2026-12-21T01:13:55Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -3507,7 +3599,7 @@
       "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
       "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
       "summary_status": "source",
-      "fetched_at": "2026-12-20T21:31:43Z",
+      "fetched_at": "2026-12-21T01:13:55Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -3529,7 +3621,7 @@
       "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
       "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
       "summary_status": "source",
-      "fetched_at": "2026-12-20T21:31:43Z",
+      "fetched_at": "2026-12-21T01:13:55Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -3749,7 +3841,7 @@
       "url": "https://openai.com/index/dynamic-weird-machine-programming",
       "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
       "summary_status": "source",
-      "fetched_at": "2026-12-20T21:31:43Z",
+      "fetched_at": "2026-12-21T01:13:55Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -3771,7 +3863,7 @@
       "url": "https://openai.com/index/the-judgement-bubble",
       "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
       "summary_status": "source",
-      "fetched_at": "2026-12-20T21:31:43Z",
+      "fetched_at": "2026-12-21T01:13:55Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -3881,7 +3973,7 @@
       "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
       "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
       "summary_status": "source",
-      "fetched_at": "2026-12-20T21:31:43Z",
+      "fetched_at": "2026-12-21T01:13:55Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -3948,7 +4040,7 @@
       "url": "https://openai.com/index/enterprise-ai-in-2027",
       "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
       "summary_status": "source",
-      "fetched_at": "2026-12-20T21:31:43Z",
+      "fetched_at": "2026-12-21T01:13:55Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -4302,7 +4394,7 @@
       "url": "https://openai.com/index/norad-tracks-santa-2026",
       "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
       "summary_status": "source",
-      "fetched_at": "2026-12-20T21:31:43Z",
+      "fetched_at": "2026-12-21T01:13:55Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -4324,7 +4416,7 @@
       "url": "https://openai.com/index/meet-skydive",
       "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
       "summary_status": "source",
-      "fetched_at": "2026-12-20T21:31:43Z",
+      "fetched_at": "2026-12-21T01:13:55Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -4346,7 +4438,7 @@
       "url": "https://openai.com/index/is-insurance-the-answer",
       "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
       "summary_status": "source",
-      "fetched_at": "2026-12-20T21:31:43Z",
+      "fetched_at": "2026-12-21T01:13:55Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -4368,7 +4460,7 @@
       "url": "https://openai.com/index/preserving-human-understanding",
       "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
       "summary_status": "source",
-      "fetched_at": "2026-12-20T21:31:43Z",
+      "fetched_at": "2026-12-21T01:13:55Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -4701,160 +4793,6 @@
       "summary": "IT之家 12 月 14 日消息，腾讯魔方工作室旗下 3D 格斗竞技游戏《异人之下》现已开启预下载，支持 PC、安卓、苹果 iOS、鸿蒙系统多端游玩，全平台数据互通。游戏将于 12 月 17 日 08:00 正式开服，开服时间可能提前或延后，请以实际情况为准。 公开信息显示，本作改编自现象级国漫 IP《一人之下》。游戏以原著故事为背景，将中国传统武学中变幻无穷的“动”，与传统哲学思想的“静”相结合。官方宣称本作可提供纯粹极致的 3D 格斗竞技体验，拥有武术道法与民间术数为根源的招数技能，为玩家带来“沉浸式、全网独家”的角色故事。 IT之家注：《一人之下》（原名《异人》）是米二创作的网络漫画，于 2016 年 7 月动画化，之后约每一两年更新一季。改编动画由日本 Pandanium 公司制作，第二季的动画制作更换…",
       "summary_status": "excerpt",
       "fetched_at": "2026-12-14T06:24:05Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-057ecbc090736fe824da",
-      "title": "特斯拉手机车钥匙新增防盗功能：手机静止时车辆无法启动",
-      "published": "2026-12-14T01:04:46Z",
-      "company": "特斯拉",
-      "companies": [
-        "特斯拉"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/041/301.htm",
-      "summary": "IT之家 12 月 14 日消息，特斯拉悄然为手机车钥匙新增了一项防盗功能：如果你的手机在一段时间内没有移动过，你的特斯拉将无法启动。 用户 @BLKMDL3 将一部备用 iPhone 遗落在他的 Model 3 中后发现了这项功能。他在 X（原推特）上表示，车子“无法启动，因为它检测到手机处于静止状态”。屏幕上弹出了“检测到手机钥匙处于静止状态”的提示，并要求他操作手机钥匙以启动车辆。 据IT之家了解，这项功能其实并不是为了防范手机被遗忘在车内。手机钥匙的原理是，当你拿着手机靠近并拉动车门把手时，车辆会自动解锁，但这在以下两种情况下可能会引发问题。 第一种是中继攻击。窃贼将一个设备放在你的手机附近，另一个设备放在车旁，这两个设备会来回传递蓝牙信号，从而让汽车误以为你就站在车旁边。2022 年，NCC Grou…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-14T06:24:05Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-1678edee797a30e954b0",
-      "title": "苹果生态下的游戏体验如何炼成？IT之家现场体验",
-      "published": "2026-12-14T00:47:26Z",
-      "company": "苹果",
-      "companies": [
-        "苹果"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/041/297.htm",
-      "summary": "IT之家 12 月 14 日消息，近日，苹果面向IT之家等国内媒体介绍了目前苹果生态中的游戏体验是“如何炼成的”，即他们是怎样通过硬件、软件、开发者工具与服务的深度整合，为玩家带来更加精彩的游戏体验？如果你是一名热爱游戏的苹果用户，相信会对这些讲解比较感兴趣。 简单来说，依托硬件、软件、开发者工具与服务的整合，苹果正在将 iPhone、iPad、Mac 等多条产品线纳入统一的游戏体验体系，从性能底层到感知细节，从开发端到用户端完成全链路优化，由此形成一套自上而下的协同方案，带来跨设备的一致游戏体验。 这么说可能有些模糊和笼统，下面我们不妨跟着苹果的介绍具体来看看。 从 iPhone 到 iPad，性能和连接体验 在 iPhone 与 iPad 产品线中，Apple Silicon 构成了游戏体验的性能基石。最新…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-14T06:24:05Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-34d43c2e4ddf4d7986d6",
-      "title": "特斯拉 FSD 落地南美四国，全球覆盖增至 23 国",
-      "published": "2026-12-14T00:43:24Z",
-      "company": "特斯拉",
-      "companies": [
-        "特斯拉"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/041/295.htm",
-      "summary": "IT之家 12 月 14 日消息，特斯拉已确认，将把 FSD 扩展至另外四个国家，阿根廷、智利、哥伦比亚和乌拉圭现已加入 FSD 可用市场的官方名单。这也是特斯拉在墨西哥推出 FSD 近两年后，首次在南美洲的四个国家开放该功能。 当地时间 12 月 10 日，特斯拉拉美地区官方账号宣布，该地区的员工现已可以使用 FSD v14 版本。次日，特斯拉正式宣布 FSD 将在这四个市场上线。 虽然特斯拉已宣布 FSD 即将登陆这四个国家，但目前尚未开始正式推送。当该功能可用时，预计搭载的版本将是 FSD v14（很可能是 v14.3.13），而不是目前在北美地区开始推送的最新 v15 版本。 此外，与北美以外的大多数市场一样，预计该功能将仅支持搭载 HW4 硬件的车辆。 IT之家注意到，随着这四个国家的加入，FSD 目…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-14T06:24:05Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-e430dd9706a0258179da",
-      "title": "专挑 iPhone 用户下手！虚假车辆召回诈骗在全国多地高发，有人被骗超 100 万元",
-      "published": "2026-12-14T00:34:21Z",
-      "company": "苹果",
-      "companies": [
-        "苹果"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/041/293.htm",
-      "summary": "IT之家 12 月 14 日消息，据公安部刑侦局披露，近期，冒充车企的“虚假车辆召回”诈骗在全国多地高发，而骗子专门盯上了苹果 iPhone 用户，甚至有人被骗超 100 万元。为什么专盯苹果手机？因为 iMessage 走流量、免费、境外号码也能发，骗子批量注册苹果 ID，就能全国撒网。 ▲ 图源：公安部刑侦局 据称，短信信息不仅有车主的姓名、车牌号、车型，还声称车主的汽车气囊有安全隐患，不召回就取消质保，出了事后果自负，要求两小时内联系客服，附一份盖着大红章的“官方召回文件”。 为取得车主信任，消息还会附上带红章的假召回文件，链接指向的页面也仿照车企官网制作，输入车牌后甚至能显示与实际相符的车辆信息。 ▲ 诈骗信息 冒充客服的不法分子随后会给出两种选择，一种是去外地 4S 店维修，另一种是在线办理、领取 2…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-14T06:24:05Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-cf43bdf1328935a67eb6",
-      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-      "published": "2026-12-14T00:00:00Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "OpenAI 官方新闻",
-      "source_id": "openai",
-      "publisher_id": "openai",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "official_source",
-      "source_type": "official_rss",
-      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
-      "summary_status": "source",
-      "fetched_at": "2026-12-20T21:31:43Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-be7dd943d58146611d41",
-      "title": "How teams across MIXI build software with Codex",
-      "published": "2026-12-14T00:00:00Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "OpenAI 官方新闻",
-      "source_id": "openai",
-      "publisher_id": "openai",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "official_source",
-      "source_type": "official_rss",
-      "url": "https://openai.com/business/customer-stories/mixi-codex",
-      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
-      "summary_status": "source",
-      "fetched_at": "2026-12-20T21:31:43Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-5410625b4f9dcddccce5",
-      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-      "published": "2026-12-14T00:00:00Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "OpenAI 官方新闻",
-      "source_id": "openai",
-      "publisher_id": "openai",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "official_source",
-      "source_type": "official_rss",
-      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
-      "summary_status": "source",
-      "fetched_at": "2026-12-20T21:31:43Z",
       "kind": "rss",
       "report_type": "report"
     }
