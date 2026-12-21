@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-21T01:13:55Z",
-  "last_success_at": "2026-12-21T01:13:55Z",
+  "updated_at": "2026-12-21T08:49:19Z",
+  "last_success_at": "2026-12-21T08:49:19Z",
   "retention_days": 7,
   "sources": [
     {
@@ -16,10 +16,10 @@
       "publisher_id": "ithome",
       "status": "ok",
       "feed_items": 60,
-      "accepted": 8,
-      "skipped": 52,
-      "last_success_at": "2026-12-21T01:13:55Z",
-      "last_attempt_at": "2026-12-21T01:13:55Z"
+      "accepted": 12,
+      "skipped": 48,
+      "last_success_at": "2026-12-21T08:49:19Z",
+      "last_attempt_at": "2026-12-21T08:49:19Z"
     },
     {
       "id": "ifanr",
@@ -35,8 +35,8 @@
       "feed_items": 20,
       "accepted": 3,
       "skipped": 17,
-      "last_success_at": "2026-12-21T01:13:55Z",
-      "last_attempt_at": "2026-12-21T01:13:55Z"
+      "last_success_at": "2026-12-21T08:49:19Z",
+      "last_attempt_at": "2026-12-21T08:49:19Z"
     },
     {
       "id": "apple",
@@ -53,8 +53,8 @@
       "feed_items": 20,
       "accepted": 0,
       "skipped": 20,
-      "last_success_at": "2026-12-21T01:13:55Z",
-      "last_attempt_at": "2026-12-21T01:13:55Z"
+      "last_success_at": "2026-12-21T08:49:19Z",
+      "last_attempt_at": "2026-12-21T08:49:19Z"
     },
     {
       "id": "openai",
@@ -71,8 +71,8 @@
       "feed_items": 1481,
       "accepted": 19,
       "skipped": 1462,
-      "last_success_at": "2026-12-21T01:13:55Z",
-      "last_attempt_at": "2026-12-21T01:13:55Z"
+      "last_success_at": "2026-12-21T08:49:19Z",
+      "last_attempt_at": "2026-12-21T08:49:19Z"
     },
     {
       "id": "geekpark",
@@ -88,7 +88,7 @@
       "error": "HTTP Error 403: Forbidden",
       "accepted": 0,
       "last_success_at": "2026-12-14T06:24:05Z",
-      "last_attempt_at": "2026-12-21T01:13:55Z"
+      "last_attempt_at": "2026-12-21T08:49:19Z"
     }
   ],
   "disabled_sources": [
@@ -170,6 +170,272 @@
     }
   ],
   "news": [
+    {
+      "id": "rss-cf0003bf3fc1d6234f5f",
+      "title": "ChatGPT 订阅忠诚计划曝光，取消将失去奖励",
+      "published": "2026-12-21T08:06:49Z",
+      "company": "OpenAI",
+      "companies": [
+        "OpenAI"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/045/165.htm",
+      "summary": "IT之家 12 月 21 日消息，当地时间 12 月 20 日，据 TestingCatalog 报道，OpenAI 正在开发一项名为“Persimmon”的 ChatGPT 用户忠诚度计划。 IT之家获悉，该计划面向符合条件的个人 Plus 和 Pro 订阅用户，当用户达到订阅里程碑（包括完成付费续订）时，即可获得奖励积分。目前，该计划的具体推出时间和适用账户范围尚未确定。 报道称，这一计划在“取消订阅”流程中体现得尤为明显：ChatGPT 会展示即将到来的奖励，以此鼓励用户继续订阅。 预览界面显示，该弹窗展示了三个以 ChatGPT Dots 风格设计的“沉睡云朵”吉祥物，分别对应不同的里程碑节点，提示用户继续订阅即可获得更丰厚的奖励，并提供“继续使用 Plus”和“继续取消订阅”选项。 ▲ 图中日期仅为示…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-21T08:49:19Z",
+      "kind": "rss",
+      "report_type": "unconfirmed"
+    },
+    {
+      "id": "rss-dadf81bc176840d2e7bd",
+      "title": "首款“纯血豆包车型”来了：赛力斯赛豆科技 AIVA ME7 开启预订，预售价 25-35 万元",
+      "published": "2026-12-21T07:53:40Z",
+      "company": "字节跳动",
+      "companies": [
+        "字节跳动"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/045/159.htm",
+      "summary": "IT之家 12 月 21 日消息，在今天进行的“AIVA 生命进化日”活动中，“纯血豆包车型”赛力斯赛豆科技 AIVA ME7 开启预订，该车是赛豆科技（重庆市沙坪坝区与赛力斯共同投资）旗下首款量产车型，预售价格区间 25 万元-35 万元，12 月展车将到店。 外观方面，该车采用流线型设计，风阻系数为 0.242，为了兼顾行驶稳定性与操控表现，车辆标配了 275mm 宽度的后轮，并提供了 305mm 宽度的后轮作为选装配置。 座舱方面，该车舱内有效长度达到 3339mm，轴长比为 61%，针对前排乘客的日常使用需求，车辆还设计了前排升舱功能，具备 480mm 的行程调节，可以进一步拓展前排的活动与休息空间。 官方强调，该车配备了 AI 自适应舒憩座椅，能够根据乘客的情绪和状态进行适应性调整，例如通过语音指令“…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-21T08:49:19Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-abccbda1640fc9435201",
+      "title": "“纯血豆包汽车”AIVA ME7 官宣座舱拥有游戏专属位，可放下 PS5 游戏机和手柄配件",
+      "published": "2026-12-21T07:49:39Z",
+      "company": "字节跳动",
+      "companies": [
+        "字节跳动"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/045/157.htm",
+      "summary": "IT之家 12 月 21 日消息，在今天的“AIVA ME7 ⽣命进化⽇”上，首款“纯血豆包汽车”AIVA ME7 正式亮相。 据介绍，该车首搭豆包座舱助手双擎版，新增端侧 AI 引擎，支持与云端协同工作，并会持续记住用户的偏好与习惯。同时，该车还带来了“豆姐”（拥有全身形象的豆包）。 IT之家注意到，该车还拥有游戏专属位。简单来说，AIVA ME7 车内拥有专属空间，可以放入 PS5 游戏机和手柄配件。官方演示视频显示，该车拥有后排娱乐屏，并支持边玩边问豆包游戏攻略等功能。 根据介绍，AIVA ME7 的后排娱乐屏支持 120Hz 高刷新和低蓝光显示，独创六向自由调节，宣传用户坐哪，哪就是最佳观影位，还可以跟豆包搭子一起追剧，一起聊剧情。 该车目前已开启预订，预售价 25 万元-35 万元。",
+      "summary_status": "source",
+      "fetched_at": "2026-12-21T08:49:19Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-469f769c6cc9ef64477b",
+      "title": "华为鸿蒙智能手表小艺 Work 官宣上线：工作自动跑起来，支持任务实时推送",
+      "published": "2026-12-21T07:31:59Z",
+      "company": "华为",
+      "companies": [
+        "华为"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/045/102.htm",
+      "summary": "IT之家 12 月 21 日消息，华为终端云服务今日宣布，小艺 Work Beta 上线鸿蒙智能手表，支持抬腕工作任务自动跑起来、多设备任务同步、办公接力，任务状态也能实时推送。支持机型如下： HUAWEI WATCH 5 系列 HUAWEI WATCH 6 系列 HUAWEI WATCH Ultimate 2 非凡探索 据IT之家此前报道，今年 9 月，华为宣布小艺 Work 开启内测。该服务定位为面向日常办公、代码开发和创意创作的 AI 工作助理，支持鸿蒙手机、平板和电脑。该服务支持手机、平板与电脑跨端协同，用户可通过移动设备远程下发任务、查看进度并验收结果。 今年 11 月，小艺 AI 订阅服务正式上线，支持多场景高阶 AI 能力，开通即享 50GB 起云空间。此前分散在“小艺 Work”等产品线中的付费…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-21T08:49:19Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-043e7cc5e6571922ac8b",
+      "title": "特斯拉 App 新增 Cybercab 支持，车主下车后可让车辆自行找车位、充电后开回家",
+      "published": "2026-12-21T07:19:50Z",
+      "company": "特斯拉",
+      "companies": [
+        "特斯拉"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/045/075.htm",
+      "summary": "IT之家 12 月 21 日消息，据外媒 Not a Tesla App 当地时间 12 月 20 日报道，特斯拉正在推送 4.64.0 版手机应用，新增对 Cybercab 的支持，包括车辆 3D 模型以及一整套面向私人车主的控制功能。 这意味着，首批 Cybercab 正式交付后，私人车主可以直接通过特斯拉主应用管理车辆，无需使用专门的 Robotaxi 应用。 今年 11 月，特斯拉以邀请制的方式向个人消费者开放 Cybercab 订购，售价为 29,990 美元（IT之家注：现汇率约合 20.1 万元人民币），预计于今年 12 月开始交付。按照这一时间表，留给特斯拉交付首辆私人 Cybercab 的时间已不足两周。 “反向召唤”功能终于来了 尽管特斯拉并未将这项功能命名为“Banish”（反向召唤），但…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-21T08:49:19Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-baf16a84f6a5d08a1c8e",
+      "title": "限时 0 元开卡：武汉通互联互通版交通卡陆续上线小米等安卓手机",
+      "published": "2026-12-21T07:13:08Z",
+      "company": "小米",
+      "companies": [
+        "小米"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/045/049.htm",
+      "summary": "IT之家 12 月 21 日消息，武汉城市一卡通支付有限公司近日宣布，该公司将陆续在各品牌安卓、鸿蒙终端发行交通联合标准的武汉通虚拟卡，原地标版武汉通虚拟卡同步停发。 据介绍，交通联合版武汉通支持在武汉公交、地铁、轮渡使用，可享受本地卡刷卡优惠，并支持在全国 336 个地级及以上城市和香港、澳门特别行政区使用，但不支持商超小额消费。 IT之家实测发现，该卡已经可以在小米手机的钱包应用中开通，限时免开卡费，首次最低充值 30 元。华为手机暂未在钱包 App、支付宝 App 上线该卡。 武汉通表示，该卡上线后公司将开展限量“0 元开卡”活动（名额总计 30000 个），截至 2026 年 12 月 23 日，每日 10:00 在各手机品牌钱包 App 限量投放。活动期间华为手机还可通过支付宝开卡，同享“0 元开卡”…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-21T08:49:19Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-3bfd70657515754febbe",
+      "title": "曝 OpenAI 为三星 Galaxy 手机开发 Hey ChatGPT 语音唤醒功能，将与多款原生应用深度整合",
+      "published": "2026-12-21T06:44:51Z",
+      "company": "OpenAI",
+      "companies": [
+        "OpenAI"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/045/036.htm",
+      "summary": "IT之家 12 月 21 日消息，据 Android Authority 当地时间 12 月 20 日报道，OpenAI 正在为三星 Galaxy 手机开发“Hey ChatGPT”语音唤醒功能，并计划让 ChatGPT 与三星多款原生应用深度整合。 OpenAI 一直在努力拓展 ChatGPT 的功能，使其能够承担更多实际任务。目前，该公司正在测试让 ChatGPT 的 Dots 智能体代替用户拨打电话的功能。上个月，Android Authority 还发现 OpenAI 正在研究如何将 ChatGPT 接入谷歌健康（Google Health）服务。 如今，OpenAI 似乎还希望进一步简化用户调用 ChatGPT 的操作，至少在三星手机上是如此。 Android Authority 在拆解最新版 Cha…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-21T08:49:19Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-0f1213b16210d97af8d4",
+      "title": "小米 REDMI Note 18 Pro 系列手机官宣首搭跌倒风险预警，支持步态实时检测",
+      "published": "2026-12-21T06:44:05Z",
+      "company": "小米",
+      "companies": [
+        "小米"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/045/035.htm",
+      "summary": "IT之家 12 月 21 日消息，小米 REDMI 红米手机官方微博今日宣布，REDMI Note 18 全系出厂搭载小米澎湃 OS 4 系统，支持负载精算、预测性能需求和环境优化，号称第一方应用运行更高效。 IT之家注意到，该机还首搭跌倒风险预警，支持步态实时检测，提早预警跌倒风险。REDMI 红米手机官方微博介绍称，三大步态健康 AI 模型可识别潜在跌倒风险；感知常见五大步态支持精准检测步行步速。 另外，REDMI Note 18 还全系搭载 AI 防诈功能，支持 AI 防剧本哄骗、AI 防换脸欺诈、NFC 防银行卡盗刷、AI 防电话诈骗、AI 防钓鱼短信和 AI 防恶意 App。 小米 REDMI Note 18 系列手机已定档 12 月 22 日发布，将提供“三杯”不同配置，并首次提供 Pro Max …",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-21T08:49:19Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-8f5636bf30b0887faea0",
+      "title": "小米 REDMI K90 刷入 iOS 26 系统最新进展公开：隔空投送、录屏已正常，《原神》可启动",
+      "published": "2026-12-21T06:13:31Z",
+      "company": "小米",
+      "companies": [
+        "小米",
+        "苹果"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/045/001.htm",
+      "summary": "IT之家 12 月 21 日消息，B站 UP 主“iiiiol”在 19 日最新分享了小米 REDMI K90 刷入 iOS 26 系统的进展。 从 UP 的分享来看，REDMI K90 刷入 iOS 26 系统后，已完善了多项功能，隔空投送、录屏均已正常。值得一提的是，移动端的大型游戏《原神》已经可以正常启动，目前默认高画质，可设置 120 帧，最多可跑 30 帧。 虽然在《原神》上暂时不能发挥该机全部性能实力，但随着后续继续优化，有望在不久的将来实现更高帧率。参考此前 UP 进度分享，K90 已支持在 iOS 26 系统下 120 帧玩《王者荣耀》手游，而这是 iPhone Air 从“出生”至今都未获得的体验。 IT之家注意到，在评论区中，UP 还回复了更多问题。例如关于能否连接 Apple Watch，…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-21T08:49:19Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-970d9179d35f451d8482",
+      "title": "告别“大黑边”：小米米家 App 苹果 iOS 端推 11.11.201 版本升级，适配 iPhone Duo 及液态玻璃",
+      "published": "2026-12-21T05:19:58Z",
+      "company": "小米",
+      "companies": [
+        "小米",
+        "苹果"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/044/994.htm",
+      "summary": "IT之家 12 月 21 日消息，小米旗下米家 App iOS 版今日发布了最新的 11.11.201 更新，官方更新日志为“修复了一些已知问题”。 IT之家实测，最新版米家全面适配了 iPhone Duo，内外屏不再有黑边；外屏的五个功能标签移至屏幕右侧，采用纵向排列，同时引入了液态玻璃设计。",
+      "summary_status": "source",
+      "fetched_at": "2026-12-21T08:49:19Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-7ef7ef11db5f6bc24f03",
+      "title": "小米汽车冬季大挑战收官，“全家桶”极寒穿越续航挑战一镜到底视频发布",
+      "published": "2026-12-21T03:12:10Z",
+      "company": "小米",
+      "companies": [
+        "小米"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/044/929.htm",
+      "summary": "IT之家 12 月 21 日消息，小米汽车官方今日宣布，冬季大挑战三大低温场景正式收官。 -5℃ 至 5℃，山海关-哈尔滨，低温高速长途 -15℃ 至-8℃，哈尔滨三环，低温城区纯电续航 -35℃ 至-22℃，漠河-根河，极寒工况穿越 IT之家注意到，小米汽车官方还放出了小米汽车“全家桶”极寒穿越续航挑战一镜到底视频。据介绍，2026 年 12 月 10 日，从中国最北城市漠河出发，一路驶向“中国冷极”根河，全程约 350km，沿途气温-35℃ 至-22℃。四款车型全部换装雪地胎。 相关阅读： 《小米公布四款车型冬季续航实测数据：全系车型通关，三款里程“破千”》",
+      "summary_status": "source",
+      "fetched_at": "2026-12-21T08:49:19Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-359a0ce6662c51f6a875",
+      "title": "耗时 5 年开发的赛车游戏被人用 ChatGPT 花 20 分钟仿制，一独立开发者宣布退出游戏行业",
+      "published": "2026-12-21T03:02:37Z",
+      "company": "OpenAI",
+      "companies": [
+        "OpenAI"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/044/927.htm",
+      "summary": "IT之家 12 月 21 日消息，一名独立游戏开发者表示，自己花费 5 年多时间打造的赛车游戏，被人利用 ChatGPT 仅用约 20 分钟就仿制了出来，甚至还被免费公开发布。这让他萌生了彻底告别游戏开发的念头。 网名为 Rozz Games 的开发者独自打造了复古街机风格赛车游戏《SPGP Super Polygon Grand Prix》。该作自 2024 年 8 月起在 Steam 平台开启抢先体验，拥有 48 条赛道、20 辆赛车，玩家评价为“特别好评”。 然而，当地时间 12 月 18 日，就在推送最新游戏更新的第二天，他在 X 平台宣布了自己的退圈计划：“好吧，我的计划是 2027 年 1 月底发布 1.0 正式版，随后在 2 月退出游戏行业（仍会持续提供后续支持）。” 促使他作出这一决定的，是一款…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-21T08:49:19Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
     {
       "id": "rss-4e001cf478f541c909d5",
       "title": "马斯克解释 Grok Bot 如何利用用户数据：重在收集失败案例",
@@ -633,7 +899,7 @@
       "url": "https://www.ifanr.com/1702743",
       "summary": "数学进入了一个新纪元。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-21T01:13:55Z",
+      "fetched_at": "2026-12-21T08:49:19Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1371,7 +1637,7 @@
       "url": "https://www.ifanr.com/1702719",
       "summary": "当 AI 有了眼睛和耳朵，一块屏幕也就不再是人与 AI 交流的必需品。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-21T01:13:55Z",
+      "fetched_at": "2026-12-21T08:49:19Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1591,7 +1857,7 @@
       "url": "https://openai.com/index/human-oversight-of-ai-research",
       "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
       "summary_status": "source",
-      "fetched_at": "2026-12-21T01:13:55Z",
+      "fetched_at": "2026-12-21T08:49:19Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1635,7 +1901,7 @@
       "url": "https://www.ifanr.com/1702504",
       "summary": "与不确定性共处 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-21T01:13:55Z",
+      "fetched_at": "2026-12-21T08:49:19Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1723,7 +1989,7 @@
       "url": "https://openai.com/index/how-we-built-intelligent-ui",
       "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
       "summary_status": "source",
-      "fetched_at": "2026-12-21T01:13:55Z",
+      "fetched_at": "2026-12-21T08:49:19Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1745,7 +2011,7 @@
       "url": "https://openai.com/index/introducing-gpt-live-1-2",
       "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
       "summary_status": "source",
-      "fetched_at": "2026-12-21T01:13:55Z",
+      "fetched_at": "2026-12-21T08:49:19Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2176,7 +2442,7 @@
       "url": "https://openai.com/index/market-beyond-your-means",
       "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
       "summary_status": "source",
-      "fetched_at": "2026-12-21T01:13:55Z",
+      "fetched_at": "2026-12-21T08:49:19Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2198,7 +2464,7 @@
       "url": "https://openai.com/business/customer-stories/qodo",
       "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
       "summary_status": "source",
-      "fetched_at": "2026-12-21T01:13:55Z",
+      "fetched_at": "2026-12-21T08:49:19Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2220,7 +2486,7 @@
       "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
       "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
       "summary_status": "source",
-      "fetched_at": "2026-12-21T01:13:55Z",
+      "fetched_at": "2026-12-21T08:49:19Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2242,7 +2508,7 @@
       "url": "https://openai.com/index/faster-inference-with-etched",
       "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
       "summary_status": "source",
-      "fetched_at": "2026-12-21T01:13:55Z",
+      "fetched_at": "2026-12-21T08:49:19Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2352,7 +2618,7 @@
       "url": "https://openai.com/index/global-post-election-report",
       "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
       "summary_status": "source",
-      "fetched_at": "2026-12-21T01:13:55Z",
+      "fetched_at": "2026-12-21T08:49:19Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2955,7 +3221,7 @@
       "url": "https://openai.com/business/customer-stories/perfectted",
       "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
       "summary_status": "source",
-      "fetched_at": "2026-12-21T01:13:55Z",
+      "fetched_at": "2026-12-21T08:49:19Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -3599,7 +3865,7 @@
       "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
       "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
       "summary_status": "source",
-      "fetched_at": "2026-12-21T01:13:55Z",
+      "fetched_at": "2026-12-21T08:49:19Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -3621,7 +3887,7 @@
       "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
       "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
       "summary_status": "source",
-      "fetched_at": "2026-12-21T01:13:55Z",
+      "fetched_at": "2026-12-21T08:49:19Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -3841,7 +4107,7 @@
       "url": "https://openai.com/index/dynamic-weird-machine-programming",
       "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
       "summary_status": "source",
-      "fetched_at": "2026-12-21T01:13:55Z",
+      "fetched_at": "2026-12-21T08:49:19Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -3863,7 +4129,7 @@
       "url": "https://openai.com/index/the-judgement-bubble",
       "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
       "summary_status": "source",
-      "fetched_at": "2026-12-21T01:13:55Z",
+      "fetched_at": "2026-12-21T08:49:19Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -3973,7 +4239,7 @@
       "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
       "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
       "summary_status": "source",
-      "fetched_at": "2026-12-21T01:13:55Z",
+      "fetched_at": "2026-12-21T08:49:19Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -4040,7 +4306,7 @@
       "url": "https://openai.com/index/enterprise-ai-in-2027",
       "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
       "summary_status": "source",
-      "fetched_at": "2026-12-21T01:13:55Z",
+      "fetched_at": "2026-12-21T08:49:19Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -4394,7 +4660,7 @@
       "url": "https://openai.com/index/norad-tracks-santa-2026",
       "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
       "summary_status": "source",
-      "fetched_at": "2026-12-21T01:13:55Z",
+      "fetched_at": "2026-12-21T08:49:19Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -4416,7 +4682,7 @@
       "url": "https://openai.com/index/meet-skydive",
       "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
       "summary_status": "source",
-      "fetched_at": "2026-12-21T01:13:55Z",
+      "fetched_at": "2026-12-21T08:49:19Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -4438,7 +4704,7 @@
       "url": "https://openai.com/index/is-insurance-the-answer",
       "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
       "summary_status": "source",
-      "fetched_at": "2026-12-21T01:13:55Z",
+      "fetched_at": "2026-12-21T08:49:19Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -4460,7 +4726,7 @@
       "url": "https://openai.com/index/preserving-human-understanding",
       "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
       "summary_status": "source",
-      "fetched_at": "2026-12-21T01:13:55Z",
+      "fetched_at": "2026-12-21T08:49:19Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -4483,316 +4749,6 @@
       "summary": "好游戏需要好舞台 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
       "fetched_at": "2026-12-16T02:15:36Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-0281b0c2c2101743b957",
-      "title": "腾讯 CodeBuddy 正式更名为 WorkBuddy Code",
-      "published": "2026-12-14T05:15:48Z",
-      "company": "腾讯",
-      "companies": [
-        "腾讯"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/041/477.htm",
-      "summary": "IT之家 12 月 14 日消息，腾讯公司公关总监张军今日宣布，CodeBuddy 正式更名为 WorkBuddy Code。 根据规划，CodeBuddy 会在明日同步推出 5.0 全新版本，将带来更稳定的长任务执行、更灵活的人机协作、更完善的自动化验证能力，以及全新升级的 AI 研发工作台。 IT之家注：CodeBuddy 全名为 Tencent Cloud CodeBuddy，是腾讯云于 2024 年 5 月 22 日正式对外开放的 AI 代码助手。CodeBuddy 有插件、IDE、CLI 三种形态，支持自然语言编程、多文件代码生成、代码补全及单元测试等功能。CodeBuddy 已应用于腾讯内部 1.2 万名工程师及超过 50 家企业。 WorkBuddy 是腾讯旗下全场景 AI 智能体，完全兼容 Op…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-14T06:24:05Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-a3d34df835eec434e62f",
-      "title": "PureDarwin 操作系统 2026.12 发布：8 年来首个版本更新，基于苹果开源代码构建",
-      "published": "2026-12-14T05:01:13Z",
-      "company": "苹果",
-      "companies": [
-        "苹果"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/041/476.htm",
-      "summary": "IT之家 12 月 14 日消息，PureDarwin 操作系统于昨日发布了 2026.12 版本，这是该项目八年来的第一个新版本。 PureDarwin 是一个基于苹果的开源 Darwin 发行版构建的免费操作系统，项目本身已有约二十年历史。 苹果开源的 Darwin 25.5 包含内核与用户态组件，但单有这些并不足以启动计算机。 PureDarwin 开发团队结合并扩展现有的开源项目，自己编写代码提供了引导加载程序、驱动程序、框架、桌面，以及将它们组合在一起的构建系统，最终让开源 Darwin 变成可交互的操作系统。 在此前 20.5 版本的基础上，开发团队基于苹果最新的 XNU 版本构建出了当前的 Darwin，并且追加了以下更新： fbsdkpi，一个 XNU 上运行 FreeBSD 驱动程序的层，它建…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-14T06:24:05Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-16ccc9914cd72d77b864",
-      "title": "腾讯《全境封锁 2》国服今日停止运营：服务器、官网关闭，用户无法登录游戏",
-      "published": "2026-12-14T04:34:00Z",
-      "company": "腾讯",
-      "companies": [
-        "腾讯"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/041/472.htm",
-      "summary": "IT之家 12 月 14 日消息，腾讯《全境封锁 2》国服今日（2026 年 12 月 14 日）11 点正式停止运营，关闭游戏服务器，关闭游戏官网，用户无法登录游戏。 IT之家注：《全境封锁 2》是一款由育碧上海、育碧 Massive 等多个工作室联合研发的 3A 级开放世界冒险射击游戏，游戏采用第三人称视角。国服由腾讯代理，于 2023 年 11 月正式上线。 游戏官方已推出补偿活动，该补偿活动所涉及的礼包 / 点券 / 抽奖同时也将作为对用户游戏账号内未消耗代币（高级点数）及未失效游戏服务（若有）的替换。一旦用户参与补偿活动，即视为对补偿 / 替换方案的认可。若用户未在前述期限内参与补偿活动，则视为自动放弃补偿 / 替换的权利。 2026 年 10 月 12 日 11 点前在《全境封锁 2》进行充值并且在…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-14T06:24:05Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-b34c5c10670e56e51b4a",
-      "title": "「豆包手机」官宣下线智能体服务，这是 2026 年最可惜的 AI 硬件",
-      "published": "2026-12-14T04:12:13Z",
-      "company": "字节跳动",
-      "companies": [
-        "字节跳动"
-      ],
-      "source": "爱范儿",
-      "source_id": "ifanr",
-      "publisher_id": "ifanr",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ifanr.com/1700857",
-      "summary": "AI 手机的先行者退场 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-      "summary_status": "source",
-      "fetched_at": "2026-12-15T05:00:12Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-c3586f2443a4724296c8",
-      "title": "iPhone 20 周年最强新品潮，苹果还藏了一款你买不到的硬件",
-      "published": "2026-12-14T04:10:55Z",
-      "company": "苹果",
-      "companies": [
-        "苹果"
-      ],
-      "source": "爱范儿",
-      "source_id": "ifanr",
-      "publisher_id": "ifanr",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ifanr.com/1700842",
-      "summary": "这回能信 Siri 一次吗 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-      "summary_status": "source",
-      "fetched_at": "2026-12-15T05:00:12Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-f489df97e048adb36af4",
-      "title": "微信官宣支持“方言语音转文字”，识别覆盖全国 171 个城市或地区",
-      "published": "2026-12-14T03:49:32Z",
-      "company": "腾讯",
-      "companies": [
-        "腾讯"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/041/438.htm",
-      "summary": "IT之家 12 月 14 日消息，微信官方今日宣布推出新能力“可方言转文字”，长辈用自己最熟悉的方言发语音，你也能在任何场合下一眼看懂，无需反复听。 现在，“可方言转文字”能力已支持包括西南官话、闽方言、湘方言、粤方言、客家官话等 14 类方言，覆盖了浙江、安徽、福建等 24 个省级行政区内的 171 个城市或地区，并仍在持续迭代。 微信官方表示，覆盖地区这么“精细”，恰恰是因为方言“十里不同音”。同一类方言，差一条街，意思也许就天差地别。 为此，微信推出了“微信方言活动”小程序，在小程序里讲一句家乡话，或者听听同乡们讲的是否准确，就能帮助微信“可方言转文字”能力进一步完善。 大家在IT之家微信号回复“微信”两字，即可获取当前最新官方内部版微信下载。",
-      "summary_status": "source",
-      "fetched_at": "2026-12-14T06:24:05Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-d3bf2c184fae9c333b47",
-      "title": "澳门轻轨 12 月 21 日上线首批“多元电子支付闸机”，支持支付宝 / 微信 / 云闪付乘车码乘车",
-      "published": "2026-12-14T03:43:54Z",
-      "company": "腾讯",
-      "companies": [
-        "腾讯"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/041/418.htm",
-      "summary": "IT之家 12 月 14 日消息，据中国澳门特区政府官网，为适应澳门本地居民及访澳旅客的日常支付习惯，进一步提升出行便利性，澳门轻轨全线车站首批“多元电子支付闸机”已完成安装，将于 12 月 21 日正式投入使用。届时，新型闸机将与新款自助售票机同步启用，进一步拓展车票支付渠道及乘车优惠覆盖范围。 IT之家获悉，新型“多元电子支付闸机”兼容微信、支付宝、银联云闪付乘车码、澳门通、全国交通一卡通、二维码单程票（纸质票）乘车，新款自助售票机亦支持使用多种电子支付工具购票。 与此同时，原有闸机、自助售票机及客户服务中心售票窗口将继续保留，方便习惯使用单程代币、轻轨通卡、现金或其他支付方式的乘客。 乘车优惠方面，自 12 月 21 日起，使用指定澳门本地电子乘车码的乘客也将享受半价车费优惠。持有普通澳门通，以及残疾人士…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-14T06:24:05Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-b8d1d44bfa91e100a078",
-      "title": "豆包手机系统级智能体服务官宣今晚下线，努比亚 M153 及 NaviX Ultra 两款机型受影响",
-      "published": "2026-12-14T02:47:08Z",
-      "company": "字节跳动",
-      "companies": [
-        "字节跳动"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/041/389.htm",
-      "summary": "IT之家 12 月 14 日消息，豆包手机助手团队今天（12 月 14 日）在社区发布公告，称因功能调整，将于今晚 22 点下线系统级智能体服务，涉及努比亚 M153 和努比亚 NaviX Ultra 两款机型，相应机型的豆包 App 及语音助手等功能仍能正常使用。 据官方介绍，此次下线范围包括图形界面智能体等功能，也就是让 AI 识别手机界面、代替用户点击和滑动执行任务的能力。已购用户如需咨询，可拨打努比亚官方客服电话，通过字节商城购买的用户也可联系字节商城客服。 ▲ 努比亚 M153 参考IT之家此前报道，努比亚 M153 是豆包手机助手技术预览版首款体验机型，于 2025 年 12 月登场，其主打“AI 操作手机”功能，相应功能可根据用户指令在多款应用间自动跳转，帮助用户完成类似查票订票、商品下单、批量下…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-14T06:24:05Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-7e0364d4c3341dd6acfc",
-      "title": "消息称苹果 2027 年升级私有云计算服务器：基于 M5 Ultra 强化云端 AI 算力",
-      "published": "2026-12-14T02:20:49Z",
-      "company": "苹果",
-      "companies": [
-        "苹果"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/041/354.htm",
-      "summary": "IT之家 12 月 14 日消息，近期不断有传闻表明，苹果正在推进其“私有云计算”（Private Cloud Compute）基础设施的升级计划。目前的服务器芯片基于 M2 Ultra 打造，但这一局面预计将在 2027 年发生改变。 IT之家注意到，彭博社马克 · 古尔曼（Mark Gurman）在当地时间 12 月 13 日发布《Power On》通讯中报道，苹果将于 2027 年开始将私有云计算服务器芯片升级为基于 M5 Ultra 的版本。而 M7 Ultra 预计将于 2028 年首次亮相，服务器芯片也将在 2029 年迁移至这一新标准。 苹果的目标是尽可能在设备本地处理各项请求，但部分 AI 服务仍会直接交由私有云计算服务器处理。例如，任何涉及图像生成或编辑的任务都会发送至苹果的 PCC 服务器。…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-14T06:24:05Z",
-      "kind": "rss",
-      "report_type": "unconfirmed"
-    },
-    {
-      "id": "rss-72d636659469b0baf46f",
-      "title": "小米澎程汽车获 OTA 1.20 版本更新：迎来全域领航辅助、苹果 iPhone 数字钥匙等特性",
-      "published": "2026-12-14T02:10:29Z",
-      "company": "小米",
-      "companies": [
-        "小米",
-        "苹果"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/041/351.htm",
-      "summary": "IT之家 12 月 14 日消息，小米澎程（SkyNomad）今日发布 OTA 1.20 版本，带来 1.20 版 HyperOS 功能更新，内容涵盖辅助驾驶、智能座舱两大维度，包含多项新增功能与体验优化。 IT之家附主要更新内容如下： 辅助驾驶 01｜行车辅助（优化） 城市领航辅助功能的使用体验 高速领航辅助功能的使用体验 \" 端到端辅助驾驶 \" 升级更名为 \" 全域领航辅助 \"，车位级领航功能覆盖更多热门商圈和写字楼，可领航直达电梯口、充电桩车位，通行更从容 02｜泊车辅助（优化） 泊车辅助与遥控泊车辅助的后向限高避障体验 车头泊入辅助功能，调转按钮由短按改为长按，交互更清晰合理 泊车辅助功能，优化车辆前方凹坑、深沟等负向障碍物的识别能力，泊车时提前发现并制动刹停 泊车辅助功能，优化路边水平车位泊入表现，泊…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-14T06:24:05Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-49005c92edd5c9ad7448",
-      "title": "小米 SU7 / Ultra 车型获 OTA 1.20 版本更新：新增苹果 iPhone 数字钥匙、组队出行等功能",
-      "published": "2026-12-14T02:06:04Z",
-      "company": "小米",
-      "companies": [
-        "小米",
-        "苹果"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/041/349.htm",
-      "summary": "IT之家 12 月 14 日消息，小米现已为旗下 SU7 / Ultra 车型发布 OTA 1.20 版本（Xiaomi HyperOS 1.20）更新，带来多项新增功能与体验优化，更新内容分为辅助驾驶、智能座舱两大维度，覆盖行车辅助、泊车辅助、地图导航、影音娱乐、人车家全生态等多个模块。 IT之家附主要更新内容如下： 辅助驾驶 行车辅助 新增： 疲劳分心报警提示关闭按钮：系统发出疲劳分心报警时，可通过弹窗上「我知道了」按钮关闭。 优化： 优化城市领航辅助使用体验：优化系统纵向控制，起步制动更舒适；改善系统整体平顺性，行驶更丝滑、轨迹更拟人；城市领航辅助安全里程门槛从 300 公里降低至 100 公里，使用自适应巡航辅助、车道居中辅助、高速领航辅助的累计里程达到 100 公里即可使用城市领航辅助功能。 优化高速…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-14T06:24:05Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-63725f8512c83c27af67",
-      "title": "古尔曼：苹果 2027 上半年将推两款新 Apple Pencil 及多款 iPad / Air / Pro",
-      "published": "2026-12-14T01:50:45Z",
-      "company": "苹果",
-      "companies": [
-        "苹果"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/041/343.htm",
-      "summary": "IT之家 12 月 14 日消息，据彭博社记者马克 · 古尔曼（Mark Gurman）当地时间 12 月 13 日透露，2027 年上半年，苹果将推出两款全新的 Apple Pencil，同时发布新一代 iPad、iPad Air 和 iPad Pro。 具体而言，他表示苹果正在研发配备 USB-C 接口的入门级 Apple Pencil 升级款，以及高端的 Apple Pencil Pro。 IT之家注意到，早在今年 7 月，古尔曼就曾报道，苹果正致力于满足欧盟即将出台的关于“电池更易于更换”的相关要求。他推测，新款 Apple Pencil 可能会配备“全新的电池系统”。虽然这一表述比较模糊，但似乎暗示新款 Apple Pencil 可能会采用可更换电池的设计。 目前古尔曼尚未透露其他细节，因此尚不清楚其…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-14T06:24:05Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-b379563fbac3660db4c3",
-      "title": "特斯拉 2026 假日更新北美推送：AI4 车型迎来 FSD V15.1.1",
-      "published": "2026-12-14T01:36:53Z",
-      "company": "特斯拉",
-      "companies": [
-        "特斯拉"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/041/340.htm",
-      "summary": "IT之家 12 月 14 日消息，当地时间 12 月 13 日，特斯拉的 2026 年假日更新已正式开始向北美 AI4 车辆推送，并且附带 FSD V15.1.1 版本。 IT之家注意到，FSD V15.1.1 的更新说明中新增了“家庭车库”作为到达选项。 此次更新还允许 Grok 替驾驶员发送短信，并将 Grok 引入了搭载英特尔（Intel）芯片的 Model 3 和 Model Y 车型。 其他更新还包括：新的圣诞老人模式、超大字体选项、Model 3 和 Model Y 的后视摄像头功能、通过中控屏调节座椅和后视镜、使用手机作为控制器的《Roadster Stunt Arena》游戏、特斯拉影院（Tesla Theater）新增 HBO Max 和 Disney+，以及 Spotify 的 AI DJ …",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-14T06:24:05Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-e211345b33f70098f48c",
-      "title": "腾讯魔方旗下格斗竞技游戏《异人之下》开启预下载，游戏 12 月 17 日开服",
-      "published": "2026-12-14T01:16:13Z",
-      "company": "腾讯",
-      "companies": [
-        "腾讯"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/041/326.htm",
-      "summary": "IT之家 12 月 14 日消息，腾讯魔方工作室旗下 3D 格斗竞技游戏《异人之下》现已开启预下载，支持 PC、安卓、苹果 iOS、鸿蒙系统多端游玩，全平台数据互通。游戏将于 12 月 17 日 08:00 正式开服，开服时间可能提前或延后，请以实际情况为准。 公开信息显示，本作改编自现象级国漫 IP《一人之下》。游戏以原著故事为背景，将中国传统武学中变幻无穷的“动”，与传统哲学思想的“静”相结合。官方宣称本作可提供纯粹极致的 3D 格斗竞技体验，拥有武术道法与民间术数为根源的招数技能，为玩家带来“沉浸式、全网独家”的角色故事。 IT之家注：《一人之下》（原名《异人》）是米二创作的网络漫画，于 2016 年 7 月动画化，之后约每一两年更新一季。改编动画由日本 Pandanium 公司制作，第二季的动画制作更换…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-14T06:24:05Z",
       "kind": "rss",
       "report_type": "report"
     }
