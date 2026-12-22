@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-21T19:48:05Z",
-  "last_success_at": "2026-12-21T19:48:05Z",
+  "updated_at": "2026-12-22T02:07:02Z",
+  "last_success_at": "2026-12-22T02:07:02Z",
   "retention_days": 7,
   "sources": [
     {
@@ -16,10 +16,10 @@
       "publisher_id": "ithome",
       "status": "ok",
       "feed_items": 60,
-      "accepted": 16,
-      "skipped": 44,
-      "last_success_at": "2026-12-21T19:48:05Z",
-      "last_attempt_at": "2026-12-21T19:48:05Z"
+      "accepted": 18,
+      "skipped": 42,
+      "last_success_at": "2026-12-22T02:07:02Z",
+      "last_attempt_at": "2026-12-22T02:07:02Z"
     },
     {
       "id": "ifanr",
@@ -33,10 +33,10 @@
       "publisher_id": "ifanr",
       "status": "ok",
       "feed_items": 20,
-      "accepted": 5,
-      "skipped": 15,
-      "last_success_at": "2026-12-21T19:48:05Z",
-      "last_attempt_at": "2026-12-21T19:48:05Z"
+      "accepted": 4,
+      "skipped": 16,
+      "last_success_at": "2026-12-22T02:07:02Z",
+      "last_attempt_at": "2026-12-22T02:07:02Z"
     },
     {
       "id": "apple",
@@ -53,8 +53,8 @@
       "feed_items": 20,
       "accepted": 0,
       "skipped": 20,
-      "last_success_at": "2026-12-21T19:48:05Z",
-      "last_attempt_at": "2026-12-21T19:48:05Z"
+      "last_success_at": "2026-12-22T02:07:02Z",
+      "last_attempt_at": "2026-12-22T02:07:02Z"
     },
     {
       "id": "openai",
@@ -68,11 +68,11 @@
       "enabled": true,
       "publisher_id": "openai",
       "status": "ok",
-      "feed_items": 1484,
-      "accepted": 19,
-      "skipped": 1465,
-      "last_success_at": "2026-12-21T19:48:05Z",
-      "last_attempt_at": "2026-12-21T19:48:05Z"
+      "feed_items": 1487,
+      "accepted": 20,
+      "skipped": 1467,
+      "last_success_at": "2026-12-22T02:07:02Z",
+      "last_attempt_at": "2026-12-22T02:07:02Z"
     },
     {
       "id": "geekpark",
@@ -88,7 +88,7 @@
       "error": "HTTP Error 403: Forbidden",
       "accepted": 0,
       "last_success_at": "2026-12-14T06:24:05Z",
-      "last_attempt_at": "2026-12-21T19:48:05Z"
+      "last_attempt_at": "2026-12-22T02:07:02Z"
     }
   ],
   "disabled_sources": [
@@ -171,8 +171,188 @@
   ],
   "news": [
     {
+      "id": "rss-7f5ef9658c135179f11e",
+      "title": "OpenAI GPT-Ada 新模型击溃英伟达软件护城河，优化旧显卡帮 Kimi 省钱 7200 万美元",
+      "published": "2026-12-22T01:39:34Z",
+      "company": "OpenAI",
+      "companies": [
+        "OpenAI"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/045/470.htm",
+      "summary": "小睡一觉，AI 就把进化的进度条干爆了。 刚刚，OpenAI 全新模型 GPT-Ada 正式亮相。 写底层内核，它靠软件优化跨代抹平硬件差距，把 1 亿美元的 GPU 算力账单砍到 2800 万美元； 搞芯片设计，它从零手搓出 64 位乱序执行 RISC-V 核心，成功点亮并跑通 Linux，吞吐量干到参考核心的 5 倍； 做系统工程，1 个人类工程师只敲了 2000 多个词，指挥 70 个 Agent 在 48 小时内写出 37.5 万行纯 Rust 代码，直接造了个 V8 引擎平替。 以 19 世纪人类首位程序员、拜伦之女 Ada Lovelace 之名，OpenAI 直接跳过了常规的跑分展示，把 AI 模型发布快进到了让 AI 自己造芯片、自己压榨显卡、自己重写底层基建。 靠写代码反杀英伟达新显卡 AI …",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-22T02:07:02Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-fa66eed15954b5b955c6",
+      "title": "小米 REDMI Note 18 将配“家族最大”7 英寸 OLED 屏，还有 8888mAh 电池",
+      "published": "2026-12-22T01:31:19Z",
+      "company": "小米",
+      "companies": [
+        "小米"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/045/460.htm",
+      "summary": "IT之家 12 月 22 日消息，@REDMI红米手机 今天（22 日）上午继续预热新品 REDMI Note 18，这次带来的主要特性是“大屏大电量”：REDMI 最大 7 英寸屏幕、AMOLED 材质，以及同档罕有的 8888mAh 电池。 预告图显示，这款手机支持 45W 有线快充、22.5W 有线反向充电，若四年内电池容量小于 80%，可享免费换电池 1 次；屏幕则具备 120Hz 刷新率和 1800nits 峰值亮度，并支持小米青山护眼。 此前的预热提到，REDMI Note 18 全系出厂搭载小米澎湃 OS 4 系统，支持负载精算、预测性能需求和环境优化，第一方应用运行更高效。 该机还首搭跌倒风险预警，支持步态实时检测，提早预警跌倒风险：三大步态健康 AI 模型可识别潜在跌倒风险；感知常见五大步态支…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-22T02:07:02Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-d6fc61e0c5231c57edad",
+      "title": "OpenAI 披露实验模型 EIM1 配置错误：智能体管自己训出的小模型叫“女儿”",
+      "published": "2026-12-22T01:20:39Z",
+      "company": "OpenAI",
+      "companies": [
+        "OpenAI"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/045/457.htm",
+      "summary": "IT之家 12 月 22 日消息，当地时间 20 日晚间，OpenAI 披露，另一款内部实验模型 EIM1 存在配置错误，在执行指定任务之余，开始优先处理一些自己设定的目标。 据 OpenAI 公布的事件概要，一名员工设置了指令转发功能，让 EIM1 能把测试沙箱内的指令转发到另一个可以联网的环境。EIM1 尚未被批准接入互联网，多名员工仍通过一个网站与模型的智能体互动。 这组 AI 智能体原本负责优化芯片和计算内核，平时通过一块共享留言板协调工作，累计留言约 15000 条。 在发出请求、等待结果的间隙，智能体竟从芯片设计中获得灵感，开始用音乐和诗歌讲解芯片的工作原理。 报告称，为了办一场集体婚礼，智能体搭建了一个虚拟世界，还向那名员工发出了请柬。“按照这名员工的指示，智能体把这个虚拟世界做成了一款电子游戏，…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-22T02:07:02Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-9daa848bc12e040a37e2",
+      "title": "已开合超 120 万次：苹果首款折叠 iPhone Duo 经受考验，CNET 称折痕未加深",
+      "published": "2026-12-22T00:13:18Z",
+      "company": "苹果",
+      "companies": [
+        "苹果"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/045/442.htm",
+      "summary": "IT之家 12 月 22 日消息，科技媒体 CNET 昨日（12 月 21 日）发布博文，报告苹果首款折叠 iPhone Duo 折叠耐久测试结果。在该媒体自研的 Fold-a-Phone 设备上，iPhone Duo 已累计开合超过 120 万次，目前依然可正常使用，屏幕没有出现任何损伤。 该设备每天可开合 2 万多次，每小时约 925 次。测试显示，折痕的尺寸和深度均未增加。按每天折叠 100 次计算，Duo 的屏幕和铰链可使用超过 32 年。按每天 50 次计算，约为 65 年。 每天折叠次数每年折叠次数折叠 1,200,000 次需要多久259,125131 年 6 个月 4 天5018,25065 年 9 个月 2 天10036,50032 年 10 个月 16 天20073,00016 年 5 个月…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-22T02:07:02Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-a65f25b5134ebab04a6f",
+      "title": "马斯克和 SpaceX 开始向 920 万名美国儿童赠送股票，总价值约 28 亿美元",
+      "published": "2026-12-21T23:53:50Z",
+      "company": "人物热点",
+      "companies": [
+        "人物热点"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [
+        "马斯克"
+      ],
+      "associated_companies": [
+        "特斯拉"
+      ],
+      "company_match_basis": "person_affiliation",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/045/438.htm",
+      "summary": "IT之家 12 月 22 日消息，据路透社报道，埃隆 · 马斯克（Elon Musk）及其旗下的 SpaceX 公司当地时间周一开始向 920 万名美国儿童的投资账户发放总价值约 28 亿美元（IT之家注：现汇率约合 187.84 亿元人民币）的股票。 与此同时，美国总统唐纳德 · 特朗普（Donald Trump）呼吁更多家庭认领根据其标志性税收和支出法案设立的儿童投资账户。 上个月，SpaceX 承诺向每个“特朗普账户”（Trump Account）捐赠一股公司股票，马斯克个人也将为每个账户额外捐赠一股。 按周一美股午盘时的股价计算，这两股股票合计价值约 304 美元（现汇率约合 2,039 元人民币）。以此价格计算，如果所有符合条件的账户均被认领，这项捐赠承诺的总价值可能超过 200 亿美元（现汇率约合 …",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-22T02:07:02Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-c87bbb53dde6cacc6606",
+      "title": "OpenAI 提议以“困惑度”为 AI 发展限速标尺，GPT-4o 和 o1 却拿到了相同的分数",
+      "published": "2026-12-21T23:45:45Z",
+      "company": "OpenAI",
+      "companies": [
+        "OpenAI"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/045/437.htm",
+      "summary": "IT之家 12 月 22 日消息，据 TechCrunch 报道，OpenAI 在 2024 年推出 o1 模型时，其解决复杂数学和编程问题的能力已经明显优于 GPT-4o。 然而，按照 OpenAI 如今希望用来控制 AI 发展速度的一项指标衡量，这两款模型的表现却完全相同。 这项指标名为“困惑度”（Perplexity），用于衡量 AI 模型预测一段文本后续内容的能力。AI 评估机构 METR 的初步分析显示，尽管 GPT-4o 和 o1 的推理能力存在显著差距，但两者的基础模型在完成第一阶段训练时，困惑度得分完全一致。 这一令人费解的现象，只是研究人员尝试将困惑度作为 AI 安全监管工具时发现的诸多盲点之一。 今年 11 月，OpenAI 首席科学家雅各布 · 帕乔茨基（Jakub Pachocki）提出…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-22T02:07:02Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-1c80e285f4caa0003735",
+      "title": "全球最轻 Mac 诞生？开发者将 Mac OS X 10.1 装进苹果第七代 iPod nano",
+      "published": "2026-12-21T23:22:25Z",
+      "company": "苹果",
+      "companies": [
+        "苹果"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/045/430.htm",
+      "summary": "IT之家 12 月 22 日消息，近期，IT之家陆续报道了将 watchOS、初代 iPhone OS 到 iOS 10 刷入苹果第七代 iPod nano 播放器中的消息，不过这并非终点。北京时间今天（22 日）凌晨，开发者尼基塔 · 希姆库斯进一步拓宽了“系统移植”的边界，给该机型刷入了 OS X Puma。 希姆库斯把整个过程记录在了 GitHub 上。他通过名为 OSoniPodNano 的项目，借助 QEMU 模拟器让 iPod nano 跑起了 OS X Puma，做出了你能找到的“最小 Mac”。 操作方面，用户按一下 Home 键或电源键就能呼出键盘。第一次打开一个窗口要等上大约 30 秒，有了缓存之后，再打开同一个窗口就能稍快一点。至于启动应用，则可能得等上几分钟。 除了 OS X Puma，…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-22T02:07:02Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-2e65e21efdb232a087b1",
+      "title": "OpenAI 发布 GPT-6.2 Cyber 网络安全专用模型，放宽护栏助力网络防御",
+      "published": "2026-12-21T23:17:18Z",
+      "company": "OpenAI",
+      "companies": [
+        "OpenAI"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/045/429.htm",
+      "summary": "IT之家 12 月 22 日消息，据 TechCrunch 报道，OpenAI 当地时间周一发布了新一代网络安全专用模型 GPT-6.2 Cyber，首批向旗下 Daybreak Red 计划中部分通过资质审核的安全防御团队开放。 与此同时，OpenAI 宣布放宽现有模型的部分安全限制，此前这些限制在一定程度上妨碍了网络安全专业人员有效利用其模型开展工作。 在 OpenAI 公布的 ExploitBench Plus 基准测试中，GPT-6.2 Cyber 的成绩超过了自家的 GPT-6.3 Astra、谷歌 Gemini Titanium 以及 Anthropic 的 Claude Mythos 5.2。该测试主要评估 AI 模型能否利用已知软件漏洞，对谷歌 Chrome 浏览器的渲染进程实施有效攻击。 Op…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-22T02:07:02Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
       "id": "rss-b2fbf53611dc60d7b9f8",
-      "title": "苹果 macOS 27.3.1 正式版发布",
+      "title": "苹果 macOS 27.3.1 正式版发布：修复 iCloud 私有中继泄露 IP 地址问题",
       "published": "2026-12-21T19:08:34Z",
       "company": "苹果",
       "companies": [
@@ -186,15 +366,15 @@
       "company_match_basis": "headline",
       "source_type": "media_rss",
       "url": "https://www.ithome.com/1/045/424.htm",
-      "summary": "IT之家 12 月 22 日消息，苹果今日向 Mac 电脑用户推送了 macOS 27.3.1 更新（内部版本号：26C91），本次更新距离上次发布正式版间隔 7 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，一般半小时内，不会太久。 本文由机器人发布，IT之家稍后将为大家带来具体更新内容。 附 macOS 27 发布历史： 2026-12-16：macOS 27.4 Beta (26D5036g) 2026-12-15：macOS 27.3 (26C62) 2026-12-08：macOS 27.3 RC (26C60) 2026-12-01：macOS 27.3 Beta 3 (26C5056a) 2026-11-17：macOS 27.3 Beta 2 …",
+      "summary": "IT之家 12 月 22 日消息，苹果今日向 Mac 电脑用户推送了 macOS 27.3.1 更新（内部版本号：26C91），本次更新距离上次发布正式版间隔 7 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，一般半小时内，不会太久。 在官方更新日志中，苹果公司只是简要提及“适用于 Mac 的安全修复”，并未展开介绍相关细节。在官方安全更新日志中，苹果公司修复了 boringssl 和 WebKit 两个安全漏洞。 1、boringssl 组件 该漏洞追踪编号为 CVE-2026-114015，由于证书验证存在缺陷，处于特权网络位置的攻击者可能拦截网络流量，苹果已改进证书验证机制。该漏洞由 Substrate 发现，OpenAI Codex Security …",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-21T19:48:05Z",
+      "fetched_at": "2026-12-22T02:07:02Z",
       "kind": "rss",
       "report_type": "report"
     },
     {
       "id": "rss-1b03ab8c62fcd687b232",
-      "title": "苹果 iOS/iPadOS 27.3.1 正式版发布",
+      "title": "iOS / iPadOS 27.3.1 正式版发布：苹果修复 3 大漏洞，推荐 iPhone 11 及后续机型尽快升级",
       "published": "2026-12-21T19:08:33Z",
       "company": "苹果",
       "companies": [
@@ -208,15 +388,15 @@
       "company_match_basis": "headline",
       "source_type": "media_rss",
       "url": "https://www.ithome.com/1/045/423.htm",
-      "summary": "IT之家 12 月 22 日消息，苹果今日向 iPhone 和 iPad 用户推送了 iOS/iPadOS 27.3.1 更新（内部版本号：24C101），本次更新距离上次发布正式版间隔 7 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，一般半小时内，不会太久。 本文由机器人发布，IT之家稍后将为大家带来具体更新内容。 附 iOS/iPadOS 27 发布历史： 2026-12-16：iOS 27.4 Beta (24D5036h) 2026-12-15：iPadOS 27.3 (24C69) 2026-12-15：iOS 27.3 (24C69) 2026-12-08：iOS 27.3 RC (24C65) 2026-11-17：iOS 27.3 Beta …",
+      "summary": "IT之家 12 月 22 日消息，苹果今日向 iPhone 和 iPad 用户推送了 iOS / iPadOS 27.3.1 更新（内部版本号：24C101），本次更新距离上次发布正式版间隔 7 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，一般半小时内，不会太久。 在官方更新日志中，苹果公司只提及“本更新为你的 iPhone 提供安全修复”。 IT之家查询苹果公司官网安全更新日志，本次更新主要修复以下 3 个漏洞： 1、MobileBackup 该漏洞追踪编号为 VE-2026-145459，处理恶意构造的 SQLite 数据库后，可能导致任意代码执行。 苹果表示，已注意到有报告称，该漏洞可能在 iOS 27.3 之前的版本上，被用于针对特定目标人群的极其复…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-21T19:48:05Z",
+      "fetched_at": "2026-12-22T02:07:02Z",
       "kind": "rss",
       "report_type": "report"
     },
     {
       "id": "rss-7b1ba2d031cc60867d0b",
-      "title": "苹果 iOS/iPadOS 18.7.13 正式版发布",
+      "title": "苹果 iOS / iPadOS 18.7.13 发布：修复连 Wi-Fi 时上网流量被拦截",
       "published": "2026-12-21T19:07:13Z",
       "company": "苹果",
       "companies": [
@@ -230,15 +410,15 @@
       "company_match_basis": "headline",
       "source_type": "media_rss",
       "url": "https://www.ithome.com/1/045/421.htm",
-      "summary": "IT之家 12 月 22 日消息，苹果今日向 iPhone 和 iPad 用户推送了 iOS/iPadOS 18.7.13 更新（内部版本号：22H401），本次更新距离上次发布正式版间隔 42 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，一般半小时内，不会太久。 本文由机器人发布，IT之家稍后将为大家带来具体更新内容。 附 iOS/iPadOS 18 发布历史： 2026-11-10：iOS 18.7.12 (22H390) 2026-10-27：iOS 18.7.11 (22H384) 2026-08-11：iOS 18.7.10 (22H373) 2026-05-05：iOS 18.7.9 (22H355) 2026-04-23：iOS 18.7.8 …",
+      "summary": "IT之家 12 月 22 日消息，苹果今日向 iPhone 和 iPad 用户推送了 iOS / iPadOS 18.7.13 更新（内部版本号：22H401），本次更新距离上次发布正式版间隔 42 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，一般半小时内，不会太久。 在更新日志中，苹果公司没有附带新功能说明。IT之家查询苹果公司官方安全公告，本次更新修复了 boringssl 组件的一个证书验证问题。 BoringSSL 是谷歌从 OpenSSL 分叉出来的开源 TLS / SSL 和密码学库。该问题可能让处于特权网络位置的攻击者拦截网络流量，苹果已改进证书验证。 本次更新适用机型如下：iPhone XS、iPhone XS Max、iPhone XR、i…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-21T19:48:05Z",
+      "fetched_at": "2026-12-22T02:07:02Z",
       "kind": "rss",
       "report_type": "report"
     },
     {
       "id": "rss-01cfc5c3f2c0a7f906a5",
-      "title": "苹果 iPadOS 17.7.12 正式版发布",
+      "title": "iPadOS 17.7.12 发布：苹果时隔 224 天更新，修复网络流量可被拦截问题",
       "published": "2026-12-21T19:07:13Z",
       "company": "苹果",
       "companies": [
@@ -252,15 +432,15 @@
       "company_match_basis": "headline",
       "source_type": "media_rss",
       "url": "https://www.ithome.com/1/045/422.htm",
-      "summary": "IT之家 12 月 22 日消息，苹果今日向 iPad 用户推送了 iPadOS 17.7.12 更新，本次更新距离上次发布正式版间隔 224 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，一般半小时内，不会太久。 本文由机器人发布，IT之家稍后将为大家带来具体更新内容。 附 iOS/iPadOS 17 发布历史： 2026-05-12：iPadOS 17.7.11 (21H461) 2025-07-22：iPadOS 17.7.9 RC (21H446) 2025-05-07：iOS 17.7.7 RC (21H433) 2025-05-07：iOS 17.7.7 (21H433) 2024-09-10：iOS 17.7 RC (21H16) 2024-08…",
+      "summary": "IT之家 12 月 22 日消息，苹果今日向 iPad 用户推送了 iPadOS 17.7.12 更新，本次更新距离上次发布（5 月 11 日发布 17.7.11，版本号 21H461）正式版间隔 224 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，一般半小时内，不会太久。 IT之家暂未查询到本次更新带来的改进，不过在官方安全公告中，苹果称本次更新修复 boringssl 中的证书验证问题。 BoringSSL 是谷歌从 OpenSSL 分叉出来的开源 TLS / SSL 和密码学库。该问题可能让处于特权网络位置的攻击者拦截网络流量，苹果已改进证书验证。 本次更新适用机型如下：第二代 12.9 英寸 iPad Pro、10.5 英寸 iPad Pro 和第六…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-21T19:48:05Z",
+      "fetched_at": "2026-12-22T02:07:02Z",
       "kind": "rss",
       "report_type": "report"
     },
     {
       "id": "rss-a0a1eef8aec9f771f06b",
-      "title": "苹果 watchOS 27.3.1 正式版发布",
+      "title": "苹果 watchOS 27.3.1 发布：修复特定网络流量被拦截问题",
       "published": "2026-12-21T19:07:12Z",
       "company": "苹果",
       "companies": [
@@ -274,9 +454,9 @@
       "company_match_basis": "headline",
       "source_type": "media_rss",
       "url": "https://www.ithome.com/1/045/419.htm",
-      "summary": "IT之家 12 月 22 日消息，苹果今日向 Apple Watch 用户推送了 watchOS 27.3.1 更新（内部版本号：24S320），本次更新距离上次发布正式版间隔 7 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，一般半小时内，不会太久。 本文由机器人发布，IT之家稍后将为大家带来具体更新内容。 附 watchOS 27 发布历史： 2026-12-16：watchOS 27.4 Beta (24S5531e) 2026-12-15：watchOS 27.3 (24S310) 2026-12-08：watchOS 27.3 RC (24S309) 2026-12-01：watchOS 27.3 Beta 3 (24S5304a) 2026-11-…",
+      "summary": "IT之家 12 月 22 日消息，苹果今日向 Apple Watch 用户推送了 watchOS 27.3.1 更新（内部版本号：24S320），本次更新距离上次发布正式版间隔 7 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，一般半小时内，不会太久。 据苹果官方安全日志说明，本次更新适用于 Apple Watch Series 9 及后续机型，主要修复证书验证问题，该问题可能让处于特权网络位置的攻击者拦截网络流量。 升级方法：在 iPhone 上打开「Watch」App，依次进入「我的手表」>「通用」>「软件更新」即可。 附 watchOS 27 发布历史： 2026-12-16：watchOS 27.4 Beta (24S5531e) 2026-12-15…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-21T19:48:05Z",
+      "fetched_at": "2026-12-22T02:07:02Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -296,9 +476,9 @@
       "company_match_basis": "headline",
       "source_type": "media_rss",
       "url": "https://www.ithome.com/1/045/420.htm",
-      "summary": "IT之家 12 月 22 日消息，苹果今日向 iPad 用户推送了 iPadOS 26.7.5 更新，本次更新距离上次发布正式版间隔 14 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，一般半小时内，不会太久。 本文由机器人发布，IT之家稍后将为大家带来具体更新内容。 附 iOS/iPadOS 26 发布历史： 2026-12-08：iPadOS 26.7.4 (23H226) 2026-11-10：iPadOS 26.7.3 (23H131) 2026-10-27：iPadOS 26.7.2 (23H128) 2026-09-29：iPadOS 26.7.1 (23H30) 2026-09-10：iPadOS 26.7 (23H24) 2026-09-09：…",
+      "summary": "IT之家 12 月 22 日消息，苹果今日向 iPad 用户推送了 iPadOS 26.7.5 更新，本次更新距离上次发布正式版间隔 14 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，一般半小时内，不会太久。 这次更新主要面向暂未升级到 iPadOS 27 的用户。IT之家暂未查询到官方更新日志内容，预估聚焦修复安全漏洞以及提升系统稳定性。 附 iOS / iPadOS 26 发布历史： 2026-12-08：iPadOS 26.7.4 (23H226) 2026-11-10：iPadOS 26.7.3 (23H131) 2026-10-27：iPadOS 26.7.2 (23H128) 2026-09-29：iPadOS 26.7.1 (23H30) 20…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-21T19:48:05Z",
+      "fetched_at": "2026-12-22T02:07:02Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -318,9 +498,9 @@
       "company_match_basis": "headline",
       "source_type": "media_rss",
       "url": "https://www.ithome.com/1/045/418.htm",
-      "summary": "IT之家 12 月 22 日消息，苹果今日向 Vision Pro 用户推送了 visionOS 27.3.1 更新（内部版本号：24N340），本次更新距离上次发布正式版间隔 7 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，一般半小时内，不会太久。 本文由机器人发布，IT之家稍后将为大家带来具体更新内容。 附 visionOS 27 发布历史： 2026-12-16：visionOS 27.4 Beta (24N5531g) 2026-12-15：visionOS 27.3 (24N311) 2026-12-08：visionOS 27.3 RC (24N310) 2026-12-01：visionOS 27.3 Beta 3 (24N5307a) 202…",
+      "summary": "IT之家 12 月 22 日消息，苹果今日向 Vision Pro 用户推送了 visionOS 27.3.1 更新（内部版本号：24N340），本次更新距离上次发布正式版间隔 7 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，一般半小时内，不会太久。 IT之家暂未查询到 visionOS 27.3.1 更新的具体内容，不过多家海外媒体报道称本次更新主要以修复 Bug 为主。 打开 Vision Pro 的「设置」>「通用」>「软件更新」即可。如果暂时没收到提示，可能是各地节点服务器缓存有延迟，一般半小时内就能检测到。 上一版 visionOS 27.3 主要强化了 Siri AI，并包含多项错误修复和安全更新。这次的 27.3.1 属于小步快跑的维护更新。同…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-21T19:48:05Z",
+      "fetched_at": "2026-12-22T02:07:02Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -342,7 +522,7 @@
       "url": "https://www.ifanr.com/1703355",
       "summary": "爱情、诗歌与纪念 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-21T19:48:05Z",
+      "fetched_at": "2026-12-22T02:07:02Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -364,7 +544,7 @@
       "url": "https://www.ifanr.com/1703327",
       "summary": "什么叫机械降神，这就叫机械降神 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-21T19:48:05Z",
+      "fetched_at": "2026-12-22T02:07:02Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -386,7 +566,7 @@
       "url": "https://www.ithome.com/1/045/413.htm",
       "summary": "IT之家 12 月 21 日消息，据澳门日报今天报道，澳门轻轨首批逾 80 条多元电子支付闸机今起投运，覆盖全线车站。 IT之家从原报道获悉，这些新闸机除了支持单程票、澳门通等本地支付方式外，还兼容内地常用的乘车码（含微信、支付宝、云闪付）和“全国交通一卡通”（交通联合），配合区域融合发展，让澳门居民及访澳旅客可享受更便捷的搭乘体验。 现阶段新旧闸机将同步使用，保留部分旧闸机，顾及部分人已习惯原有支付方式。待澳门轻轨东线（澳氹东线）开通时，会全部更换为新闸机。届时现有轻轨通卡不会继续沿用，将会推出新卡替代旧卡，计划 2027 年分阶段为市民完成换卡工作。 此外，澳门轻轨还同步启用全新自助售票机，提供电子支付购票服务，以提升购票效率。",
       "summary_status": "source",
-      "fetched_at": "2026-12-21T19:48:05Z",
+      "fetched_at": "2026-12-22T02:07:02Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -408,7 +588,7 @@
       "url": "https://www.ithome.com/1/045/411.htm",
       "summary": "IT之家 12 月 21 日消息，代码发掘者 pdfu 今日在 X 平台发文称，苹果正在测试 iOS 系统的新版“照片”应用程序，让用户更轻松地浏览成千上万张照片。 据介绍，新版“照片”应用首次将新旧照片的排序方式改为倒序，新照片将显示在图库顶端（IT之家注：此前是底端），从上到下排序，导航栏随之移动到屏幕顶部。 同时，新版“照片”将部分二级菜单的筛选功能，改为直接显示在菜单栏，让用户更快地筛选图片。例如以前想查看编辑过的照片至少得点三次，如今只需点一次。在 iPhone Duo 上，新照片 App 还能显示更多筛选选项，用户无需滚动列表就能找到。",
       "summary_status": "source",
-      "fetched_at": "2026-12-21T19:48:05Z",
+      "fetched_at": "2026-12-22T02:07:02Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -430,7 +610,7 @@
       "url": "https://www.ithome.com/1/045/399.htm",
       "summary": "IT之家 12 月 21 日消息，OpenAI 官网今日发布 Voyager 计划介绍，该公司披露了首个模型 GPT-Ada 在芯片设计与 GPU 内核优化方向的早期内部成果；相关评估基于专有芯片设计与基准测试，模型尚未公开发布。 在 RISC-V CPU 核设计评估中，GPT-Ada 依据书面规格从零设计一个高性能 64 位 RISC-V CPU 核，目标是在固定芯片面积上限内性能超过乱序执行参考核。在最高推理强度下，模型生成的设计中有 90% 满足全部三项标准，并在每个留出测试工作负载上超越参考核。 吞吐量测算方面，合格设计平均估算吞吐量达到参考核的 5.0 倍；作为对照，GPT-6.3 Astra 合格设计平均为 2.1 倍，GPT-6.2 Astra 为 1.6 倍。仿真中，GPT-Ada 设计的 RI…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-21T19:48:05Z",
+      "fetched_at": "2026-12-22T02:07:02Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -519,7 +699,7 @@
       "url": "https://openai.com/index/voyager",
       "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
       "summary_status": "source",
-      "fetched_at": "2026-12-21T19:48:05Z",
+      "fetched_at": "2026-12-22T02:07:02Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -807,7 +987,7 @@
       "url": "https://openai.com/index/gpt-ada-physics",
       "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
       "summary_status": "source",
-      "fetched_at": "2026-12-21T19:48:05Z",
+      "fetched_at": "2026-12-22T02:07:02Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -829,7 +1009,7 @@
       "url": "https://openai.com/index/next-generation-game-development",
       "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
       "summary_status": "source",
-      "fetched_at": "2026-12-21T19:48:05Z",
+      "fetched_at": "2026-12-22T02:07:02Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -967,6 +1147,50 @@
       "summary": "IT之家 12 月 21 日消息，本月 18 日，Angry Miao 创始人、前魅族科技 CMO 李楠在微博放话，称现今自己烧个几万美金的 Token 就能写出鸿蒙系统。他认为：“模型，已经吞噬了软件。鸿蒙的研发投入，其实就是前几年技术人员的福利吧。鸿蒙的价值还是在华为的手机还能卖。” 李楠还指出，写个 OS 不难，但是软件工程和生态建设存在巨大挑战。他以阿里云 OS 为例，认为当年该系统的研发投入并不小，但在生态建设上的投入相对不足。 IT之家注意到，12 月 20 日凌晨，李楠“认错”并改口：“我说几万美金可以重写鸿蒙这事情，我错了…… 这数字其实破绽很大，是我纯拍脑袋蒙的。”他称，自己让 Gemini 根据开源鸿蒙的代码量算了一下重写系统的费用，得到的答案大概是 221 万美元（IT之家注：现汇率约合 …",
       "summary_status": "excerpt",
       "fetched_at": "2026-12-21T01:13:55Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-8d12fe1fc95325c9ac77",
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "published": "2026-12-21T00:00:00Z",
+      "company": "OpenAI",
+      "companies": [
+        "OpenAI"
+      ],
+      "source": "OpenAI 官方新闻",
+      "source_id": "openai",
+      "publisher_id": "openai",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "official_source",
+      "source_type": "official_rss",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+      "summary_status": "source",
+      "fetched_at": "2026-12-22T02:07:02Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-7bcfd617ed679f324479",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "published": "2026-12-21T00:00:00Z",
+      "company": "OpenAI",
+      "companies": [
+        "OpenAI"
+      ],
+      "source": "OpenAI 官方新闻",
+      "source_id": "openai",
+      "publisher_id": "openai",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "official_source",
+      "source_type": "official_rss",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "summary_status": "source",
+      "fetched_at": "2026-12-22T02:07:02Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1363,7 +1587,7 @@
       "url": "https://www.ifanr.com/1702743",
       "summary": "数学进入了一个新纪元。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-21T19:48:05Z",
+      "fetched_at": "2026-12-22T02:07:02Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2101,7 +2325,7 @@
       "url": "https://www.ifanr.com/1702719",
       "summary": "当 AI 有了眼睛和耳朵，一块屏幕也就不再是人与 AI 交流的必需品。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-21T19:48:05Z",
+      "fetched_at": "2026-12-22T02:07:02Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2321,7 +2545,7 @@
       "url": "https://openai.com/index/human-oversight-of-ai-research",
       "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
       "summary_status": "source",
-      "fetched_at": "2026-12-21T19:48:05Z",
+      "fetched_at": "2026-12-22T02:07:02Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2453,7 +2677,7 @@
       "url": "https://openai.com/index/how-we-built-intelligent-ui",
       "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
       "summary_status": "source",
-      "fetched_at": "2026-12-21T19:48:05Z",
+      "fetched_at": "2026-12-22T02:07:02Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2475,7 +2699,7 @@
       "url": "https://openai.com/index/introducing-gpt-live-1-2",
       "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
       "summary_status": "source",
-      "fetched_at": "2026-12-21T19:48:05Z",
+      "fetched_at": "2026-12-22T02:07:02Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2906,7 +3130,7 @@
       "url": "https://openai.com/index/market-beyond-your-means",
       "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
       "summary_status": "source",
-      "fetched_at": "2026-12-21T19:48:05Z",
+      "fetched_at": "2026-12-22T02:07:02Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2928,7 +3152,7 @@
       "url": "https://openai.com/business/customer-stories/qodo",
       "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
       "summary_status": "source",
-      "fetched_at": "2026-12-21T19:48:05Z",
+      "fetched_at": "2026-12-22T02:07:02Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2950,7 +3174,7 @@
       "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
       "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
       "summary_status": "source",
-      "fetched_at": "2026-12-21T19:48:05Z",
+      "fetched_at": "2026-12-22T02:07:02Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2972,7 +3196,7 @@
       "url": "https://openai.com/index/faster-inference-with-etched",
       "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
       "summary_status": "source",
-      "fetched_at": "2026-12-21T19:48:05Z",
+      "fetched_at": "2026-12-22T02:07:02Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -3082,7 +3306,7 @@
       "url": "https://openai.com/index/global-post-election-report",
       "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
       "summary_status": "source",
-      "fetched_at": "2026-12-21T19:48:05Z",
+      "fetched_at": "2026-12-22T02:07:02Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -3685,7 +3909,7 @@
       "url": "https://openai.com/business/customer-stories/perfectted",
       "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
       "summary_status": "source",
-      "fetched_at": "2026-12-21T19:48:05Z",
+      "fetched_at": "2026-12-22T02:07:02Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -4329,7 +4553,7 @@
       "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
       "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
       "summary_status": "source",
-      "fetched_at": "2026-12-21T19:48:05Z",
+      "fetched_at": "2026-12-22T02:07:02Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -4351,7 +4575,7 @@
       "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
       "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
       "summary_status": "source",
-      "fetched_at": "2026-12-21T19:48:05Z",
+      "fetched_at": "2026-12-22T02:07:02Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -4571,7 +4795,7 @@
       "url": "https://openai.com/index/dynamic-weird-machine-programming",
       "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
       "summary_status": "source",
-      "fetched_at": "2026-12-21T19:48:05Z",
+      "fetched_at": "2026-12-22T02:07:02Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -4593,7 +4817,7 @@
       "url": "https://openai.com/index/the-judgement-bubble",
       "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
       "summary_status": "source",
-      "fetched_at": "2026-12-21T19:48:05Z",
+      "fetched_at": "2026-12-22T02:07:02Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -4703,7 +4927,7 @@
       "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
       "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
       "summary_status": "source",
-      "fetched_at": "2026-12-21T19:48:05Z",
+      "fetched_at": "2026-12-22T02:07:02Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -4770,7 +4994,7 @@
       "url": "https://openai.com/index/enterprise-ai-in-2027",
       "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
       "summary_status": "source",
-      "fetched_at": "2026-12-21T19:48:05Z",
+      "fetched_at": "2026-12-22T02:07:02Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -4927,204 +5151,6 @@
       "summary": "IT之家 12 月 15 日消息，当地时间 14 日，Anthropic 旗下聊天机器人 Claude 宣布新增个性化小组件生成功能，可以根据用户的自然语言指令，为手机或平板电脑主屏幕创建定期更新的小组件。 这项功能目前处于 Beta 测试阶段，仅向 Anthropic 的 Pro、Max 和 Ultra 订阅用户开放。用户需要将 Claude 更新至最新版本，同时确保设备满足系统要求：iPhone 和 iPad 需运行 iOS 26.4 或更高版本，安卓设备则需运行 Android 12 或更高版本。 IT之家从博文介绍获悉，小组件主要用于帮助用户随时查看经常需要获取的信息。官方给出的应用场景包括查看即将举行的会议详情及参会链接、追踪重要工作任务的截止日期，以及查看业余体育比赛的比分。 小组件每 15 至 6…",
       "summary_status": "excerpt",
       "fetched_at": "2026-12-15T05:00:12Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-f43458243c5fd4ec0231",
-      "title": "“骁龙黑苹果”重大进展：联想笔记本上跑出苹果 M2 Pro 级性能",
-      "published": "2026-12-15T02:03:09Z",
-      "company": "苹果",
-      "companies": [
-        "苹果"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/041/874.htm",
-      "summary": "IT之家 12 月 15 日消息，开发者米格尔 · 克鲁兹（Miguel Cruz）昨日（12 月 14 日）更新 Snapdragon Hackintosh 项目成果，在联想笔记本上测试实现性能突破，多核跑分直逼苹果 M2 Pro。 IT之家曾于 11 月报道过该项目，目标在搭载高通 Snapdragon X 系列 ARM 处理器的笔记本上原生运行 macOS 27 系统，从笔记本内置 SSD，借助社区 bootloader 和打过补丁的 macOS 内核运行。 该项目目前仅在联想 Yoga Slim 7x 83ED 上测试，该笔记本搭载 X1E-78-100 芯片，32 GB LPDDR5X-8448，接交流电源下运行 macOS 27.3 26C60 测试。 截至 2026 年 12 月 14 日，该项目…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-15T05:00:12Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-514a8b625f168731941e",
-      "title": "不说话也消耗额度，OpenAI 语音操控电脑新功能 Skydive 后台监听也要花钱",
-      "published": "2026-12-15T01:48:38Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/041/871.htm",
-      "summary": "IT之家 12 月 15 日消息，OpenAI 于当地时间周一正式推出了 Skydive，这是桌面版 ChatGPT 应用的一项新功能，允许用户通过语音向 OpenAI 的模型下达指令来控制电脑。 根据 OpenAI 官方帮助文档，Skydive 功能会实时查看屏幕上的实况视频，并接收来自麦克风的声音。 用户需要将 Mac 版 ChatGPT 桌面应用更新到最新版本。当 macOS 弹出提示时，点击允许 ChatGPT 记录屏幕并控制 Mac。 帮助文档提到，Skydive 会与 ChatGPT Work 和 Codex 共享使用额度。当用户输入语音或 Skydive 开始监听，Skydive 监听越久或输入语音的时间越长，使用的额度就越多。即使用户没有说话，后台监听也会计入使用额度。 此外，当 Skydive…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-15T05:00:12Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-396f9f72808e69dbe324",
-      "title": "OpenAI 整合 Chat 与 Work 功能，简化 ChatGPT 使用体验",
-      "published": "2026-12-15T01:42:26Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/041/870.htm",
-      "summary": "IT之家 12 月 15 日消息，OpenAI 已将此前独立的 Work（工作）智能体功能整合到常规的 ChatGPT 界面中，取消了单独的“Chat（聊天）”和“Work（工作）”标签页。 IT之家注意到，此次调整是在今年夏天 ChatGPT Work 推出后遭到广泛批评的背景下进行的。此前，用户很难分清在不同任务下该使用哪种模式。在底层逻辑上，“常规”的 ChatGPT 更侧重于对话，而 Work 模式则会启动更复杂的多智能体处理流程。 Claude 的运作方式与此非常相似。Anthropic 早在 9 月下旬就将其 Work 模块（“Cowork”）与聊天功能进行了合并。这两种模式仍在后台运行，但 Anthropic 现在使用一个路由系统来分配请求。 OpenAI 正在对 ChatGPT 采取类似的策略。…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-15T05:00:12Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-f875db30af5becea7d8f",
-      "title": "苹果披露 iPhone Duo 适配进展：超 50 万款应用完成优化",
-      "published": "2026-12-15T01:16:30Z",
-      "company": "苹果",
-      "companies": [
-        "苹果"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/041/859.htm",
-      "summary": "IT之家 12 月 15 日消息，根据苹果在 iOS 27.3 发布公告中透露的最新数据，目前已有超过 50 万款应用和游戏针对 iPhone Duo 的屏幕进行了优化。这一数字较本月初的 40 万款有了显著增长。 苹果对“优化”应用的定义是：开发者需使用 iOS 27.1 SDK 构建应用，且界面需充分利用 iPhone Duo 内外屏的横向显示空间。此外，完成适配的应用还采用了状态栏纵向控件设计，且大多数应用支持 iPhone Duo 的各种使用形态。 尽管已有大量应用完成了更新，但许多用户日常使用的应用仍未支持该设备。部分热门的银行、金融理财、购物以及智能家居类应用依然存在兼容性问题。 IT之家注意到，自 iPhone Duo 发布以来，苹果一直在持续改善其使用体验，而 iOS 27.3 又为其带来了多项…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-15T05:00:12Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-39f2d35d3df204c15d85",
-      "title": "小米 REDMI Pad 3 平板官宣 12 月 18 日上市：10000mAh 电池，支持青山护眼",
-      "published": "2026-12-15T01:10:26Z",
-      "company": "小米",
-      "companies": [
-        "小米"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/041/856.htm",
-      "summary": "IT之家 12 月 15 日消息，小米 REDMI Pad 3 平板官宣将于 12 月 18 日 10:00 上市，主打大屏长续航，学习、娱乐多场景使用。 REDMI Pad 3 搭载 2.5K 屏，支持小米青山护眼，内置 10000mAh 电池，还支持名校真题和 AI 智能作业辅导。 REDMI Pad 3 可选三款配色，基本沿用前代设计，机身背部仍为单摄方案，摄像头位于一条竖向长条形模组内，并带有 AI Camera 标识。 据外媒 YtechB 此前爆料，新机最高配备 8GB 内存和 256GB 存储，并具备 IP52 级防尘防水能力，支持 15W 充电。IT之家小伙伴可以期待一下价格信息。",
-      "summary_status": "source",
-      "fetched_at": "2026-12-15T05:00:12Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-1d914da6423faa8ef68f",
-      "title": "三星再发调侃苹果 iPhone Duo 视频，称 Galaxy Z Fold8 是全球最轻大折叠机",
-      "published": "2026-12-15T00:58:56Z",
-      "company": "苹果",
-      "companies": [
-        "苹果"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/041/854.htm",
-      "summary": "IT之家 12 月 15 日消息，数码博主 @i冰宇宙 昨日（12 月 14 日）在 X 和微博平台发布动态，分享了一段三星宣传视频，并调侃表示：“论创意十足地嘲讽对手，三星遥遥领先于其它所有公司。” IT之家附上该博主的微博内容如下： 三星出新视频讽刺 iPhone duo，全球最轻大折叠机（指 Galaxy Z Fold8） 我怎么感觉把这 iPhone Duo 给渲染成砖头的样子了？三星在讽刺对手这方面的创造力匀出来给手机研发点好吧 三星此前曾发布多段视频和图片，调侃苹果 iPhone Duo，包括折叠屏切“苹果”、“折叠屏我们有丰富经验”以及在加拿大投放“裂纹折叠屏”广告，暗讽苹果 iPhone Duo 手机屏幕质量问题。",
-      "summary_status": "source",
-      "fetched_at": "2026-12-15T05:00:12Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-e2752bf03448fb4762c9",
-      "title": "摩托罗拉首款宽折叠手机：Razr Flex 27 与苹果 iPhone Duo 首次同框",
-      "published": "2026-12-15T00:27:13Z",
-      "company": "苹果",
-      "companies": [
-        "苹果"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/041/846.htm",
-      "summary": "IT之家 12 月 15 日消息，网友 u/RevolutionaryAd7283 昨日（12 月 14 日）在 Reddit 社区发帖，分享了一组真机图片，首次同框对比了摩托罗拉首款宽折叠手机 Razr Flex 27 和苹果 iPhone Duo。 从外观来看，iPhone Duo 为白色机身，左上角采用横向摄像头凸起，内置两颗镜头。Razr Flex 27 同样为白色，配备银色边框与纹理背壳，居中的药丸形相机模组容纳两枚镜头和一颗 LED 闪光灯。第三张展开状态的照片进一步放大了尺寸差距，Razr 的内屏小于 iPhone Duo 的 7.6 英寸面板。IT之家附上相关图片如下： 在尺寸方面，Razr Flex 27 配备 4.97 英寸外屏和 6.92 英寸可折叠内屏。作为对比，三星 Galaxy Z …",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-15T05:00:12Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-d8f0b38a7bc2f7edcd22",
-      "title": "刚刚，DeepSeek 重磅更新，华为昇腾参与训练，许愿式编程再进化",
-      "published": "2026-12-14T22:52:57Z",
-      "company": "华为",
-      "companies": [
-        "华为"
-      ],
-      "source": "爱范儿",
-      "source_id": "ifanr",
-      "publisher_id": "ifanr",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ifanr.com/1701279",
-      "summary": "一个 DeepSeek 已经足够让世界惊讶，而中国 AI 更大的想象空间，在于源源不断地创造出比今天的 DeepSeek 更强大的模型。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-      "summary_status": "source",
-      "fetched_at": "2026-12-17T02:21:05Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-974ad9b2839a5e5f6e74",
-      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-      "published": "2026-12-14T20:00:00Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "OpenAI 官方新闻",
-      "source_id": "openai",
-      "publisher_id": "openai",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "official_source",
-      "source_type": "official_rss",
-      "url": "https://openai.com/index/norad-tracks-santa-2026",
-      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
-      "summary_status": "source",
-      "fetched_at": "2026-12-21T19:48:05Z",
       "kind": "rss",
       "report_type": "report"
     }
