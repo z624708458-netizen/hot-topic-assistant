@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-22T23:00:00Z",
-  "last_success_at": "2026-12-22T23:00:00Z",
+  "updated_at": "2026-12-23T05:55:19Z",
+  "last_success_at": "2026-12-23T05:55:19Z",
   "retention_days": 7,
   "sources": [
     {
@@ -18,8 +18,8 @@
       "feed_items": 60,
       "accepted": 12,
       "skipped": 48,
-      "last_success_at": "2026-12-22T23:00:00Z",
-      "last_attempt_at": "2026-12-22T23:00:00Z"
+      "last_success_at": "2026-12-23T05:55:19Z",
+      "last_attempt_at": "2026-12-23T05:55:19Z"
     },
     {
       "id": "ifanr",
@@ -33,10 +33,10 @@
       "publisher_id": "ifanr",
       "status": "ok",
       "feed_items": 20,
-      "accepted": 4,
-      "skipped": 16,
-      "last_success_at": "2026-12-22T23:00:00Z",
-      "last_attempt_at": "2026-12-22T23:00:00Z"
+      "accepted": 5,
+      "skipped": 15,
+      "last_success_at": "2026-12-23T05:55:19Z",
+      "last_attempt_at": "2026-12-23T05:55:19Z"
     },
     {
       "id": "apple",
@@ -53,8 +53,8 @@
       "feed_items": 20,
       "accepted": 0,
       "skipped": 20,
-      "last_success_at": "2026-12-22T23:00:00Z",
-      "last_attempt_at": "2026-12-22T23:00:00Z"
+      "last_success_at": "2026-12-23T05:55:19Z",
+      "last_attempt_at": "2026-12-23T05:55:19Z"
     },
     {
       "id": "openai",
@@ -69,10 +69,10 @@
       "publisher_id": "openai",
       "status": "ok",
       "feed_items": 1490,
-      "accepted": 19,
-      "skipped": 1471,
-      "last_success_at": "2026-12-22T23:00:00Z",
-      "last_attempt_at": "2026-12-22T23:00:00Z"
+      "accepted": 17,
+      "skipped": 1473,
+      "last_success_at": "2026-12-23T05:55:19Z",
+      "last_attempt_at": "2026-12-23T05:55:19Z"
     },
     {
       "id": "geekpark",
@@ -88,7 +88,7 @@
       "error": "HTTP Error 403: Forbidden",
       "accepted": 0,
       "last_success_at": "2026-12-14T06:24:05Z",
-      "last_attempt_at": "2026-12-22T23:00:00Z"
+      "last_attempt_at": "2026-12-23T05:55:19Z"
     }
   ],
   "disabled_sources": [
@@ -171,6 +171,317 @@
   ],
   "news": [
     {
+      "id": "rss-dbac0d2a5fa8011e50f6",
+      "title": "OpenAI 最强模型 GPT-Ada 展现恐怖学习力：漏弹 12 音被指点几句，20 分钟后 59 音全对",
+      "published": "2026-12-23T05:23:58Z",
+      "company": "OpenAI",
+      "companies": [
+        "OpenAI"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/046/185.htm",
+      "summary": "IT之家 12 月 23 日消息，OpenAI 于 12 月 21 日启动邀请制合作计划 Voyager，并推出其最新模型 GPT-Ada，在官方放出的机器人演示视频中，弹钢琴最受关注。 IT之家附上相关视频如下： 在演示视频中，研究人员要求机器人演奏柴可夫斯基《糖梅仙子之舞》片段，共有 59 个音符，GPT-Ada 在首次尝试后漏弹了 12 个音。 OpenAI 的研究人员像钢琴老师指导学生一样，用文字给出反馈，比如指出前两个低音有些单薄，提醒留意高音和弦与结尾的停顿。 GPT-Ada 在两次演奏之间，先在仿真环境中测试不同的手部动作，再回到真实钢琴上验证。不到 20 分钟，机器人就把 59 个音符全部弹对。OpenAI 称，这一表现也让团队感到惊喜。 演示视频由四次操作、总计约 73 分钟的素材剪辑成约 5…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-23T05:55:19Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-02917d0c583c3eff32f5",
+      "title": "李飞飞团队发布 Martel 同日硬刚 OpenAI：不靠写代码建 3D，一分钟造出可编辑三维世界",
+      "published": "2026-12-23T05:04:41Z",
+      "company": "OpenAI",
+      "companies": [
+        "OpenAI"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/046/182.htm",
+      "summary": "GPT-Ada、Claude Opus 5.6 扎堆亮相的这一天，李飞飞团队也放了个大招！ 全新生成式 3D 世界模型 —— Martel，正式亮相。 难怪有网友直呼： Martel、Ada、Opus 5.6…… 今天也太疯狂了！ 有意思的是，这次李飞飞和 OpenAI 还撞上了同一个问题：如何让 AI 造出一个可以自由编辑的 3D 世界？ OpenAI 展示了 GPT-Ada 如何调用虚幻引擎开发 3D 游戏。 李飞飞团队则另辟蹊径，让 AI 跳过多视角重建和逐行编写代码的过程，直接在三维空间中生成几何结构和外观。 效果如何？ 比如下面这张雪景图，画面里只有一条小路和几栋房子。 交给 Martel，镜头往天上一拉…… 好家伙，整座小镇都被造出来了，连城堡和城墙都有了！ 逛完了，觉得这座小镇的布局不合心意？还可…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-23T05:55:19Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-7adae16614d4f0bb20b5",
+      "title": "上线 167 天：OpenAI GPT-5.6 Sol / Terra AI 北京时间明日退役",
+      "published": "2026-12-23T04:09:57Z",
+      "company": "OpenAI",
+      "companies": [
+        "OpenAI"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/046/177.htm",
+      "summary": "IT之家 12 月 23 日消息，根据 OpenAI 官方公告，GPT-5.6 Sol 和 GPT-5.6 Terra 两款 AI 模型将于太平洋时间 12 月 23 日上午 10 点（北京时间 12 月 24 日凌晨 2 点）退休下线。 IT之家曾于 11 月 24 日报道，OpenAI 宣布 12 月 23 日停用 GPT-5.6 Sol / Terra，但会继续保留 GPT-5.6 Luna 模型。 入口12 月 23 日之后的状态ChatGPT 聊天GPT-5.6 Sol 停用ChatGPT 工作Sol 与 Terra 停用，Luna 保留CodexSol 与 Terra 停用，Luna 保留；模型选择器已提前分批移除OpenAI API官方退役页面未给 gpt-5.6-sol / gpt-5.6-te…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-23T05:55:19Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-8bf7c47309143131d31b",
+      "title": "AI 制药从虚拟细胞走向真实药物：西湖大学用阿里 AI 研发帕金森新药并获 FDA 人体试验许可",
+      "published": "2026-12-23T04:08:06Z",
+      "company": "阿里巴巴",
+      "companies": [
+        "阿里巴巴"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/046/176.htm",
+      "summary": "IT之家 12 月 23 日消息，阿里达摩院今天（23 日）上午通过公众号宣布，西湖大学刘晓东团队基于与阿里达摩院共同开发的虚拟干细胞 AI 模型“启元”，研制出帕金森病干细胞新药，获得美国食品药品监督管理局（FDA）的新药临床试验许可（IND）。 根据介绍，该药物由 AI 全流程模拟并筛选方案得到，标志着 AI 制药从虚拟细胞走向真实药物，为帕金森患者和广泛的细胞药物开发提供了新希望。 西湖大学与阿里达摩院围绕虚拟细胞 AI 模型开展广泛研究，今年 7 月推出了“归元”模型，主要针对细胞重编程环节，把普通细胞定向培育为干细胞。而“启元”主要针对干细胞分化环节，两者共同构成了 AI 干细胞制药通用平台，具有强大的泛化能力，在帕金森病之外，已开展针对癫痫、渐冻症、脑卒中等的新药研发。 帕金森病是中老年人常见疾病，…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-23T05:55:19Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-ade27b75cd70478c0ae6",
+      "title": "Model 3 撞半挂车致驾驶员死亡，特斯拉再因 Autopilot 致命车祸被起诉",
+      "published": "2026-12-23T03:26:54Z",
+      "company": "特斯拉",
+      "companies": [
+        "特斯拉"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/046/099.htm",
+      "summary": "IT之家 12 月 23 日消息，据路透社当地时间 12 月 22 日报道，美国伊利诺伊州一名医生去年在车祸中身亡，其家属已起诉特斯拉，指控该公司的驾驶辅助系统在检测到一辆半挂卡车横穿车辆行驶路线后，既未向驾驶员发出警告，也未采取自动制动措施。 这是近年来特斯拉因涉及 Autopilot 辅助驾驶系统的交通事故而面临的又一起非正常死亡民事诉讼。Autopilot 可在驾驶员监督下，控制车辆在高速公路车道内转向、加速和制动。 根据提交至伊利诺伊州威尔县巡回法院的诉状，2025 年 5 月 15 日，来自皮奥里亚市的 44 岁肾脏科医生赛义德 · 伊玛目（Syed Imam）驾驶一辆开启了 Autopilot 的 Model 3，沿美国 67 号公路向北行驶。途经伊利诺伊州蒙茅斯附近时，一辆半挂卡车突然横穿其行驶路…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-23T05:55:19Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-4738d73efbbb0b8afe53",
+      "title": "我用了一周 ChatGPT 手表，AI 让我的 Apple Watch 重获新生｜AI 器物志",
+      "published": "2026-12-23T02:20:49Z",
+      "company": "OpenAI",
+      "companies": [
+        "OpenAI",
+        "苹果"
+      ],
+      "source": "爱范儿",
+      "source_id": "ifanr",
+      "publisher_id": "ifanr",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ifanr.com/1703895",
+      "summary": "Apple Watch ，完美的 AI 随身终端 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "summary_status": "source",
+      "fetched_at": "2026-12-23T05:55:19Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-62994805648e4a105f13",
+      "title": "1499 元，华为 FreeClip 2 典藏版耳夹耳机全新配色“晨曦金”预售",
+      "published": "2026-12-23T02:16:50Z",
+      "company": "华为",
+      "companies": [
+        "华为"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/046/078.htm",
+      "summary": "IT之家 12 月 23 日消息，@华为终端 官微宣布，华为 FreeClip 2 典藏版耳夹耳机的全新配色“晨曦金”，于 12 月 23 日 10:08 正式开启预售，价格为 1499 元。根据介绍，该耳机设计“宛若海洋之心闪耀耳畔”，拥有鎏光云感 C 形桥，号称全天舒适，自带焦点。 京东华为 FreeClip 2 典藏版耳夹耳机 晨曦金 1449 元直达链接 这款新品于 6 月 1 日华为 nova 16 系列及全场景新品发布会亮相，采用鎏光宝盒 + 珠宝盒设计，充电舱采用真空镀膜工艺，主打“圆润璀璨”，同时内部空间提升 20%。 华为 FreeClip 2 耳夹耳机典藏版先前拥有星海蓝、珠光银两款配色，单只耳机轻至 5.1 克。耳机本体采用鎏光云感 C 型桥设计 + 全新喷涂工艺 + 液态硅胶亲肤材质，柔…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-23T05:55:19Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-4b3812c19725726f5282",
+      "title": "华为 FreeBuds Pro 5 羊年典藏版耳机预售，1199 元",
+      "published": "2026-12-23T01:42:13Z",
+      "company": "华为",
+      "companies": [
+        "华为"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/046/070.htm",
+      "summary": "IT之家 12 月 23 日消息，华为 FreeBuds Pro 5 羊年典藏版耳机官宣今日（12 月 23 日）10:08 开启预售，定价 1,499 元，预售到手价 1,199 元。 从图中可以看到，华为 FreeBuds Pro 5 羊年典藏版耳机在原版雪域白的基础上，增加了金色线条勾勒，耳机盒有金色的小羊图案。 IT之家注意到，华为 FreeBuds Pro 5 去年也曾推出马年典藏版，定价同样是 1,499 元，拥有专属弹窗效果和红色包装盒。 华为 FreeBuds Pro 5 是首款支持星闪音频技术的无线耳机，搭载星闪 E2.0 新一代无线短距音频传输技术，配合麒麟 A3 芯片可实现 2.4 GHz/5.8 GHz 双频段通信；耳机支持天线全方位主动寻优，动态自适应切换最佳通信频段，并采用 L2HC…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-23T05:55:19Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-dad6f6fc57808fbc3f3e",
+      "title": "【IT之家开箱】REDMI Note 18 Pro Max 手机实拍：深沉蓝打底，白渐变赋予灵气",
+      "published": "2026-12-23T01:35:04Z",
+      "company": "小米",
+      "companies": [
+        "小米"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/046/053.htm",
+      "summary": "12 月 22 日，主打抗摔长续航的 REDMI Note 系列终于在年底迎来更新，IT之家提前拿到了“超大杯”款 REDMI Note 18 Pro Max，其主打卖点便是搭载了 10000mAh 超大电池，继续发力长续航赛道，追求三天一充的持久体验。先给大家分享一波它的图赏吧。 REDMI Note 18 Pro Max 初上手比较朴素，大尺寸的直板 + 直边设计，迎合主流设计的同时也给人续航上的安全感。IT之家拿到的这台“天际蓝”配色很有意思，机身背面四分之三的面积都是深邃纯净的蓝色，而以 REDMI Logo 为分界线，下方又渐变为白色，好似正坐在万里高空上的飞机，透过舷窗俯瞰云层的感觉。 经典的竖排双镜头布局和圆角矩形 Deco 依旧得以保留，双层阶梯式嵌套和凸起结构，让 2 颗镜头更加瞩目，同时也有…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-23T05:55:19Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-756a9fa7cbfe3d2ec9f1",
+      "title": "预售 25 万元起，「豆包上车」后，AIVA ME7 想让 AI 接管你的出行",
+      "published": "2026-12-23T01:31:55Z",
+      "company": "字节跳动",
+      "companies": [
+        "字节跳动"
+      ],
+      "source": "爱范儿",
+      "source_id": "ifanr",
+      "publisher_id": "ifanr",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ifanr.com/1703823",
+      "summary": "通用大模型的新载体。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "summary_status": "source",
+      "fetched_at": "2026-12-23T05:55:19Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-1752fdb6a6c38859c4e4",
+      "title": "三个月紧急熔断至少 41 次：OpenAI 罕见披露内部 AI 大模型训练“刹车”内幕",
+      "published": "2026-12-23T01:17:14Z",
+      "company": "OpenAI",
+      "companies": [
+        "OpenAI"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/046/003.htm",
+      "summary": "IT之家 12 月 23 日消息，OpenAI 昨日（12 月 22 日）发布安全案例最新进展，披露称在 2026 年 9 月至 11 月期间，公司主线前沿强化学习及后训练任务中，至少记录到 41 次模型输出暂停。 据介绍，41 次暂停中，33 次由监控或其他控制措施失效引起，另外 8 次源于对模型行为的调查，其中 7 次为调查所致。 OpenAI 称，这些问题是由“控制室”（Control Room）系统的安全案例审批检查发现的，检查曾发现模型在缺少必要监控的情况下生成输出。 IT之家援引博文介绍，“控制室”是 OpenAI 跟踪研究基础设施中模型工作负载的中央系统，关联研究任务与已批准的安全案例，并可在整个研究设施内停止模型输出。所有涉及推理的内部研究任务目前都必须先获得已批准的安全案例才能运行。 以内部模…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-23T05:55:19Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-bed898274f177ec52794",
+      "title": "苹果提醒：HomePod 开启 Siri AI 后，部分第三方智能家居配件可能无法使用 Siri",
+      "published": "2026-12-23T01:05:50Z",
+      "company": "苹果",
+      "companies": [
+        "苹果"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/046/042.htm",
+      "summary": "IT之家 12 月 23 日消息，苹果在最新发布的一份支持文档中提醒用户，在“家庭”App 中启用 Siri AI 后，部分第三方智能家居配件可能会失去使用 Siri 的能力。 苹果于当地时间 12 月 21 日发布了这份支持文档。就在一周前，苹果刚刚通过 HomePod 27.3 软件更新，为 HomePod mini 2 带来了 Siri AI 功能。 苹果解释称，部分第三方智能家居配件最初是针对经典版 Siri（Siri Classic）开发的。当用户在“家庭”App 中为整个家庭启用 Siri AI 后，可能无法继续在这些配件上使用经典版 Siri。 IT之家注意到，苹果并未明确列出具体有哪些配件受到影响。不过，根据苹果官方使用指南，部分兼容 Siri 的第三方智能家居配件可以借助 HomePod 扩展…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-23T05:55:19Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-5daab7e7fb0cb5dcbf6c",
+      "title": "马斯克旗下 Grok Bot 接入苹果 iMessage，支持加入群聊、发起投票和预订住宿",
+      "published": "2026-12-23T01:00:14Z",
+      "company": "苹果",
+      "companies": [
+        "苹果"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [
+        "马斯克"
+      ],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/046/041.htm",
+      "summary": "IT之家 12 月 23 日消息，马斯克旗下 AI 智能体 Grok Bot 现已接入苹果 iMessage，用户既可以在苹果“信息”应用中与其单独聊天，也可以将其拉入好友群聊。 美国太平洋时间 12 月 22 日上午 10 时 07 分（北京时间 12 月 23 日凌晨 2 时 07 分），Grok Bot 官方账号在 X 平台宣布了这一消息，并发布了功能演示视频。 加入群聊，帮好友挑选聚餐地点 在官方演示视频中，一群朋友正在讨论去哪里庆祝生日，他们需要找到一家周六能够容纳 8 人聚餐的餐厅。 其中一名群成员将 Grok Bot 拉入群聊，并发送消息：“Grok，帮我们找个地方。” Grok Bot 随即给出了三个候选地点，并直接在 iMessage 群聊中发起投票。 最终，其中一家餐厅以 3 比 1 的票数…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-23T05:55:19Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-4bab0a3eb01f9f761b0e",
+      "title": "华为手表首款珍珠联名表带曝光，WATCH GT 7 联名 HELAS 赫拉珠宝品牌",
+      "published": "2026-12-23T00:54:46Z",
+      "company": "华为",
+      "companies": [
+        "华为"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/046/040.htm",
+      "summary": "IT之家 12 月 23 日消息，博主 @数码闲聊站 今日曝光了华为手表首款珍珠联名表带，表示“即将上线”。 刚刚摸到了型号是华为 WATCH GT 7，联名 HELAS 赫拉珠宝品牌，SKU 有「自然花园 · 山茶花表带」「自然花园 · 蝴蝶珍珠表带」「自然轨迹 · 星球表带」，再偷偷给你们看几张高清渲染图： GT 系列小表是最受女性用户欢迎的产品之一，这次重新设计搞了个华为WATCH GT 系列最美联名表带，星球的表扣甚至可以拆下来当项链，设计很有巧思，感觉很适合节假日送礼 or 送女朋友 Tips：WATCH GT 7 硬件也很顶，14 天长续航的高硅叠片电池，110+ 运动模式，包括专业滑雪 & 骑行模式；而且健康侧也照顾到女性用户，比如生理周期管理预测、卵巢健康评估等等，可以获取针对性健康建议，实力和…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-23T05:55:19Z",
+      "kind": "rss",
+      "report_type": "unconfirmed"
+    },
+    {
       "id": "rss-485b3725f878d0a2ea3e",
       "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
       "published": "2026-12-22T19:00:00Z",
@@ -188,7 +499,7 @@
       "url": "https://openai.com/index/chatgpt-financial-services-updates",
       "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
       "summary_status": "source",
-      "fetched_at": "2026-12-22T23:00:00Z",
+      "fetched_at": "2026-12-23T05:55:19Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -386,7 +697,7 @@
       "url": "https://www.ifanr.com/1703729",
       "summary": "在减法中做加法 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-22T23:00:00Z",
+      "fetched_at": "2026-12-23T05:55:19Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -430,7 +741,7 @@
       "url": "https://openai.com/index/openai-safety-cases-update",
       "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
       "summary_status": "source",
-      "fetched_at": "2026-12-22T23:00:00Z",
+      "fetched_at": "2026-12-23T05:55:19Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -966,7 +1277,7 @@
       "url": "https://openai.com/index/opening-an-openai-office-in-canada",
       "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
       "summary_status": "source",
-      "fetched_at": "2026-12-22T23:00:00Z",
+      "fetched_at": "2026-12-23T05:55:19Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1234,7 +1545,7 @@
       "url": "https://www.ifanr.com/1703355",
       "summary": "爱情、诗歌与纪念 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-22T23:00:00Z",
+      "fetched_at": "2026-12-23T05:55:19Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1256,7 +1567,7 @@
       "url": "https://www.ifanr.com/1703327",
       "summary": "什么叫机械降神，这就叫机械降神 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-22T23:00:00Z",
+      "fetched_at": "2026-12-23T05:55:19Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1411,7 +1722,7 @@
       "url": "https://openai.com/index/voyager",
       "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
       "summary_status": "source",
-      "fetched_at": "2026-12-22T23:00:00Z",
+      "fetched_at": "2026-12-23T05:55:19Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1699,7 +2010,7 @@
       "url": "https://openai.com/index/gpt-ada-physics",
       "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
       "summary_status": "source",
-      "fetched_at": "2026-12-22T23:00:00Z",
+      "fetched_at": "2026-12-23T05:55:19Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1721,7 +2032,7 @@
       "url": "https://openai.com/index/next-generation-game-development",
       "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
       "summary_status": "source",
-      "fetched_at": "2026-12-22T23:00:00Z",
+      "fetched_at": "2026-12-23T05:55:19Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1880,7 +2191,7 @@
       "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
       "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
       "summary_status": "source",
-      "fetched_at": "2026-12-22T23:00:00Z",
+      "fetched_at": "2026-12-23T05:55:19Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1902,7 +2213,7 @@
       "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
       "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
       "summary_status": "source",
-      "fetched_at": "2026-12-22T23:00:00Z",
+      "fetched_at": "2026-12-23T05:55:19Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -3257,7 +3568,7 @@
       "url": "https://openai.com/index/human-oversight-of-ai-research",
       "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
       "summary_status": "source",
-      "fetched_at": "2026-12-22T23:00:00Z",
+      "fetched_at": "2026-12-23T05:55:19Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -3389,7 +3700,7 @@
       "url": "https://openai.com/index/how-we-built-intelligent-ui",
       "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
       "summary_status": "source",
-      "fetched_at": "2026-12-22T23:00:00Z",
+      "fetched_at": "2026-12-23T05:55:19Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -3411,7 +3722,7 @@
       "url": "https://openai.com/index/introducing-gpt-live-1-2",
       "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
       "summary_status": "source",
-      "fetched_at": "2026-12-22T23:00:00Z",
+      "fetched_at": "2026-12-23T05:55:19Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -3842,7 +4153,7 @@
       "url": "https://openai.com/index/market-beyond-your-means",
       "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
       "summary_status": "source",
-      "fetched_at": "2026-12-22T23:00:00Z",
+      "fetched_at": "2026-12-23T05:55:19Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -3864,7 +4175,7 @@
       "url": "https://openai.com/business/customer-stories/qodo",
       "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
       "summary_status": "source",
-      "fetched_at": "2026-12-22T23:00:00Z",
+      "fetched_at": "2026-12-23T05:55:19Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -3886,7 +4197,7 @@
       "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
       "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
       "summary_status": "source",
-      "fetched_at": "2026-12-22T23:00:00Z",
+      "fetched_at": "2026-12-23T05:55:19Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -3908,7 +4219,7 @@
       "url": "https://openai.com/index/faster-inference-with-etched",
       "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
       "summary_status": "source",
-      "fetched_at": "2026-12-22T23:00:00Z",
+      "fetched_at": "2026-12-23T05:55:19Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -4018,7 +4329,7 @@
       "url": "https://openai.com/index/global-post-election-report",
       "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
       "summary_status": "source",
-      "fetched_at": "2026-12-22T23:00:00Z",
+      "fetched_at": "2026-12-23T05:55:19Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -4621,7 +4932,7 @@
       "url": "https://openai.com/business/customer-stories/perfectted",
       "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
       "summary_status": "source",
-      "fetched_at": "2026-12-22T23:00:00Z",
+      "fetched_at": "2026-12-23T05:55:19Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -5043,361 +5354,6 @@
       "summary": "IT之家 12 月 16 日消息，据新浪科技今日报道，美的集团全屋智能总经理尚喆在接受采访时透露，《智能家居互联互通》强制性国家标准（简称：《国强标》）已正式进入产业化落地阶段。今年 11 月，全国首次联调联试落地美的，来自家电、家居、汽车、手机等领域的首批 17 家企业携产品原型齐聚美的全球创新中心。 尚喆坦言，“首批 17 家企业为期两天的互联互通联合调试，标志着标准正式从文本协议走向产品落地，这个进度远超我们的预期，家电互联互通的步伐比预想的更为坚定和迅速”。 尚喆表示，《国强标》的推出，对用户而言是“体验跃升”。逐步告别下载多个 App、学习不同操作逻辑的“App 大战”，家中各类设备在一个入口统一管理、联动。未来无论买哪个品牌的智能产品，只要符合国标，就能便捷连接与协同。 11 月全国首次联调联试，美…",
       "summary_status": "excerpt",
       "fetched_at": "2026-12-16T13:29:11Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-3aef5e74e8a6967257bc",
-      "title": "OpenAI 工程师教你指导 AI 智能体：开发复杂项目用“五步法”逐步推进",
-      "published": "2026-12-16T01:45:03Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/042/569.htm",
-      "summary": "IT之家 12 月 16 日消息，据《商业内幕》今天（16 日）凌晨报道，如果你正为如何指导 AI 智能体犯难，不妨看看 OpenAI 工程师塔里克 · 希希帕尔是怎么做的。 希希帕尔曾参与 Claude Code 的开发，后于 10 月从 Anthropic 离职，目前已是 OpenAI 技术团队的一员。IT之家从报道中获悉，他分享了自己推荐的一套使用智能体开发复杂项目的流程，其中认为最好的办法是“分五步走”。 写一份详细的需求说明书，让模型向你提问，厘清需求。 用 HTML 制作交互式原型，涵盖核心操作流程、界面设计等内容，反复调整直至满意。 把上述背景信息交给智能体，拆分任务，逐项开发。 视需要继续调整。 如果最后发现偏离预期太远，就推倒重来，用上从中获得的新信息。 对于只给智能体一份简要说明，便让智能体…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-16T02:15:36Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-b7f96ec004c81b867b94",
-      "title": "HMD Solo 2 手机曝光：后摄模组类似苹果 iPhone Air 设计",
-      "published": "2026-12-16T01:42:17Z",
-      "company": "苹果",
-      "companies": [
-        "苹果"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/042/567.htm",
-      "summary": "IT之家 12 月 16 日消息，消息源 @_evanblass_ 今天（12 月 16 日）在 X 平台发布推文，分享了一组渲染图，展示了 HMD Solo 2 智能手机。 外观方面，科技媒体 Notebookcheck 称机身背面采用类似 iPhone Air 的药丸状相机凸起设计，模组内有两颗镜头，其中一颗镜片极小，推测是 200 万像素的辅助镜头。模组内还集成了一个圆形通知指示灯。LED 闪光灯位于模组下方，旁边印有“AI 相机”字样。IT之家附上相关渲染图如下： 这款手机采用略带圆润的塑料边框，机身正面采用居中的挖孔屏设计，四角圆润，但屏幕下方的下巴相当宽，以 2026 年的标准来看十分明显。",
-      "summary_status": "source",
-      "fetched_at": "2026-12-16T02:15:36Z",
-      "kind": "rss",
-      "report_type": "unconfirmed"
-    },
-    {
-      "id": "rss-c2ec53ba08f2b8d5480a",
-      "title": "小米澎湃 OS 4 Beta 第二期招募开启：涵盖 Xiaomi 18 系列、REDMI K100 等机型",
-      "published": "2026-12-16T01:30:31Z",
-      "company": "小米",
-      "companies": [
-        "小米"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/042/564.htm",
-      "summary": "IT之家 12 月 16 日消息，小米澎湃 OS 4 Beta 第二期招募计划现已公告，官方提供了适配机型列表、推送节奏以及常见问题解答。 小米澎湃 OS 4 Beta 第二期于 12 月 16 日正式开启招募，用户可前往小米社区内测中心进行报名。需要注意的是，该版本属于早期工程测试版本，可能存在不稳定或异常情况，体验与正式版存在差异，不建议普通用户或主力机升级。 本次参与招募的机型覆盖手机和平板两大品类： 手机端包括：Xiaomi 18 Fold、Xiaomi 18 Pro Max、Xiaomi 18 Pro、Xiaomi 18，以及 REDMI K100 Pro Max、REDMI K100 Pro、REDMI K100； 平板端包括：Xiaomi Pad 9 Pro Max、Xiaomi Pad 9 Pr…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-16T02:15:36Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-25141b4bafb1e42e8261",
-      "title": "小米 REDMI Note 18 系列发布定档 12 月 22 日，将首次带来 Pro Max 机型",
-      "published": "2026-12-16T01:16:46Z",
-      "company": "小米",
-      "companies": [
-        "小米"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/042/560.htm",
-      "summary": "IT之家 12 月 16 日消息，@REDMI红米手机 官微今天（16 日）上午宣布，REDMI Note 18 系列手机发布定档 12 月 22 日，号称将以“超国标品质”打造新一代国民手机，更抗摔、更防水、更长续航、更流畅体验。该系列机型将提供“三杯”不同配置，并首次提供 Pro Max 版本。 预告图显示，该系列机型将提供 5000 万像素主摄（预计为 Pro 及以上机型），拥有白、渐变蓝等机身配色。目前官方暂未披露新机的更多信息，IT之家将持续关注。 就在 11 月，小米一款型号为 M077CE 的 5G 新机通过国家 3C 强制性产品认证，多名博主指向 REDMI Note 18，并披露该机采用 8888mAh 电池。 现有爆料显示，REDMI Note 18 国行版将从上代的 8000mAh 提升至…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-16T02:15:36Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-70b9b0133a5c7ef3f8c1",
-      "title": "iOS 版微信“小微”AI 助手已支持手动开启，一句话让微信首页出现小眼睛",
-      "published": "2026-12-16T01:08:29Z",
-      "company": "腾讯",
-      "companies": [
-        "腾讯",
-        "苹果"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/042/558.htm",
-      "summary": "IT之家 12 月 16 日消息，据IT之家小伙伴反馈，iOS 版微信已支持手动开启“小微”。需要注意的是，开启后“小微”是无法关闭的。 “小微”是一个内置在微信中的 AI 助手，于今年 6 月开启了灰度测试，部分用户已经体验到。 现在，iOS 版微信用户可以点击微信顶部的搜索框，长按“按住提问 找人或发消息”按钮，并说出“开启小微”，即可进入“小微”页面。 随后，“小微”会弹出一个提示消息和卡片，用户点击卡片中的“开启”按钮即可完成。开启后，“小微”会出现在微信首页的左上角。 在 iOS 版微信开启后，macOS 版微信左上角也会一同出现“小微”的入口。 需要注意的是，“小微”在开启后是无法关闭的，提示“目前没有单独的开关，因此还无法被关闭或隐藏”。 在功能层面，“小微”除了基础的聊天对话，还集成了文件总结、…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-16T02:15:36Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-1d23e9d1d5184bda9e72",
-      "title": "马斯克：未来拥有车辆将变成“可选项”，特斯拉 Robotaxi 出行更省钱",
-      "published": "2026-12-16T01:07:51Z",
-      "company": "特斯拉",
-      "companies": [
-        "特斯拉"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [
-        "马斯克"
-      ],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/042/556.htm",
-      "summary": "IT之家 12 月 16 日消息，马斯克表示，买车即将成为一种“可选项”，而特斯拉董事会为他设计的这份创纪录薪酬方案的结构也表明，即便未来买车的人变少，公司也不会受到太大影响。 当地时间 12 月 14 日，马斯克在 X（原 Twitter）上写道：“拥有车辆将变成一种选择，但在大多数时候，使用 Cybercab 或叫一辆 Model Y Robotaxi（如果你和朋友家人一起出行）不仅更方便，成本也低得多。”马斯克是在回复一篇帖子，该帖子认为 Cybercab 每英里的使用成本极低，会让许多人觉得买车毫无意义。他还转发了一位奥斯汀乘客的帖子，该乘客称 Cybercab 给他的单程报价为 13 美元（IT之家注：现汇率约合 87.2 元人民币），而在 Uber 的高峰时段，同样的行程要价 42 美元（现汇率约合…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-16T02:15:36Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-f0934e1b8ad51647dcb6",
-      "title": "苹果推出 Apple Watch 新年挑战赛，连续 7 天合上三环就能赢走奖章",
-      "published": "2026-12-16T00:28:39Z",
-      "company": "苹果",
-      "companies": [
-        "苹果"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/042/547.htm",
-      "summary": "IT之家 12 月 16 日消息，科技媒体 MacRumors 昨日（12 月 15 日）发布博文，报道称苹果将于 2027 年 1 月 1 日（星期五）启动“迎新年”Apple Watch 活动挑战赛，今年恰逢该挑战推出十周年。 按照活动规则，用户只需在 2027 年 1 月连续 7 天合上“活动”“锻炼”和“站立”三个圆环，即可获得年度奖励。 如果从元旦当天开始每天完成目标，用户最早可在 1 月 7 日（星期四）拿到奖励。若中途漏掉一天，也不必放弃。用户最晚可以在 1 月 25 日（星期一）重新开始，只要在 1 月 31 日（星期日）前完成连续七天即可。 和以往的活动挑战一样，完成后用户可在“健身”应用中查看专属奖章，同时还能解锁 5 款动态贴纸，可在“信息”应用中发送给好友。 “迎新年”Apple Wat…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-16T02:15:36Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-16a50b7d4746df55bff3",
-      "title": "OpenAI 升级 dotmail：让 AI 智能体 ChatGPT dot 群发邮件问餐厅空位",
-      "published": "2026-12-16T00:14:21Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/042/545.htm",
-      "summary": "IT之家 12 月 16 日消息，OpenAI 工程师 @samirism 昨日（12 月 15 日）在 X 平台发布推文，称应用户反馈需求，更新 dotmail 功能，让 ChatGPT dot 可以代表用户主动向他人发送电子邮件。 IT之家曾于本月报道，OpenAI 推出 dotmail 功能，为 AI 智能体 dot 配备专属的电子邮箱地址。用户可以直接通过邮件向它们派发任务、转发消息，或者将它们添加到邮件会话中。 此次更新后，用户可直接让 dot 发出第一封邮件。例如，让 dot 向多家餐厅询问周五晚上是否有 12 人的空位，后续的来回沟通由 dot 自行处理。此前，如果对方回复，用户还需要手动把回复转发给 dot。 在默认设置下，dot 会先自我介绍，并抄送用户。OpenAI 称，这项功能也可用于联系…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-16T02:15:36Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-477e3633bac798a78d17",
-      "title": "苹果更新 SF Symbols 图标库，新增支持涂鸦搜图标",
-      "published": "2026-12-16T00:00:53Z",
-      "company": "苹果",
-      "companies": [
-        "苹果"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/042/542.htm",
-      "summary": "IT之家 12 月 16 日消息，科技媒体 9to5Mac 昨日（12 月 15 日）发布博文，报道称苹果更新 SF Symbols 应用，新增语义搜索、视觉搜索和命令行支持，从而让开发者更快找到合适的图标。 IT之家附上苹果 SF Symbols 应用官方介绍如下： SF Symbols 是拥有 7,000 多个（目前已增至 7,378 个）符号的图标资料库，可与 Apple 平台的系统字体 San Francisco 无缝整合。其中的符号包含九种粗细和三种大小，可自动与文本对齐。 你可以将它们导出并使用矢量图形工具进行编辑，创建具有共享设计特征和辅助功能的自定符号。符号具有专为动态效果设计的多层格式，能够实现一系列富有表现力的动画。 符号为全球受众打造，可自动适应用户的阅读方向，并针对 20 多种国际脚本提…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-16T02:15:36Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-b9e09e746230010f2793",
-      "title": "How Deutsche Telekom turns conversation into connection",
-      "published": "2026-12-16T00:00:00Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "OpenAI 官方新闻",
-      "source_id": "openai",
-      "publisher_id": "openai",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "official_source",
-      "source_type": "official_rss",
-      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
-      "summary_status": "source",
-      "fetched_at": "2026-12-22T23:00:00Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-620dd4cd8a62a45fc010",
-      "title": "How Brex is testing Daybreak to speed up security reviews",
-      "published": "2026-12-16T00:00:00Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "OpenAI 官方新闻",
-      "source_id": "openai",
-      "publisher_id": "openai",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "official_source",
-      "source_type": "official_rss",
-      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
-      "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
-      "summary_status": "source",
-      "fetched_at": "2026-12-22T23:00:00Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-b4a385a4062c9b64e712",
-      "title": "报告称苹果 iOS 27.3 改动触发旧漏洞，导致 iCloud 私有中继暴露 IP 地址",
-      "published": "2026-12-15T23:47:51Z",
-      "company": "苹果",
-      "companies": [
-        "苹果"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/042/540.htm",
-      "summary": "IT之家 12 月 16 日消息，安全研究团队 @mysk_co 昨日（12 月 15 日）在 X 平台发布推文，指出苹果 iOS 27.3 正式版更新存在 Bug，导致此前已修复的 iCloud 私有中继（Private Relay）漏洞重新出现。 IT之家附上相关截图如下： 安全研究团队 Mysk 披露，该漏洞会导致用户的真实 IP 地址在上网时泄露，苹果此前已经在 iOS 26.6.1 版本中修复。 问题出在 WebKit 中负责处理设备与网站连接的 WebTransport 组件。该组件本应通过 iCloud 私密中继转发流量，但在 iOS 27.3 中，它转而绕过中继直接连接目标网站，并在连接时一并暴露了用户的真实 IP 地址。 Mysk 解释称，苹果在 iOS 27.3 中调整了 WebTransp…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-16T02:15:36Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-21de25cec95af72a2ee1",
-      "title": "苹果为妙控键盘 / 鼠标等 Mac 配件更新固件，升级指纹处理等",
-      "published": "2026-12-15T23:36:22Z",
-      "company": "苹果",
-      "companies": [
-        "苹果"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/042/537.htm",
-      "summary": "IT之家 12 月 16 日消息，科技媒体 9to5Mac 今天（12 月 16 日）发布博文，报道称在发布 iOS 27.4 首个 Beta 开发者预览版同时，苹果公司还同步面向妙控板、妙控键盘和妙控鼠标等 Mac 配件推送固件更新。 IT之家附上本次固件更新细节如下： 妙控键盘（第二代）- 2.0.6 带触控 ID 的妙控键盘 - 2.0.6 带触控 ID 和数字小键盘的妙控键盘 - 2.0.6 妙控键盘（USB-C）- 3.1.9 带触控 ID 的妙控键盘（USB-C 接口）- 3.1.9 带触控 ID 和数字小键盘的妙控键盘（USB-C 接口）- 3.1.9 妙控鼠标（USB-C）- 3.1.9 妙控板 (USB-C) - 3.1.9 在更新内容方面，苹果公司尚未公开更新日志，不过开发者 Aaron P…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-16T02:15:36Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-18809603a6c95c9d733d",
-      "title": "OpenAI 提议设立联邦 AI 监管机构，呼吁 AI 发展不能超过人类掌控能力",
-      "published": "2026-12-15T23:12:42Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/042/531.htm",
-      "summary": "IT之家 12 月 16 日消息，据美联社报道，当地时间 15 日，OpenAI CEO 萨姆 · 奥尔特曼和总裁格雷格 · 布罗克曼将赴华盛顿，阐述在美国成立新的政府机构、协助监管 AI 技术的构想。 OpenAI 政策沟通负责人莉兹 · 布尔乔亚披露，两人提议设立一个联邦机构，在与新设立的同类国际机构开展合作的同时，确保美国继续引领 AI 技术发展。 奥尔特曼和布罗克曼预计将会见美国国会两党议员及政府官员。在介绍提案的备忘录中，OpenAI 写道：“我们的出发点是一个简单的原则：AI 的发展速度不能超过人类掌控 AI 的能力。” 据IT之家了解，新机构将重点关注最强大的 AI 系统，帮助确保人类保障 AI 安全和控制 AI 的能力能够“跟上技术进步的步伐”。 根据设想，新机构应为 AI 能力设定上限，并有权…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-16T02:15:36Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-cb59b3cc5caf2db504f6",
-      "title": "苹果 iOS 27.4 开发者 Beta 版更新汇总：Safari 支持图像搜索、iPhone Duo 壁纸配动态选项",
-      "published": "2026-12-15T23:06:41Z",
-      "company": "苹果",
-      "companies": [
-        "苹果"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/042/529.htm",
-      "summary": "IT之家 12 月 16 日消息，科技媒体 9to5Mac 今天（12 月 16 日）发布博文，梳理了苹果 iOS 27.4 首个开发者预览版 Beta 的更新内容，主要是 Safari 地址栏新增了图像搜索功能。 一、Safari 浏览器中加入图像搜索功能 在本次预览版 Beta 更新，Safari 浏览器的智能搜索框（Smart Search field）新增相机图标，点击后即可进入相机模式拍照搜索。点击地址栏后，左侧会出现“+”按钮，用户可由此打开相机，也可以上传照片或文件。 在隐私方面，更新完成后首次启动 Safari 后，系统会让用户自行选择启用或禁用该功能。此后如需调整，可在“设置”应用的 Safari 选项中，通过“立即上传附件”开关更改。 二、扩展 Siri AI 的“富有表现力的语音” 苹果在…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-16T02:15:36Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-61048c3851e30c16a8bc",
-      "title": "特努斯：决定接任苹果 CEO 前，我曾征求过我妻子意见",
-      "published": "2026-12-15T23:03:35Z",
-      "company": "苹果",
-      "companies": [
-        "苹果"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/042/528.htm",
-      "summary": "IT之家 12 月 16 日消息，据《商业内幕》今天（16 日）凌晨报道，苹果 CEO 约翰 · 特努斯在决定是否接任前，也遵循了一句老话：“凡是涉及人生的重大决定，一定要先和伴侣商量。” 今年 9 月接任 CEO 的苹果资深工程师特努斯在播客节目《OMR Podcast》中坦言，是否接受新职位，不仅需要自己认真考虑，还需要和妻子商量。“显然，这会给我们的生活带来多方面的影响，所以需要花些时间好好想想。” 在苹果正式公布接班人计划之前，特努斯一直被视为库克最有可能的继任者。特努斯在苹果工作了 25 年，曾主持苹果多款重要产品的研发工作，年龄也小于公司许多其他高管。 接受这一职位，意味着特努斯要在整个科技行业处于关键时期、苹果奋力追赶 AI 技术的背景下，接掌当时市值达 4.7 万亿美元（IT之家注：现汇率约合 …",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-16T02:15:36Z",
       "kind": "rss",
       "report_type": "report"
     }
