@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-23T19:56:22Z",
-  "last_success_at": "2026-12-23T19:56:22Z",
+  "updated_at": "2026-12-24T00:17:01Z",
+  "last_success_at": "2026-12-24T00:17:01Z",
   "retention_days": 7,
   "sources": [
     {
@@ -16,10 +16,10 @@
       "publisher_id": "ithome",
       "status": "ok",
       "feed_items": 60,
-      "accepted": 14,
-      "skipped": 46,
-      "last_success_at": "2026-12-23T19:56:22Z",
-      "last_attempt_at": "2026-12-23T19:56:22Z"
+      "accepted": 23,
+      "skipped": 37,
+      "last_success_at": "2026-12-24T00:17:01Z",
+      "last_attempt_at": "2026-12-24T00:17:01Z"
     },
     {
       "id": "ifanr",
@@ -35,8 +35,8 @@
       "feed_items": 20,
       "accepted": 4,
       "skipped": 16,
-      "last_success_at": "2026-12-23T19:56:22Z",
-      "last_attempt_at": "2026-12-23T19:56:22Z"
+      "last_success_at": "2026-12-24T00:17:01Z",
+      "last_attempt_at": "2026-12-24T00:17:01Z"
     },
     {
       "id": "apple",
@@ -53,8 +53,8 @@
       "feed_items": 20,
       "accepted": 0,
       "skipped": 20,
-      "last_success_at": "2026-12-23T19:56:22Z",
-      "last_attempt_at": "2026-12-23T19:56:22Z"
+      "last_success_at": "2026-12-24T00:17:01Z",
+      "last_attempt_at": "2026-12-24T00:17:01Z"
     },
     {
       "id": "openai",
@@ -69,10 +69,10 @@
       "publisher_id": "openai",
       "status": "ok",
       "feed_items": 1491,
-      "accepted": 18,
-      "skipped": 1473,
-      "last_success_at": "2026-12-23T19:56:22Z",
-      "last_attempt_at": "2026-12-23T19:56:22Z"
+      "accepted": 17,
+      "skipped": 1474,
+      "last_success_at": "2026-12-24T00:17:01Z",
+      "last_attempt_at": "2026-12-24T00:17:01Z"
     },
     {
       "id": "geekpark",
@@ -88,7 +88,7 @@
       "error": "HTTP Error 403: Forbidden",
       "accepted": 0,
       "last_success_at": "2026-12-14T06:24:05Z",
-      "last_attempt_at": "2026-12-23T19:56:22Z"
+      "last_attempt_at": "2026-12-24T00:17:01Z"
     }
   ],
   "disabled_sources": [
@@ -171,6 +171,230 @@
   ],
   "news": [
     {
+      "id": "rss-4332c1dc1624b3760e1c",
+      "title": "OpenAI 展示 GPT-Ada 动画创作能力：通过编程构建完整 3D 世界，每个细节均可独立编辑",
+      "published": "2026-12-23T23:54:11Z",
+      "company": "OpenAI",
+      "companies": [
+        "OpenAI"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/046/627.htm",
+      "summary": "IT之家 12 月 24 日消息，OpenAI 当地时间 12 月 23 日发布题为《Animating worlds》（让世界动起来）的文章，进一步展示旗下先进 AI 模型在动画制作领域的应用，创作者可以借助 AI 制作完全可编辑的动画作品。 OpenAI 表示，随着编程和工具使用能力的提升，AI 模型如今已经能够构建完整的虚拟世界并赋予其动态效果，同时让艺术家精确掌控从场景灯光到角色露出微笑的时机等各种细节。 IT之家注意到，OpenAI 正通过 Voyager 计划，让部分企业和研究机构提前体验其最先进的 AI 能力，GPT-Ada 是首批纳入该计划的模型之一。 GPT-Ada 能够编写代码并使用专业 3D 工具，创建动画电影中的角色、环境以及镜头运动，且每个元素均可独立编辑。 这意味着艺术家可以在整个制…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-24T00:17:01Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-ba09f0803ee63e1598f2",
+      "title": "特斯拉交付首辆私人版 Cybercab：顶流博主 MKBHD 愿赌服输，准备直播剃光头",
+      "published": "2026-12-23T23:52:59Z",
+      "company": "特斯拉",
+      "companies": [
+        "特斯拉"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/046/626.htm",
+      "summary": "IT之家 12 月 24 日消息，数码博主马奎斯 · 布朗利（Marques Brownlee，网名 MKBHD）今天（12 月 24 日）在 X 平台发布推文，晒出金色的理发器，宣布将于下周提车特斯拉 Cybercab，并计划兑现 2024 年承诺的剃光头。 布朗利是美国科技评测博主，被很多人视为全球影响力最大的科技 YouTube 主播之一，目前主频道订阅用户数量超过 2,150 万。 IT之家查询公开资料，特斯拉于 2024 年 10 月举办 We, Robot 发布会，推出双座无人驾驶的 Cybercab，并称售价低于 3 万美元（IT之家注：现汇率约合 20.1 万元人民币），产品将在 2027 年之前投产。 布朗利时隔数日在《The Tesla Robotaxi is Confusing》的视频中表…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-24T00:17:01Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-38e81ee3b00d03fea1a0",
+      "title": "美参议员警告 Meta、谷歌、OpenAI、SpaceXSI：不得报复“吹哨人”",
+      "published": "2026-12-23T23:38:39Z",
+      "company": "OpenAI",
+      "companies": [
+        "OpenAI"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/046/622.htm",
+      "summary": "IT之家 12 月 24 日消息，据路透社报道，当地时间 23 日，美国康涅狄格州民主党籍联邦参议员理查德 · 布卢门撒尔透露，自己已分别致信 Meta、谷歌、OpenAI 和 SpaceXSI 的 CEO，警告四家公司不得打击报复“吹哨人”，也不得设法阻挠举报人配合国会调查。 布卢门撒尔明年将按计划出任参议院一个小组委员会的主席。据悉，该委员会将专门调查政府各分支机构不当行为。他长期批评美国几大科技巨头，曾表态要借此职务调查科技行业的不当行为。 IT之家从报道中获悉，布卢门撒尔在信中写道，“本小组委员会期望你们全面遵守各州及联邦政府保护举报人的法律。任何人若试图阻止或劝阻员工及其他人员报告不当行为、检举揭发或配合本小组委员会的调查，我们都将严肃对待。”",
+      "summary_status": "source",
+      "fetched_at": "2026-12-24T00:17:01Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-26550184b5f52218929d",
+      "title": "特斯拉收购德国机床制造商埃马克部分资产获批，涉及人形机器人生产设备",
+      "published": "2026-12-23T23:30:46Z",
+      "company": "特斯拉",
+      "companies": [
+        "特斯拉"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/046/620.htm",
+      "summary": "IT之家 12 月 24 日消息，据 MLex 当地时间 12 月 23 日报道，德国联邦卡特尔局（Bundeskartellamt）当天宣布，已在为期一个月的审查期限内，批准特斯拉收购德国机床制造商埃马克（EMAG）集团的部分资产。 此次收购涉及用于金属工件制造及电化学加工的生产系统和高精度机床，以及激光加工设备等。特斯拉还将一并接收相关知识产权及人员。 目前，交易金额尚未公布。 美国东部时间 12 月 23 日下午 1 时 34 分（北京时间 12 月 24 日凌晨 2 时 34 分），特斯拉 CEO 埃隆 · 马斯克（Elon Musk）在 X 平台回应了这则收购消息。 财经资讯账号 WOLF 发帖介绍了此次收购涉及的资产，并提及特斯拉将利用德国制造技术生产人形机器人。马斯克在回复中写道：“要制造那些用来…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-24T00:17:01Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-beb2787f5cb350db0268",
+      "title": "特斯拉高管段鹏飞透露：Cybercab 将支持“指哪开哪”",
+      "published": "2026-12-23T23:22:25Z",
+      "company": "特斯拉",
+      "companies": [
+        "特斯拉"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/046/618.htm",
+      "summary": "IT之家 12 月 24 日消息，在特斯拉向首位私人车主交付 Cybercab 无人驾驶汽车后不久，该公司自动驾驶业务负责人段鹏飞（Phil Duan）透露，特斯拉计划推出一项新功能，允许车主通过点击中控屏指定车辆行驶或停放的位置。 Cybercab 首位私人车主马特 · 霍尔姆（Matt Holm）此前在 X 平台发布了一段视频，展示自己如何通过中控屏上的虚拟摇杆挪动车辆。 段鹏飞在回复这段视频时表示：“在即将推出的一个版本中，你还可以点击屏幕上的任意位置，车辆就会自行驶往那里或停在那里。” 不过，他并未透露该功能的具体上线时间，也未说明是否支持在公共道路上使用。 特斯拉今年 2 月将段鹏飞提拔为 Autopilot 工程总监，其 X 平台个人简介显示，他目前负责特斯拉的自动驾驶业务。 目前只能通过虚拟摇杆低…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-24T00:17:01Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-e434d19feebf015a2ba6",
+      "title": "SpaceX、马斯克股票赠送计划带动特朗普儿童投资账户申领，48 小时内新增 230 万个",
+      "published": "2026-12-23T23:09:04Z",
+      "company": "人物热点",
+      "companies": [
+        "人物热点"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [
+        "马斯克"
+      ],
+      "associated_companies": [
+        "特斯拉"
+      ],
+      "company_match_basis": "person_affiliation",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/046/615.htm",
+      "summary": "IT之家 12 月 24 日消息，美国东部时间 12 月 23 日下午 1 时 39 分（北京时间 12 月 24 日凌晨 2 时 39 分），SpaceX CEO 埃隆 · 马斯克（Elon Musk）在 X 平台发文，呼吁美国家长为孩子认领“特朗普账户”（Trump Accounts），以领取免费赠送的 SpaceX 股票。 马斯克转发了投资机构 Altimeter Capital 创始人布拉德 · 格斯特纳（Brad Gerstner）的帖子，并配文称：“一定要记得为你的孩子认领账户！” 格斯特纳透露，过去 48 小时内，共有 230 万个账户被认领，创下历史新高。 看到自己持有的 SpaceX 股票，家长和孩子们都非常高兴。他还晒出了一张苹果 App Store 排行榜截图，显示特朗普账户官方应用已登顶…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-24T00:17:01Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-ccb8cb4b9f117421d4fc",
+      "title": "OpenAI 奥尔特曼：某些方面 AI 已经比人聪明了，呼吁给 AI 智商“戴上紧箍咒”",
+      "published": "2026-12-23T23:03:03Z",
+      "company": "OpenAI",
+      "companies": [
+        "OpenAI"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/046/614.htm",
+      "summary": "IT之家 12 月 24 日消息，OpenAI 首席执行官萨姆 · 奥尔特曼（Sam Altman）今天（12 月 24 日）在 X 平台发布推文，当前是人工智能的紧迫时刻，并提议美国设立专门的联邦监管机构。 奥尔特曼表示，AI 模型在某些重要方面已经比人类更聪明，这是一次质的转变，需要联邦政府高度关注。 他强调，OpenAI 对安全的承诺并不取决于政府是否监管、如何监管。公司已主动大幅放缓能力提升的速度，把重心放在安全与保障上。 奥尔特曼称，随着超级智能到来，美国民众和整个行业都需要联邦政府给出明确指引。统一的安全标准有助于前沿领域的决策和风险管理，也能让行业生态的运行更可预期。 为此，他提议设立一个肩负双重使命的联邦机构：一是保护民众免受 AI 可能造成的严重危害，二是确保各地民众都能充分获得这项技术及其红…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-24T00:17:01Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-03809c0c20bac31ee533",
+      "title": "明年算力账单至少 900 亿美元，消息称 OpenAI 或被迫加快上市步伐",
+      "published": "2026-12-23T23:02:36Z",
+      "company": "OpenAI",
+      "companies": [
+        "OpenAI"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/046/613.htm",
+      "summary": "IT之家 12 月 24 日消息，OpenAI 正面临日益沉重的财务负担、营收增速放缓以及投资者要求日趋严格等多重压力，可能不得不加快首次公开募股（IPO）的步伐。 据 The Information 当地时间 12 月 23 日报道，OpenAI 预计 2027 年至少需要支付 900 亿美元（IT之家注：现汇率约合 6,041.16 亿元人民币）的算力费用，2028 年这一数字将进一步增至 1,200 亿至 1,600 亿美元（现汇率约合 8,054.88 亿至 1.07 万亿元人民币）。 实际支出将取决于算力设施的交付和部署进度。 OpenAI 此前大举建设 AI 基础设施，寄希望于营收的高速增长为扩张提供资金支持。然而，该公司近期营收增速已经放缓，此前作出的巨额支出承诺却依然有效。 OpenAI 今年 …",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-24T00:17:01Z",
+      "kind": "rss",
+      "report_type": "unconfirmed"
+    },
+    {
+      "id": "rss-f74ba4a4c619840f7b35",
+      "title": "OpenAI ChatGPT AI 应用明年 1 月 15 日起不再支持 Intel Mac",
+      "published": "2026-12-23T22:51:15Z",
+      "company": "OpenAI",
+      "companies": [
+        "OpenAI"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/046/611.htm",
+      "summary": "IT之家 12 月 24 日消息，OpenAI 宣布将于 2027 年 1 月 15 日开始，旗下 ChatGPT 应用和多款 Codex 工具将停止支持 Intel 芯片的 Mac 设备。 在 12 月 18 日发布的 ChatGPT 官方版本说明中，OpenAI 针对 Intel Mac 用户发布重要通知，IT之家翻译如下： 对基于英特尔处理器的 Mac 电脑的支持将于 2027 年 1 月 15 日结束 2027 年 1 月 15 日开始，OpenAI 将停止对基于 Intel 处理器的 Mac 电脑上的 ChatGPT 桌面应用程序、Codex 命令行界面（包括 codex exec）以及 Codex IDE 扩展的官方支持。现有安装不会被禁用。 OpenAI 在配套的支持文章中表示，截止日期之后仍可能…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-24T00:17:01Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-e0e027f0d101af25b0e0",
+      "title": "特斯拉首辆私人版 Cybercab 交付：无方向盘，新车自己开到家",
+      "published": "2026-12-23T22:49:57Z",
+      "company": "特斯拉",
+      "companies": [
+        "特斯拉"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/046/610.htm",
+      "summary": "IT之家 12 月 24 日消息，美国当地时间 12 月 23 日，特斯拉 CEO 埃隆 · 马斯克（Elon Musk）在 X 平台转发了一段新车交付视频，宣布特斯拉首次向外部客户交付 Cybercab 无人驾驶汽车。随后他又补充道：“当然，它是自己开过去交付的。” 这辆金色 Cybercab 的车主是美国得克萨斯州奥斯汀市的房地产经纪人、当地特斯拉车主俱乐部创始人马特 · 霍尔姆（Matt Holm）。这也是他拥有的第十辆特斯拉汽车。 霍尔姆在 X 平台发布了一系列视频，记录了整个提车过程。他在自家餐桌上与特斯拉工作人员签署完交付文件后，便打开手机上的特斯拉 App，直接从工厂召唤自己的新车。通过 App，他可以实时查看车辆行驶进度、目的地以及抵达后的停车位置。随后，这辆车内空无一人的 Cybercab 自…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-24T00:17:01Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
       "id": "rss-4ae3868e17a8b46ee4c8",
       "title": "腾讯版“龙虾”退场，QClaw 微信远程办公 AI 助手今日停运",
       "published": "2026-12-23T16:25:56Z",
@@ -188,13 +412,13 @@
       "url": "https://www.ithome.com/1/046/607.htm",
       "summary": "IT之家 12 月 24 日消息，腾讯 QClaw 微信远程办公 AI 助手 QClaw 今日 00:00 正式停止运营。根据安排，除数据备份与迁移功能外，其他功能都会停止使用。 IT之家注：QClaw 由腾讯电脑管家团队基于 OpenClaw 打造，今年 3 月开启内测；可微信远程整理文件、执行复杂任务、无需编程基础，适配办公/ 创作/ 开发等多场景。 今年 7 月，有报道称腾讯发布内部组织调整通知，腾讯 QClaw 产品中心相关业务和部分团队，将调整至云产品六部，而云产品六部则是腾讯另一款 AI 办公智能体 WorkBuddy 产品所属部门。 腾讯官方在 9 月 24 日发布公告，宣布自公告之日起，停止新用户注册，停止订阅服务购买与续费。停止运营前，已注册用户、已购买订阅服务的用户均仍可正常使用服务；用户账…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-23T19:56:22Z",
+      "fetched_at": "2026-12-24T00:17:01Z",
       "kind": "rss",
       "report_type": "report"
     },
     {
       "id": "rss-ddacad3fc263e4945269",
-      "title": "华为鸿蒙 HarmonyOS 系统小彩蛋曝光，能看“遥遥领先”Emoji 表情",
+      "title": "华为鸿蒙 HarmonyOS 系统小彩蛋曝光，能看“遥遥领先”表情",
       "published": "2026-12-23T16:13:41Z",
       "company": "华为",
       "companies": [
@@ -210,7 +434,7 @@
       "url": "https://www.ithome.com/1/046/606.htm",
       "summary": "IT之家 12 月 24 日消息，博主 @鹏鹏君驾到 分享了一个华为鸿蒙 HarmonyOS 系统的小彩蛋 ——“遥遥领先”Emoji 表情。他表示：“听说上面的表情，只有鸿蒙手机才能看到。” IT之家注意到，从网页端查看博主的微博确实无法看见这一表情，不过搭载鸿蒙系统的手机上却可以正常显示（安卓 / iOS 端也无法正常显示，安卓显示为空白，iOS 显示“？”）。 IT之家注：Emoji 表情符号系统最初由栗田穰崇创作，采用 12×12 像素设计。2010 年 10 月，Emoji 被纳入 Unicode 标准；2011 年 iOS 5 加入 Emoji 输入法后，该符号开始在国际市场普及。2023 年，央视财经报道，研究数据显示我国表情包日发送量达到了 6 亿次左右。 目前，华为鸿蒙 HarmonyOS 系…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-23T19:56:22Z",
+      "fetched_at": "2026-12-24T00:17:01Z",
       "kind": "rss",
       "report_type": "unconfirmed"
     },
@@ -233,7 +457,7 @@
       "url": "https://www.ithome.com/1/046/603.htm",
       "summary": "IT之家 12 月 23 日消息，微信鸿蒙版 App 在华为应用市场（App Gallery）发布了 8.0.25.32 (8395040) 版本邀测升级（需收到短信通知后点击链接跳转安装），测试时间为 2026/12/23-2027/1/22。 和往常一样，本次更新的说明依旧为“修复了一些已知问题”。据博主 @伤心萨摩耶、MeoW 整理，8.0.25 版本的微信新增了如下特性： 1.设置＞朋友权限新增「仅聊天」入口，可管理仅聊天的朋友； 2.聊天支持爱心互碰、炸便便等表情互动（需两人分开发送完成互动）； 3.转发内容选择聊天后新增支持点击聊天头像查看好友资料或群聊成员，支持点击聊天名称查看聊天详情； 4.微信电话界面图标优化，对齐其他端； 5.收到他人使用个人制作红包封面的红包，领取之后右上角新增「我也要制作…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-23T19:56:22Z",
+      "fetched_at": "2026-12-24T00:17:01Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -257,7 +481,7 @@
       "url": "https://www.ithome.com/1/046/601.htm",
       "summary": "IT之家 12 月 23 日消息，小米创办人、董事长兼 CEO 雷军近期在访谈中谈及了手机市场和汽车市场。他直言中国手机市场是他见过“最离谱”的市场。 雷军表示，苹果、三星、华为都是这个星球上的科技巨头，竞争的难度特别高。他随后谈到了中国市场，称这个市场也是自己见过的最离谱的市场 —— 六个主要的玩家，平均都在 15%、16% 的市场份额，有时候这个月高、有时候那个月高，“各领风骚”两三个月。 雷军称，五家同行都是很了不起的公司，从内心深处很钦佩这些公司的能力。在这么强大的同行的压力下，小米早就放弃了速胜的可能性。他表示，自己两年前跟手机团队提的目标就是每年坚定增长 1% 的市场份额，看能不能 5 年时间做到 20%。 雷军认为，小米最强大的，是时间是小米的朋友。小米是长跑型选手，时间越长，小米越强大。所以在整…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-23T19:56:22Z",
+      "fetched_at": "2026-12-24T00:17:01Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -279,7 +503,7 @@
       "url": "https://www.ithome.com/1/046/599.htm",
       "summary": "IT之家 12 月 23 日消息，小米推出了新一代米家高速水离子吹风机 2（IT之家附小米有品官网地址：点此购买），预售到手价 269 元，预售下单赠送气垫梳。 据商品页面介绍，这款吹风机支持三重离子护发：支持双针纳米水离子润发补水，搭配 2 亿负离子 +7000 万正离子，中和静电，抚平毛糙。 此外，这款吹风机搭载 11 万转 / 分钟电机，可提供 65m/s 强劲风速；采用 7 型机身，握感更舒适；重量仅有 370g，单手轻松持握；还提供了特殊的儿童模式，可实现 40°C 恒温吹发，专为儿童娇嫩头皮、细软脆弱发质设计。",
       "summary_status": "source",
-      "fetched_at": "2026-12-23T19:56:22Z",
+      "fetched_at": "2026-12-24T00:17:01Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -301,7 +525,7 @@
       "url": "https://www.ithome.com/1/046/598.htm",
       "summary": "IT之家 12 月 23 日消息，上汽奥迪 App 鸿蒙公测版现已在华为应用市场（App Gallery）的应用尝鲜专区上架。该应用由上汽大众汽车有限公司开发，版本号 1.0.0，大小为 216.9MB。 据介绍，上汽奥迪 App 是面向上汽奥迪客户，围绕客户全生命周期的主要交互工具，1.0 版本主要功能模块包括： 发现：首发车型的 3D 数字化全景展示，新鲜热门的资讯内容，精彩丰富的福利活动，多元有趣的客户动态信息，随时随地阅览精选优质内容，“发现”更多上汽奥迪精彩世界； 社区：关注志同道合的朋友，参与社区活动和热门话题，通过线上和线下渠道与社区朋友分享生活和观点； 爱车：车辆展示和新车推荐，全方位展示产品亮点和服务模式；未来也会为用户提供车联，售后，出行等多样化、优质的驾乘和服务体验； 商城：更多奥迪精品，…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-23T19:56:22Z",
+      "fetched_at": "2026-12-24T00:17:01Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -325,7 +549,7 @@
       "url": "https://www.ithome.com/1/046/593.htm",
       "summary": "IT之家 12 月 23 日消息，精测电子今日晚间发布公告称，公司控股子公司武汉精鸿电子技术有限公司（以下简称武汉精鸿）为了加快半导体测试设备业务的拓展进度，拟以增资扩股方式引入投资者。 具体来看，武汉精鸿拟引入的投资者为北京小米智造股权投资基金合伙企业（有限合伙）（以下简称北京小米智造基金）、中电科（苏州）人工智能产业股权基金（有限合伙）（以下简称电科）。IT之家注意到，北京小米智造基金的实控人是雷军。 按照协议，武汉精鸿本次拟增加注册资本为 3750 万元，增资价格为每注册资本 6.6667 元，其中精测电子、北京小米智造基金、电科拟分别认缴新增注册资本 1500 万元、1500 万元、750 万元。 本次增资完成后，武汉精鸿的注册资本由 1.50 亿元变为 1.875 亿元，控股股东仍是精测电子，持股比例…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-23T19:56:22Z",
+      "fetched_at": "2026-12-24T00:17:01Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -347,7 +571,7 @@
       "url": "https://www.ithome.com/1/046/584.htm",
       "summary": "IT之家 12 月 23 日消息，得益于华为工程师 Luo Gengkun 最新提交的代码，AMD EPYC 服务器处理器有望从 Linux 7.5 内核调度器更新中获得更多额外性能提升。 最新合并到 Linux 7.5 的开发分支，其中有一项针对缓存感知调度（Cache Aware Scheduling，CAS）的优化，在 Valkey 服务器测试中进一步降低了 p99 延迟，并在 Hackbench 调度器基准测试中取得最高 19.8% 的性能提升。 缓存感知调度技术从 Linux 7.2 开始引入，其主要目标是将同一进程的线程尽可能安排到共享末级缓存（LLC）的 CPU 核心上运行，从而减少缓存未命中和缓存数据迁移带来的开销。 此次 Linux 7.5 的改进重点在于降低 task_cache_work(…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-23T19:56:22Z",
+      "fetched_at": "2026-12-24T00:17:01Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -369,7 +593,7 @@
       "url": "https://www.ithome.com/1/046/578.htm",
       "summary": "IT之家 12 月 23 日消息，脉脉上今日有消息传出，称腾讯混元团队开启大比例裁员，裁员幅度达 40% 以上。知情人士当日向观察者网否认了这一说法，称该消息为“谣言”。 知情人士表示，混元此前确实进行了一轮组织架构调整，涉及部分员工的岗位变化，同时团队持续存在正常的人员流动，有流入也有流出。两者叠加所涉及的岗位仍为少数，远未达到网传的 40% 比例。 他还提到，混元团队近期仍在持续招人，此前外界关注的多模态团队也仍在正常发布招聘 JD（IT之家注：JD 即职位描述，Job Description）。 腾讯招聘官网显示，12 月 11 日和 15 日仍有“混元 AIGC 算法研究员（多模态生成基模方向）”和“混元 AI 多模态模型美学设计专家”等岗位更新。 混元的人员变动与 2026 年 7 月的一次架构调整直…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-23T19:56:22Z",
+      "fetched_at": "2026-12-24T00:17:01Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -391,7 +615,7 @@
       "url": "https://www.ithome.com/1/046/577.htm",
       "summary": "IT之家 12 月 23 日消息，韩媒 ZDNet Korea 前天在一篇有关 iPad Air OLED 的报道中声称，苹果首款触屏 MacBook 自上市以来销量低迷，而使用 OLED iPad Pro 的销量已经持续三年表现低迷。 据IT之家了解，苹果今年 10 月发布首款触屏 MacBook Pro（配备 PROLED XDR 显示屏的 MacBook Pro）时，仍保留了 Mini LED 版 MacBook Pro 机型，两种版本均提供相同的 M5 Pro 和 M5 Max 处理器选项。 在美国市场，无论选择哪种尺寸，触屏 MacBook Pro 的起售价都比 Mini LED 机型高出 400 美元（IT之家注：现汇率约合 2,685 元人民币）。市场研究机构 TrendForce 指出，两款 M…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-23T19:56:22Z",
+      "fetched_at": "2026-12-24T00:17:01Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -413,7 +637,7 @@
       "url": "https://www.ithome.com/1/046/576.htm",
       "summary": "IT之家 12 月 23 日消息，国内男子演唱组合时代少年团成员宋亚轩最新路透视频今日在各大平台流出。视频中华为 nova 17 View 阔直板手机的更多细节曝光。 视频画面中，更多角度展示了这款新机的外观。虽然画质较为模糊，但依旧可以看到 nova 17 View 采用了后置三摄的影像方案，闪光灯左侧疑似为红枫原色摄像头。 据博主 @鹏鹏君驾到 分享，华为 nova 17 View 阔直板手机有望在 1 月 5 日发布。 参考IT之家此前报道，最新爆料显示，华为 nova 17 系列有“三杯”：中标准版和超能版搭载麒麟 9010S 处理器，而 nova 17 View 疑似会首发麒麟 9015S 处理器。",
       "summary_status": "source",
-      "fetched_at": "2026-12-23T19:56:22Z",
+      "fetched_at": "2026-12-24T00:17:01Z",
       "kind": "rss",
       "report_type": "unconfirmed"
     },
@@ -435,7 +659,7 @@
       "url": "https://www.ithome.com/1/046/570.htm",
       "summary": "IT之家 12 月 23 日消息，华为智慧生活官方账户今晚发文，如正在使用华为随行 WiFi 5 eSIM，如下紧急通知，请重点阅读。 接中国移动临时通知，中国移动物联卡实名认证入口于 2026 年 12 月 23 日 21:40 起关闭，未实名卡将无法激活使用。 一、以下情况不受影响，仍可正常使用 已完成内置中国移动物联网卡实名认证的用户，可正常使用。 内置中国联通物联卡暂不受此政策影响。 二、未完成内置中国移动物联网卡实名认证的用户，请于 2026 年 12 月 23 日 21:40 前按以下步骤尽快处理 进入微信搜索小程序《中移物联卡实名登记》，点击“立即办理”。 输入手机号，获取验证码完成登录。 点击“立即办理实名认证”，填写“物联卡号”、“物联卡 ICCID”。 实名证件类型选择“居民身份证”，点击“…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-23T19:56:22Z",
+      "fetched_at": "2026-12-24T00:17:01Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -457,7 +681,7 @@
       "url": "https://www.ithome.com/1/046/566.htm",
       "summary": "IT之家 12 月 23 日消息，华为电动技术有限公司官方账号“华为智擎”今日宣布：百公里 7.62 度电，HUAWEI DriveONE 拿下吉尼斯世界纪录。 据介绍，在 11 月 12 日，华为数字能源技术有限公司获吉尼斯世界纪录官方认证，创下“驾驶量产纯电轿车行驶珠三角城市群能耗最低”纪录。 挑战由 HUAWEI DriveONE 团队驾驶埃安 Ray7 完成。全程遵循吉尼斯官方规则，沿珠三角环线依次途经深圳、中山、珠海、江门、佛山、肇庆、广州、惠州、东莞九城，累计行驶 552.72 公里，桩端百公里能耗低至 7.62 千瓦时。 IT之家查询获悉，华为智擎 DriveONE 目前产品包括三合一动力总成、多合一动力总成、增程式发电动力总成、车载充电系统等。广汽埃安 Ray 7 搭载的是华为 DriveONE…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-23T19:56:22Z",
+      "fetched_at": "2026-12-24T00:17:01Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -501,7 +725,7 @@
       "url": "https://www.ifanr.com/1704107",
       "summary": "这个年末，AI 有话对你说 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-23T19:56:22Z",
+      "fetched_at": "2026-12-24T00:17:01Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -678,7 +902,7 @@
       "url": "https://www.ifanr.com/1703895",
       "summary": "Apple Watch ，完美的 AI 随身终端 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-23T19:56:22Z",
+      "fetched_at": "2026-12-24T00:17:01Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -766,7 +990,7 @@
       "url": "https://www.ifanr.com/1703823",
       "summary": "通用大模型的新载体。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-23T19:56:22Z",
+      "fetched_at": "2026-12-24T00:17:01Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -878,7 +1102,7 @@
       "url": "https://openai.com/index/animating-worlds",
       "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
       "summary_status": "source",
-      "fetched_at": "2026-12-23T19:56:22Z",
+      "fetched_at": "2026-12-24T00:17:01Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -900,7 +1124,7 @@
       "url": "https://openai.com/index/chatgpt-financial-services-updates",
       "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
       "summary_status": "source",
-      "fetched_at": "2026-12-23T19:56:22Z",
+      "fetched_at": "2026-12-24T00:17:01Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1098,7 +1322,7 @@
       "url": "https://www.ifanr.com/1703729",
       "summary": "在减法中做加法 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-23T19:56:22Z",
+      "fetched_at": "2026-12-24T00:17:01Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1142,7 +1366,7 @@
       "url": "https://openai.com/index/openai-safety-cases-update",
       "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
       "summary_status": "source",
-      "fetched_at": "2026-12-23T19:56:22Z",
+      "fetched_at": "2026-12-24T00:17:01Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1678,7 +1902,7 @@
       "url": "https://openai.com/index/opening-an-openai-office-in-canada",
       "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
       "summary_status": "source",
-      "fetched_at": "2026-12-23T19:56:22Z",
+      "fetched_at": "2026-12-24T00:17:01Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2123,7 +2347,7 @@
       "url": "https://openai.com/index/voyager",
       "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
       "summary_status": "source",
-      "fetched_at": "2026-12-23T19:56:22Z",
+      "fetched_at": "2026-12-24T00:17:01Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2411,7 +2635,7 @@
       "url": "https://openai.com/index/gpt-ada-physics",
       "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
       "summary_status": "source",
-      "fetched_at": "2026-12-23T19:56:22Z",
+      "fetched_at": "2026-12-24T00:17:01Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2433,7 +2657,7 @@
       "url": "https://openai.com/index/next-generation-game-development",
       "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
       "summary_status": "source",
-      "fetched_at": "2026-12-23T19:56:22Z",
+      "fetched_at": "2026-12-24T00:17:01Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2592,7 +2816,7 @@
       "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
       "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
       "summary_status": "source",
-      "fetched_at": "2026-12-23T19:56:22Z",
+      "fetched_at": "2026-12-24T00:17:01Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2614,7 +2838,7 @@
       "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
       "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
       "summary_status": "source",
-      "fetched_at": "2026-12-23T19:56:22Z",
+      "fetched_at": "2026-12-24T00:17:01Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -3969,7 +4193,7 @@
       "url": "https://openai.com/index/human-oversight-of-ai-research",
       "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
       "summary_status": "source",
-      "fetched_at": "2026-12-23T19:56:22Z",
+      "fetched_at": "2026-12-24T00:17:01Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -4101,7 +4325,7 @@
       "url": "https://openai.com/index/how-we-built-intelligent-ui",
       "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
       "summary_status": "source",
-      "fetched_at": "2026-12-23T19:56:22Z",
+      "fetched_at": "2026-12-24T00:17:01Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -4123,7 +4347,7 @@
       "url": "https://openai.com/index/introducing-gpt-live-1-2",
       "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
       "summary_status": "source",
-      "fetched_at": "2026-12-23T19:56:22Z",
+      "fetched_at": "2026-12-24T00:17:01Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -4554,7 +4778,7 @@
       "url": "https://openai.com/index/market-beyond-your-means",
       "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
       "summary_status": "source",
-      "fetched_at": "2026-12-23T19:56:22Z",
+      "fetched_at": "2026-12-24T00:17:01Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -4576,7 +4800,7 @@
       "url": "https://openai.com/business/customer-stories/qodo",
       "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
       "summary_status": "source",
-      "fetched_at": "2026-12-23T19:56:22Z",
+      "fetched_at": "2026-12-24T00:17:01Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -4598,7 +4822,7 @@
       "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
       "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
       "summary_status": "source",
-      "fetched_at": "2026-12-23T19:56:22Z",
+      "fetched_at": "2026-12-24T00:17:01Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -4620,7 +4844,7 @@
       "url": "https://openai.com/index/faster-inference-with-etched",
       "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
       "summary_status": "source",
-      "fetched_at": "2026-12-23T19:56:22Z",
+      "fetched_at": "2026-12-24T00:17:01Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -4730,7 +4954,7 @@
       "url": "https://openai.com/index/global-post-election-report",
       "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
       "summary_status": "source",
-      "fetched_at": "2026-12-23T19:56:22Z",
+      "fetched_at": "2026-12-24T00:17:01Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -5292,140 +5516,6 @@
       "fetched_at": "2026-12-17T02:21:05Z",
       "kind": "rss",
       "report_type": "report"
-    },
-    {
-      "id": "rss-d6a4f27fab1a97bace43",
-      "title": "OpenAI：更多网站放行 ChatGPT 智能体，头部站点屏蔽率降幅超一半",
-      "published": "2026-12-17T00:16:52Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/043/207.htm",
-      "summary": "IT之家 12 月 17 日消息，据彭博社报道，OpenAI 透露，该公司已说服更多网站站长解除对其人工智能助手的封锁。这是其推动所谓“AI 智能体（AI agents）”走向主流的一项关键进展。 OpenAI 应用平台负责人格伦 · 科茨（Glen Coates）在接受采访时表示，在 11 月的几周时间里，互联网排名前 1000 的网站中，针对其机器人的拦截率“下降了一半以上”。 如今，越来越多的人开始授权 ChatGPT 以及 Meta 的 Muse 等 AI 工具，让它们代替自己完成购物、预订和填写表单等操作。但一些网站出于防止机器人抓取受版权保护内容、避免客户数据流向其他公司的考虑，对 AI 应用进行了封锁。亚马逊、eBay 和美国联合大陆航空控股集团（United Airlines Holdings …",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-17T02:21:05Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-a9e79e8ade0e86345d99",
-      "title": "PerfectTed is making AI everyone’s advantage",
-      "published": "2026-12-17T00:00:00Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "OpenAI 官方新闻",
-      "source_id": "openai",
-      "publisher_id": "openai",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "official_source",
-      "source_type": "official_rss",
-      "url": "https://openai.com/business/customer-stories/perfectted",
-      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
-      "summary_status": "source",
-      "fetched_at": "2026-12-23T19:56:22Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-74191bc154b46a650b70",
-      "title": "Cybercab 撞上高速公路护栏，特斯拉暂停得州一地区的 Robotaxi 服务",
-      "published": "2026-12-16T23:56:56Z",
-      "company": "特斯拉",
-      "companies": [
-        "特斯拉"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/043/202.htm",
-      "summary": "IT之家 12 月 17 日消息，特斯拉刚刚在奥斯汀以北的得克萨斯州朗德洛克（Round Rock）地区暂停了 Robotaxi（自动驾驶出租车）服务，而就在两周前，该公司才刚刚将业务扩展至该区域。此次暂停服务是因为一辆 Cybercab 撞上了高速公路护栏，万幸的是，这次事故没有造成人员死亡。 特斯拉的 Robotaxi 服务去年首次在得克萨斯州奥斯汀推出，此后一直在逐步扩大服务范围，不仅覆盖奥斯汀周边地区，还向其他区域延伸。 此外，特斯拉最终也申请了加州的测试许可证，这表明其可能会在未来几个月内尝试在加州运营自动驾驶车辆。 特斯拉在奥斯汀地区的最新一次扩张就在两周前，其服务范围扩大至位于奥斯汀都会区北端的朗德洛克和普夫鲁格维尔（Pflugerville）。 然而，仅仅两周后，特斯拉就遇到了麻烦。在当地时间 …",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-17T02:21:05Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-7060178ae49d1fb93e33",
-      "title": "消息称苹果大幅收缩 Vision Pro 业务：门店库存紧张，开发团队裁员，重心转向智能眼镜",
-      "published": "2026-12-16T23:49:19Z",
-      "company": "苹果",
-      "companies": [
-        "苹果"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/043/201.htm",
-      "summary": "IT之家 12 月 17 日消息，据彭博社马克 · 古尔曼报道，苹果正在缩减其售价 31,999 元起的 Vision Pro 头显的销售规模。这款产品上市还不到三年，苹果的举动意味着其正从这一产品上撤退 —— 公司一度希望 Vision Pro 能拥有与 iPhone 同等重要的地位。 据彭博社核查，这款头显已无法通过苹果官网下单、再到美国 99% 的零售门店自提，而这曾是购买该产品的主要方式。 在苹果位于美国的 269 家门店中，只有 3 家（分别位于加利福尼亚州、伊利诺伊州和新泽西州）还支持线上下单后到店自提 Vision Pro。而且即便是这几家门店，自提时间也要等到 2 月，这表明库存已经大幅减少。对直接到店购买的顾客以及希望送货上门的消费者来说，货源同样紧张。 当一款产品本就销量不振时，库存短缺往往…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-17T02:21:05Z",
-      "kind": "rss",
-      "report_type": "unconfirmed"
-    },
-    {
-      "id": "rss-f09131b9abd863111edd",
-      "title": "英伟达股价承压导致黄仁勋身家几近腰斩，全球富豪第 18 位排在字节张一鸣之后",
-      "published": "2026-12-16T23:29:12Z",
-      "company": "字节跳动",
-      "companies": [
-        "字节跳动"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [
-        "张一鸣"
-      ],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/043/196.htm",
-      "summary": "IT之家 12 月 17 日消息，科技媒体 Business Insider 昨日（12 月 16 日）发布博文，报道称英伟达首席执行官黄仁勋的财富正随公司股价大幅缩水。 据彭博亿万富翁指数，其净资产已降至约 1,030 亿美元（IT之家注：现汇率约合 6,908.52 亿元人民币），较 10 月初 1,980 亿美元（现汇率约合 1.33 万亿元人民币）的峰值接近腰斩，但他仍以第 18 位跻身全球富豪榜前列，而字节跳动创始人张一鸣以 1,080 亿美元身家位列第 17 名。 股价承压是财富缩水的主因，黄仁勋持有英伟达约 3.4% 的股份，公司股价从 10 月 28 日至 12 月 15 日累计下跌约 45%，12 月 15 日收于 119.22 美元（现汇率约合 799.6 元人民币），年内跌幅约 35%。 …",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-17T02:21:05Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-85c5c2c33f6665bfb916",
-      "title": "消息称 OpenAI 讨论最早明年 2 月底递交 IPO 文件，冲刺春季上市",
-      "published": "2026-12-16T23:21:16Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/043/194.htm",
-      "summary": "IT之家 12 月 17 日消息，据《The Information》当地时间周三报道，OpenAI 高管曾讨论过最早在 2 月下旬提交 IPO 文件，以便为春季上市做好准备。 不过，知情人士消息还称，这家 ChatGPT 开发商的管理层仍在评估多个时间表和方案，且随着宏观经济环境和股市情绪的变化，任何时间表都可能迅速发生变动。 今年 6 月，该公司已向监管机构秘密提交了 IPO 文件，这大约是在竞争对手 Anthropic 采取同样举措一周之后。Anthropic 已于上个月成功上市，而 OpenAI 在夏季选择暂缓其发行计划。 与此同时，据《商业内幕》上周报道，OpenAI 曾私下向华尔街内部人士释放信号，称其目标是在 2027 年上半年上市。 Anthropic 的股票在上市最初几天表现平淡，但随后股价较…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-17T02:21:05Z",
-      "kind": "rss",
-      "report_type": "unconfirmed"
     }
   ],
   "collection_status": "partial"
