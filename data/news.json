@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-25T19:48:08Z",
-  "last_success_at": "2026-12-25T19:48:08Z",
+  "updated_at": "2026-12-25T23:57:03Z",
+  "last_success_at": "2026-12-25T23:57:03Z",
   "retention_days": 7,
   "sources": [
     {
@@ -16,10 +16,10 @@
       "publisher_id": "ithome",
       "status": "ok",
       "feed_items": 60,
-      "accepted": 9,
-      "skipped": 51,
-      "last_success_at": "2026-12-25T19:48:08Z",
-      "last_attempt_at": "2026-12-25T19:48:08Z"
+      "accepted": 10,
+      "skipped": 50,
+      "last_success_at": "2026-12-25T23:57:03Z",
+      "last_attempt_at": "2026-12-25T23:57:03Z"
     },
     {
       "id": "ifanr",
@@ -35,8 +35,8 @@
       "feed_items": 20,
       "accepted": 2,
       "skipped": 18,
-      "last_success_at": "2026-12-25T19:48:08Z",
-      "last_attempt_at": "2026-12-25T19:48:08Z"
+      "last_success_at": "2026-12-25T23:57:03Z",
+      "last_attempt_at": "2026-12-25T23:57:03Z"
     },
     {
       "id": "apple",
@@ -53,8 +53,8 @@
       "feed_items": 20,
       "accepted": 0,
       "skipped": 20,
-      "last_success_at": "2026-12-25T19:48:08Z",
-      "last_attempt_at": "2026-12-25T19:48:08Z"
+      "last_success_at": "2026-12-25T23:57:03Z",
+      "last_attempt_at": "2026-12-25T23:57:03Z"
     },
     {
       "id": "openai",
@@ -71,8 +71,8 @@
       "feed_items": 1492,
       "accepted": 10,
       "skipped": 1482,
-      "last_success_at": "2026-12-25T19:48:08Z",
-      "last_attempt_at": "2026-12-25T19:48:08Z"
+      "last_success_at": "2026-12-25T23:57:03Z",
+      "last_attempt_at": "2026-12-25T23:57:03Z"
     },
     {
       "id": "geekpark",
@@ -88,7 +88,7 @@
       "error": "HTTP Error 403: Forbidden",
       "accepted": 0,
       "last_success_at": "2026-12-14T06:24:05Z",
-      "last_attempt_at": "2026-12-25T19:48:08Z"
+      "last_attempt_at": "2026-12-25T23:57:03Z"
     }
   ],
   "disabled_sources": [
@@ -171,6 +171,54 @@
   ],
   "news": [
     {
+      "id": "rss-984eefd013e2161a0f1e",
+      "title": "OpenAI AI 额度二次重置最迟北京时间明日 8 时落地",
+      "published": "2026-12-25T23:24:27Z",
+      "company": "OpenAI",
+      "companies": [
+        "OpenAI"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/047/771.htm",
+      "summary": "IT之家 12 月 26 日消息，OpenAI 核心产品与平台负责人 Tibo 蒂博 · 索蒂奥（Thibault Sottiaux）今天（12 月 26 日）在 X 平台发布推文，表示将于明日完成第二次额度重制。 IT之家附上相关截图如下： 索蒂奥表示已于太平洋时间 12 月 25 日下午 1 点（北京时间 26 日凌晨 5 点）完成额度重置，并宣布将于 12 月 26 日下午 4 点（北京时间 27 日星期日早上 8 点）前完成第二次额度重置。 延伸阅读 Tibo 全名 Thibault Sottiaux，是比利时软件工程师，现任 OpenAI Codex 与 ChatGPT 负责人，并主导核心产品与平台工作。加入 OpenAI 前，他曾在 Google DeepMind 从事 AI / ML 工作流基础设…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-25T23:57:03Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-57728607673d3b95b0b8",
+      "title": "马斯克：22 万张 GB300 齐上阵，约 20 天训完 3.6T 循环 Grok AI 模型",
+      "published": "2026-12-25T22:59:49Z",
+      "company": "人物热点",
+      "companies": [
+        "人物热点"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [
+        "马斯克"
+      ],
+      "associated_companies": [
+        "特斯拉"
+      ],
+      "company_match_basis": "person_affiliation",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/047/767.htm",
+      "summary": "IT之家 12 月 26 日消息，全球首富埃隆 · 马斯克（Elon Musk）今天（12 月 26 日）在 X 平台发布推文，表示 SpaceX 如今只需约 20 天，就能在 22 万块 GB300 上训练出 3.6T 参数的循环模型。 IT之家昨日报道，马斯克宣布调整 Grok 4.8 模型发布计划，采用拥有 1.8 万亿参数的循环模型（Looped Model），取代原定的 1.7 万亿参数非循环模型。 此外马斯克还表示已开始训练 3.6T 循环模型，并拥有独特的训练数据，预估会在 20 天内完成。 围绕着 3.6T 循环模型，马斯克补充说明称 SpaceX 目前使用约 22 万块 GB300，训练一个 3.6T 参数、循环次数 k=2 的循环模型，目标迭代次数约为 130T，预计约 20 天完成。 他将…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-25T23:57:03Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
       "id": "rss-a5771346e54377d0c774",
       "title": "阿维塔 T09 技术发布会定档 12 月 29 日，华为乾崑联合设计",
       "published": "2026-12-25T13:51:06Z",
@@ -188,7 +236,7 @@
       "url": "https://www.ithome.com/1/047/743.htm",
       "summary": "IT之家 12 月 25 日消息，阿维塔今日宣布，阿维塔 T09 技术发布会将于 12 月 29 日 18:45 举行，预计将披露更多细节。 IT之家注意到，阿维塔 T09 概念版于今年 10 月 12 日迎来全球首秀。新车作为阿维塔与华为乾崑联合设计的首款高端旗舰车型，设计灵感源于 VISION XPECTRA，配备四激光雷达。 新车采用全新设计语言，晶钻阵列大灯搭配雕塑格栅，全新的 D 柱发光徽标与整体架构融为一体，车尾则配备修长的一体式晶钻尾灯。 新车内饰也迎来焕新升级，采用全新 Vortex 情感涡流设计，配备三联屏，互动屏幕向外拓展延伸至车门一体化布局，拓宽视觉边界的同时，也能让驾驶者可以用更好的视角看清信息。 新车将提供华为乾崑 ADS 5、全新太行智控技术、华为乾崑 XMC 数字底盘等多项技术。其…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-25T19:48:08Z",
+      "fetched_at": "2026-12-25T23:57:03Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -211,7 +259,7 @@
       "url": "https://www.ithome.com/1/047/742.htm",
       "summary": "IT之家 12 月 25 日消息，微信鸿蒙版 App 在华为应用市场（App Gallery）发布了 8.0.25.33 (8395041) 版本邀测升级（需收到短信通知后点击链接跳转安装），测试时间为 2026/12/25-2027/1/24。 和往常一样，本次更新的说明依旧为“修复了一些已知问题”。据博主 @伤心萨摩耶 整理，8.0.25 版本的微信新增了以下特性： 1.设置＞朋友权限新增「仅聊天」入口，可管理仅聊天的朋友； 2.聊天支持爱心互碰、炸便便等表情互动（需两人分开发送完成互动）； 3.转发内容选择聊天后新增支持点击聊天头像查看好友资料或群聊成员，支持点击聊天名称查看聊天详情； 4.微信电话界面图标优化，对齐其他端； 5.收到他人使用个人制作红包封面的红包，领取之后右上角新增「我也要制作」； 6.…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-25T19:48:08Z",
+      "fetched_at": "2026-12-25T23:57:03Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -233,7 +281,7 @@
       "url": "https://www.ithome.com/1/047/735.htm",
       "summary": "IT之家 12 月 25 日消息，据《商业内幕》今日报道，AI 安全研究人才的争夺正在加剧。尽管相关企业和研究机构今年收到的求职申请明显增加，但机器学习工程师、资深 AI 安全研究人员等专业人才仍供不应求。 多家专注于 AI 安全的企业和非营利组织表示，随着 AI 模型能力快速提升，行业对安全评估、风险研究和技术审计人才的需求持续增长，但合格人才的供给速度仍赶不上需求。 AI 安全公司 Apollo Research 首席执行官马里乌斯 · 霍布汉（Marius Hobbhahn）表示，人才需求的增长速度超过了供给。 OpenAI 和 Anthropic 资金充裕，更容易吸纳这一新兴领域的众多领军人才。随着今年夏天 GPT 入侵 Hugging Face 事件后，各方压力加大，两家公司此后均增加了安全方面的投入…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-25T19:48:08Z",
+      "fetched_at": "2026-12-25T23:57:03Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -255,7 +303,7 @@
       "url": "https://www.ithome.com/1/047/734.htm",
       "summary": "IT之家 12 月 25 日消息，据英国《金融时报》今日报道，美国电商巨头亚马逊正与 Meta、OpenAI 讨论 AI 智能体接入合作，谈判进展缓慢；此前 12 月 21 日，亚马逊已宣布与初创公司 Instinct 达成受限合作。 12 月 21 日，亚马逊宣布与旧金山 AI 助手初创公司 Instinct 合作。Instinct 主要通过 iMessage、RCS 等短信渠道运行，可协助用户规划旅行、采购生鲜和线上购物，目前处于邀请制内测阶段。 据双方合作安排，Instinct 用户提出购物需求后，商品推荐由亚马逊自家购物助手 Alexa for Shopping 提供，两个智能体通过亚马逊 Shopping MCP（模型上下文协议）通信。 Instinct 的智能体不能代用户在亚马逊下单；用户须跳转至亚…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-25T19:48:08Z",
+      "fetched_at": "2026-12-25T23:57:03Z",
       "kind": "rss",
       "report_type": "unconfirmed"
     },
@@ -277,7 +325,7 @@
       "url": "https://www.ithome.com/1/047/727.htm",
       "summary": "IT之家 12 月 25 日消息，抖音今日发布公告称，近期，平台巡查发现，黑产团伙通过违规注册、盗用他人账号等方式批量获取账号，并以“账号价值评估”“账号转让”等名义，在站内发布报价、卖号信息，为账号买卖交易引流。此类行为违反平台规则，扰乱社区秩序，相关账号还可能被用于诈骗、网络赌博等违法犯罪活动。 公告称，依据《抖音社区自律公约》及《网络安全法》《反电信网络诈骗法》等法律法规相关规定，抖音针对违规获取账号、引流售卖账号等环节持续开展治理。2026 年以来，抖音打击违规注册、盗用他人账号等黑产行为，配合警方抓获嫌疑人 38 名，处置涉案账号 3 万余个，清理“收号”“卖号”类违规引流内容 2.7 万条。 IT之家附典型案例如下： 典型案例 1：批量注册、跨境倒卖账号，3 人被依法采取刑事强制措施 平台在常态治理…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-25T19:48:08Z",
+      "fetched_at": "2026-12-25T23:57:03Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -299,7 +347,7 @@
       "url": "https://www.ithome.com/1/047/724.htm",
       "summary": "IT之家 12 月 25 日消息，微信 110 今日发文，梳理了 4 种常见的演唱会门票诈骗套路，提醒用户购票认准官方票务平台，不轻信代抢、内部票等信息。 跨年临近，各大跨年晚会、演唱会陆续进入抢票阶段，部分未抢到票的网友转向“代抢”和“黄牛”。微信 110（IT之家注：微信官方安全服务平台）发布的安全提醒显示，当前常见骗局包括“专业代抢”“内部渠道”“临时转票”和“演唱会兼职”四类。 第一种是“专业代抢”骗局。骗子在社交平台发布“百分百成功率”“科技手段抢票”等广告，诱导粉丝添加好友、提供观演人信息并支付费用，承诺抢不到全额退款。收到钱后，有的骗子直接消失，有的将粉丝个人信息转交其他低价抢票群，抢到就出票，抢不到就跑路。 第二种是“内部渠道”骗局。骗子通过交易截图、成功购票记录等将自己包装成有内部渠道的票务代…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-25T19:48:08Z",
+      "fetched_at": "2026-12-25T23:57:03Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -321,7 +369,7 @@
       "url": "https://www.ithome.com/1/047/668.htm",
       "summary": "12 月 22 日晚的 REDMI 新品发布会上，全新 REDMI Note 18 系列新机正式亮相。这次的新品延续了国民小金刚的定位，号称“金刚品质之上，体验比肩旗舰”，并拥有 REDMI 史上最大电池和旗舰级护眼大屏。 IT之家拿到了其中的超大杯 REDMI Note 18 Pro Max，继续冲击更高规格的防尘防水和抗摔能力，还配备了 10080mAh 超大容量金沙江电池，处理器则升级到了天玑 7550-Ultra，具体表现如何一起来看看吧。 一、外观篇 REDMI Note 18 这次在配色设计上更加大胆，由简约纯色改为了更加凸显质感的渐变色天际蓝、光致变色工艺的晴空暖霞以及布满光点的活泼晶钻红配色，IT之家这次拿到的是天际蓝配色。 机身背面四分之三的面积都是深邃纯净的蓝色，而以 REDMI Logo …",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-25T19:48:08Z",
+      "fetched_at": "2026-12-25T23:57:03Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -343,7 +391,7 @@
       "url": "https://www.ithome.com/1/047/665.htm",
       "summary": "IT之家 12 月 25 日消息，HBO 原创剧集《哈利 · 波特与魔法石》今日正式开播，早期媒体口碑整体积极，烂番茄新鲜度为 86%，IGN 为前两集打出了 9/10 分。 这部剧首播当天一次上线两集。这意味着，观众一开场就能看到 2 小时 08 分钟的内容，仅比 2001 年电影《哈利 · 波特与魔法石》的全长少 24 分钟。 另外，腾讯视频已宣布在中国大陆独家引进本剧，但暂未公布国内的播出日期。 饰演西弗勒斯 · 斯内普的帕帕 · 厄希度（Paapa Essiedu）此前透露，第二季也已进入拍摄阶段，而且拍摄进度已经过半。 据 HBO 官方公告，该剧于 2026 年 12 月 25 日在全球同步首播，后续剧集将采用每周更新的方式播出。第一季由多米尼克 · 麦克劳克林饰演哈利 · 波特，阿拉贝拉 · 斯坦顿…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-25T19:48:08Z",
+      "fetched_at": "2026-12-25T23:57:03Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1486,7 +1534,7 @@
       "url": "https://www.ifanr.com/1704177",
       "summary": "物理 AI 找到了第三个 Scaling 维度 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-25T19:48:08Z",
+      "fetched_at": "2026-12-25T23:57:03Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2291,7 +2339,7 @@
       "url": "https://www.ifanr.com/1704107",
       "summary": "这个年末，AI 有话对你说 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-25T19:48:08Z",
+      "fetched_at": "2026-12-25T23:57:03Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2668,7 +2716,7 @@
       "url": "https://openai.com/index/animating-worlds",
       "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
       "summary_status": "source",
-      "fetched_at": "2026-12-25T19:48:08Z",
+      "fetched_at": "2026-12-25T23:57:03Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2690,7 +2738,7 @@
       "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
       "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
       "summary_status": "source",
-      "fetched_at": "2026-12-25T19:48:08Z",
+      "fetched_at": "2026-12-25T23:57:03Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2712,7 +2760,7 @@
       "url": "https://openai.com/index/chatgpt-financial-services-updates",
       "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
       "summary_status": "source",
-      "fetched_at": "2026-12-25T19:48:08Z",
+      "fetched_at": "2026-12-25T23:57:03Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2954,7 +3002,7 @@
       "url": "https://openai.com/index/openai-safety-cases-update",
       "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
       "summary_status": "source",
-      "fetched_at": "2026-12-25T19:48:08Z",
+      "fetched_at": "2026-12-25T23:57:03Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -3490,7 +3538,7 @@
       "url": "https://openai.com/index/opening-an-openai-office-in-canada",
       "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
       "summary_status": "source",
-      "fetched_at": "2026-12-25T19:48:08Z",
+      "fetched_at": "2026-12-25T23:57:03Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -3935,7 +3983,7 @@
       "url": "https://openai.com/index/voyager",
       "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
       "summary_status": "source",
-      "fetched_at": "2026-12-25T19:48:08Z",
+      "fetched_at": "2026-12-25T23:57:03Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -4223,7 +4271,7 @@
       "url": "https://openai.com/index/gpt-ada-physics",
       "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
       "summary_status": "source",
-      "fetched_at": "2026-12-25T19:48:08Z",
+      "fetched_at": "2026-12-25T23:57:03Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -4245,7 +4293,7 @@
       "url": "https://openai.com/index/next-generation-game-development",
       "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
       "summary_status": "source",
-      "fetched_at": "2026-12-25T19:48:08Z",
+      "fetched_at": "2026-12-25T23:57:03Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -4404,7 +4452,7 @@
       "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
       "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
       "summary_status": "source",
-      "fetched_at": "2026-12-25T19:48:08Z",
+      "fetched_at": "2026-12-25T23:57:03Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -4426,7 +4474,7 @@
       "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
       "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
       "summary_status": "source",
-      "fetched_at": "2026-12-25T19:48:08Z",
+      "fetched_at": "2026-12-25T23:57:03Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -5626,72 +5674,6 @@
       "source_type": "media_rss",
       "url": "https://www.ithome.com/1/044/370.htm",
       "summary": "IT之家 12 月 19 日消息，美国特拉华州联邦法院近日推翻了一项针对苹果公司的 1.107 亿美元（IT之家注：现汇率约合 7.43 亿元人民币）专利侵权赔偿判决，但维持了苹果侵犯西班牙企业 TOT Power Control 专利的认定。这意味着，尽管苹果仍被认定存在专利侵权行为，但最终需要支付的赔偿金额几乎被全部取消。 综合路透社报道，TOT Power Control 于 2021 年起诉苹果，指控该公司未经授权，在 iPhone、iPad 和 Apple Watch 等产品使用的无线通信芯片中采用了自家专利技术。 特拉华州联邦法院陪审团在 2025 年 6 月底一致认定苹果侵犯了 TOT Power Control 公司持有的两项专利之一，并裁定苹果支付 1.107 亿美元（现汇率约合 7.43 亿…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-19T01:14:50Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-b6fe7070d526726443cb",
-      "title": "AI 做了哪些关键决策？OpenAI 出题问内部研究人员，正确率仅刚过半",
-      "published": "2026-12-18T23:40:22Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/044/362.htm",
-      "summary": "IT之家 12 月 19 日消息，据路透社报道，当地时间 18 日，OpenAI 披露，研究人员让自家 AI 工具代为开展实验时，往往连 AI 做了哪些决定都说不清，其中甚至包括他们自己认为最重要的决定。 调查结果揭示了 AI 行业一个可能日益突出的问题。随着自主智能体承担越来越多的 AI 研发工作，AI 技术研发中的更多关键决策最终可能由机器做出。 OpenAI 在一项内部调查中邀请 94 名研究人员回答了共计 540 道选择题，考察他们是否清楚旗下 AI 编程工具 Codex 在近期某次工作中做了什么。 涉及研究人员眼中最重要的决策时，即便只统计他们尝试作答的题目，正确率也只有 51%，随机猜测的正确率则为 33%。OpenAI 指出，重要研究结果还会经过额外核查。 不计大型自动化任务，11 月 Codex…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-19T01:14:50Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-5659e22b24d2ded7ab2b",
-      "title": "Anthropic 前研究员：阿莫迪曾告诉员工，OpenAI 的奥尔特曼不是好人",
-      "published": "2026-12-18T23:20:46Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/044/356.htm",
-      "summary": "IT之家 12 月 19 日消息，Anthropic 前安全研究员姆里南克 · 夏尔马透露，他一度担心，Anthropic CEO 达里奥 · 阿莫迪对 OpenAI CEO 奥尔特曼的不信任，成了公司为加快开发进度、降低安全标准辩护的理由之一。 据《商业内幕》今天（19 日）凌晨报道，曾任 Anthropic 安全防护研究团队负责人的夏尔马在提交给美国联邦法院的宣誓声明中写道，阿莫迪曾在 Slack 上发消息，称奥尔特曼“不是个好人”。 这条消息以及与管理层的其他交流让他清楚地意识到，在 Anthropic 高管眼中，OpenAI 和奥尔特曼都不值得信任。“据我理解，正因如此，Anthropic 选择留在 AI 技术前沿，继续参与这场竞赛，试图通过比其他参与者更负责任的做法降低风险。说白了，我认为 Anthr…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-19T01:14:50Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-8341440e9f6e78029170",
-      "title": "OpenAI 内部自曝：AI 搞科研开始“自作主张”，一半关键操作根本不告诉人类",
-      "published": "2026-12-18T22:54:36Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/044/347.htm",
-      "summary": "IT之家 12 月 19 日消息，OpenAI 昨日（12 月 18 日）发布博文，报告称公司内部的 AI 智能体正越来越多地替研究人员“拿主意”，而且不少关键决策并未告知人类。 IT之家附上相关截图如下： 研究分析了 4 月 1 日至 11 月 30 日期间的 15 万个内部上下文窗口。结果显示，剔除批量工作流后，Codex 做出的研究设计决策在 4 月至 11 月增长 16 倍，同期流量只增长 8 倍。研究人员的对话中，有 20% 至少包含一项由智能体主导的设计决策。 部分决策影响不小。在一个案例中，智能体擅自删除了预训练数据集中的全部多模态数据。在另一个案例中，它改动了强化学习训练的奖励形态。两次它都没有告知用户。 对于较重要的决策，Codex 在最终回答中披露的比例不到一半。研究人员事后提出异议的决策约…",
       "summary_status": "excerpt",
       "fetched_at": "2026-12-19T01:14:50Z",
       "kind": "rss",
