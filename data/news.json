@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-24T19:58:00Z",
-  "last_success_at": "2026-12-24T19:58:00Z",
+  "updated_at": "2026-12-25T00:11:30Z",
+  "last_success_at": "2026-12-25T00:11:30Z",
   "retention_days": 7,
   "sources": [
     {
@@ -16,10 +16,10 @@
       "publisher_id": "ithome",
       "status": "ok",
       "feed_items": 60,
-      "accepted": 13,
-      "skipped": 47,
-      "last_success_at": "2026-12-24T19:58:00Z",
-      "last_attempt_at": "2026-12-24T19:58:00Z"
+      "accepted": 14,
+      "skipped": 46,
+      "last_success_at": "2026-12-25T00:11:30Z",
+      "last_attempt_at": "2026-12-25T00:11:30Z"
     },
     {
       "id": "ifanr",
@@ -35,8 +35,8 @@
       "feed_items": 20,
       "accepted": 4,
       "skipped": 16,
-      "last_success_at": "2026-12-24T19:58:00Z",
-      "last_attempt_at": "2026-12-24T19:58:00Z"
+      "last_success_at": "2026-12-25T00:11:30Z",
+      "last_attempt_at": "2026-12-25T00:11:30Z"
     },
     {
       "id": "apple",
@@ -53,8 +53,8 @@
       "feed_items": 20,
       "accepted": 0,
       "skipped": 20,
-      "last_success_at": "2026-12-24T19:58:00Z",
-      "last_attempt_at": "2026-12-24T19:58:00Z"
+      "last_success_at": "2026-12-25T00:11:30Z",
+      "last_attempt_at": "2026-12-25T00:11:30Z"
     },
     {
       "id": "openai",
@@ -69,10 +69,10 @@
       "publisher_id": "openai",
       "status": "ok",
       "feed_items": 1492,
-      "accepted": 17,
-      "skipped": 1475,
-      "last_success_at": "2026-12-24T19:58:00Z",
-      "last_attempt_at": "2026-12-24T19:58:00Z"
+      "accepted": 13,
+      "skipped": 1479,
+      "last_success_at": "2026-12-25T00:11:30Z",
+      "last_attempt_at": "2026-12-25T00:11:30Z"
     },
     {
       "id": "geekpark",
@@ -88,7 +88,7 @@
       "error": "HTTP Error 403: Forbidden",
       "accepted": 0,
       "last_success_at": "2026-12-14T06:24:05Z",
-      "last_attempt_at": "2026-12-24T19:58:00Z"
+      "last_attempt_at": "2026-12-25T00:11:30Z"
     }
   ],
   "disabled_sources": [
@@ -171,6 +171,96 @@
   ],
   "news": [
     {
+      "id": "rss-e723240df3f0c52e318f",
+      "title": "美国最节能电动车：马斯克称特斯拉 Cybercab 可达 200 MPGe",
+      "published": "2026-12-24T23:40:06Z",
+      "company": "特斯拉",
+      "companies": [
+        "特斯拉"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [
+        "马斯克"
+      ],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/047/252.htm",
+      "summary": "IT之家 12 月 25 日消息，全球首富埃隆 · 马斯克（Elon Musk）今天在 X 平台回复网友提问时，表示 Cybercab 的美国环保署（EPA）综合能效评级可达到 200 MPGe，成为美国最节能的电动汽车。 IT之家注：MPGe 是美国环保署用来比较电动车和燃油车能效的换算指标，可视为电动车的“等效每加仑里程”，用 33.7 kWh（EPA 规定的 1 加仑汽油能量）能跑多远，数字越大越省电。200 MPGe 是指用 33.7 度电能跑约 200 英里，换算后每百公里耗电约 10.5 度。 网友 @XFreeze 昨日（12 月 24 日）在 X 平台发布推文，指出特斯拉 Cybercab 的 EPA 综合能效评级高达 176 MPGe，在消耗相同电量的情况下，其续航里程比 Lucid Air …",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-25T00:11:30Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-b9ad0740aa93943a27c0",
+      "title": "平安夜美剧“大清洗”：Apple TV / Netflix / Hulu 等流媒体平台同日集中取消多部剧集计划，苹果砍 4 部居首",
+      "published": "2026-12-24T23:15:30Z",
+      "company": "苹果",
+      "companies": [
+        "苹果"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/047/248.htm",
+      "summary": "IT之家 12 月 25 日消息，据外媒 IGN 报道，Apple TV、Netflix、Hulu、Peacock 和 Prime Video 等多家流媒体平台于 2026 年平安夜（12 月 24 日）集中取消了多部电视剧集，涉及《Sugar》《暗物质》《火线救援》《堡垒》等作品。 苹果 Apple TV 此次取消的剧集数量最多，共有 4 部，包括《Sugar》《暗物质（Dark Matter）》、《兄弟（Brothers）》和《星城（Star City）》。其中《Sugar》于 2024 年首播，由科林 · 法瑞尔、柯比 · 豪威尔-巴蒂斯特、托尼 · 达尔顿、萨莎 · 卡莱和希亚 · 温汉等演员主演。该剧第二季也是最终季已于今年夏季上线。IGN 为第二季打出了 7/10 分。 《暗物质》同样于 2024 …",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-25T00:11:30Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-91574507a2e446e70659",
+      "title": "黑客盯上普通 iPhone 用户，无需点击也能盗走社交账号与数字资产",
+      "published": "2026-12-24T23:14:22Z",
+      "company": "苹果",
+      "companies": [
+        "苹果"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/047/247.htm",
+      "summary": "IT之家 12 月 25 日消息，卡巴斯基安全团队（GReAT）披露，两款原本多用于针对高价值目标的 iPhone 漏洞利用工具包 Coruna 和 DarkSword，已被以牟利为目的的攻击者用来攻击普通 iPhone 用户。 IT之家援引博文介绍，Coruna 和 DarkSword 两款工具原本是为情报机构打造的网络间谍工具，后来流入普通网络犯罪团伙手中，用于劫持用户的 Telegram 和 Instagram 账号。其中，Coruna 覆盖 iOS 13 至 17，DarkSword 覆盖 iOS 18。 攻击门槛上，用户无需安装软件、授予权限，甚至不用点击链接，只要加载含恶意代码的网页就可能中招。攻击者利用苹果浏览器引擎 WebKit 的漏洞入侵，再借助多个漏洞逐层绕过 iOS 的系统限制。 由于许多…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-25T00:11:30Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-f27049b9b672ab097ff9",
+      "title": "苹果 iPhone 18/18e、iPhone Air 2 机模照片再曝，2027 年登场",
+      "published": "2026-12-24T22:46:14Z",
+      "company": "苹果",
+      "companies": [
+        "苹果"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/047/242.htm",
+      "summary": "IT之家 12 月 25 日消息，消息源 Sonny Dickson 于 12 月 24 日在 X 平台发布推文，分享了一张机模合影，展示了并排放置的苹果 iPhone 18、iPhone 18e 以及 iPhone Air 2，上述 3 款机型有望 2027 年年初发布。 IT之家附上相关截图如下： 照片显示，iPhone Air 2 仍保留横贯机身的全宽相机平台，而 iPhone 18 与 iPhone 18e 则取消了相机凸台，镜头直接从后壳凸出，整体呈现更简约的风格。 9to5Mac 认为，这一设计可能出于降低成本的考虑，也可能是为了在外观上更明显地区分低价机型与高价机型。该媒体称自己很喜欢这种简洁风格，但也指出，手机镜头朝下放在桌面时可能会出现晃动。",
+      "summary_status": "source",
+      "fetched_at": "2026-12-25T00:11:30Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
       "id": "rss-e93b1eb5950bc8a2d733",
       "title": "华为计算：潞晨科技 Colossal-AI 基于昇腾打通世界模型训练到评测全链路",
       "published": "2026-12-24T15:55:10Z",
@@ -188,7 +278,7 @@
       "url": "https://www.ithome.com/1/047/237.htm",
       "summary": "IT之家 12 月 24 日消息，据华为计算官方公众号消息，潞晨科技联合昇腾发布基于 Colossal-AI 的物理 AI 高效训练解决方案，实现了国内算力平台上从世界模型适配、分布式训练、算子优化、精度验证到闭环仿真评测的全链路打通。 据介绍，该方案已支持 Cosmos3-Edge、CloudRobo-WM 1.2 等世界模型，在保障训练精度的同时，实现端到端训练算效达到海外主流算力平台官方框架的 1.48 倍，单样本算力租赁成本降低约 65%，可为具身智能及物理 AI 领域提供高效、稳定、低成本、可复用的国内算力训练方案。 另外，潞晨团队以 Cosmos3-Edge 为例，在昇腾集群上验证了 Colossal-AI 的分布式训练效率、稳定性和数值精度： 分布式协同方面，本次世界模型训练在 6 台服务器、共 …",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-24T19:58:00Z",
+      "fetched_at": "2026-12-25T00:11:30Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -210,7 +300,7 @@
       "url": "https://www.ithome.com/1/047/235.htm",
       "summary": "IT之家 12 月 24 日消息，据韩媒 ZDNet Korea 昨天报道，京东方（BOE）近期已获得苹果批准，开始为下一代 iPad Air（11 英寸）平板电脑量产 OLED 面板。 IT之家从原报道获悉，苹果计划明年上半年推出 OLED 版 iPad Air，提供 11 英寸和 13 英寸机型。其中 13 英寸面板由三星显示供应，11 英寸此前只有三星显示一家供应商，如今京东方成为第二家。 多位业内人士透露，京东方已在第六代 B12 产线上启动 11 英寸 iPad Air OLED 面板的量产工作。为了赶上苹果明年上半年推出 OLED 版 iPad Air 的时间表，京东方最迟必须在明年 1 月启动 OLED 面板量产，目前已如期达成目标。 作为参考，苹果 iPad Pro 的 OLED 面板一直由乐金…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-24T19:58:00Z",
+      "fetched_at": "2026-12-25T00:11:30Z",
       "kind": "rss",
       "report_type": "unconfirmed"
     },
@@ -232,7 +322,7 @@
       "url": "https://www.ithome.com/1/047/229.htm",
       "summary": "IT之家 12 月 24 日消息，博主 @数码闲聊站 今日在评论区回复了网友关于小米手机下一代超大杯（预计指小米 18 Ultra）的进展： 没动作，超大杯项目有可能从此开始停了。 据IT之家此前报道，该博主在今年 11 月曾爆料，vivo 或是安卓阵营的超大杯独苗，X500 Ultra 已定版，X600 Ultra 立项规划中。他还表示，内存价格彻底崩坏前各手机厂商“超大杯”部分影像配置已属绝版硬件。 作为参考，小米现款超大杯 17 Ultra 于 2025 年 12 月 25 日正式发布，搭载徕卡 1 英寸光影大师主摄、徕卡 2 亿像素光学变焦；徕卡版机身铭刻徕卡红标，搭载全新大师变焦环。系列机型定价 6999 元起，今年 10 月全系涨价 1000 元，7999 元起。 ▲ IT之家实拍：小米 17 Ul…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-24T19:58:00Z",
+      "fetched_at": "2026-12-25T00:11:30Z",
       "kind": "rss",
       "report_type": "unconfirmed"
     },
@@ -254,7 +344,7 @@
       "url": "https://www.ithome.com/1/047/226.htm",
       "summary": "IT之家 12 月 24 日消息，OpenAI 昨日在官网更新《研究加速：参差不齐的能力前沿》研究报告，将 7 款此前未公开的内部模型、最新的公开模型纳入自研综合能力指数 OpenAI ECI 的统计范围。 据最新 OpenAI ECI 指标，该公司模型最高得分于 2025 年上涨约 9 分，2026 年进一步上涨约 22 分，表明模型能力提升速度有所加快。 截至 11 月 22 日的四周内，活跃研究人员人均开展的实验数量达到 2025 年基准水平的 2.83 倍。对比 10 月 18 日和 11 月 24 日的两个 28 天统计周期，研究人员每日 Token 用量中位数增长 3%，按 API 公开标价折算的费用中位数却下降 44%，部分归功于模型效率的提升。 OpenAI 称研究员正越来越频繁地使用 AI 智…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-24T19:58:00Z",
+      "fetched_at": "2026-12-25T00:11:30Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -276,7 +366,7 @@
       "url": "https://www.ithome.com/1/047/220.htm",
       "summary": "IT之家 12 月 24 日消息，华为官方今日宣布，近日，巴基斯坦移动通信运营商 Zong（中国移动的子公司）携手华为，正式交付伊斯兰堡国际机场 5G 室内网络，建成巴基斯坦首个 5G 室内网络项目。 据介绍，传统室内网络方案已难以满足机场复杂场景下的 5G 网络需求。针对机场广覆盖、高容量和智能运维需求，Zong 采用华为 1.8G+2.1G+2.6G 三频一体化 LampSite pRRU 解决方案，提升了网络性能与建设运营效率： 三频合一：方案通过三频融合设计，实现航站楼重点区域 5G 深度覆盖。实测下行平均速率提升 10 倍，有效改善高峰时段网络拥塞。 灵活扩容：方案采用极简光纤架构，简化网络部署，缩短建设周期。同时，方案支持 4×4 MIMO，相比传统 DAS 的 2×2 MIMO 具备更强的容量优势…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-24T19:58:00Z",
+      "fetched_at": "2026-12-25T00:11:30Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -298,7 +388,7 @@
       "url": "https://www.ithome.com/1/047/207.htm",
       "summary": "IT之家 12 月 24 日消息，微信安全中心今日在公众号发文称，近期有不法分子以“兼职派单、动动手指赚佣金、扫码助力拿红包”等话术为诱饵，在网络平台、社群等渠道发布任务，招揽普通用户接单，为陌生账号提供辅助解封验证。 经核查，这些被辅助解封的账号多属于黑灰产账号，此前即因电信网络诈骗、网络赌博、色情引流、恶意营销等违法违规活动被处置，解封后多被再次用于同类活动。黑灰产团伙刻意隐瞒账号真实用途，借助普通用户的辅助突破平台风控，持续盘活违规账号，危害平台生态与广大用户财产安全。 IT之家了解到，辅助验证本是微信面向真实好友设置的安全机制，用于协助正常误触规则的账号完成核验恢复，并非可供交易、接单牟利的服务。普通用户看似“顺手帮忙赚几块钱”，实则已成为黑灰产链条中的一环。 微信将依据国家相关法律法规及《腾讯微信软件…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-24T19:58:00Z",
+      "fetched_at": "2026-12-25T00:11:30Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -320,7 +410,7 @@
       "url": "https://www.ithome.com/1/047/206.htm",
       "summary": "IT之家 12 月 24 日消息，华为智能汽车解决方案 BU 官方微博昨日发布视频披露了一组数据：2026 年，华为乾崑智驾将 200 亿研发投入中的 80 亿投入云端训练与算力。 据华为乾崑智驾技术专家周听宇介绍，算力是最贵的，华为目前的总算力是 60EFLOPS，未来还可能往自动驾驶去演进，所以对算力的要求会是一个倍数级的增长。 华为云数据中心讲解专家王波提到，在华为云芜湖 3D 数据中心最核心的地方就是超节点，搭载的也是华为昇腾 950 超节点，一排的位置有 1024 张卡（一个柜子 64 张卡，有 16 个计算柜），这 1024 张卡又通过两个灵衢交换柜互联，形成一个超级卡。超节点就是把多个算力节点通过网络互联的方式形成一个超级服务器，这些超节点又互联在一起，就形成了一个超大号的集群。 王波表示，目前，…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-24T19:58:00Z",
+      "fetched_at": "2026-12-25T00:11:30Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -342,7 +432,7 @@
       "url": "https://www.ithome.com/1/047/202.htm",
       "summary": "IT之家 12 月 24 日消息，据华为官方团队消息，华为 Pura 80、Mate 70、Pura 70、Mate 60、nova 15、nova 14 等系列机型 HarmonyOS 7.0.0.130 升级不限量开放。新版本桌面新增 AI 快捷栏，同时带来了智感畅行模式、轮班制闹钟等功能。 ▲ IT之家图赏：华为 nova 14 Ultra 实拍 IT之家附新版本更新内容如下（不同机型更新日志或有差别，以实际日志为准）： 亮点功能桌面 1.桌面新增 AI 快捷栏，按住 AI 圆环可直接说话，点击可探索更多 AI 服务（设置 > 桌面和个性化 > 桌面设置 > AI 快捷栏）。 2.在桌面不同区域下滑，您可快速打开通知中心、控制中心或小艺搜索，提升操作效率，从桌面上方区域下滑进入小艺搜索，左下方区域下滑进入…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-24T19:58:00Z",
+      "fetched_at": "2026-12-25T00:11:30Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -364,7 +454,7 @@
       "url": "https://www.ithome.com/1/047/201.htm",
       "summary": "IT之家 12 月 24 日消息，据共同社报道，美国两家 IT 巨头苹果、微软此前未经许可向日本用户提供天气预报服务，被日本气象厅指出违规。两家公司如今已经取得相关许可，完成整改工作。 据日本《气象业务法》第 17 条规定，除日本气象厅外，其他机构若想自行开展天气预报业务，必须事先获得气象厅长官许可。如果只是按原样展示气象厅或其他持证机构发布的天气预报，则无需申请许可。 据悉，苹果 iOS 操作系统自带的“天气”应用程序此前使用 The Weather Channel 提供天气预报。2022 年，苹果推出自家天气预报服务 Apple Weather。该公司利用日本气象厅提供的气象模型和观测数据，自行生成天气预报，因此需要取得相应许可。 IT之家注意到，苹果日本子公司 iTunes 株式会社和微软已分别取得第 2…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-24T19:58:00Z",
+      "fetched_at": "2026-12-25T00:11:30Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -386,7 +476,7 @@
       "url": "https://www.ithome.com/1/047/186.htm",
       "summary": "IT之家 12 月 24 日消息，苹果一项名为“具有多档光圈的成像系统”的专利于当地时间 2026 年 12 月 22 日正式获得授权并公开颁布，专利号为 US 12,838,495 B2。 根据美国专利商标局公布的文件，该技术涉及一种利用电致变色材料实现多档光圈调节的成像系统。 该专利申请编号为 17/940,914，最初由苹果于 2022 年 9 月 8 日提交，于 2023 年 3 月 23 日以 US 2023/0093313 A1 的编号首次公开。 与当前依赖机械叶片开合的光圈方案不同，该专利提出的光圈由电致变色堆栈定义，不包含任何机械活动部件。其核心是在镜头组与图像传感器之间设置可变光圈，通过电致变色材料堆栈实现光圈调节。 具体而言，该方案采用多个同心环形电极，并在电极上方设置由对电极、离子导体层和…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-24T19:58:00Z",
+      "fetched_at": "2026-12-25T00:11:30Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -695,7 +785,7 @@
       "url": "https://www.ifanr.com/1704177",
       "summary": "物理 AI 找到了第三个 Scaling 维度 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-24T19:58:00Z",
+      "fetched_at": "2026-12-25T00:11:30Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1500,7 +1590,7 @@
       "url": "https://www.ifanr.com/1704107",
       "summary": "这个年末，AI 有话对你说 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-24T19:58:00Z",
+      "fetched_at": "2026-12-25T00:11:30Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1677,7 +1767,7 @@
       "url": "https://www.ifanr.com/1703895",
       "summary": "Apple Watch ，完美的 AI 随身终端 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-24T19:58:00Z",
+      "fetched_at": "2026-12-25T00:11:30Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1765,7 +1855,7 @@
       "url": "https://www.ifanr.com/1703823",
       "summary": "通用大模型的新载体。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-24T19:58:00Z",
+      "fetched_at": "2026-12-25T00:11:30Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1877,7 +1967,7 @@
       "url": "https://openai.com/index/animating-worlds",
       "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
       "summary_status": "source",
-      "fetched_at": "2026-12-24T19:58:00Z",
+      "fetched_at": "2026-12-25T00:11:30Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1899,7 +1989,7 @@
       "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
       "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
       "summary_status": "source",
-      "fetched_at": "2026-12-24T19:58:00Z",
+      "fetched_at": "2026-12-25T00:11:30Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1921,7 +2011,7 @@
       "url": "https://openai.com/index/chatgpt-financial-services-updates",
       "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
       "summary_status": "source",
-      "fetched_at": "2026-12-24T19:58:00Z",
+      "fetched_at": "2026-12-25T00:11:30Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2163,7 +2253,7 @@
       "url": "https://openai.com/index/openai-safety-cases-update",
       "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
       "summary_status": "source",
-      "fetched_at": "2026-12-24T19:58:00Z",
+      "fetched_at": "2026-12-25T00:11:30Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2699,7 +2789,7 @@
       "url": "https://openai.com/index/opening-an-openai-office-in-canada",
       "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
       "summary_status": "source",
-      "fetched_at": "2026-12-24T19:58:00Z",
+      "fetched_at": "2026-12-25T00:11:30Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -3144,7 +3234,7 @@
       "url": "https://openai.com/index/voyager",
       "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
       "summary_status": "source",
-      "fetched_at": "2026-12-24T19:58:00Z",
+      "fetched_at": "2026-12-25T00:11:30Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -3432,7 +3522,7 @@
       "url": "https://openai.com/index/gpt-ada-physics",
       "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
       "summary_status": "source",
-      "fetched_at": "2026-12-24T19:58:00Z",
+      "fetched_at": "2026-12-25T00:11:30Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -3454,7 +3544,7 @@
       "url": "https://openai.com/index/next-generation-game-development",
       "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
       "summary_status": "source",
-      "fetched_at": "2026-12-24T19:58:00Z",
+      "fetched_at": "2026-12-25T00:11:30Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -3613,7 +3703,7 @@
       "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
       "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
       "summary_status": "source",
-      "fetched_at": "2026-12-24T19:58:00Z",
+      "fetched_at": "2026-12-25T00:11:30Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -3635,7 +3725,7 @@
       "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
       "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
       "summary_status": "source",
-      "fetched_at": "2026-12-24T19:58:00Z",
+      "fetched_at": "2026-12-25T00:11:30Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -4990,7 +5080,7 @@
       "url": "https://openai.com/index/human-oversight-of-ai-research",
       "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
       "summary_status": "source",
-      "fetched_at": "2026-12-24T19:58:00Z",
+      "fetched_at": "2026-12-25T00:11:30Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -5122,7 +5212,7 @@
       "url": "https://openai.com/index/how-we-built-intelligent-ui",
       "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
       "summary_status": "source",
-      "fetched_at": "2026-12-24T19:58:00Z",
+      "fetched_at": "2026-12-25T00:11:30Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -5144,7 +5234,7 @@
       "url": "https://openai.com/index/introducing-gpt-live-1-2",
       "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
       "summary_status": "source",
-      "fetched_at": "2026-12-24T19:58:00Z",
+      "fetched_at": "2026-12-25T00:11:30Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -5530,204 +5620,6 @@
       "source_type": "media_rss",
       "url": "https://www.ithome.com/1/043/812.htm",
       "summary": "IT之家 12 月 18 日消息，开发者 Snowdev9909 宣布成功令苹果 iPhone SE 运行 iOS 6.1.4 系统，并实现 GPU Metal 加速，该项目目前已发布在 GitHub，支持 Linux 和 macOS 平台，用户可以自行通过快捷工具将 iOS 6 安装到 iPhone SE 上，IT之家附地址（https://github.com/KiwiOnGit/SkeuseManager）。 据介绍，该项目并非直接将 iPhone 5 的 iOS 6 固件移植到 iPhone SE，而是采用了经过大幅修改的 iPhone SE iOS 10.2.1 内核，并搭配从 iPhone 5 的 iOS 6 系统中移植、修改的用户态组件实现。 同时，该系统当前需要通过有线启动（Tethered B…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-18T01:28:37Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-5a96ce3912fc4b9df635",
-      "title": "消息称因开发延期及供应链问题，OpenAI 智能音箱产品推迟至明年 3 月后发布",
-      "published": "2026-12-18T00:04:21Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/043/809.htm",
-      "summary": "IT之家 12 月 18 日消息，据外媒 The Information 今日援引一名知情人士的消息报道，由于产品开发延期及供应链原因，OpenAI 已推迟旗下智能音箱的发布时间，新产品最早可能要到 2027 年 3 月或 4 月才能推出。 过去一年多以来，外界一直有消息称 OpenAI 正在开发一款智能音箱，其预计采用类似甜甜圈的造型，尺寸“与冰球相近”，交互方式类似 ChatGPT 移动应用中的语音模式，但能够调用更先进的模型，实现更加丰富的交互体验，预计售价将超过 300 美元（IT之家注：现汇率约合 2,014 元人民币）。 外媒此次还援引另一名消息人士信息，透露 OpenAI CEO 山姆 · 奥尔特曼和总裁格雷格 · 布罗克曼一直在推动员工加快相应产品开发进度，希望尽早将设备推向市场，以便收集用户反…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-18T01:28:37Z",
-      "kind": "rss",
-      "report_type": "unconfirmed"
-    },
-    {
-      "id": "rss-d83a856607b58afde171",
-      "title": "Market beyond your means",
-      "published": "2026-12-18T00:00:00Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "OpenAI 官方新闻",
-      "source_id": "openai",
-      "publisher_id": "openai",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "official_source",
-      "source_type": "official_rss",
-      "url": "https://openai.com/index/market-beyond-your-means",
-      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-      "summary_status": "source",
-      "fetched_at": "2026-12-24T19:58:00Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-cafa28babd98a68fd2cb",
-      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-      "published": "2026-12-18T00:00:00Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "OpenAI 官方新闻",
-      "source_id": "openai",
-      "publisher_id": "openai",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "official_source",
-      "source_type": "official_rss",
-      "url": "https://openai.com/business/customer-stories/qodo",
-      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
-      "summary_status": "source",
-      "fetched_at": "2026-12-24T19:58:00Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-5bd559d3620895a8d14f",
-      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-      "published": "2026-12-18T00:00:00Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "OpenAI 官方新闻",
-      "source_id": "openai",
-      "publisher_id": "openai",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "official_source",
-      "source_type": "official_rss",
-      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
-      "summary_status": "source",
-      "fetched_at": "2026-12-24T19:58:00Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-30bc467cf00aa22895aa",
-      "title": "From better models to faster inference with Etched",
-      "published": "2026-12-18T00:00:00Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "OpenAI 官方新闻",
-      "source_id": "openai",
-      "publisher_id": "openai",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "official_source",
-      "source_type": "official_rss",
-      "url": "https://openai.com/index/faster-inference-with-etched",
-      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
-      "summary_status": "source",
-      "fetched_at": "2026-12-24T19:58:00Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-5e14793183a99bdcbfe4",
-      "title": "10 月已修复：专家披露苹果 iPhone 摄像头隐私漏洞，绿灯不亮照样录",
-      "published": "2026-12-17T23:42:56Z",
-      "company": "苹果",
-      "companies": [
-        "苹果"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/043/804.htm",
-      "summary": "IT之家 12 月 18 日消息，安全研究员穆斯塔法 · 卡拉普（Mustafa Calap）于 12 月 15 日公开研究，披露了苹果已于今年 10 月修复的安全漏洞细节。 该漏洞追踪编号为 CVE-2026-86990，根源来自苹果 CoreMedia 框架（负责处理音视频）。卡拉普用一个没有任何特殊权限的沙盒测试应用做了演示，显示在未经用户许可的情况下，应用可以获取实时摄像头画面，并且不会点亮隐私指示灯。 IT之家附上相关图片如下： 苹果已在 10 月 26 日发布的 iOS 27.2 中修复该漏洞，并同时为 iOS / iPadOS 26.7.2、18.7.11、macOS Tahoe 26.7.2 及 visionOS 27.2 等版本推送了补丁。 卡拉普 8 月 15 日向苹果报告漏洞，12 月 1…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-18T01:28:37Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-c39c8f1d68101dd84986",
-      "title": "本地跑大模型提速 1.6 倍：谷歌联手英伟达、苹果、英特尔，打通全平台 AI 算力",
-      "published": "2026-12-17T23:24:32Z",
-      "company": "苹果",
-      "companies": [
-        "苹果"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/043/801.htm",
-      "summary": "IT之家 12 月 18 日消息，谷歌开发者博客昨日（12 月 17 日）发布博文，宣布携手英伟达、苹果、英特尔公司，增强跨平台端侧推理运行时 LiteRT，从而让 Gemma 4 在电脑上跑得更快、更省电。 IT之家注：LiteRT 是 Google AI Edge 推出的跨平台端侧推理运行时，能让 AI 模型不必依赖云端，直接在手机、电脑等设备上运行。 LiteRT 与芯片厂商合作，新增了三个桌面加速后端。开发者通过同一套可移植 API 调用它们，不用做厂商专属改写，也不用手动构建引擎。 后端硬件主要成绩TensorRT RTX英伟达 RTX 显卡在 RTX 5080 上，64k 上下文的预填充比 llama.cpp 快 1.6 倍，解码快 1.4 倍，最高支持 256k 上下文Core AI苹果神经网络引…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-18T01:28:37Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-1131aa666bd09d948765",
-      "title": "苹果 iPad mini（A20 Pro）获 iFixit 5 分可维修性评分",
-      "published": "2026-12-17T23:03:08Z",
-      "company": "苹果",
-      "companies": [
-        "苹果"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/043/797.htm",
-      "summary": "IT之家 12 月 18 日消息，维修机构 iFixit 现已发布了苹果 iPad mini（A20 Pro）的完整拆解报告，尽管 iPad 系列过去在 iFixit 的可维修性评分中表现不佳，但这款新品通过改进内部结构和零部件布局，在一定程度上改进了可维修性，最终获得了 5 分（满分 10 分）的评分，被 iFixit 评价为“相当不错”。 在拆解过程中，iFixit 的 Sam Goldheart 首先对屏幕周围进行加热，以软化固定胶，再将屏幕取下。随后，她拆除数颗十字螺丝和固定支架，断开屏幕排线。 Sam Goldheart 指出，iPad mini 使用的屏幕胶更接近 iMac 上采用的泡棉胶，在正确分离后能够较为完整地剥离。 在拆除主板屏蔽罩并断开电池后，Sam Goldheart 依次拆下 USB-…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-18T01:28:37Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-fda5e77b95c4148ff870",
-      "title": "iPhone 6s Plus / XS Max 两款手机被苹果列入“停产”产品",
-      "published": "2026-12-17T22:41:22Z",
-      "company": "苹果",
-      "companies": [
-        "苹果"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/043/793.htm",
-      "summary": "IT之家 12 月 18 日消息，根据最新更新的支持文档，苹果公司于昨日（12 月 17 日）正式将 iPhone 6s Plus 和 iPhone XS Max 两款机型正式列入其停产（Obsolete）产品列表。 根据苹果官网介绍，停产产品是指苹果停止发售之日起已超过 7 年的产品。苹果会停止为停产产品提供一切硬件服务，服务提供商也无法为停产产品订购部件。 公开信息显示，iPhone 6s Plus 于 2015 年与 iPhone 6s 一同发布。随着 iPhone XS 系列上市，该机型在美国市场停止销售，但在部分国家地区，苹果一直将其作为低价机型销售至 2019 年。 而 iPhone XS Max 于 2018 年 9 月推出，一年后停产，但此后仍通过经销商渠道继续销售。 值得注意的是，尺寸更小的 …",
       "summary_status": "excerpt",
       "fetched_at": "2026-12-18T01:28:37Z",
       "kind": "rss",
