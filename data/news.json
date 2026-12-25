@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-25T05:54:23Z",
-  "last_success_at": "2026-12-25T05:54:23Z",
+  "updated_at": "2026-12-25T13:39:26Z",
+  "last_success_at": "2026-12-25T13:39:26Z",
   "retention_days": 7,
   "sources": [
     {
@@ -16,10 +16,10 @@
       "publisher_id": "ithome",
       "status": "ok",
       "feed_items": 60,
-      "accepted": 15,
-      "skipped": 45,
-      "last_success_at": "2026-12-25T05:54:23Z",
-      "last_attempt_at": "2026-12-25T05:54:23Z"
+      "accepted": 14,
+      "skipped": 46,
+      "last_success_at": "2026-12-25T13:39:26Z",
+      "last_attempt_at": "2026-12-25T13:39:26Z"
     },
     {
       "id": "ifanr",
@@ -33,10 +33,10 @@
       "publisher_id": "ifanr",
       "status": "ok",
       "feed_items": 20,
-      "accepted": 4,
-      "skipped": 16,
-      "last_success_at": "2026-12-25T05:54:23Z",
-      "last_attempt_at": "2026-12-25T05:54:23Z"
+      "accepted": 2,
+      "skipped": 18,
+      "last_success_at": "2026-12-25T13:39:26Z",
+      "last_attempt_at": "2026-12-25T13:39:26Z"
     },
     {
       "id": "apple",
@@ -53,8 +53,8 @@
       "feed_items": 20,
       "accepted": 0,
       "skipped": 20,
-      "last_success_at": "2026-12-25T05:54:23Z",
-      "last_attempt_at": "2026-12-25T05:54:23Z"
+      "last_success_at": "2026-12-25T13:39:26Z",
+      "last_attempt_at": "2026-12-25T13:39:26Z"
     },
     {
       "id": "openai",
@@ -69,10 +69,10 @@
       "publisher_id": "openai",
       "status": "ok",
       "feed_items": 1492,
-      "accepted": 13,
-      "skipped": 1479,
-      "last_success_at": "2026-12-25T05:54:23Z",
-      "last_attempt_at": "2026-12-25T05:54:23Z"
+      "accepted": 10,
+      "skipped": 1482,
+      "last_success_at": "2026-12-25T13:39:26Z",
+      "last_attempt_at": "2026-12-25T13:39:26Z"
     },
     {
       "id": "geekpark",
@@ -88,7 +88,7 @@
       "error": "HTTP Error 403: Forbidden",
       "accepted": 0,
       "last_success_at": "2026-12-14T06:24:05Z",
-      "last_attempt_at": "2026-12-25T05:54:23Z"
+      "last_attempt_at": "2026-12-25T13:39:26Z"
     }
   ],
   "disabled_sources": [
@@ -170,6 +170,320 @@
     }
   ],
   "news": [
+    {
+      "id": "rss-87ffce51e04f09c8e7e9",
+      "title": "AI 人才争夺战升温：美国机构开出近 69 万美元年薪仍缺人，吸引力不及 OpenAI 和 Anthropic",
+      "published": "2026-12-25T12:52:27Z",
+      "company": "OpenAI",
+      "companies": [
+        "OpenAI"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/047/735.htm",
+      "summary": "IT之家 12 月 25 日消息，据《商业内幕》今日报道，AI 安全研究人才的争夺正在加剧。尽管相关企业和研究机构今年收到的求职申请明显增加，但机器学习工程师、资深 AI 安全研究人员等专业人才仍供不应求。 多家专注于 AI 安全的企业和非营利组织表示，随着 AI 模型能力快速提升，行业对安全评估、风险研究和技术审计人才的需求持续增长，但合格人才的供给速度仍赶不上需求。 AI 安全公司 Apollo Research 首席执行官马里乌斯 · 霍布汉（Marius Hobbhahn）表示，人才需求的增长速度超过了供给。 OpenAI 和 Anthropic 资金充裕，更容易吸纳这一新兴领域的众多领军人才。随着今年夏天 GPT 入侵 Hugging Face 事件后，各方压力加大，两家公司此后均增加了安全方面的投入…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-25T13:39:26Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-e1843d78fe58e08e1994",
+      "title": "亚马逊被曝正与 OpenAI、Meta 洽谈 AI 智能体接入合作，谈判进展缓慢",
+      "published": "2026-12-25T12:43:43Z",
+      "company": "OpenAI",
+      "companies": [
+        "OpenAI"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/047/734.htm",
+      "summary": "IT之家 12 月 25 日消息，据英国《金融时报》今日报道，美国电商巨头亚马逊正与 Meta、OpenAI 讨论 AI 智能体接入合作，谈判进展缓慢；此前 12 月 21 日，亚马逊已宣布与初创公司 Instinct 达成受限合作。 12 月 21 日，亚马逊宣布与旧金山 AI 助手初创公司 Instinct 合作。Instinct 主要通过 iMessage、RCS 等短信渠道运行，可协助用户规划旅行、采购生鲜和线上购物，目前处于邀请制内测阶段。 据双方合作安排，Instinct 用户提出购物需求后，商品推荐由亚马逊自家购物助手 Alexa for Shopping 提供，两个智能体通过亚马逊 Shopping MCP（模型上下文协议）通信。 Instinct 的智能体不能代用户在亚马逊下单；用户须跳转至亚…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-25T13:39:26Z",
+      "kind": "rss",
+      "report_type": "unconfirmed"
+    },
+    {
+      "id": "rss-75e77a959c955069d01d",
+      "title": "抖音打击账号买卖引流等黑灰产，今年已配合警方抓获嫌疑人 38 名",
+      "published": "2026-12-25T11:39:26Z",
+      "company": "字节跳动",
+      "companies": [
+        "字节跳动"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/047/727.htm",
+      "summary": "IT之家 12 月 25 日消息，抖音今日发布公告称，近期，平台巡查发现，黑产团伙通过违规注册、盗用他人账号等方式批量获取账号，并以“账号价值评估”“账号转让”等名义，在站内发布报价、卖号信息，为账号买卖交易引流。此类行为违反平台规则，扰乱社区秩序，相关账号还可能被用于诈骗、网络赌博等违法犯罪活动。 公告称，依据《抖音社区自律公约》及《网络安全法》《反电信网络诈骗法》等法律法规相关规定，抖音针对违规获取账号、引流售卖账号等环节持续开展治理。2026 年以来，抖音打击违规注册、盗用他人账号等黑产行为，配合警方抓获嫌疑人 38 名，处置涉案账号 3 万余个，清理“收号”“卖号”类违规引流内容 2.7 万条。 IT之家附典型案例如下： 典型案例 1：批量注册、跨境倒卖账号，3 人被依法采取刑事强制措施 平台在常态治理…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-25T13:39:26Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-821e033884a232f0ad05",
+      "title": "演唱会“内部票”“专业代抢”靠谱吗？微信 110 发布安全提醒",
+      "published": "2026-12-25T11:24:24Z",
+      "company": "腾讯",
+      "companies": [
+        "腾讯"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/047/724.htm",
+      "summary": "IT之家 12 月 25 日消息，微信 110 今日发文，梳理了 4 种常见的演唱会门票诈骗套路，提醒用户购票认准官方票务平台，不轻信代抢、内部票等信息。 跨年临近，各大跨年晚会、演唱会陆续进入抢票阶段，部分未抢到票的网友转向“代抢”和“黄牛”。微信 110（IT之家注：微信官方安全服务平台）发布的安全提醒显示，当前常见骗局包括“专业代抢”“内部渠道”“临时转票”和“演唱会兼职”四类。 第一种是“专业代抢”骗局。骗子在社交平台发布“百分百成功率”“科技手段抢票”等广告，诱导粉丝添加好友、提供观演人信息并支付费用，承诺抢不到全额退款。收到钱后，有的骗子直接消失，有的将粉丝个人信息转交其他低价抢票群，抢到就出票，抢不到就跑路。 第二种是“内部渠道”骗局。骗子通过交易截图、成功购票记录等将自己包装成有内部渠道的票务代…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-25T13:39:26Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-b4a04fe1dc9a179f33ff",
+      "title": "REDMI Note 18 Pro Max 体验：“小金刚”再临，续航表现强劲",
+      "published": "2026-12-25T10:46:12Z",
+      "company": "小米",
+      "companies": [
+        "小米"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/047/668.htm",
+      "summary": "12 月 22 日晚的 REDMI 新品发布会上，全新 REDMI Note 18 系列新机正式亮相。这次的新品延续了国民小金刚的定位，号称“金刚品质之上，体验比肩旗舰”，并拥有 REDMI 史上最大电池和旗舰级护眼大屏。 IT之家拿到了其中的超大杯 REDMI Note 18 Pro Max，继续冲击更高规格的防尘防水和抗摔能力，还配备了 10080mAh 超大容量金沙江电池，处理器则升级到了天玑 7550-Ultra，具体表现如何一起来看看吧。 一、外观篇 REDMI Note 18 这次在配色设计上更加大胆，由简约纯色改为了更加凸显质感的渐变色天际蓝、光致变色工艺的晴空暖霞以及布满光点的活泼晶钻红配色，IT之家这次拿到的是天际蓝配色。 机身背面四分之三的面积都是深邃纯净的蓝色，而以 REDMI Logo …",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-25T13:39:26Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-b2e46a3cf80f04d5a3f9",
+      "title": "HBO 新剧《哈利 · 波特与魔法石》开播：腾讯视频独家引进中国内地，第二季拍摄进度已过半",
+      "published": "2026-12-25T10:36:41Z",
+      "company": "腾讯",
+      "companies": [
+        "腾讯"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/047/665.htm",
+      "summary": "IT之家 12 月 25 日消息，HBO 原创剧集《哈利 · 波特与魔法石》今日正式开播，早期媒体口碑整体积极，烂番茄新鲜度为 86%，IGN 为前两集打出了 9/10 分。 这部剧首播当天一次上线两集。这意味着，观众一开场就能看到 2 小时 08 分钟的内容，仅比 2001 年电影《哈利 · 波特与魔法石》的全长少 24 分钟。 另外，腾讯视频已宣布在中国大陆独家引进本剧，但暂未公布国内的播出日期。 饰演西弗勒斯 · 斯内普的帕帕 · 厄希度（Paapa Essiedu）此前透露，第二季也已进入拍摄阶段，而且拍摄进度已经过半。 据 HBO 官方公告，该剧于 2026 年 12 月 25 日在全球同步首播，后续剧集将采用每周更新的方式播出。第一季由多米尼克 · 麦克劳克林饰演哈利 · 波特，阿拉贝拉 · 斯坦顿…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-25T13:39:26Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-bcd9c8f781feb1406a52",
+      "title": "小米雷军：10 年之内不会造摩托车，目前也没有造火箭计划",
+      "published": "2026-12-25T09:42:32Z",
+      "company": "小米",
+      "companies": [
+        "小米"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [
+        "雷军"
+      ],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/047/628.htm",
+      "summary": "IT之家 12 月 25 日消息，小米创办人，董事长兼 CEO 雷军今日直播进行小米澎程 N70 Max 极寒天气下高速续航测试，在直播中回答了网友提问。 有弹幕问雷军新品计划，雷军表示，可以肯定地告诉大家，任何新产品计划都不能说，希望大家理解，但 10 年之内不会造摩托车，目前也没有造火箭的计划。 直播测试结束后，雷军发文称： 哈尔滨到黑河极寒天气下高速续航测试。早上 10 点 10 分出发，下午 4 点 37 分钟到达，6 个多小时。小米澎程 N70 Max，已换雪地胎。车外温度，出发时 -22°，到达时 -27°。四人满座，车内温度 25°。 全程 593.2km，剩余里程 CLTC 207km，平均时速 109.6km，电耗 30.1，油耗 9.6。",
+      "summary_status": "source",
+      "fetched_at": "2026-12-25T13:39:26Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-a68dcea4ec8b8ca335cb",
+      "title": "阿里快乐虾米 HappyShrimp 2.0 音乐模型发布，可对音色、旋律、歌词进行精细化编辑与组合",
+      "published": "2026-12-25T08:52:34Z",
+      "company": "阿里巴巴",
+      "companies": [
+        "阿里巴巴"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/047/576.htm",
+      "summary": "IT之家 12 月 25 日消息，阿里巴巴旗下音乐生成大模型 HappyShrimp（中文名：快乐虾米）今日发布 2.0 版本。 官方表示，本次升级带来人声精准模仿、全能参考、精细化编辑、10 分钟长曲生成四大核心能力，用户不仅能用大白话描述心情和故事来创作完整歌曲，还能像专业音乐制作人一样，对音色、旋律、歌词进行精细化编辑与组合。 HappyShrimp2.0 的人声模仿技术突破了传统音色复刻的局限，不仅可以还原声音质感，更能捕捉唱法、咬字习惯乃至地域口音等，这些都是决定“辨识度”的细微特征，使生成的人声听起来如同本人演唱。同时，2.0 版本支持双音色对唱及精准控制，用户可以安排两个声音合唱同一首歌，谁唱主歌、谁接副歌、哪里和声，均可通过自然语言指令精确指定。 HappyShrimp2.0 的全能参考功能支持…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-25T13:39:26Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-f6e788dd5eb6a08a8f27",
+      "title": "华为注册多个星芒 OSTA 子商标，涵盖耳机、笔记本、平板、手表",
+      "published": "2026-12-25T08:42:10Z",
+      "company": "华为",
+      "companies": [
+        "华为"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/047/571.htm",
+      "summary": "IT之家 12 月 25 日消息，国家知识产权局商标局最新信息显示，华为技术有限公司于 12 月 11 日申请注册 OSTAWatch、OSTABuds、OSTAPad、OSTABook 等多个商标，目前处于“等待实质审查”阶段。 据IT之家此前报道，11 月 20 日，在鸿蒙智行享界 V8 及星芒品牌发布会上，华为全新子品牌星芒 OSTA 正式登场。 华为常务董事、产品投资评审委员会主任、终端 BG 董事长余承东表示，华为星芒将主打原创（Original）、智能（Smart）、科技（Technology）和触手可及（Accesible）等特性。 余承东表示，华为 OSTA 星芒目标是成为 AI 时代消费者喜爱的先锋科技品牌。 博主 @数码闲聊站 此前透露，华为子品牌星芒是全场景布局，除了手机还会有平板、笔记本…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-25T13:39:26Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-4922a9e3e505add82b6d",
+      "title": "沃尔玛计划 2027 年初完成 Apple Pay、Google Pay 线上支付推广，包含山姆会员商店",
+      "published": "2026-12-25T08:35:25Z",
+      "company": "苹果",
+      "companies": [
+        "苹果"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/047/570.htm",
+      "summary": "IT之家 12 月 25 日消息，美国零售巨头沃尔玛计划于 2027 年初完成 Apple Pay 和 Google Pay 在线支付功能的全面推广，届时消费者可在沃尔玛网站及手机应用中使用这两种数字钱包付款。 沃尔玛于当地时间 12 月 4 日更新了今年 8 月的公告，确认沃尔玛和山姆会员商店（Sam's Club）已经开始为线上及应用内购物逐步开放 Apple Pay 和 Google Pay 支持，预计 2027 年初完成推广。 这项计划分为线上和线下两个阶段。线下方面，沃尔玛从 2026 年 8 月 24 日开始，在部分美国沃尔玛门店及山姆会员商店引入 Tap to Pay（轻点支付）功能，计划于 2026 年底覆盖美国所有门店及会员店，加油站则预计于 2027 年年中完成部署。 通过 Tap to P…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-25T13:39:26Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-f16dc864f671a09acaa5",
+      "title": "曝 TikTok 海外短剧业务并入红果",
+      "published": "2026-12-25T08:10:53Z",
+      "company": "字节跳动",
+      "companies": [
+        "字节跳动"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/047/562.htm",
+      "summary": "IT之家 12 月 25 日消息，据大厂日爆 12 月 14 日报道，红果组织架构近期迎来调整，TikTok 海外短剧业务合并到了国内红果，相关负责人也改为汇报张超。 据 Tech 星球 2025 年 1 月报道，字节跳动成立海外短剧业务团队，并招聘多个短剧海外相关的职位，如海外短剧用户产品经理、欧美文案策划等，Base 地在北京、上海等地。此外，字节在海外上线了一款名为“Melolo”的短剧 App，主打免费模式，这也是字节首个出海的短剧产品。 据《Business Insider》今年 1 月报道，TikTok 加大对“微短剧”领域的投入。该公司在美国和巴西悄然上线一款名为 PineDrama 的独立应用，专门用于播放微短剧内容。近年来，微短剧在美国市场快速升温，最受美国用户欢迎的微短剧往往围绕爱情故事、超…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-25T13:39:26Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-a6b3e1c7d7bc9c0ef081",
+      "title": "马斯克称明年数字超级智能将全方面超越人类",
+      "published": "2026-12-25T08:06:57Z",
+      "company": "人物热点",
+      "companies": [
+        "人物热点"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [
+        "马斯克"
+      ],
+      "associated_companies": [
+        "特斯拉"
+      ],
+      "company_match_basis": "person_affiliation",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/047/561.htm",
+      "summary": "IT之家 12 月 25 日消息，特斯拉及 SpaceX 首席执行官马斯克 25 日在 X 转发网友帖文并评论称，到 2027 年数字超级智能将在几乎所有方面（甚至可能是所有方面）超越人类。 据帖文内容，被转发原帖由网友 @0xginshi 于 12 月 19 日发布，转述 MIT 物理学家马克斯・泰格马克（Max Tegmark）的说法：其接触的 AI 公司内部人士中，很多人认为人类将在 2027 年失去对 AI 的控制；AI 在数学和编程方面已经超越人类。 IT之家注意到，奇点、机器人数量与全民高收入等判断，出自马斯克 12 月 6 日参与的《Tim Pool Show》播客访谈。 马斯克在访谈中表示，人类已经身处奇点之中，AI 的递归自我改进已经开始；展望 10 至 15 年，全球很可能出现数十亿台机器人…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-25T13:39:26Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-2ab724a9e7f6e46b1ae5",
+      "title": "恋爱模拟恐怖游戏《米塔》官宣 2027 年 1 月 6 日登陆苹果 iOS 及安卓平台，Steam 好评率 97%",
+      "published": "2026-12-25T08:05:05Z",
+      "company": "苹果",
+      "companies": [
+        "苹果"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/047/559.htm",
+      "summary": "IT之家 12 月 25 日消息，恋爱模拟恐怖冒险游戏《米塔》官方宣布将于 2027 年 1 月 6 日推出 iOS 和 Android 版本。 目前游戏已在苹果 App Store 和 Google Play 开启预注册。根据苹果 App Store 页面，游戏已确认支持 iPhone 和 iPad。 《米塔》由 AIHASTO 开发、IndieArk 发行。游戏最初以恋爱模拟游戏的形式呈现，玩家可以与女主角米塔互动，帮她处理家务、做饭并赠送礼物。不过，随着剧情推进，玩家会意外进入米塔所在的游戏世界，原本温馨的日常逐渐转变为心理恐怖冒险。 为了寻找离开游戏世界的方法，玩家需要探索不同场景，在游戏的不同版本之间穿梭，并通过解谜和调查逐步推进剧情。 《米塔》在 Steam 商店中国区定价为 52 元，目前八折 4…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-25T13:39:26Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-c2938b7937759785f261",
+      "title": "MiniMax 在腾讯云上累计创建沙箱规模超十亿级，单日峰值超千万个",
+      "published": "2026-12-25T07:48:39Z",
+      "company": "腾讯",
+      "companies": [
+        "腾讯"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/047/520.htm",
+      "summary": "IT之家 12 月 25 日消息，腾讯云今日发文，介绍与 MiniMax 在大模型研发领域的最新合作进展。 腾讯云表示，今年随着 MiniMax 从 M2.5 一路迭代至 M4，在这几代大模型的后训练过程中，MiniMax 在腾讯云上累计创建的沙箱规模超过十亿级。最多的一天，创建了超过上千万个。 每个沙箱就是一台独立的虚拟计算机，大模型在里面编写代码、运行程序、操作浏览器、调用工具，在一次次尝试与反馈中提升解决复杂任务的能力。 据介绍，围绕多代大模型的研发需求，腾讯云重构了沙箱底层的调度、网络和存储架构，将多个资源交付环节的耗时从秒级缩短至毫秒级。 IT之家获悉，目前腾讯云 AgentRuntime 已实现 60 毫秒启动，异构镜像场景下每分钟可创建 16 万个沙箱，同构镜像场景下每分钟可创建 60 万个沙箱。…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-25T13:39:26Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
     {
       "id": "rss-256b82f97129b3044086",
       "title": "对标苹果 iPhone Handoff：谷歌安卓 18 版“双机共号”细节曝光",
@@ -1127,7 +1441,7 @@
       "url": "https://www.ifanr.com/1704177",
       "summary": "物理 AI 找到了第三个 Scaling 维度 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-25T05:54:23Z",
+      "fetched_at": "2026-12-25T13:39:26Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1932,7 +2246,7 @@
       "url": "https://www.ifanr.com/1704107",
       "summary": "这个年末，AI 有话对你说 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-25T05:54:23Z",
+      "fetched_at": "2026-12-25T13:39:26Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2309,7 +2623,7 @@
       "url": "https://openai.com/index/animating-worlds",
       "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
       "summary_status": "source",
-      "fetched_at": "2026-12-25T05:54:23Z",
+      "fetched_at": "2026-12-25T13:39:26Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2331,7 +2645,7 @@
       "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
       "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
       "summary_status": "source",
-      "fetched_at": "2026-12-25T05:54:23Z",
+      "fetched_at": "2026-12-25T13:39:26Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2353,7 +2667,7 @@
       "url": "https://openai.com/index/chatgpt-financial-services-updates",
       "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
       "summary_status": "source",
-      "fetched_at": "2026-12-25T05:54:23Z",
+      "fetched_at": "2026-12-25T13:39:26Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2595,7 +2909,7 @@
       "url": "https://openai.com/index/openai-safety-cases-update",
       "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
       "summary_status": "source",
-      "fetched_at": "2026-12-25T05:54:23Z",
+      "fetched_at": "2026-12-25T13:39:26Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -3131,7 +3445,7 @@
       "url": "https://openai.com/index/opening-an-openai-office-in-canada",
       "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
       "summary_status": "source",
-      "fetched_at": "2026-12-25T05:54:23Z",
+      "fetched_at": "2026-12-25T13:39:26Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -3576,7 +3890,7 @@
       "url": "https://openai.com/index/voyager",
       "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
       "summary_status": "source",
-      "fetched_at": "2026-12-25T05:54:23Z",
+      "fetched_at": "2026-12-25T13:39:26Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -3864,7 +4178,7 @@
       "url": "https://openai.com/index/gpt-ada-physics",
       "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
       "summary_status": "source",
-      "fetched_at": "2026-12-25T05:54:23Z",
+      "fetched_at": "2026-12-25T13:39:26Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -3886,7 +4200,7 @@
       "url": "https://openai.com/index/next-generation-game-development",
       "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
       "summary_status": "source",
-      "fetched_at": "2026-12-25T05:54:23Z",
+      "fetched_at": "2026-12-25T13:39:26Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -4045,7 +4359,7 @@
       "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
       "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
       "summary_status": "source",
-      "fetched_at": "2026-12-25T05:54:23Z",
+      "fetched_at": "2026-12-25T13:39:26Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -4067,7 +4381,7 @@
       "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
       "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
       "summary_status": "source",
-      "fetched_at": "2026-12-25T05:54:23Z",
+      "fetched_at": "2026-12-25T13:39:26Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -5401,340 +5715,6 @@
       "summary": "IT之家 12 月 18 日消息，哔哩哔哩今日介绍了此前已发布的多语言情感语音模型 IndexTTS 2.5，该模型的训练基于华为昇腾 NPU 实现。 该模型在 IndexTTS 2 的基础上，通过语义 codec 压缩、S2M 骨干升级、多语言建模和 GRPO 后训练，进一步兼顾多语言覆盖、情感表达与生成效率。 围绕这一模型，B站设计了面向昇腾 Atlas 800T A2 的原生训练技术方案，其自回归基座模型的训练链路覆盖前期数据预处理与后续大规模训练，各环节均基于昇腾 AI 基础软硬件平台完成。 在性能优化方面，据介绍，团队按 M1 至 M5 的顺序逐项开展优化治理，最终 step 时间从 4.5316 s 降至 2.7531 s，吞吐从 56.49 提升至 92.99 samples/s，累计提升 64.…",
       "summary_status": "excerpt",
       "fetched_at": "2026-12-19T01:14:50Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-88f5bfc0a828ea1a25fb",
-      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "published": "2026-12-18T11:30:00Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "OpenAI 官方新闻",
-      "source_id": "openai",
-      "publisher_id": "openai",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "official_source",
-      "source_type": "official_rss",
-      "url": "https://openai.com/index/human-oversight-of-ai-research",
-      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
-      "summary_status": "source",
-      "fetched_at": "2026-12-25T05:54:23Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-a340fe8a391056516f90",
-      "title": "华境 S 五座版上市：全系标配华为乾崑科技和宁德时代电芯，超级置换价 17.68 万元起",
-      "published": "2026-12-18T11:21:35Z",
-      "company": "华为",
-      "companies": [
-        "华为"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/044/264.htm",
-      "summary": "IT之家 12 月 18 日消息，华境 S 五座版 SUV 上市，全系标配华为乾崑科技和宁德时代电芯，官方指导价 18.68 万元起，超级置换价 17.68 万元起，2026 年 12 月 31 日及之前下订再享 1,000 元抵 3,000 元购车金。 IT之家从官方介绍获悉，新车全系标配华为乾崑科技与宁德时代电芯，并提供后排一键纯平功能，放倒后可形成约两米的平整空间。 尺寸方面，华境 S 五座版车长 5235mm、车宽 1999mm、车高 1800mm，轴距 3105mm。五座版外观提供日照金山、沧海悬月等配色方案，其中日照金山采用金色车顶搭配黑色车身，沧海悬月采用银色车顶搭配蓝色车身，内饰则提供玛瑙紫配色。 该车全系标配华为乾崑智驾 ADS 5 Pro、鸿蒙座舱、华为乾崑车云，配备 15.6 英寸前后智慧…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-18T20:29:46Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-75e501779d1819cb8628",
-      "title": "博主教我学 AI，ChatGPT 却说这是在毁掉我？",
-      "published": "2026-12-18T10:03:05Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "爱范儿",
-      "source_id": "ifanr",
-      "publisher_id": "ifanr",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ifanr.com/1702504",
-      "summary": "与不确定性共处 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-      "summary_status": "source",
-      "fetched_at": "2026-12-21T19:48:05Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-8bd9b6f3ad3d682bd8fa",
-      "title": "小米米家智能净烟机 3 开启预售：新增燃气监测功能，2499 元",
-      "published": "2026-12-18T10:00:08Z",
-      "company": "小米",
-      "companies": [
-        "小米"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/044/223.htm",
-      "summary": "IT之家 12 月 18 日消息，小米今日宣布米家智能净烟机 3 开启预售，12 月 30 日晚 8 点新品首发，预售价 2499 元。 据介绍，新品搭载三重净烟专利（四涡捕集气旋、高速后倾气流、防逸阻隔气帘），搭载新一代直流变频电机，风速达 14m/s，相比上代提升 17%，约是普通烟机的 3 倍。烟机上部内置小风机，向下吹风，形成匀速风幕，阻隔油烟外溢。 机身采用特殊固化工艺，油污易擦净；无油网结构无需频繁拆洗，减少清洁时间；内置免拆洗风机，叶轮采用疏油喷涂工艺，搭载智能干洗模式，有效甩离油污；内置高精度 PM2.5 传感器，厨房空气状态实时可见；搭载自动巡航增压系统，随烟道阻力实时调节风速风压。 新增燃气监测功能，集成燃气监测系统，厨房天然气泄漏时主动提醒，并联动米家 App 远程通知，时刻守护家人安全。…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-18T20:29:46Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-5bbcfb55a798779e6709",
-      "title": "OpenAI 发布重组后首份公共利益影响力报告：周活超 12 亿，90% 以上用户使用免费方案",
-      "published": "2026-12-18T09:46:58Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/044/217.htm",
-      "summary": "IT之家 12 月 18 日消息，OpenAI 于 12 月 17 日发布 2026 年度《Public Benefit Impact Report》（公共利益影响力报告），这是其 2025 年资本重组后的首份年度公开影响力报告。OpenAI 表示，计划此后每年发布该报告，公开其向使命推进的进展，包括仍需改进之处。 用户规模方面，OpenAI 称截至 2026 年 10 月，其产品周活跃用户超过 12 亿，覆盖 180 个国家和地区、近 150 种语言；超过 90% 的周活用户使用免费方案；每周超过 3 亿用户提出健康相关问题。报告显示，个人 ChatGPT 套餐成年用户中，过半主要使用非英语语言；2026 年 9 月近 90% 周活用户在美国以外，印度为最大市场。 安全与对齐方面，报告称 2026 年 Ope…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-18T20:29:46Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-b5e1b0e45bfb8d273d2a",
-      "title": "迄今最大小米金沙江电池：REDMI Note 18 Pro Max 手机官宣搭载 10080mAh 电池",
-      "published": "2026-12-18T09:00:50Z",
-      "company": "小米",
-      "companies": [
-        "小米"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/044/172.htm",
-      "summary": "IT之家 12 月 18 日消息，小米 REDMI 官方今日宣布，REDMI Note 18 Pro Max 电池升档，搭载 10080mAh 迄今最大小米金沙江电池。 据介绍，REDMI Note 18 Pro Max 手机支持 67W 有线充电，22.5W 有线反充；采用旗舰级高硅含量，支持 1600 次长循环“五年耐用”。 官方表示，2026.12.22 至 2027.1.3 首销期购机（REDMI Note 18 Pro 系列），免费送小金刚无忧服务包： 至高享五年免费换电池 2 次 四年内电池容量低于 80%，更换相同容量电池 1 次 第五年电池容量低于 80%，更换更大电池 1 次 IT之家了解到，REDMI Note 18 系列手机将在 12 月 22 日正式发布，官方号称将以“超国标品质”打造新…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-18T14:58:29Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-88243b2551bd3a7bd598",
-      "title": "How we built Intelligent UI in ChatGPT",
-      "published": "2026-12-18T08:00:00Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "OpenAI 官方新闻",
-      "source_id": "openai",
-      "publisher_id": "openai",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "official_source",
-      "source_type": "official_rss",
-      "url": "https://openai.com/index/how-we-built-intelligent-ui",
-      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
-      "summary_status": "source",
-      "fetched_at": "2026-12-25T05:54:23Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-59a3bc9939b05d6be576",
-      "title": "Introducing GPT-Live-1.2 with full-duplex video",
-      "published": "2026-12-18T08:00:00Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "OpenAI 官方新闻",
-      "source_id": "openai",
-      "publisher_id": "openai",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "official_source",
-      "source_type": "official_rss",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2",
-      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-      "summary_status": "source",
-      "fetched_at": "2026-12-25T05:54:23Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-7899370c49c831263def",
-      "title": "奕境 X9 两个月累计交付破万台：满配华为乾崑全栈智能，27.98 万元起",
-      "published": "2026-12-18T07:59:00Z",
-      "company": "华为",
-      "companies": [
-        "华为"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/044/140.htm",
-      "summary": "IT之家 12 月 18 日消息，奕境汽车今日宣布，自 10 月 18 日批量交付起，奕境 X9 累计交付破 10000 台。 连续两月霸榜 30-40 万增程大型 SUV NO.1 连续两月荣获 30 万以上增程全品类车型 NO.3 据IT之家此前报道，9 月 24 日，奕境 X9 增程版车型上市，限时优惠价 27.98 万-35.98 万元；11 月 27 日，奕境 X9 纯电版车型上市，限时优惠价 27.98 万元-31.98 万元。 奕境 X9 长 5301mm、宽 2015mm、高 1820mm，轴距为 3120mm；号称满配华为乾崑全栈智能，拥有华为乾崑智驾、鸿蒙座舱、华为乾崑赤兔平台、华为乾崑车载光、华为乾崑车云、华为鲸鳍通信加持。 延伸阅读 公开信息显示，奕境汽车是东风汽车与华为乾崑全栈原生融合…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-18T08:09:25Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-e1039f0d2061275a91bb",
-      "title": "美国 425 亿美元宽带计划陷争议：民主党议员质疑政府偏袒马斯克 SpaceX、要求商务部 1 月 4 日前答复",
-      "published": "2026-12-18T07:53:05Z",
-      "company": "人物热点",
-      "companies": [
-        "人物热点"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [
-        "马斯克"
-      ],
-      "associated_companies": [
-        "特斯拉"
-      ],
-      "company_match_basis": "person_affiliation",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/044/121.htm",
-      "summary": "IT之家 12 月 18 日消息，据路透社，美国 13 名民主党参议员当地时间 12 月 17 日致信美国商务部长霍华德・卢特尼克及国家电信和信息管理局（NTIA）局长阿丽埃尔・罗斯，质疑美国政府一项总额 425 亿美元（IT之家注：现汇率约合 2,853.03 亿元人民币）的宽带建设计划多次修改规则，涉嫌偏袒马斯克旗下 SpaceX。 这封联名信由参议员玛丽亚・坎特韦尔和民主党参议院领袖查克・舒默牵头，另外 11 名民主党参议员参与联署。议员们要求卢特尼克和罗斯在 2027 年 1 月 4 日前提交书面答复，解释政府对宽带公平、接入和部署计划（BEAD）的规则调整，以及 SpaceX 获得特殊安排的原因。 此次争议的焦点是 NTIA 于 11 月 23 日批准的一份特殊示范协议。根据相关安排，SpaceX 放…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-18T08:09:25Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-657e2d6e7a98d129ed22",
-      "title": "消息称某 7 英寸新机搭载 2K+185Hz 同档最强屏，预计为小米 REDMI Turbo 6 Pro Max",
-      "published": "2026-12-18T07:41:40Z",
-      "company": "小米",
-      "companies": [
-        "小米"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/044/088.htm",
-      "summary": "IT之家 12 月 18 日消息，博主 @数码闲聊站 今日爆料某子系 7 英寸新机部分规格，评论区网友推测为小米 REDMI Turbo 6 Pro Max。 据其爆料，该机搭载 7 英寸 2K 超高刷大屏，搭载“天玑 9 次次旗舰芯增强版”处理器，内置百瓦万级大电池，支持 3D 超声波指纹、金属中框、满级防水，工程机提供 8GB/12GB/16GB 版本，顶配为 16+512GB 版本。外观方面，新机提供黑 / 白 / 蓝 / 红配色，采用简约风设计。 此外，他还在评论区提到，新机搭载 2K+185Hz 同档最强屏。 该博主此前曾爆料，某厂子系测试了 4 台 7 英寸大屏 + 万级大电池，包含有 2nm 旗舰机，预计明年上半年都能见到。当时，外界推测该系列机型为小米 REDMI 旗下。 目前在售的旗舰手机中，…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-18T08:09:25Z",
-      "kind": "rss",
-      "report_type": "unconfirmed"
-    },
-    {
-      "id": "rss-a27f5469ff19d7643d68",
-      "title": "46mm 教育优惠 2398 元：苹果 Apple Watch Series 12 国补京东直降",
-      "published": "2026-12-18T07:33:12Z",
-      "company": "苹果",
-      "companies": [
-        "苹果"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/044/069.htm",
-      "summary": "苹果 Apple Watch Series 12 开售于 2026 年 9 月，铝金属 GPS 款定价如下： 42mm 定价 2999 元，教育优惠 2699 元。 46mm 定价 3399 元，教育优惠 3099 元。 京东年末教育优惠版 46mm 直降至 2398 元（0 点抢券），需使用搭载 iOS 27 系统的 iPhone 激活签收哦： 京东 Apple Watch Series 1246 毫米 0 点抢券教育优惠 2398 元领 200 元券 42mm 版直接下单即可，券后 2209 元： 京东 Apple Watch Series 1242mm 教育优惠 2209 元领 100 元券 Apple Watch Series 12 搭载全新健康感测系统和 S11 芯片，采用更大面积的光学心率传感器，可…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-18T08:09:25Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-6fc1a82306a64dde5d3f",
-      "title": "CounterPoint：2026Q3 Anthropic 以 45.6% 份额领跑全球大模型营收，单用户月收入约为 OpenAI 的 7 倍",
-      "published": "2026-12-18T07:26:54Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/044/058.htm",
-      "summary": "IT之家 12 月 18 日消息，CounterPoint 发布 2026 年第三季度全球大模型应用与收入概览，梳理了全球主流大模型厂商的收入份额与月活用户规模表现。 各服务提供商的营收份额 (%)2026 年第一季度2026 年第二季度2026 年第三季度OpenAI35.5%25.6%26.8%Anthropic29.3%44.4%45.8%*Gemini19.1%14.5%12.3%Microsoft9.0%7.5%6.8%Meta0.0%0.0%0.1%ByteDance1.4%2.3%2.0%Alibaba0.8%1.3%1.7%Baidu0.3%0.3%0.3%DeepSeek0.1%0.1%0.4%Tencent0.2%0.2%0.3%xAI (Grok)1.4%1.3%1.0%Perplexit…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-18T08:09:25Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-33d3724c97aca0aa151c",
-      "title": "华为“阔家族”出货量曝光：Pura X View 阔直板上市百天破 200 万台，大小阔折叠累计约 360 万台",
-      "published": "2026-12-18T07:21:27Z",
-      "company": "华为",
-      "companies": [
-        "华为"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/044/046.htm",
-      "summary": "IT之家 12 月 18 日消息，@数码闲聊站 分享了截至 12 月 18 日华为“阔家族”的 sell in 出货量：Pura X View 阔直板上市 100 天，出货量突破 200 万台；Pura X Max 大阔折、Pura X 小阔折两款手机，累计出货量约为 360 万台。 华为 Pura X View 于 9 月 9 日开启首销，搭载麒麟 9030S 处理器，售价 5999 元起。其核心亮点就是这块比例为 16:9.5 的 6.39 英寸 2232 × 1320 分辨率屏幕，四等边黑边宽度均为 1.05mm，屏占比达 96.1%。 华为 Pura X Max 于 4 月 25 日开售，全系搭载麒麟 9030 Pro 旗舰处理器、预装 HarmonyOS 系统，定价 10,999 元起。该机还面向海外…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-18T08:09:25Z",
-      "kind": "rss",
-      "report_type": "unconfirmed"
-    },
-    {
-      "id": "rss-2984310abbb6a7cccee6",
-      "title": "官方安全团队回应“AI 攻破安卓版微信”：已全量修复，请大家放心使用",
-      "published": "2026-12-18T07:09:44Z",
-      "company": "腾讯",
-      "companies": [
-        "腾讯"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/044/024.htm",
-      "summary": "IT之家 12 月 18 日消息，凤凰网财经今天（12 月 18 日）报道，针对安卓版微信漏洞，微信安全团队回应称在 10 月初收到报告，并快速完成全量修复，用户无需进行任何操作，请大家放心使用。 多伦多大学公民实验室（The Citizen Lab）于 12 月 17 日发布深度安全研究报告，披露称商业间谍软件供应商 Candiru 借助 AI，针对安卓版微信（Wechat）客户端，开发了一套零点击远程代码执行（RCE）漏洞利用链，代号为“BADFRIEND”。 攻击链共六步，涉及微信服务器端的两个漏洞和安卓客户端的四个漏洞。攻击者先在头像链接中植入非法引号，再通过好友请求触发 XML 属性注入，进而引发 SQL 注入。 随后，攻击者借助路径遍历漏洞和哈希校验逻辑漏洞，向微信植入恶意版本的 XWeb 组件。其…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-18T08:09:25Z",
       "kind": "rss",
       "report_type": "report"
     }
