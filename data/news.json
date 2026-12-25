@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-25T13:39:26Z",
-  "last_success_at": "2026-12-25T13:39:26Z",
+  "updated_at": "2026-12-25T19:48:08Z",
+  "last_success_at": "2026-12-25T19:48:08Z",
   "retention_days": 7,
   "sources": [
     {
@@ -16,10 +16,10 @@
       "publisher_id": "ithome",
       "status": "ok",
       "feed_items": 60,
-      "accepted": 14,
-      "skipped": 46,
-      "last_success_at": "2026-12-25T13:39:26Z",
-      "last_attempt_at": "2026-12-25T13:39:26Z"
+      "accepted": 9,
+      "skipped": 51,
+      "last_success_at": "2026-12-25T19:48:08Z",
+      "last_attempt_at": "2026-12-25T19:48:08Z"
     },
     {
       "id": "ifanr",
@@ -35,8 +35,8 @@
       "feed_items": 20,
       "accepted": 2,
       "skipped": 18,
-      "last_success_at": "2026-12-25T13:39:26Z",
-      "last_attempt_at": "2026-12-25T13:39:26Z"
+      "last_success_at": "2026-12-25T19:48:08Z",
+      "last_attempt_at": "2026-12-25T19:48:08Z"
     },
     {
       "id": "apple",
@@ -53,8 +53,8 @@
       "feed_items": 20,
       "accepted": 0,
       "skipped": 20,
-      "last_success_at": "2026-12-25T13:39:26Z",
-      "last_attempt_at": "2026-12-25T13:39:26Z"
+      "last_success_at": "2026-12-25T19:48:08Z",
+      "last_attempt_at": "2026-12-25T19:48:08Z"
     },
     {
       "id": "openai",
@@ -71,8 +71,8 @@
       "feed_items": 1492,
       "accepted": 10,
       "skipped": 1482,
-      "last_success_at": "2026-12-25T13:39:26Z",
-      "last_attempt_at": "2026-12-25T13:39:26Z"
+      "last_success_at": "2026-12-25T19:48:08Z",
+      "last_attempt_at": "2026-12-25T19:48:08Z"
     },
     {
       "id": "geekpark",
@@ -88,7 +88,7 @@
       "error": "HTTP Error 403: Forbidden",
       "accepted": 0,
       "last_success_at": "2026-12-14T06:24:05Z",
-      "last_attempt_at": "2026-12-25T13:39:26Z"
+      "last_attempt_at": "2026-12-25T19:48:08Z"
     }
   ],
   "disabled_sources": [
@@ -171,6 +171,51 @@
   ],
   "news": [
     {
+      "id": "rss-a5771346e54377d0c774",
+      "title": "阿维塔 T09 技术发布会定档 12 月 29 日，华为乾崑联合设计",
+      "published": "2026-12-25T13:51:06Z",
+      "company": "华为",
+      "companies": [
+        "华为"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/047/743.htm",
+      "summary": "IT之家 12 月 25 日消息，阿维塔今日宣布，阿维塔 T09 技术发布会将于 12 月 29 日 18:45 举行，预计将披露更多细节。 IT之家注意到，阿维塔 T09 概念版于今年 10 月 12 日迎来全球首秀。新车作为阿维塔与华为乾崑联合设计的首款高端旗舰车型，设计灵感源于 VISION XPECTRA，配备四激光雷达。 新车采用全新设计语言，晶钻阵列大灯搭配雕塑格栅，全新的 D 柱发光徽标与整体架构融为一体，车尾则配备修长的一体式晶钻尾灯。 新车内饰也迎来焕新升级，采用全新 Vortex 情感涡流设计，配备三联屏，互动屏幕向外拓展延伸至车门一体化布局，拓宽视觉边界的同时，也能让驾驶者可以用更好的视角看清信息。 新车将提供华为乾崑 ADS 5、全新太行智控技术、华为乾崑 XMC 数字底盘等多项技术。其…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-25T19:48:08Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-e1cf0655aaf45931139f",
+      "title": "微信鸿蒙版 App 获 8.0.25.33 邀测升级",
+      "published": "2026-12-25T13:47:51Z",
+      "company": "华为",
+      "companies": [
+        "华为",
+        "腾讯"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/047/742.htm",
+      "summary": "IT之家 12 月 25 日消息，微信鸿蒙版 App 在华为应用市场（App Gallery）发布了 8.0.25.33 (8395041) 版本邀测升级（需收到短信通知后点击链接跳转安装），测试时间为 2026/12/25-2027/1/24。 和往常一样，本次更新的说明依旧为“修复了一些已知问题”。据博主 @伤心萨摩耶 整理，8.0.25 版本的微信新增了以下特性： 1.设置＞朋友权限新增「仅聊天」入口，可管理仅聊天的朋友； 2.聊天支持爱心互碰、炸便便等表情互动（需两人分开发送完成互动）； 3.转发内容选择聊天后新增支持点击聊天头像查看好友资料或群聊成员，支持点击聊天名称查看聊天详情； 4.微信电话界面图标优化，对齐其他端； 5.收到他人使用个人制作红包封面的红包，领取之后右上角新增「我也要制作」； 6.…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-25T19:48:08Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
       "id": "rss-87ffce51e04f09c8e7e9",
       "title": "AI 人才争夺战升温：美国机构开出近 69 万美元年薪仍缺人，吸引力不及 OpenAI 和 Anthropic",
       "published": "2026-12-25T12:52:27Z",
@@ -188,7 +233,7 @@
       "url": "https://www.ithome.com/1/047/735.htm",
       "summary": "IT之家 12 月 25 日消息，据《商业内幕》今日报道，AI 安全研究人才的争夺正在加剧。尽管相关企业和研究机构今年收到的求职申请明显增加，但机器学习工程师、资深 AI 安全研究人员等专业人才仍供不应求。 多家专注于 AI 安全的企业和非营利组织表示，随着 AI 模型能力快速提升，行业对安全评估、风险研究和技术审计人才的需求持续增长，但合格人才的供给速度仍赶不上需求。 AI 安全公司 Apollo Research 首席执行官马里乌斯 · 霍布汉（Marius Hobbhahn）表示，人才需求的增长速度超过了供给。 OpenAI 和 Anthropic 资金充裕，更容易吸纳这一新兴领域的众多领军人才。随着今年夏天 GPT 入侵 Hugging Face 事件后，各方压力加大，两家公司此后均增加了安全方面的投入…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-25T13:39:26Z",
+      "fetched_at": "2026-12-25T19:48:08Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -210,7 +255,7 @@
       "url": "https://www.ithome.com/1/047/734.htm",
       "summary": "IT之家 12 月 25 日消息，据英国《金融时报》今日报道，美国电商巨头亚马逊正与 Meta、OpenAI 讨论 AI 智能体接入合作，谈判进展缓慢；此前 12 月 21 日，亚马逊已宣布与初创公司 Instinct 达成受限合作。 12 月 21 日，亚马逊宣布与旧金山 AI 助手初创公司 Instinct 合作。Instinct 主要通过 iMessage、RCS 等短信渠道运行，可协助用户规划旅行、采购生鲜和线上购物，目前处于邀请制内测阶段。 据双方合作安排，Instinct 用户提出购物需求后，商品推荐由亚马逊自家购物助手 Alexa for Shopping 提供，两个智能体通过亚马逊 Shopping MCP（模型上下文协议）通信。 Instinct 的智能体不能代用户在亚马逊下单；用户须跳转至亚…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-25T13:39:26Z",
+      "fetched_at": "2026-12-25T19:48:08Z",
       "kind": "rss",
       "report_type": "unconfirmed"
     },
@@ -232,7 +277,7 @@
       "url": "https://www.ithome.com/1/047/727.htm",
       "summary": "IT之家 12 月 25 日消息，抖音今日发布公告称，近期，平台巡查发现，黑产团伙通过违规注册、盗用他人账号等方式批量获取账号，并以“账号价值评估”“账号转让”等名义，在站内发布报价、卖号信息，为账号买卖交易引流。此类行为违反平台规则，扰乱社区秩序，相关账号还可能被用于诈骗、网络赌博等违法犯罪活动。 公告称，依据《抖音社区自律公约》及《网络安全法》《反电信网络诈骗法》等法律法规相关规定，抖音针对违规获取账号、引流售卖账号等环节持续开展治理。2026 年以来，抖音打击违规注册、盗用他人账号等黑产行为，配合警方抓获嫌疑人 38 名，处置涉案账号 3 万余个，清理“收号”“卖号”类违规引流内容 2.7 万条。 IT之家附典型案例如下： 典型案例 1：批量注册、跨境倒卖账号，3 人被依法采取刑事强制措施 平台在常态治理…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-25T13:39:26Z",
+      "fetched_at": "2026-12-25T19:48:08Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -254,7 +299,7 @@
       "url": "https://www.ithome.com/1/047/724.htm",
       "summary": "IT之家 12 月 25 日消息，微信 110 今日发文，梳理了 4 种常见的演唱会门票诈骗套路，提醒用户购票认准官方票务平台，不轻信代抢、内部票等信息。 跨年临近，各大跨年晚会、演唱会陆续进入抢票阶段，部分未抢到票的网友转向“代抢”和“黄牛”。微信 110（IT之家注：微信官方安全服务平台）发布的安全提醒显示，当前常见骗局包括“专业代抢”“内部渠道”“临时转票”和“演唱会兼职”四类。 第一种是“专业代抢”骗局。骗子在社交平台发布“百分百成功率”“科技手段抢票”等广告，诱导粉丝添加好友、提供观演人信息并支付费用，承诺抢不到全额退款。收到钱后，有的骗子直接消失，有的将粉丝个人信息转交其他低价抢票群，抢到就出票，抢不到就跑路。 第二种是“内部渠道”骗局。骗子通过交易截图、成功购票记录等将自己包装成有内部渠道的票务代…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-25T13:39:26Z",
+      "fetched_at": "2026-12-25T19:48:08Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -276,7 +321,7 @@
       "url": "https://www.ithome.com/1/047/668.htm",
       "summary": "12 月 22 日晚的 REDMI 新品发布会上，全新 REDMI Note 18 系列新机正式亮相。这次的新品延续了国民小金刚的定位，号称“金刚品质之上，体验比肩旗舰”，并拥有 REDMI 史上最大电池和旗舰级护眼大屏。 IT之家拿到了其中的超大杯 REDMI Note 18 Pro Max，继续冲击更高规格的防尘防水和抗摔能力，还配备了 10080mAh 超大容量金沙江电池，处理器则升级到了天玑 7550-Ultra，具体表现如何一起来看看吧。 一、外观篇 REDMI Note 18 这次在配色设计上更加大胆，由简约纯色改为了更加凸显质感的渐变色天际蓝、光致变色工艺的晴空暖霞以及布满光点的活泼晶钻红配色，IT之家这次拿到的是天际蓝配色。 机身背面四分之三的面积都是深邃纯净的蓝色，而以 REDMI Logo …",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-25T13:39:26Z",
+      "fetched_at": "2026-12-25T19:48:08Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -298,7 +343,7 @@
       "url": "https://www.ithome.com/1/047/665.htm",
       "summary": "IT之家 12 月 25 日消息，HBO 原创剧集《哈利 · 波特与魔法石》今日正式开播，早期媒体口碑整体积极，烂番茄新鲜度为 86%，IGN 为前两集打出了 9/10 分。 这部剧首播当天一次上线两集。这意味着，观众一开场就能看到 2 小时 08 分钟的内容，仅比 2001 年电影《哈利 · 波特与魔法石》的全长少 24 分钟。 另外，腾讯视频已宣布在中国大陆独家引进本剧，但暂未公布国内的播出日期。 饰演西弗勒斯 · 斯内普的帕帕 · 厄希度（Paapa Essiedu）此前透露，第二季也已进入拍摄阶段，而且拍摄进度已经过半。 据 HBO 官方公告，该剧于 2026 年 12 月 25 日在全球同步首播，后续剧集将采用每周更新的方式播出。第一季由多米尼克 · 麦克劳克林饰演哈利 · 波特，阿拉贝拉 · 斯坦顿…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-25T13:39:26Z",
+      "fetched_at": "2026-12-25T19:48:08Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -322,7 +367,7 @@
       "url": "https://www.ithome.com/1/047/628.htm",
       "summary": "IT之家 12 月 25 日消息，小米创办人，董事长兼 CEO 雷军今日直播进行小米澎程 N70 Max 极寒天气下高速续航测试，在直播中回答了网友提问。 有弹幕问雷军新品计划，雷军表示，可以肯定地告诉大家，任何新产品计划都不能说，希望大家理解，但 10 年之内不会造摩托车，目前也没有造火箭的计划。 直播测试结束后，雷军发文称： 哈尔滨到黑河极寒天气下高速续航测试。早上 10 点 10 分出发，下午 4 点 37 分钟到达，6 个多小时。小米澎程 N70 Max，已换雪地胎。车外温度，出发时 -22°，到达时 -27°。四人满座，车内温度 25°。 全程 593.2km，剩余里程 CLTC 207km，平均时速 109.6km，电耗 30.1，油耗 9.6。",
       "summary_status": "source",
-      "fetched_at": "2026-12-25T13:39:26Z",
+      "fetched_at": "2026-12-25T19:48:08Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1441,7 +1486,7 @@
       "url": "https://www.ifanr.com/1704177",
       "summary": "物理 AI 找到了第三个 Scaling 维度 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-25T13:39:26Z",
+      "fetched_at": "2026-12-25T19:48:08Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2246,7 +2291,7 @@
       "url": "https://www.ifanr.com/1704107",
       "summary": "这个年末，AI 有话对你说 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-25T13:39:26Z",
+      "fetched_at": "2026-12-25T19:48:08Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2623,7 +2668,7 @@
       "url": "https://openai.com/index/animating-worlds",
       "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
       "summary_status": "source",
-      "fetched_at": "2026-12-25T13:39:26Z",
+      "fetched_at": "2026-12-25T19:48:08Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2645,7 +2690,7 @@
       "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
       "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
       "summary_status": "source",
-      "fetched_at": "2026-12-25T13:39:26Z",
+      "fetched_at": "2026-12-25T19:48:08Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2667,7 +2712,7 @@
       "url": "https://openai.com/index/chatgpt-financial-services-updates",
       "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
       "summary_status": "source",
-      "fetched_at": "2026-12-25T13:39:26Z",
+      "fetched_at": "2026-12-25T19:48:08Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2909,7 +2954,7 @@
       "url": "https://openai.com/index/openai-safety-cases-update",
       "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
       "summary_status": "source",
-      "fetched_at": "2026-12-25T13:39:26Z",
+      "fetched_at": "2026-12-25T19:48:08Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -3445,7 +3490,7 @@
       "url": "https://openai.com/index/opening-an-openai-office-in-canada",
       "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
       "summary_status": "source",
-      "fetched_at": "2026-12-25T13:39:26Z",
+      "fetched_at": "2026-12-25T19:48:08Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -3890,7 +3935,7 @@
       "url": "https://openai.com/index/voyager",
       "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
       "summary_status": "source",
-      "fetched_at": "2026-12-25T13:39:26Z",
+      "fetched_at": "2026-12-25T19:48:08Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -4178,7 +4223,7 @@
       "url": "https://openai.com/index/gpt-ada-physics",
       "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
       "summary_status": "source",
-      "fetched_at": "2026-12-25T13:39:26Z",
+      "fetched_at": "2026-12-25T19:48:08Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -4200,7 +4245,7 @@
       "url": "https://openai.com/index/next-generation-game-development",
       "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
       "summary_status": "source",
-      "fetched_at": "2026-12-25T13:39:26Z",
+      "fetched_at": "2026-12-25T19:48:08Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -4359,7 +4404,7 @@
       "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
       "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
       "summary_status": "source",
-      "fetched_at": "2026-12-25T13:39:26Z",
+      "fetched_at": "2026-12-25T19:48:08Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -4381,7 +4426,7 @@
       "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
       "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
       "summary_status": "source",
-      "fetched_at": "2026-12-25T13:39:26Z",
+      "fetched_at": "2026-12-25T19:48:08Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -5647,72 +5692,6 @@
       "source_type": "media_rss",
       "url": "https://www.ithome.com/1/044/347.htm",
       "summary": "IT之家 12 月 19 日消息，OpenAI 昨日（12 月 18 日）发布博文，报告称公司内部的 AI 智能体正越来越多地替研究人员“拿主意”，而且不少关键决策并未告知人类。 IT之家附上相关截图如下： 研究分析了 4 月 1 日至 11 月 30 日期间的 15 万个内部上下文窗口。结果显示，剔除批量工作流后，Codex 做出的研究设计决策在 4 月至 11 月增长 16 倍，同期流量只增长 8 倍。研究人员的对话中，有 20% 至少包含一项由智能体主导的设计决策。 部分决策影响不小。在一个案例中，智能体擅自删除了预训练数据集中的全部多模态数据。在另一个案例中，它改动了强化学习训练的奖励形态。两次它都没有告知用户。 对于较重要的决策，Codex 在最终回答中披露的比例不到一半。研究人员事后提出异议的决策约…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-19T01:14:50Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-53f316b4b703ef8fbfd6",
-      "title": "可以同时听、说、看！OpenAI GPT-Live-1.2 语音模型深夜炸场",
-      "published": "2026-12-18T17:00:45Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/044/346.htm",
-      "summary": "IT之家 12 月 19 日消息，北京时间今天（19 日）凌晨，OpenAI 正式推出 GPT-Live-1.2，这是 OpenAI 迄今最智能、声音最自然的语音模型，原生支持全双工视频。 借助 GPT‑Live‑1.2，ChatGPT 可以同时听、说、看，与用户一来一往地自然交流，延续在早期 GPT‑Live 模型上熟悉的对话体验。实时视频特别适合提供分步指导、根据画面给出反馈，以及翻译书面文字。例如，你可以把摄像头对准正在组装的家具，每一步都能获得实时提示；也可以在出国旅行时翻译路牌上的文字。 ChatGPT 能看到什么，始终由用户掌控。只有当开启实时视频、就身边的事物提问时，摄像头才会启用。 用户还可以与 ChatGPT 共享手机屏幕，和它一起讨论屏幕上显示的内容，比如如何填写眼前的保险表格，或如何上手一…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-19T01:14:50Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-8f72ad0c6ef45b933cf3",
-      "title": "华为鸿蒙 HarmonyOS 7.0.0（API 26.0.0/1）设备量占比突破 90%",
-      "published": "2026-12-18T16:01:03Z",
-      "company": "华为",
-      "companies": [
-        "华为"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/044/343.htm",
-      "summary": "IT之家 12 月 19 日消息，华为开发者官网昨日更新了存量设备 API 版本使用数量参考（数据约 15 天进行一次更新，开发者可根据占比来为应用合理定义需要兼容的 API 版本）。 截至 2026 年 12 月 16 日，HarmonyOS 设备各 API 版本使用量占比如下： HarmonyOS 版本 API 版本 设备量占比 7.0.0 包含 26.0.0 及 26.0.1 90.19% 6.1.0 6.1.1(24) 5.61% 6.1.0 6.1.0(23) 2.88% 6.0.0 6.0.2(22) 0.90% 6.0.0 6.0.1(21) 0.24% 6.0.0 6.0.0(20) 0.01% 5.1.0 5.1.1(19) 0.04% 5.1.0 5.1.0(18) 0.02% 5.1.0 …",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-19T01:14:50Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-a57bd75a8c33cd57dbe2",
-      "title": "B站基于华为昇腾 NPU，完成 IndexTTS 2.5 语音模型原生训练",
-      "published": "2026-12-18T15:16:18Z",
-      "company": "华为",
-      "companies": [
-        "华为"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/044/341.htm",
-      "summary": "IT之家 12 月 18 日消息，哔哩哔哩今日介绍了此前已发布的多语言情感语音模型 IndexTTS 2.5，该模型的训练基于华为昇腾 NPU 实现。 该模型在 IndexTTS 2 的基础上，通过语义 codec 压缩、S2M 骨干升级、多语言建模和 GRPO 后训练，进一步兼顾多语言覆盖、情感表达与生成效率。 围绕这一模型，B站设计了面向昇腾 Atlas 800T A2 的原生训练技术方案，其自回归基座模型的训练链路覆盖前期数据预处理与后续大规模训练，各环节均基于昇腾 AI 基础软硬件平台完成。 在性能优化方面，据介绍，团队按 M1 至 M5 的顺序逐项开展优化治理，最终 step 时间从 4.5316 s 降至 2.7531 s，吞吐从 56.49 提升至 92.99 samples/s，累计提升 64.…",
       "summary_status": "excerpt",
       "fetched_at": "2026-12-19T01:14:50Z",
       "kind": "rss",
