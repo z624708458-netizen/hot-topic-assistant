@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-25T23:57:03Z",
-  "last_success_at": "2026-12-25T23:57:03Z",
+  "updated_at": "2026-12-26T05:47:15Z",
+  "last_success_at": "2026-12-26T05:47:15Z",
   "retention_days": 7,
   "sources": [
     {
@@ -16,10 +16,10 @@
       "publisher_id": "ithome",
       "status": "ok",
       "feed_items": 60,
-      "accepted": 10,
-      "skipped": 50,
-      "last_success_at": "2026-12-25T23:57:03Z",
-      "last_attempt_at": "2026-12-25T23:57:03Z"
+      "accepted": 5,
+      "skipped": 55,
+      "last_success_at": "2026-12-26T05:47:15Z",
+      "last_attempt_at": "2026-12-26T05:47:15Z"
     },
     {
       "id": "ifanr",
@@ -35,8 +35,8 @@
       "feed_items": 20,
       "accepted": 2,
       "skipped": 18,
-      "last_success_at": "2026-12-25T23:57:03Z",
-      "last_attempt_at": "2026-12-25T23:57:03Z"
+      "last_success_at": "2026-12-26T05:47:15Z",
+      "last_attempt_at": "2026-12-26T05:47:15Z"
     },
     {
       "id": "apple",
@@ -53,8 +53,8 @@
       "feed_items": 20,
       "accepted": 0,
       "skipped": 20,
-      "last_success_at": "2026-12-25T23:57:03Z",
-      "last_attempt_at": "2026-12-25T23:57:03Z"
+      "last_success_at": "2026-12-26T05:47:15Z",
+      "last_attempt_at": "2026-12-26T05:47:15Z"
     },
     {
       "id": "openai",
@@ -71,8 +71,8 @@
       "feed_items": 1492,
       "accepted": 10,
       "skipped": 1482,
-      "last_success_at": "2026-12-25T23:57:03Z",
-      "last_attempt_at": "2026-12-25T23:57:03Z"
+      "last_success_at": "2026-12-26T05:47:15Z",
+      "last_attempt_at": "2026-12-26T05:47:15Z"
     },
     {
       "id": "geekpark",
@@ -88,7 +88,7 @@
       "error": "HTTP Error 403: Forbidden",
       "accepted": 0,
       "last_success_at": "2026-12-14T06:24:05Z",
-      "last_attempt_at": "2026-12-25T23:57:03Z"
+      "last_attempt_at": "2026-12-26T05:47:15Z"
     }
   ],
   "disabled_sources": [
@@ -171,6 +171,74 @@
   ],
   "news": [
     {
+      "id": "rss-ab01919508fbd0ec987d",
+      "title": "苹果美国开放圣诞退货通道：无需送礼人出面，收礼人可退货换礼品卡",
+      "published": "2026-12-26T05:28:13Z",
+      "company": "苹果",
+      "companies": [
+        "苹果"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/047/867.htm",
+      "summary": "IT之家 12 月 26 日消息，科技媒体 MacRumors 今天（12 月 26 日）发布博文，报道称苹果公司在美国开放礼品退货通道，用户如果在圣诞节期间收到不需要的苹果产品（购买渠道来自苹果官网），不需要通过送礼人代为退货，可以直接退回苹果换取礼品卡。 本次活动限于 11 月 6 日至 12 月 25 日期间购买或收到的礼物，最晚可在 1 月 8 日前退回。 IT之家访问苹果在美国专门设置的礼品退货页面，有产品序列号、订单号（或者包装盒上的 UPC 码），即可为通过苹果在线商店购买的大多数产品发起退货。 提交信息后，苹果会提供预付运费的运单。用户可自行打印，再预约快递公司上门取件，或把包裹送到快递网点。苹果收到退货后，会向用户发送电子 Apple 礼品卡邮件。 如果礼物购自苹果零售店，用户可以带着商品前往…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-26T05:47:15Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-9365c35c89cd09bb6200",
+      "title": "Skeuse 项目新进展：苹果 iPhone 6s/Plus 也能够运行 iOS 6.1.4",
+      "published": "2026-12-26T02:50:57Z",
+      "company": "苹果",
+      "companies": [
+        "苹果"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/047/812.htm",
+      "summary": "IT之家 12 月 26 日消息，开发者 Snowdev9909 宣布进一步扩展旗下 Skeuse 项目，让 iPhone 6s/6s Plus 也能够运行 iOS 6.1.4。 相应项目提供了 GUI 安装工具，支持 Linux 和 macOS 平台，用户可以自行通过快捷工具将 iOS 6 安装到 iPhone SE/6s/6s Plus 上，IT之家附地址（https://github.com/KiwiOnGit/SkeuseManager）。 据介绍，该项目并非直接将 iPhone 5 的 iOS 6 固件移植到 iPhone SE，而是采用了经过大幅修改的 iPhone SE iOS 10.2.1 内核，并搭配从 iPhone 5 的 iOS 6 系统中移植、修改的用户态组件实现。 功能方面，目前 iP…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-26T05:47:15Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-6f59a58c8659cddc165c",
+      "title": "SU7/N90/N70 拿下“销量第一”！雷军回顾 2026 小米汽车发展：这一年很忙，充实且有意义",
+      "published": "2026-12-26T00:51:34Z",
+      "company": "小米",
+      "companies": [
+        "小米"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [
+        "雷军"
+      ],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/047/787.htm",
+      "summary": "IT之家 12 月 26 日消息，小米董事长兼 CEO 雷军昨日（12 月 25 日）发布长微博，回顾 2026 年小米汽车发展历程，并总结说：“这一年很忙，但充实且有意义”。 在今天发布的微博中，雷军还向各位粉丝问早安，并附上了一张黑河的天气截图。 在该微博中，雷军回顾了小米汽车 2026 年的发展历程，产品方面，新一代 SU7 完成中期改款，拿下今年 20 万元以上轿车销量第一。小米今年 5 月发布 YU7 GT 和 YU7 标准版，其中 YU7 GT 成为纽北最速 SUV。 小米澎程系列上市后，与 SU7、YU7 驾驶系列一起，形成两大产品系列，覆盖不同的用车需求。 销量方面，过去两个月，小米汽车单月交付量连续超过 5 万辆。N90 在大型 SUV 中销量第一，N70 系列在中大型增程 SUV 中销量第一…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-26T05:47:15Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
       "id": "rss-984eefd013e2161a0f1e",
       "title": "OpenAI AI 额度二次重置最迟北京时间明日 8 时落地",
       "published": "2026-12-25T23:24:27Z",
@@ -188,7 +256,7 @@
       "url": "https://www.ithome.com/1/047/771.htm",
       "summary": "IT之家 12 月 26 日消息，OpenAI 核心产品与平台负责人 Tibo 蒂博 · 索蒂奥（Thibault Sottiaux）今天（12 月 26 日）在 X 平台发布推文，表示将于明日完成第二次额度重制。 IT之家附上相关截图如下： 索蒂奥表示已于太平洋时间 12 月 25 日下午 1 点（北京时间 26 日凌晨 5 点）完成额度重置，并宣布将于 12 月 26 日下午 4 点（北京时间 27 日星期日早上 8 点）前完成第二次额度重置。 延伸阅读 Tibo 全名 Thibault Sottiaux，是比利时软件工程师，现任 OpenAI Codex 与 ChatGPT 负责人，并主导核心产品与平台工作。加入 OpenAI 前，他曾在 Google DeepMind 从事 AI / ML 工作流基础设…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-25T23:57:03Z",
+      "fetched_at": "2026-12-26T05:47:15Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -214,7 +282,7 @@
       "url": "https://www.ithome.com/1/047/767.htm",
       "summary": "IT之家 12 月 26 日消息，全球首富埃隆 · 马斯克（Elon Musk）今天（12 月 26 日）在 X 平台发布推文，表示 SpaceX 如今只需约 20 天，就能在 22 万块 GB300 上训练出 3.6T 参数的循环模型。 IT之家昨日报道，马斯克宣布调整 Grok 4.8 模型发布计划，采用拥有 1.8 万亿参数的循环模型（Looped Model），取代原定的 1.7 万亿参数非循环模型。 此外马斯克还表示已开始训练 3.6T 循环模型，并拥有独特的训练数据，预估会在 20 天内完成。 围绕着 3.6T 循环模型，马斯克补充说明称 SpaceX 目前使用约 22 万块 GB300，训练一个 3.6T 参数、循环次数 k=2 的循环模型，目标迭代次数约为 130T，预计约 20 天完成。 他将…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-25T23:57:03Z",
+      "fetched_at": "2026-12-26T05:47:15Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1534,7 +1602,7 @@
       "url": "https://www.ifanr.com/1704177",
       "summary": "物理 AI 找到了第三个 Scaling 维度 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-25T23:57:03Z",
+      "fetched_at": "2026-12-26T05:47:15Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2339,7 +2407,7 @@
       "url": "https://www.ifanr.com/1704107",
       "summary": "这个年末，AI 有话对你说 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-25T23:57:03Z",
+      "fetched_at": "2026-12-26T05:47:15Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2716,7 +2784,7 @@
       "url": "https://openai.com/index/animating-worlds",
       "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
       "summary_status": "source",
-      "fetched_at": "2026-12-25T23:57:03Z",
+      "fetched_at": "2026-12-26T05:47:15Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2738,7 +2806,7 @@
       "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
       "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
       "summary_status": "source",
-      "fetched_at": "2026-12-25T23:57:03Z",
+      "fetched_at": "2026-12-26T05:47:15Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2760,7 +2828,7 @@
       "url": "https://openai.com/index/chatgpt-financial-services-updates",
       "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
       "summary_status": "source",
-      "fetched_at": "2026-12-25T23:57:03Z",
+      "fetched_at": "2026-12-26T05:47:15Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -3002,7 +3070,7 @@
       "url": "https://openai.com/index/openai-safety-cases-update",
       "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
       "summary_status": "source",
-      "fetched_at": "2026-12-25T23:57:03Z",
+      "fetched_at": "2026-12-26T05:47:15Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -3538,7 +3606,7 @@
       "url": "https://openai.com/index/opening-an-openai-office-in-canada",
       "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
       "summary_status": "source",
-      "fetched_at": "2026-12-25T23:57:03Z",
+      "fetched_at": "2026-12-26T05:47:15Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -3983,7 +4051,7 @@
       "url": "https://openai.com/index/voyager",
       "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
       "summary_status": "source",
-      "fetched_at": "2026-12-25T23:57:03Z",
+      "fetched_at": "2026-12-26T05:47:15Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -4271,7 +4339,7 @@
       "url": "https://openai.com/index/gpt-ada-physics",
       "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
       "summary_status": "source",
-      "fetched_at": "2026-12-25T23:57:03Z",
+      "fetched_at": "2026-12-26T05:47:15Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -4293,7 +4361,7 @@
       "url": "https://openai.com/index/next-generation-game-development",
       "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
       "summary_status": "source",
-      "fetched_at": "2026-12-25T23:57:03Z",
+      "fetched_at": "2026-12-26T05:47:15Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -4452,7 +4520,7 @@
       "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
       "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
       "summary_status": "source",
-      "fetched_at": "2026-12-25T23:57:03Z",
+      "fetched_at": "2026-12-26T05:47:15Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -4474,7 +4542,7 @@
       "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
       "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
       "summary_status": "source",
-      "fetched_at": "2026-12-25T23:57:03Z",
+      "fetched_at": "2026-12-26T05:47:15Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -5477,205 +5545,6 @@
       "summary": "IT之家 12 月 19 日消息，根据 Microsoft 365 消息中心公告（MC1596385），微软宣布将于下月（2027 年 1 月）为 iOS 和 iPadOS 版 Outlook 推出全新的日历小组件，并支持放置在锁屏界面。 根据公告描述，用户无需解锁设备，也无需打开 Outlook，就能在锁屏上一眼看到下一场会议的名称、开始时间和地点。 用户点击小组件，即可直接跳转至会议详情或日历页面。小组件上线后不会自动出现，用户需要通过 iPhone 或 iPad 的锁屏自定义菜单手动添加。 微软表示将在 2027 年 1 月中旬开始推送这款小组件，预计 2 月初完成全面推送。 Outlook 目前已提供主屏幕小组件，锁屏版本则是用户期待已久的功能。自 2022 年苹果在 iOS 16 中推出锁屏小组件以来…",
       "summary_status": "excerpt",
       "fetched_at": "2026-12-19T07:50:25Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-0030ea6780b7eff3cce9",
-      "title": "OpenAI AI 安全部门大洗牌：高管与研究员闹翻，首席研究官亲自接管",
-      "published": "2026-12-19T05:21:41Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/044/483.htm",
-      "summary": "IT之家 12 月 19 日消息，华尔街日报昨日（12 月 18 日）发布博文，报道称 OpenAI 撤回了今年夏季对安全团队汇报架构的调整，公司研究主管将重新直接负责安全团队。 IT之家援引博文介绍，OpenAI 今年夏季的安排，是把研究与安全部门划归资历较浅、晋升迅速的高管 Mia Glaese 领导，而最新消息称 OpenAI 已让安全主管 Saachi Jain 改为向首席研究官 Mark Chen 汇报。 消息称本次调整背后，主要原因是在安全理念上，Glaese 与部分一线安全研究人员存在分歧，其中一个主要冲突点，是应向第三方评估人员开放多少 OpenAI 内部系统的访问权限。 此外据现任和前任员工透露，在今年夏季解雇 3 名研究人员事件中，Glaese 还扮演推波助澜的角色，从而遭到其他重视安全的员…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-19T07:50:25Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-3708e3bf3fc50be74c5d",
-      "title": "OpenAI 携手 Etched 芯片，让 DeepSeek-V3.1 AI 解码速度最高提升 116%",
-      "published": "2026-12-19T05:06:47Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/044/481.htm",
-      "summary": "IT之家 12 月 19 日消息，OpenAI 昨日（12 月 18 日）发布博文，宣布联合芯片公司 Etched，优化 Kimi-K3 2.8T、DeepSeek-V3.1 671B 等模型的推理表现，解码性能最高提升 116%。 Etched 是一家美国 AI 推理芯片初创公司，2022 年成立，总部在加州圣何塞。它的路线是放弃 GPU 的通用性，专门为大模型推理做硬件。 IT之家援引博文介绍，开发者过去为一款新芯片开发和优化内核，必须先吃透目标硬件，再在内核工程上反复打磨细节。这类工作历来依赖专家经验，团队往往要花上数周甚至数月。 而在最新联合研究成果中，研究人员只需要向模型提供 Etched 编程模型与架构的文档，且不需要没有额外的专门训练。 模型据此自动写出数值精确的 Kimi-K3 门控 MLA 内…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-19T07:50:25Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-8818045c5c810fe3ef0f",
-      "title": "腾讯 WorkBuddy 接入阿里最新一代千问大模型 Qwen4-Max，未来面向所有用户开放",
-      "published": "2026-12-19T04:06:28Z",
-      "company": "腾讯",
-      "companies": [
-        "腾讯",
-        "阿里巴巴"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/044/423.htm",
-      "summary": "IT之家 12 月 19 日消息，腾讯 WorkBuddy 今天（19 日）宣布，内置模型正式接入阿里的 Qwen4-Max。该模型是最新一代千问大模型，拥有 2.4 万亿参数，具备原生视觉能力，支持百万 token 上下文窗口。 据悉，因资源紧张，当前订阅用户优先调用，未来有资源会逐步面向所有用户开放。 IT之家获悉，WorkBuddy 已接入的模型包括不限于 DeepSeek-V4.1-Flash、MiniMax-M4、GLM-5.4、GLM-5.3、Kimi-K3.1-Pro 等。 根据介绍，基于模型架构和训练方案的创新，Qwen4-Max 模型效率更高，在智能体和编程等关键能力项上持续进化，具备更强的专业工具运用、长程任务执行与成果交付能力。从 3D 建模、游戏开发到复杂精密的工业制造，从金融、法律、医…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-19T07:50:25Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-e8a1c6e120393a81d211",
-      "title": "特斯拉美国官网小幅改版，重构 Model 3 与 Model Y 两款车型产品页面",
-      "published": "2026-12-19T03:30:35Z",
-      "company": "特斯拉",
-      "companies": [
-        "特斯拉"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/044/410.htm",
-      "summary": "IT之家 12 月 19 日消息，特斯拉现已在美国官网对旗下 Model 3、Model Y 官网产品页面进行重新设计（IT之家注：特斯拉中国官网界面暂未变更）。 ▲ 特斯拉美国官网 ▲ 特斯拉中国官网 据外媒 Teslarati 介绍，新版官网采用主车型展示页与各配置独立介绍页相结合的结构，分别展示不同版本车型的售价、续航里程、性能参数及配置特点，方便消费者了解和比较。 以特斯拉 Model 3 为例，其官网主页顶部新增由 3 张幻灯片组成的轮播区域，分别对应三个车型版本，并突出显示车辆定价、续航、座位信息。 特斯拉还在页面下方新增“探索车型阵容”区域，以卡片形式并排展示三个版本的 Model 3。其中，基础版车型标注了 24 立方英尺（约 680 升）的储物空间，Performance 高性能版则重点展示 …",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-19T07:50:25Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-80eb008d770a26b68b93",
-      "title": "特斯拉在瑞士申请“TESLA ROBOT TAXI”商标，为进一步拓展自动驾驶网约车市场做准备",
-      "published": "2026-12-19T03:16:05Z",
-      "company": "特斯拉",
-      "companies": [
-        "特斯拉"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/044/407.htm",
-      "summary": "IT之家 12 月 19 日消息，特斯拉于 12 月 14 日向瑞士相关部门提交了“TESLA ROBOT TAXI”商标申请，显示该公司正考虑将 Robotaxi 自动驾驶网约车服务拓展至瑞士市场做准备。 目前，相应商标仍在等待审核。申请涵盖自动驾驶电动汽车、网约车预订软件、车队管理及路线规划工具、乘客和货物运输服务、车辆租赁，以及个人车主之间的车辆共享服务等业务。 瑞士市场的布局也是特斯拉全球扩张 Robotaxi 网络计划的一部分。该公司计划结合现有 Model Y 车型和专为自动驾驶出行设计的 Cybercab，逐步扩大服务规模。此前特斯拉已将 Cybercab 带到苏黎世参与欧洲巡回展示活动，同时向瑞士联邦道路管理部门申请 FSD 辅助驾驶系统的监管许可，预计相关部门将在今年年底前作出决定。 特斯拉此…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-19T07:50:25Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-51c8300335cf7adee57c",
-      "title": "刚刚，ChatGPT「打电话」功能大升级，还「剧透」了 OpenAI 的首款硬件",
-      "published": "2026-12-19T01:49:53Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "爱范儿",
-      "source_id": "ifanr",
-      "publisher_id": "ifanr",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ifanr.com/1702719",
-      "summary": "当 AI 有了眼睛和耳朵，一块屏幕也就不再是人与 AI 交流的必需品。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-      "summary_status": "source",
-      "fetched_at": "2026-12-22T08:49:28Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-30dd78257b5ead2db7af",
-      "title": "Plus 用户每周 1 小时体验：ChatGPT 语音控电脑功能 Skydive 登陆微软 Win10/Win11",
-      "published": "2026-12-19T01:49:05Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/044/391.htm",
-      "summary": "IT之家 12 月 19 日消息，@ChatGPT 今天（12 月 19 日）在 X 平台发布推文，宣布扩展 Skydive 语音控制模式，在 macOS 系统之外，现已支持微软 Windows 10/Windows 11 系统。 OpenAI 于 12 月 14 日推出 Skydive 电脑交互体验，上线初期仅限于苹果 macOS 系统，用户用语音或文字下指令后，它就能在桌面上点击、输入和浏览，速度比 ChatGPT 原有的电脑操作功能快 10 倍以上。 在开放范围上，Skydive 最初仅面向 Pro 套餐（每月 100 美元（IT之家注：现汇率约合 671 元人民币）起）和 Business Premium 用户。OpenAI 此次临时放宽限制：截至 1 月 2 日前，ChatGPT Plus（每月 20…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-19T07:50:25Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-74d4c637ce3c417871c8",
-      "title": "填密码不用再戳屏幕确认，iOS 27.4 拟为苹果 iPhone Duo 带来“无感”自动填充",
-      "published": "2026-12-19T00:23:48Z",
-      "company": "苹果",
-      "companies": [
-        "苹果"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/044/371.htm",
-      "summary": "IT之家 12 月 19 日消息，开发者 @itspdfu 今天（12 月 19 日）在 X 平台发布推文，爆料称在 iOS 27.4 首个 Beta 开发者预览版中，苹果公司正在优化 iPhone Duo 的密码自动填充体验。 当前 iPhone Duo 在使用密码自动填充时，需要分两步操作。自动填充建议出现后，用户要先点击“填充密码”按钮，再用 Touch ID 验证，验证通过后才会填入账号密码。 而根据最新曝光的演示动画，苹果在 iOS 27.4 中简化该流程，自动填充建议出现后，系统会立即调起 Touch ID 验证，用户不用再点“填充密码”，把手指放在传感器上即可完成填充。IT之家附上演示视频如下： 据爆料者 pdfu 披露，该功能的代码标志位为 LocalAuthentication/TouchID…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-19T01:14:50Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-e9791a1a99c1cb9dca7e",
-      "title": "苹果在美国特拉华州 1.107 亿美元专利罚单被撤，法官改判仅需象征性支付 2 美元",
-      "published": "2026-12-19T00:23:39Z",
-      "company": "苹果",
-      "companies": [
-        "苹果"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/044/370.htm",
-      "summary": "IT之家 12 月 19 日消息，美国特拉华州联邦法院近日推翻了一项针对苹果公司的 1.107 亿美元（IT之家注：现汇率约合 7.43 亿元人民币）专利侵权赔偿判决，但维持了苹果侵犯西班牙企业 TOT Power Control 专利的认定。这意味着，尽管苹果仍被认定存在专利侵权行为，但最终需要支付的赔偿金额几乎被全部取消。 综合路透社报道，TOT Power Control 于 2021 年起诉苹果，指控该公司未经授权，在 iPhone、iPad 和 Apple Watch 等产品使用的无线通信芯片中采用了自家专利技术。 特拉华州联邦法院陪审团在 2025 年 6 月底一致认定苹果侵犯了 TOT Power Control 公司持有的两项专利之一，并裁定苹果支付 1.107 亿美元（现汇率约合 7.43 亿…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-19T01:14:50Z",
       "kind": "rss",
       "report_type": "report"
     }
