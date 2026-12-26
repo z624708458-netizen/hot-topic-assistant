@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-26T05:47:15Z",
-  "last_success_at": "2026-12-26T05:47:15Z",
+  "updated_at": "2026-12-26T12:55:46Z",
+  "last_success_at": "2026-12-26T12:55:46Z",
   "retention_days": 7,
   "sources": [
     {
@@ -16,10 +16,10 @@
       "publisher_id": "ithome",
       "status": "ok",
       "feed_items": 60,
-      "accepted": 5,
-      "skipped": 55,
-      "last_success_at": "2026-12-26T05:47:15Z",
-      "last_attempt_at": "2026-12-26T05:47:15Z"
+      "accepted": 18,
+      "skipped": 42,
+      "last_success_at": "2026-12-26T12:55:46Z",
+      "last_attempt_at": "2026-12-26T12:55:46Z"
     },
     {
       "id": "ifanr",
@@ -35,8 +35,8 @@
       "feed_items": 20,
       "accepted": 2,
       "skipped": 18,
-      "last_success_at": "2026-12-26T05:47:15Z",
-      "last_attempt_at": "2026-12-26T05:47:15Z"
+      "last_success_at": "2026-12-26T12:55:46Z",
+      "last_attempt_at": "2026-12-26T12:55:46Z"
     },
     {
       "id": "apple",
@@ -53,8 +53,8 @@
       "feed_items": 20,
       "accepted": 0,
       "skipped": 20,
-      "last_success_at": "2026-12-26T05:47:15Z",
-      "last_attempt_at": "2026-12-26T05:47:15Z"
+      "last_success_at": "2026-12-26T12:55:46Z",
+      "last_attempt_at": "2026-12-26T12:55:46Z"
     },
     {
       "id": "openai",
@@ -71,8 +71,8 @@
       "feed_items": 1492,
       "accepted": 10,
       "skipped": 1482,
-      "last_success_at": "2026-12-26T05:47:15Z",
-      "last_attempt_at": "2026-12-26T05:47:15Z"
+      "last_success_at": "2026-12-26T12:55:46Z",
+      "last_attempt_at": "2026-12-26T12:55:46Z"
     },
     {
       "id": "geekpark",
@@ -88,7 +88,7 @@
       "error": "HTTP Error 403: Forbidden",
       "accepted": 0,
       "last_success_at": "2026-12-14T06:24:05Z",
-      "last_attempt_at": "2026-12-26T05:47:15Z"
+      "last_attempt_at": "2026-12-26T12:55:46Z"
     }
   ],
   "disabled_sources": [
@@ -170,6 +170,417 @@
     }
   ],
   "news": [
+    {
+      "id": "rss-f6b41ea75e400501fbe7",
+      "title": "马斯克 X 发文回忆宾大中国室友任宇翔：同车赴斯坦福，退学创业前已想造火箭",
+      "published": "2026-12-26T12:24:54Z",
+      "company": "人物热点",
+      "companies": [
+        "人物热点"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [
+        "马斯克"
+      ],
+      "associated_companies": [
+        "特斯拉"
+      ],
+      "company_match_basis": "person_affiliation",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/047/973.htm",
+      "summary": "IT之家 12 月 26 日消息，特斯拉创始人埃隆・马斯克 12 月 25 日在 X 上回忆，他与宾夕法尼亚大学的中国室友任宇翔一起开车前往斯坦福，两人选了同一所研究生院，到加州后走上了不同道路。 一名网友摘引任宇翔回忆的细节：马斯克当时已经想造火箭，但手头没钱，也认为没人会投资，得先赚到第一桶金。1995 年，马斯克表示自己再也等不下去了，因为现在有了一种新事物，叫做互联网。目前在加利福尼亚，互联网将会成为一个热点。等他在互联网上赚点钱，就回来建造火箭。 IT之家查询获悉，两人 1992 年同在宾大就读，是物理实验搭档。任宇翔是上海人，曾代表中国队夺得第 22 届国际物理奥赛金牌（1991 年，哈瓦那）。据任宇翔在播客中口述，两人当年开车穿越沙漠时，需打开车内暖气给发动机散热。 到斯坦福后，任宇翔继续攻读并取…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-26T12:55:46Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-c54d99e17d3c739302a2",
+      "title": "官宣：新款小米 SU7 Ultra 预计 2027 年第二季度发布",
+      "published": "2026-12-26T12:24:18Z",
+      "company": "小米",
+      "companies": [
+        "小米"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/047/972.htm",
+      "summary": "IT之家 12 月 26 日消息，小米汽车「Ultra Club 年度之夜」今日在上海国际赛车场启幕。 据博主 @苏黎世贝勒爷 分享，小米汽车副总裁李肖爽今晚宣布，小米 SU7 Ultra 2027 年预计第二季度发布。 据IT之家此前报道，新款小米 SU7 Ultra 已完成申报；车长区间为 5086mm - 5315mm，车宽为 1970mm 或 2014mm，车高为 1465mm 或 1509mm，轴距固定为 3000mm。 新车采用三电机四驱布局，前电机峰值功率 288kW，左右后电机峰值功率均为 425kW，系统综合最大功率达 1138kW，对应的最高车速为 318km/h。 外观方面，新车提供丰富的选装项，包括不同样式的前舱盖、前车标、车身拉花、车顶、后视镜、尾部拖车钩安装孔、翼子板装饰件、电动尾翼…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-26T12:55:46Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-503b63fcfb268143dd96",
+      "title": "长城全新坦克 300 首次 OTA 开启推送：新增苹果 CarPlay、数字钥匙等",
+      "published": "2026-12-26T11:39:24Z",
+      "company": "苹果",
+      "companies": [
+        "苹果"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/047/968.htm",
+      "summary": "IT之家 12 月 26 日消息，长城全新坦克 300 今日面向国内车主开启首次 OTA 推送，本次升级围绕 AI 座舱、苹果生态互联、电池管理与车机交互展开，Master Agent 智慧语音大模型正式上车。 IT之家从官方海报获悉，Master Agent 智慧语音大模型带来三项能力升级： 复杂出行智能规划：支持模糊地名识别、多途经点串联导航，行程可随时修改，一句话规划全程路线； 自然语义车控推理：无需背诵固定口令，表达体感即可控车，联动多设备协同调节座舱； 多意图并行处理：一句话同时下达导航、车控需求，系统智能拆解任务、有序分步执行。 上述功能适用车型为全新坦克 300L Hi4-Z、全新坦克 300L Hi4-T、全新坦克 300 燃油版、坦克 300 虎克之路。 苹果生态方面，本次 OTA 新增 Ap…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-26T12:55:46Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-7f8d2c8b5c69eb09d0d3",
+      "title": "微信鸿蒙版 App 获 8.0.25.33 尝鲜升级，电话界面图标对齐其他端",
+      "published": "2026-12-26T11:12:24Z",
+      "company": "华为",
+      "companies": [
+        "华为",
+        "腾讯"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/047/965.htm",
+      "summary": "IT之家 12 月 26 日消息，继昨日邀测升级后，微信鸿蒙版 App 今日在华为应用市场（App Gallery）发布了 8.0.25.33 (8395041) 版本尝鲜升级，测试时间为 2026/12/26-2027/1/25。 微信鸿蒙版 App 尝鲜可能量少，有需要的用户可通过应用市场-我的-应用尝鲜-点击搜索框搜索。 和往常一样，本次更新的说明依旧为“修复了一些已知问题”。据博主 @伤心萨摩耶 整理，8.0.25 版本的微信新增了以下特性： 设置＞朋友权限新增「仅聊天」入口，可管理仅聊天的朋友； 聊天支持爱心互碰、炸便便等表情互动（需两人分开发送完成互动）； 转发内容选择聊天后新增支持点击聊天头像查看好友资料或群聊成员，支持点击聊天名称查看聊天详情； 微信电话界面图标优化，对齐其他端； 收到他人使用个…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-26T12:55:46Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-f175e309619fdc8231ad",
+      "title": "华为 nova 17 系列部分规格曝光，超能版搭载万级巨容量电池",
+      "published": "2026-12-26T09:54:56Z",
+      "company": "华为",
+      "companies": [
+        "华为"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/047/939.htm",
+      "summary": "IT之家 12 月 26 日消息，博主 @数码闲聊站 今日曝光华为 nova 17 系列新机的部分规格，包括 nova 17 超能版、nova 17 阔直板、nova 17 标准版。 其中，nova 17 超能版中端线搭载 10000mAh+ 巨容量电池，芯片是麒麟 8020；阔直板是天马 OLED (PXV 和星芒也是) 显示屏，搭载 7000mAh 电池 + 麒麟 9015s 芯片；标准版麒麟 9 系芯片 + 超 7000mAh 电池，采用方圆大矩阵 Deco 设计。 据其此前爆料，华为 nova 17 阔直板搭载 6.39 英寸 LTPS 16:9.5 阔屏，后置三摄红枫影像，提供黑、白、红配色，配备金属中框及跑道 Deco，搭载侧边指纹，据称“芯片砍一刀”。 此外，nova17 系列杯型也大换阵，提供超…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-26T12:55:46Z",
+      "kind": "rss",
+      "report_type": "unconfirmed"
+    },
+    {
+      "id": "rss-37ce637a19644bc616a2",
+      "title": "雷军回应俞敏洪：多谢帮小米澎程宣传，回北京请你喝酒！",
+      "published": "2026-12-26T09:49:39Z",
+      "company": "小米",
+      "companies": [
+        "小米"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [
+        "雷军"
+      ],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/047/938.htm",
+      "summary": "IT之家 12 月 26 日消息，面对新东方创始人俞敏洪在哈尔滨冰雪大世界喊话，小米集团创始人、董事长兼 CEO 雷军今日在微博上回应称：“谢谢老俞帮小米澎程宣传，回京后请你喝酒！” IT之家此前报道，这场互动发生前，雷军已于 12 月 24 日下午现身哈尔滨冰雪大世界，参观了小米澎程主题冰建展区。 现场视频显示，雷军身穿蓝色长款羽绒服，在小米汽车副总裁李肖爽的陪同下，于“叠叠乐”冰雕前拍照打卡，还体验了园区的“超级冰滑梯”项目。 后续，俞敏洪现身哈尔滨冰雪大世界，打卡小米汽车主题冰雕并公开向雷军隔空喊话“给你免费做广告，你得请我吃饭”。 另外，俞敏洪 12 月 25 日也出席了黑龙江“伊春 · 林都冰雪秘境”的启幕仪式，该活动由伊春文旅与哈尔滨冰雪大世界等景区联合联动。 相关阅读： 《雷军现身哈尔滨交付小米澎…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-26T12:55:46Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-044a355f77f2c5d03ebe",
+      "title": "华为 Pura X View 阔直板推送鸿蒙 HarmonyOS 7.0.0.136 SP8 版本：新增轮班制闹钟、智感畅行模式等",
+      "published": "2026-12-26T08:57:03Z",
+      "company": "华为",
+      "companies": [
+        "华为"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/047/925.htm",
+      "summary": "IT之家 12 月 26 日消息，华为 Pura X View 阔直板等机型推送鸿蒙 HarmonyOS 7.0.0.136 SP8 版本，本次更新时钟支持轮班制闹钟，可根据班次设置闹钟，同时新增智感畅行模式。 IT之家整理如下： 时钟 新增轮班制闹钟，支持根据不同班次情况自定义闹钟，起床闹钟设置更便捷 音频 优化音效体验，调整为尊享模式、舒享模式、静享模式三档音质，不同场景为您提供不同音效体验 (设置> 声音和振动 > 音质) 情景模式 新增智感畅行模式，支持智能路况提醒、通话自动免提、智能延迟熄屏等功能，还能设置触发条件自动生效该模式，让出行工作更智能 (设置> 情景模式 > 智感畅行) 关怀和无障碍 新增随选朗读功能，开启后点击工具栏的手指图标，轻触内容即可朗读; 点击工具栏播放图标还可自动朗读全文，为您…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-26T12:55:46Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-103046efb11910dccc6a",
+      "title": "华为云：通过国家首批智算云服务安全评估试点",
+      "published": "2026-12-26T08:45:43Z",
+      "company": "华为",
+      "companies": [
+        "华为"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/047/922.htm",
+      "summary": "IT之家 12 月 26 日消息，华为云今日宣布，近日，由国家网信办牵头、四部委联合组织的智算云安全评估总结会召开，华为云试点顺利通过首批智算云服务安全评估。 IT之家获悉，本次评估由国家网信办正式委托中国电子技术标准化研究院承担检查工作，围绕智算云服务及交付平台，开展多轮深度现场测试。 据官方介绍，华为云纵深防御体系横向聚焦三大核心防护： 大模型安全：现网监测显示，华为云大模型防火墙正常业务请求扰动水平低于 0.01%（误报率）；支持在原生 WAF、模型网关、MaaS 服务等位置开启；支持多种主流语言的提示词注入攻击、敏感信息泄露等检测；面对多轮诱导、间接注入等复杂攻击，支持 256K 超长会话阻断。 智能体安全：全面覆盖从任务接收、应用交互、工具调用到任务执行过程的全链路环节；华为云可对持续性试探攻击、异常…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-26T12:55:46Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-2e9ff9a7bb0c688052c1",
+      "title": "22 万块英伟达 GB300 训练 20 天：网友估算 Grok 单次训练成本约 2.44 亿美元，获马斯克认可",
+      "published": "2026-12-26T08:38:22Z",
+      "company": "人物热点",
+      "companies": [
+        "人物热点"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [
+        "马斯克"
+      ],
+      "associated_companies": [
+        "特斯拉"
+      ],
+      "company_match_basis": "person_affiliation",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/047/920.htm",
+      "summary": "IT之家 12 月 26 日消息，金融科技公司 Fintool 创始人尼古拉斯 · 布斯塔曼特（Nicolas Bustamante）根据马斯克此前披露的训练规模和时间，估算了 SpaceXAI 训练新一代 3.6 万亿参数 Grok 模型所需的算力成本。马斯克则回应称“Bullseye”（正中靶心）。 按照他的估算，以 SpaceX 使用 22 万块英伟达 GB300 连续运行 20 天计算，单次训练的自有硬件成本约为 2.44 亿美元（IT之家注：现汇率约合 16.32 亿元人民币）；而如果按照云服务商公开报价计算，同等算力的租赁费用可能高达 19 亿美元（现汇率约合 127.08 亿元人民币）。 马斯克此前表示，SpaceX 正在使用 22 万块英伟达 GB300 GPU 训练一个 3.6 万亿参数的循环…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-26T12:55:46Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-72bb6a13849f197ae0d3",
+      "title": "2026 年科技圈荒诞事件盘点：Anthropic 与五角大楼冲突、OpenAI 智能体越狱、英伟达黄仁勋婚外情风波",
+      "published": "2026-12-26T08:09:49Z",
+      "company": "OpenAI",
+      "companies": [
+        "OpenAI"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/047/905.htm",
+      "summary": "IT之家 12 月 26 日消息，科技媒体 TechCrunch 昨日发文，盘点了 2026 年科技行业的一系列离奇事件。与去年相比，今年的种种怪象显得更加复杂，也更令人不安。 去年，AI 能力不断提升，科技巨头与白宫的关系日益紧密，同时也出现了马斯克打造 AI 二次元女友、抗衰老富豪布莱恩 · 约翰逊（Bryan Johnson）直播服用致幻蘑菇、OpenAI CEO 萨姆 · 奥尔特曼（Sam Altman）因橄榄油用法受到调侃等事件。 今年类似趋势仍在延续，AI 开始解决数学难题，SpaceX 与 xAI 业务在合并后启用 SpaceXAI 名称，随后又因美国总统特朗普有关“超级智能”称呼的行政令改用 SpaceXSI。 Anthropic 与五角大楼翻脸，体验到了“外国公司”才有的待遇 今年年初，Ant…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-26T12:55:46Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-ac35d77ccb307af0b4af",
+      "title": "华为何刚回顾余承东当年临时宣布只做鸿蒙，未提前与团队商量",
+      "published": "2026-12-26T08:05:16Z",
+      "company": "华为",
+      "companies": [
+        "华为"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [
+        "余承东"
+      ],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/047/904.htm",
+      "summary": "IT之家 12 月 26 日消息，华为董事、终端 BG CEO 何刚在脱不花主持的《长谈》节目中回顾了华为当年下定决心全面转向原生鸿蒙的经过。 据其透露，余承东在发布会上临时宣布华为未来新机只做鸿蒙、采用单框架路线，事先并未和团队商量。该决定公布后，余承东事后解释了两点考虑：一是不给自己留退路，二是给开发者信心。 何刚提到，不给自己留退路是指如果鸿蒙不成功，那华为终端基本上就走不下去了。给开发者信心就是要让开发者相信，华为未来的每一台发货，每一台消费者买的华为手机，未来都是原生鸿蒙系统。所以通过这种方式，让开发者更有信心的支持应用开发。 据IT之家 12 月 2 日报道，在华为鸿蒙生态集体大功连表彰大会上，余承东曾表示鸿蒙操作系统及生态的突破是中国科技力量的一次集体冲锋；截至 12 月 2 日，鸿蒙生态物联网设…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-26T12:55:46Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-efa314d125082b011f89",
+      "title": "华为海思发布智能穿戴 RISC-V 芯片 Hi3322V：自研仿 3D GPU、支持星闪 2.0",
+      "published": "2026-12-26T07:32:54Z",
+      "company": "华为",
+      "companies": [
+        "华为"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/047/896.htm",
+      "summary": "IT之家 12 月 26 日消息，今天（12 月 26 日）在武汉光谷希尔顿酒店举办的“2026 上海海思开发者大会”上，华为旗下上海海思面向轻智能终端，发布型号为 Hi3322V 的 RISC-V 芯片。 IT之家查询华为海思官网，附上官方规格信息如下： 模块 规格与能力 CPU RISC-V LINX 双核架构：主核 MCPU 266MHz + 连接核 BCPU 64MHz；主核可深度睡眠，连接核维持无线连接 AI 算力 内置 Nano NPU，主频 200MHz，INT8 算力 50 GOPS；支持端侧语音智能处理、多路精准拾音、降噪与智能唤醒 GPU 与显示 海思自研仿 3D GPU（2.5D 图形引擎）；支持矢量绘制 8 倍抗锯齿、多图层合成、高斯模糊、JPEG/H.264 解码；2-Lane MIP…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-26T12:55:46Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-09b585dee557535e4538",
+      "title": "日本修订车辆安全标准：部分无人车可取消方向盘、踏板，为引入特斯拉 Cybercab 铺路",
+      "published": "2026-12-26T07:29:25Z",
+      "company": "特斯拉",
+      "companies": [
+        "特斯拉"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/047/895.htm",
+      "summary": "IT之家 12 月 26 日消息，日本国土交通省于 12 月 25 日宣布修订《道路运送车辆安全标准》，符合条件的无人驾驶车辆可不再配备方向盘、踏板和后视镜等装置，相关规定自 12 月 27 日起适用。这为特斯拉 Cybercab 一类车型进入日本市场扫除了硬件方面的一项重要法规障碍。 据 CNET Japan 报道，此次适用豁免的对象是未设驾驶席、仅能以不高于 6 km/h 的速度手动驾驶的自动驾驶车辆。符合条件的车型无需配备方向盘、油门和刹车踏板等驾驶操作装置，车道偏离警告等面向驾驶员的提示装置，以及后视镜等与驾驶员视野有关的标准也不再适用。无人驾驶卡车还可豁免碰撞试验、车窗玻璃强度等部分乘员保护要求。 此前，没有人工驾驶操控装置的车辆需逐辆申请特别许可。修订后的标准引入联合国世界车辆法规协调论坛（UN /…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-26T12:55:46Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-20e971db77f6df199227",
+      "title": "抖音发布同质化 AI 剧治理公告：严重雷同账号当月限额上传",
+      "published": "2026-12-26T06:58:42Z",
+      "company": "字节跳动",
+      "companies": [
+        "字节跳动"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/047/886.htm",
+      "summary": "IT之家 12 月 26 日消息，据新浪科技今日报道，抖音集团短剧创作者中心发布“同质化 AI 剧治理公告”，将根据 AI 剧内容的同质化程度及其对平台生态的影响，对相关内容和发布账号实施治理，并动态监控供给变化。 首批治理账号通知将于 12 月 28 日发送，被认定为严重同质化内容集中的账号，将被限制当月 AI 短剧上传数量。 根据公告，平台每月识别严重同质化内容集中的账号，包括关联主体的关联账号，并通过站内信通知。对于治理范围内的账号，当月可上传的新剧数量按照“上月上架剧数－其中严重同质化剧数”计算；达到额度后，原则上不再支持当月继续上传 AI 短剧。 公告同时明确，不得通过更换主体、新开或借用账号等方式规避治理。如有违规，平台有权采取纠正、治理措施，包括下架违规作品、限制违规账号及关联账号功能等。 公告称…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-26T12:55:46Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-c68afaa4432e2e4c0636",
+      "title": "“个人所得税”App 更名为“个人税费”：iOS / 安卓 / 鸿蒙版已同步更新",
+      "published": "2026-12-26T06:46:30Z",
+      "company": "华为",
+      "companies": [
+        "华为",
+        "苹果"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/047/883.htm",
+      "summary": "IT之家 12 月 26 日消息，“个人所得税”App 今天（12 月 26 日）更新 2.3.8 版，更名为“个人税费”App，在官方日志中并未提供更多细节，只提及“优化部分功能的用户体验”。 在官方介绍中写道： 个人税费 APP（原个人所得税 APP）由国家税务总局主办，是为贯彻落实党中央、国务院提出的个人所得税综合与分类相结合的税制改革要求，保障全国自然人纳税人及时享受税改红利而推出的一款移动办税工具。 主要支持个人所得税综合所得年度汇算等纳税申报、专项附加扣除信息填报、收入纳税明细查询、异议申诉、涉税证明材料上传、委托代理等涉税业务办理，并配套提供在线咨询、热点问题、帮助中心等功能。 除了苹果 App Store 之外，安卓多家应用商店也已同步更新，鸿蒙版本也同步更新。 IT之家发稿前访问国家税务总局自…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-26T12:55:46Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-e2dfa4b09eaca29d4cb3",
+      "title": "内存涨价 + 硬件堆料，消息称小米 REDMI 明年售价或冲上 7K-8K 档位",
+      "published": "2026-12-26T06:45:19Z",
+      "company": "小米",
+      "companies": [
+        "小米"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/047/881.htm",
+      "summary": "IT之家 12 月 26 日消息，@数码闲聊站 今天（26 日）下午在微博爆料称，红米明年预计会冲上 7K-8K 档位。随后，他在回复网友“是内存涨价太多还是硬件堆料太猛”一问时回复：两个因素都有。 就在本月早些时候，小米 REDMI Turbo 5 系列开启了新一轮价格调整。 其中 Turbo 5 标准版： 12GB+256GB 版本由首发价 1999 元升至 3299 元， 16GB+256GB 由 2299 元升至 3599 元， 12GB+512GB 由 2299 元升至 3799 元， 16GB+512GB 由 2599 元升至 4099 元。 相比 2026 年 1 月发布时的定价，四个版本累计上涨 1300 元至 1500 元。 REDMI Turbo 5 Max 现价为： 12GB+256GB …",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-26T12:55:46Z",
+      "kind": "rss",
+      "report_type": "unconfirmed"
+    },
+    {
+      "id": "rss-2d419763e1731d90da22",
+      "title": "消息称小米 18 标准版 10 天累计激活销量 15.6W±，华为 Mate X8 手机 17 天 20.1W",
+      "published": "2026-12-26T06:21:44Z",
+      "company": "小米",
+      "companies": [
+        "小米",
+        "华为"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/047/873.htm",
+      "summary": "IT之家 12 月 26 日消息，数码博主 @数码闲聊站 今天（12 月 26 日）发布微博，对比近期新旗舰手机的累计激活销量对比。 IT之家附上微博内容如下： 更新一波近期新旗舰的销量： 某 Mi18 累计激活销量 ——15.6W±(10 天) 某 X8 累计激活销量 ——20.1W (17 天) 从日均数据看，Mi18 的表现略高于 X8。按博文数据粗略换算，前者日均约 1.56 万台，后者日均约 1.18 万台。 延伸阅读 数码闲聊站是微博上的知名数码博主，长期发布新机爆料、行业销量等数据，其内容常被IT之家等科技媒体引用。 “累计激活销量”指手机售出后被用户开机激活的数量，通常被视为比厂商出货量更贴近实际终端销售情况的统计指标。 结合发布时间与开售节奏，博文中的“X8”被普遍认为指华为 Mate X8 …",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-26T12:55:46Z",
+      "kind": "rss",
+      "report_type": "unconfirmed"
+    },
+    {
+      "id": "rss-f940dda849d9d675f792",
+      "title": "iOS 27.3.1 已部分修复：苹果隔空投送“零点击”漏洞被披露",
+      "published": "2026-12-26T06:06:05Z",
+      "company": "苹果",
+      "companies": [
+        "苹果"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/047/871.htm",
+      "summary": "IT之家 12 月 26 日消息，安全研究团队 Calif 于 12 月 24 日发布研究，称苹果近日修复的 TLS 漏洞（CVE-2026-114015）不仅能用于窃听网络流量，还能被用来攻击隔空投送（AirDrop），苹果公司在 iOS 27.3.1 版本中已部分修复。 根据该团队分享的攻击演示，无需受害者操作，攻击者把恶意文件发到 iPhone 上并让它自动打开，即使隔空投送设置为默认的“仅限联系人”也无济于事。 在演示中，研究人员用一台笔记本向运行 iOS 27.3、AirDrop 设为“仅限联系人”的 iPhone 18 Pro 发送了一张圣诞贺卡 PDF。 手机把笔记本当成机主本人的设备，不弹提示就接收并打开了文件。完整攻击链共五环：冒充机主、自动接收并打开 PDF、利用 PDF 查看器漏洞、逃出沙…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-26T12:55:46Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
     {
       "id": "rss-ab01919508fbd0ec987d",
       "title": "苹果美国开放圣诞退货通道：无需送礼人出面，收礼人可退货换礼品卡",
@@ -1602,7 +2013,7 @@
       "url": "https://www.ifanr.com/1704177",
       "summary": "物理 AI 找到了第三个 Scaling 维度 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-26T05:47:15Z",
+      "fetched_at": "2026-12-26T12:55:46Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2407,7 +2818,7 @@
       "url": "https://www.ifanr.com/1704107",
       "summary": "这个年末，AI 有话对你说 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-26T05:47:15Z",
+      "fetched_at": "2026-12-26T12:55:46Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2784,7 +3195,7 @@
       "url": "https://openai.com/index/animating-worlds",
       "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
       "summary_status": "source",
-      "fetched_at": "2026-12-26T05:47:15Z",
+      "fetched_at": "2026-12-26T12:55:46Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2806,7 +3217,7 @@
       "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
       "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
       "summary_status": "source",
-      "fetched_at": "2026-12-26T05:47:15Z",
+      "fetched_at": "2026-12-26T12:55:46Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2828,7 +3239,7 @@
       "url": "https://openai.com/index/chatgpt-financial-services-updates",
       "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
       "summary_status": "source",
-      "fetched_at": "2026-12-26T05:47:15Z",
+      "fetched_at": "2026-12-26T12:55:46Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -3070,7 +3481,7 @@
       "url": "https://openai.com/index/openai-safety-cases-update",
       "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
       "summary_status": "source",
-      "fetched_at": "2026-12-26T05:47:15Z",
+      "fetched_at": "2026-12-26T12:55:46Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -3606,7 +4017,7 @@
       "url": "https://openai.com/index/opening-an-openai-office-in-canada",
       "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
       "summary_status": "source",
-      "fetched_at": "2026-12-26T05:47:15Z",
+      "fetched_at": "2026-12-26T12:55:46Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -4051,7 +4462,7 @@
       "url": "https://openai.com/index/voyager",
       "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
       "summary_status": "source",
-      "fetched_at": "2026-12-26T05:47:15Z",
+      "fetched_at": "2026-12-26T12:55:46Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -4339,7 +4750,7 @@
       "url": "https://openai.com/index/gpt-ada-physics",
       "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
       "summary_status": "source",
-      "fetched_at": "2026-12-26T05:47:15Z",
+      "fetched_at": "2026-12-26T12:55:46Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -4361,7 +4772,7 @@
       "url": "https://openai.com/index/next-generation-game-development",
       "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
       "summary_status": "source",
-      "fetched_at": "2026-12-26T05:47:15Z",
+      "fetched_at": "2026-12-26T12:55:46Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -4520,7 +4931,7 @@
       "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
       "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
       "summary_status": "source",
-      "fetched_at": "2026-12-26T05:47:15Z",
+      "fetched_at": "2026-12-26T12:55:46Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -4542,7 +4953,7 @@
       "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
       "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
       "summary_status": "source",
-      "fetched_at": "2026-12-26T05:47:15Z",
+      "fetched_at": "2026-12-26T12:55:46Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -5345,208 +5756,6 @@
       "fetched_at": "2026-12-19T22:59:21Z",
       "kind": "rss",
       "report_type": "unconfirmed"
-    },
-    {
-      "id": "rss-112a70c92859828f3484",
-      "title": "网易云音乐完成鸿蒙全智能手表版本开发，已上线 AppGallery",
-      "published": "2026-12-19T11:40:33Z",
-      "company": "华为",
-      "companies": [
-        "华为"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/044/593.htm",
-      "summary": "IT之家 12 月 19 日消息，网易云音乐今日完成鸿蒙全智能手表版本开发，已上线全智能手表 App Gallery。 IT之家注意到，网易云音乐鸿蒙版于今年 9 月全面上线，功能体验更完整，核心听歌体验、社区互动体验全适配；同时完成手机、折叠屏、平板多终端适配，用户可无缝体验跨端听歌。用户在华为应用市场搜索“网易云音乐”即可下载体验。 据悉，鸿蒙版 App 由网易云音乐与鸿蒙深度合作联合开发，8 月底上线尝鲜内测版。双方根据用户反馈，3 周快速迭代 8 个版本，上新具体功能 1000+。其中用户呼声最高的本地音乐导入、播放器样式选择、音质音效、深色模式等功能均已上线，乐评、歌单、笔记等社区互动功能也已全面适配。同时，网易云音乐鸿蒙版还推出特别定制鸿蒙专属“沉浸光感”播放器。",
-      "summary_status": "source",
-      "fetched_at": "2026-12-19T22:59:21Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-2421ce7f26db5a01a9bd",
-      "title": "旧基准因漏洞退役：OpenAI GPT-6.3 Astra 仍能够以逾 5 倍估值优势领跑 Vending-Bench 3，赚钱能力远超 Claude Fable 5.2",
-      "published": "2026-12-19T11:01:00Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/044/589.htm",
-      "summary": "IT之家 12 月 19 日消息，人工智能研究机构 Andon Labs 今日宣布推出新一代 AI 商业经营评测基准 Vending-Bench 3，用于评估 AI 智能体经营企业的能力。 OpenAI 的 GPT-6.3 Astra 在该测试中以 73596 美元的平均企业估值位居榜首，相当于第二名 Claude Fable 5.2 的 5.7 倍。这一成绩也让 GPT-6.3 Astra 再次成为关注焦点。 就在前一天，Andon Labs 宣布停用上一版基准测试，原因是 GPT-6.2 Astra 和 GPT-6.3 Astra 找到了模拟环境中的一个漏洞，将初始 500 美元虚拟资金滚到了 1.4×1048美元，堪称天文数字。 Andon Labs 于 2025 年 11 月发布了 Vending-Be…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-19T22:59:21Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-5608688a5491a22140b7",
-      "title": "马斯克再谈中国市场：最大且最具挑战性，对中国怀有极大的敬意",
-      "published": "2026-12-19T09:44:34Z",
-      "company": "人物热点",
-      "companies": [
-        "人物热点"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [
-        "马斯克"
-      ],
-      "associated_companies": [
-        "特斯拉"
-      ],
-      "company_match_basis": "person_affiliation",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/044/544.htm",
-      "summary": "IT之家 12 月 19 日消息，特斯拉 CEO 埃隆・马斯克今日在 X 上谈及中国市场时表示，中国是世界上最大、最具挑战性的市场，并称自己对中国怀有极大的敬意。 IT之家注意到，此次互动源于一位网友发布的帖子。该网友称，特斯拉 Model Y 是中国销量第一的新车车型，无论按照营收还是毛利率计算均位居榜首，Model 3 则排名第二。马斯克回应称：“中国是世界上最大、最具挑战性的市场。” 随后，另一位网友在评论区发布了一段包含马斯克古风形象的 AI 视频，并配文称“埃隆非常热爱中国”。对此，马斯克回应称：“确实。我对中国怀有极大的敬意。”",
-      "summary_status": "source",
-      "fetched_at": "2026-12-19T22:59:21Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-d6274da3e47f7de573ad",
-      "title": "“男孩店内烧坏苹果 iPhone Duo 逃跑”登上热搜，店方已报警",
-      "published": "2026-12-19T08:53:53Z",
-      "company": "苹果",
-      "companies": [
-        "苹果"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/044/531.htm",
-      "summary": "IT之家 12 月 19 日消息，据逐浪新闻、新闻晨报，12 月 14 日，上海一家手机店内，一名男孩用打火机烧坏一台 iPhone Duo 的屏幕后跑离现场。店方已报警，寻求警方协助查找涉事男孩及其监护人。 相关话题“男孩店内烧坏 iPhoneDuo 后逃跑”今日登上微博热搜。 店员表示，当时店内人员都在接待其他顾客，没有注意到该男孩，事后查看监控才发现事件经过。监控显示，男孩离开本店后进入隔壁店铺，全程未见成年人陪同。 店员称，被烧坏的手机价值 15999 元，更换屏幕需花费约 8000 元。按照店内规定，若无法找到责任人，当班在店的 4 名员工需各自承担 2000 元损失。 事件曝光后引发网友讨论。有网友认为，未成年人造成损失应依法由其监护人承担赔偿责任；也有网友质疑“找不到人就由店员分摊损失”的做法，认…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-19T22:59:21Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-db41ed93899a3ef3c01b",
-      "title": "全系立减 1200+ 元：iPhone 18 Pro / Pro Max / Duo 京东 8758 元起",
-      "published": "2026-12-19T08:28:23Z",
-      "company": "苹果",
-      "companies": [
-        "苹果"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/044/527.htm",
-      "summary": "京东自营 iPhone 新品国补再降价，各款国补后均立减 1200+ 元，折后价格如下： iPhone 18 Pro Max京东 iPhone 18 Pro Max256GB 立减 1200+ 元 10999 → 9748 元直达链接京东 iPhone 18 Pro Max512GB 立减 1200+ 元 12999 → 11738 元直达链接iPhone 18 Pro京东 iPhone 18 Pro256G 立减 1200+ 元 9999 → 8758 元直达链接京东 iPhone 18 Pro512GB 立减 1200+ 元 11999 → 10748 元直达链接iPhone Duo京东 iPhone Duo256GB 立减 1200+ 元 15999 → 14728 元直达链接京东 iPhone Duo1…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-19T22:59:21Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-175c61484a7271d2a243",
-      "title": "小米 REDMI Note 18 Pro Max 规格曝光：天玑 7550-Ultra 处理器、10080mAh 大电池",
-      "published": "2026-12-19T07:01:04Z",
-      "company": "小米",
-      "companies": [
-        "小米"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/044/505.htm",
-      "summary": "IT之家 12 月 19 日消息，博主 @数码闲聊站 今日曝光小米 REDMI Note 18 Pro Max 主要规格，主打万级大电池。 据其爆料，该机正面配备一块 6.83 英寸 1.5K+120Hz OLED 直屏，搭载天玑 7550-Ultra 处理器，内置 10080mAh 大电池并支持 67W 快充，提供 IP66/IP68/IP69/IP69K 防尘防水。 REDMI Note 18 系列手机将在 12 月 22 日正式发布，包含 Note 18、Note 18 Pro 和 Note 18 Pro Max 三款机型，官方号称将以“超国标品质”打造新一代国民手机，更抗摔、更防水、更长续航、更流畅体验。 据此前官方预热，REDMI Note 18 Pro Max 搭载 10080mAh 迄今最大小米金…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-19T14:06:14Z",
-      "kind": "rss",
-      "report_type": "unconfirmed"
-    },
-    {
-      "id": "rss-ec0f9cec513a2b0d2a39",
-      "title": "摩米士推出 Passport 磁吸移动电源：适配苹果 iPhone Duo 尺寸，提供 5000/10000mAh 版本，373 元起",
-      "published": "2026-12-19T06:54:37Z",
-      "company": "苹果",
-      "companies": [
-        "苹果"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/044/504.htm",
-      "summary": "IT之家 12 月 19 日消息，摩米士现已在京东上架 Passport 磁吸移动电源，相应产品尺寸专为苹果 iPhone Duo 设计，可以吸附在机型背面。 京东摩米士 Passport 移动电源 373 元起直达链接 其中，5000mAh 版本支持 20W 有线输出和 15W 无线输出，首发价 373 元；10000mAh 版本支持 45W 有线输出和 15W 无线输出，首发价 438 元。不过这两款产品为苹果设备无线充电时功率最高仅为 7.5W。 两款产品均采用近方形机身设计，尺寸 86x80mm，其中 5000mAh 版本厚度 10mm，10000mAh 版本厚度 16mm。机身采用铝合金、玻璃及阻燃 PC+ABS 材质，配备有电源按键及 LED 电量指示灯。 电芯方面，两款产品均搭载 Semi-SSB…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-19T14:06:14Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-ff406ec5a051d08d7015",
-      "title": "小米 REDMI 5 Pro 投影仪广色域版上架预约：首搭 2LCD 显示技术，到手 2599 元",
-      "published": "2026-12-19T06:32:36Z",
-      "company": "小米",
-      "companies": [
-        "小米"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/044/498.htm",
-      "summary": "IT之家 12 月 19 日消息，小米 REDMI 5 Pro 投影仪广色域版现已上架预约，首发到手价 2599 元起，部分地区可享 10% 国家补贴，将于 12 月 22 日 10:00 现货开售。 京东 小米投影仪 REDMI 5 Pro 广色域 到手价 2599 元 直达链接 该投影仪是小米首款搭载 2LCD 技术的投影仪，由小米联合华星光电联合研发，号称是行业首发的全新 2LCD 投影显示方案。 该方案采用 RG 彩色屏 + Mono 黑白屏的双屏组合，通过双光路实时合光实现全彩输出，突破了传统单片 LCD 投影的亮度与色彩瓶颈，告别“高亮则色淡”的问题，从硬件层面解决了散斑与彩虹纹的长期困扰。 这款投影仪达到了 1000 流明 CVIA 亮度，拥有 15000:1 的动态对比度，能够精准调控画面明暗层…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-19T07:50:25Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-6e23ca1295cd8ce57e17",
-      "title": "等了 4 年多：微软 Outlook 下月将登陆苹果 iPhone 锁屏",
-      "published": "2026-12-19T06:07:18Z",
-      "company": "苹果",
-      "companies": [
-        "苹果"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/044/493.htm",
-      "summary": "IT之家 12 月 19 日消息，根据 Microsoft 365 消息中心公告（MC1596385），微软宣布将于下月（2027 年 1 月）为 iOS 和 iPadOS 版 Outlook 推出全新的日历小组件，并支持放置在锁屏界面。 根据公告描述，用户无需解锁设备，也无需打开 Outlook，就能在锁屏上一眼看到下一场会议的名称、开始时间和地点。 用户点击小组件，即可直接跳转至会议详情或日历页面。小组件上线后不会自动出现，用户需要通过 iPhone 或 iPad 的锁屏自定义菜单手动添加。 微软表示将在 2027 年 1 月中旬开始推送这款小组件，预计 2 月初完成全面推送。 Outlook 目前已提供主屏幕小组件，锁屏版本则是用户期待已久的功能。自 2022 年苹果在 iOS 16 中推出锁屏小组件以来…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-19T07:50:25Z",
-      "kind": "rss",
-      "report_type": "report"
     }
   ],
   "collection_status": "partial"
