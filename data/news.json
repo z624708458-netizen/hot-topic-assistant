@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-26T18:50:08Z",
-  "last_success_at": "2026-12-26T18:50:08Z",
+  "updated_at": "2026-12-26T23:38:33Z",
+  "last_success_at": "2026-12-26T23:38:33Z",
   "retention_days": 7,
   "sources": [
     {
@@ -16,10 +16,10 @@
       "publisher_id": "ithome",
       "status": "ok",
       "feed_items": 60,
-      "accepted": 17,
-      "skipped": 43,
-      "last_success_at": "2026-12-26T18:50:08Z",
-      "last_attempt_at": "2026-12-26T18:50:08Z"
+      "accepted": 18,
+      "skipped": 42,
+      "last_success_at": "2026-12-26T23:38:33Z",
+      "last_attempt_at": "2026-12-26T23:38:33Z"
     },
     {
       "id": "ifanr",
@@ -35,8 +35,8 @@
       "feed_items": 20,
       "accepted": 2,
       "skipped": 18,
-      "last_success_at": "2026-12-26T18:50:08Z",
-      "last_attempt_at": "2026-12-26T18:50:08Z"
+      "last_success_at": "2026-12-26T23:38:33Z",
+      "last_attempt_at": "2026-12-26T23:38:33Z"
     },
     {
       "id": "apple",
@@ -53,8 +53,8 @@
       "feed_items": 20,
       "accepted": 0,
       "skipped": 20,
-      "last_success_at": "2026-12-26T18:50:08Z",
-      "last_attempt_at": "2026-12-26T18:50:08Z"
+      "last_success_at": "2026-12-26T23:38:33Z",
+      "last_attempt_at": "2026-12-26T23:38:33Z"
     },
     {
       "id": "openai",
@@ -71,8 +71,8 @@
       "feed_items": 1492,
       "accepted": 10,
       "skipped": 1482,
-      "last_success_at": "2026-12-26T18:50:08Z",
-      "last_attempt_at": "2026-12-26T18:50:08Z"
+      "last_success_at": "2026-12-26T23:38:33Z",
+      "last_attempt_at": "2026-12-26T23:38:33Z"
     },
     {
       "id": "geekpark",
@@ -88,7 +88,7 @@
       "error": "HTTP Error 403: Forbidden",
       "accepted": 0,
       "last_success_at": "2026-12-14T06:24:05Z",
-      "last_attempt_at": "2026-12-26T18:50:08Z"
+      "last_attempt_at": "2026-12-26T23:38:33Z"
     }
   ],
   "disabled_sources": [
@@ -171,6 +171,73 @@
   ],
   "news": [
     {
+      "id": "rss-50cb973b92886ebc4eca",
+      "title": "“全太阳系首发 iOS 加屏下指纹”！小米 REDMI K90 刷入 iOS 26 最新解决 Touch ID 难题",
+      "published": "2026-12-26T23:18:49Z",
+      "company": "小米",
+      "companies": [
+        "小米",
+        "苹果"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/048/000.htm",
+      "summary": "IT之家 12 月 27 日消息，B站 UP 主“iiiiol”昨晚最新分享了小米 REDMI K90 刷入 iOS 26 系统的进展。 该 UP 主直接在标题宣布，这次实现了“全太阳系首发 iOS 加屏下指纹”。 据介绍，在 AI 的协助下，成功让小米 REDMI K90 手机在 iOS 26 系统下实现了屏下指纹功能，模拟机型为 iPhone 17。从画面可以看到，这台 K90 手机在设置页面能够找到“触控 ID 与密码”设置项，进去后可以添加指纹，并支持用于 iPhone 解锁、App Store 和自动填充密码。 点击录入指纹后，演示画面会显示搭载 Touch ID 的非全面屏手机样式（类似 iPhone 8），但在实际录入过程中，会点亮 K90 自己的屏下指纹模块。值得一提的是，根据 UP 主分享的视…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-26T23:38:33Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-75ff57a6bd61f019676e",
+      "title": "小米米家冰箱巨能装 Pro 513L 法式发售：双系统设计、机身薄至 60cm，2999 元",
+      "published": "2026-12-26T23:08:35Z",
+      "company": "小米",
+      "companies": [
+        "小米"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/047/998.htm",
+      "summary": "IT之家 12 月 27 日消息，小米旗下米家冰箱巨能装 Pro 513L 法式现已在有品（点此访问）发售，定价为 2999 元。 据介绍，这款冰箱采用双系统设计，带有 2 个蒸发器、2 个风机，可减少食材串味现象，高效锁鲜。配备离子全域净化系统，除菌率可达 99.999%。 同时，该冰箱的冷冻层配备双层直开大抽屉，上层最宽可达 65cm 宽，可轻松存储战斧牛排、大羊腿等食材。机身薄至 60cm，容量可达 513L，方便用户安装。 IT之家注意到，该产品的保湿抽屉内置生态保湿膜，支持-1°C~5°C 可调变温，为不同食材提供专属温度锁鲜。支持小米澎湃智联、接入米家 App，支持 OTA 在线升级。",
+      "summary_status": "source",
+      "fetched_at": "2026-12-26T23:38:33Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-32caf58fca4e1835e142",
+      "title": "A12Z iPad Pro 变身 Mac：开发者成功为其移植 macOS 27.3.1，支持 Apple Pencil、120Hz 刷新率等特性",
+      "published": "2026-12-26T23:03:01Z",
+      "company": "苹果",
+      "companies": [
+        "苹果"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/047/996.htm",
+      "summary": "IT之家 12 月 27 日消息，开发者 Paul Praschl 及 nfzerox 合作，成功让 2020 款苹果 iPad Pro 11 英寸（A12Z）原生运行 macOS Golden Gate 27.3.1 系统。 与通过兼容层形式在 iPadOS 上运行 macOS 应用不同，相应项目通过直接移植 macOS 内核，实现了裸机（Bare Metal）启动，令 macOS 在 iPad 上原生流畅运行，支持多种系统功能及第三方应用。 目前，该项目需要搭配 Waveshare RP2350-USB-A 开发板及一台 Apple Silicon Mac，利用 USB 连接实现引导启动。开发者提供了开源代码，用户可以通过 GitHub 获取项目并运行启动脚本完成部署。整个过程涉及内核修改和设备引导，并未提…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-26T23:38:33Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
       "id": "rss-5c62c59f3b4c5aa18c45",
       "title": "4199 元起华为 Mate 80/Pro 系列官方翻新机上市：非凡大师最高 9999 元，较新机低 1200~2300 元",
       "published": "2026-12-26T15:34:17Z",
@@ -188,7 +255,7 @@
       "url": "https://www.ithome.com/1/047/990.htm",
       "summary": "IT之家 12 月 26 日消息，华为商城在 12 月 19 日前后上架了 Mate 80 系列官方翻新机，涵盖 Mate 80、Mate 80 Pro、Mate 80 Pro Max 和 Mate 80 RS 非凡大师四款机型，售价 4199 元至 9999 元。 官方翻新版本中，Mate 80 官方翻新版仅提供 12GB+512GB 曜石黑版本，售价 4199 元；Mate 80 Pro 提供 12GB+512GB 曜石黑、雪域白版本，售价 5299 元，以及 16GB+512GB 雪域白版本，售价 5799 元。 华为 Mate 80 Pro Max 官方翻新版提供 16GB+512GB 极夜黑、极地银版本，售价 6299 元，以及 16GB+1TB 极夜黑版本，售价 7199 元。 华为 Mate 80…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-26T18:50:08Z",
+      "fetched_at": "2026-12-26T23:38:33Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -210,7 +277,7 @@
       "url": "https://www.ithome.com/1/047/988.htm",
       "summary": "IT之家 12 月 26 日消息，华为 Mate 90 Air 今日推送鸿蒙 HarmonyOS 7.0.0.136 SP9 版本，本次更新新增录屏批注功能，边录屏边批注更直观，同时“关怀和无障碍”新增“随选朗读”功能，轻触内容即可朗读。 IT之家整理如下： 系统 新增录屏批注功能，录屏时支持实时手写、圈画、标注重点，边录边批注，内容更直观 (开启录屏> 点击录屏实况胶囊，进入实况卡片 > 点击画笔图标) 优化系统稳定性，让您的手机运行更稳定 关怀和无障碍 新增随选朗读功能，开启后点击工具栏的手指图标，轻触内容即可朗读；点击工具栏播放图标还可自动朗读全文，为您带来更便捷、更贴心的使用体验 (设置> 关怀和无障碍 > 随选朗读) 显示 优化桌面壁纸的显示效果 应用 优化部分应用的视频播放体验 安全 合入 2026…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-26T18:50:08Z",
+      "fetched_at": "2026-12-26T23:38:33Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -232,7 +299,7 @@
       "url": "https://www.ithome.com/1/047/980.htm",
       "summary": "IT之家 12 月 26 日消息，据《商业内幕》今日报道，苹果 CEO 约翰・特努斯（John Ternus）在 OMR Podcast 播客节目中透露，骑自行车是他整理思路、寻找工作灵感的重要方式。 他表示，自己经常在独自骑行时思考苹果面临的问题，以及公司未来的产品发展方向。 特努斯表示，自己每周会有几天去健身房锻炼，其余时间则尽量安排骑自行车。他称自己非常喜欢骑行，有时会和朋友一起，但大多数时候选择独自出行。 “独处、整理自己的思绪真的很有帮助，我能在这个过程中思考很多事情。”特努斯表示，骑行时往往是自己获得灵感的时刻，因为他会自然地思考工作，以及需要解决的问题。 在接受 OMR 创始人兼主持人菲利普・韦斯特迈耶（Philipp Westermeyer）采访时，特努斯进一步谈到了骑行时思考的具体内容。他表示…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-26T18:50:08Z",
+      "fetched_at": "2026-12-26T23:38:33Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -256,7 +323,7 @@
       "url": "https://www.ithome.com/1/047/976.htm",
       "summary": "IT之家 12 月 26 日消息，马斯克今天在 X 上回应网友关于 xAI 为何在前沿大模型领域落后 Anthropic 的提问时表示，xAI 的成立时间只有 Anthropic 的一半、OpenAI 的四分之一。 随后，他又从另一角度反问，如果让当前的超级智能（SI）公司去创办 SpaceX 和特斯拉，它们能否做到，而且他当年创办 OpenAI 只是把它当副业。 当地时间 12 月 25 日，X 用户 @Bitbug15（SegWit）发帖提问，马斯克的 AI 公司没能在前沿模型上领先，并表示希望其能够追上 Anthropic。马斯克回复称：“我们成立时间只有 Anthropic 的一半，OpenAI 的四分之一。” IT之家注：马斯克所说的比例并不精确，xAI 成立于 2023 年，而 Anthropic …",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-26T18:50:08Z",
+      "fetched_at": "2026-12-26T23:38:33Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -282,7 +349,7 @@
       "url": "https://www.ithome.com/1/047/973.htm",
       "summary": "IT之家 12 月 26 日消息，特斯拉创始人埃隆・马斯克 12 月 25 日在 X 上回忆，他与宾夕法尼亚大学的中国室友任宇翔一起开车前往斯坦福，两人选了同一所研究生院，到加州后走上了不同道路。 一名网友摘引任宇翔回忆的细节：马斯克当时已经想造火箭，但手头没钱，也认为没人会投资，得先赚到第一桶金。1995 年，马斯克表示自己再也等不下去了，因为现在有了一种新事物，叫做互联网。目前在加利福尼亚，互联网将会成为一个热点。等他在互联网上赚点钱，就回来建造火箭。 IT之家查询获悉，两人 1992 年同在宾大就读，是物理实验搭档。任宇翔是上海人，曾代表中国队夺得第 22 届国际物理奥赛金牌（1991 年，哈瓦那）。据任宇翔在播客中口述，两人当年开车穿越沙漠时，需打开车内暖气给发动机散热。 到斯坦福后，任宇翔继续攻读并取…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-26T18:50:08Z",
+      "fetched_at": "2026-12-26T23:38:33Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -304,7 +371,7 @@
       "url": "https://www.ithome.com/1/047/972.htm",
       "summary": "IT之家 12 月 26 日消息，小米汽车「Ultra Club 年度之夜」今日在上海国际赛车场启幕。 据博主 @苏黎世贝勒爷 分享，小米汽车副总裁李肖爽今晚宣布，小米 SU7 Ultra 2027 年预计第二季度发布。 据IT之家此前报道，新款小米 SU7 Ultra 已完成申报；车长区间为 5086mm - 5315mm，车宽为 1970mm 或 2014mm，车高为 1465mm 或 1509mm，轴距固定为 3000mm。 新车采用三电机四驱布局，前电机峰值功率 288kW，左右后电机峰值功率均为 425kW，系统综合最大功率达 1138kW，对应的最高车速为 318km/h。 外观方面，新车提供丰富的选装项，包括不同样式的前舱盖、前车标、车身拉花、车顶、后视镜、尾部拖车钩安装孔、翼子板装饰件、电动尾翼…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-26T18:50:08Z",
+      "fetched_at": "2026-12-26T23:38:33Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -326,7 +393,7 @@
       "url": "https://www.ithome.com/1/047/968.htm",
       "summary": "IT之家 12 月 26 日消息，长城全新坦克 300 今日面向国内车主开启首次 OTA 推送，本次升级围绕 AI 座舱、苹果生态互联、电池管理与车机交互展开，Master Agent 智慧语音大模型正式上车。 IT之家从官方海报获悉，Master Agent 智慧语音大模型带来三项能力升级： 复杂出行智能规划：支持模糊地名识别、多途经点串联导航，行程可随时修改，一句话规划全程路线； 自然语义车控推理：无需背诵固定口令，表达体感即可控车，联动多设备协同调节座舱； 多意图并行处理：一句话同时下达导航、车控需求，系统智能拆解任务、有序分步执行。 上述功能适用车型为全新坦克 300L Hi4-Z、全新坦克 300L Hi4-T、全新坦克 300 燃油版、坦克 300 虎克之路。 苹果生态方面，本次 OTA 新增 Ap…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-26T18:50:08Z",
+      "fetched_at": "2026-12-26T23:38:33Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -349,7 +416,7 @@
       "url": "https://www.ithome.com/1/047/965.htm",
       "summary": "IT之家 12 月 26 日消息，继昨日邀测升级后，微信鸿蒙版 App 今日在华为应用市场（App Gallery）发布了 8.0.25.33 (8395041) 版本尝鲜升级，测试时间为 2026/12/26-2027/1/25。 微信鸿蒙版 App 尝鲜可能量少，有需要的用户可通过应用市场-我的-应用尝鲜-点击搜索框搜索。 和往常一样，本次更新的说明依旧为“修复了一些已知问题”。据博主 @伤心萨摩耶 整理，8.0.25 版本的微信新增了以下特性： 设置＞朋友权限新增「仅聊天」入口，可管理仅聊天的朋友； 聊天支持爱心互碰、炸便便等表情互动（需两人分开发送完成互动）； 转发内容选择聊天后新增支持点击聊天头像查看好友资料或群聊成员，支持点击聊天名称查看聊天详情； 微信电话界面图标优化，对齐其他端； 收到他人使用个…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-26T18:50:08Z",
+      "fetched_at": "2026-12-26T23:38:33Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -371,7 +438,7 @@
       "url": "https://www.ithome.com/1/047/939.htm",
       "summary": "IT之家 12 月 26 日消息，博主 @数码闲聊站 今日曝光华为 nova 17 系列新机的部分规格，包括 nova 17 超能版、nova 17 阔直板、nova 17 标准版。 其中，nova 17 超能版中端线搭载 10000mAh+ 巨容量电池，芯片是麒麟 8020；阔直板是天马 OLED (PXV 和星芒也是) 显示屏，搭载 7000mAh 电池 + 麒麟 9015s 芯片；标准版麒麟 9 系芯片 + 超 7000mAh 电池，采用方圆大矩阵 Deco 设计。 据其此前爆料，华为 nova 17 阔直板搭载 6.39 英寸 LTPS 16:9.5 阔屏，后置三摄红枫影像，提供黑、白、红配色，配备金属中框及跑道 Deco，搭载侧边指纹，据称“芯片砍一刀”。 此外，nova17 系列杯型也大换阵，提供超…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-26T18:50:08Z",
+      "fetched_at": "2026-12-26T23:38:33Z",
       "kind": "rss",
       "report_type": "unconfirmed"
     },
@@ -395,7 +462,7 @@
       "url": "https://www.ithome.com/1/047/938.htm",
       "summary": "IT之家 12 月 26 日消息，面对新东方创始人俞敏洪在哈尔滨冰雪大世界喊话，小米集团创始人、董事长兼 CEO 雷军今日在微博上回应称：“谢谢老俞帮小米澎程宣传，回京后请你喝酒！” IT之家此前报道，这场互动发生前，雷军已于 12 月 24 日下午现身哈尔滨冰雪大世界，参观了小米澎程主题冰建展区。 现场视频显示，雷军身穿蓝色长款羽绒服，在小米汽车副总裁李肖爽的陪同下，于“叠叠乐”冰雕前拍照打卡，还体验了园区的“超级冰滑梯”项目。 后续，俞敏洪现身哈尔滨冰雪大世界，打卡小米汽车主题冰雕并公开向雷军隔空喊话“给你免费做广告，你得请我吃饭”。 另外，俞敏洪 12 月 25 日也出席了黑龙江“伊春 · 林都冰雪秘境”的启幕仪式，该活动由伊春文旅与哈尔滨冰雪大世界等景区联合联动。 相关阅读： 《雷军现身哈尔滨交付小米澎…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-26T18:50:08Z",
+      "fetched_at": "2026-12-26T23:38:33Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -417,7 +484,7 @@
       "url": "https://www.ithome.com/1/047/925.htm",
       "summary": "IT之家 12 月 26 日消息，华为 Pura X View 阔直板等机型推送鸿蒙 HarmonyOS 7.0.0.136 SP8 版本，本次更新时钟支持轮班制闹钟，可根据班次设置闹钟，同时新增智感畅行模式。 IT之家整理如下： 时钟 新增轮班制闹钟，支持根据不同班次情况自定义闹钟，起床闹钟设置更便捷 音频 优化音效体验，调整为尊享模式、舒享模式、静享模式三档音质，不同场景为您提供不同音效体验 (设置> 声音和振动 > 音质) 情景模式 新增智感畅行模式，支持智能路况提醒、通话自动免提、智能延迟熄屏等功能，还能设置触发条件自动生效该模式，让出行工作更智能 (设置> 情景模式 > 智感畅行) 关怀和无障碍 新增随选朗读功能，开启后点击工具栏的手指图标，轻触内容即可朗读; 点击工具栏播放图标还可自动朗读全文，为您…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-26T18:50:08Z",
+      "fetched_at": "2026-12-26T23:38:33Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -439,7 +506,7 @@
       "url": "https://www.ithome.com/1/047/922.htm",
       "summary": "IT之家 12 月 26 日消息，华为云今日宣布，近日，由国家网信办牵头、四部委联合组织的智算云安全评估总结会召开，华为云试点顺利通过首批智算云服务安全评估。 IT之家获悉，本次评估由国家网信办正式委托中国电子技术标准化研究院承担检查工作，围绕智算云服务及交付平台，开展多轮深度现场测试。 据官方介绍，华为云纵深防御体系横向聚焦三大核心防护： 大模型安全：现网监测显示，华为云大模型防火墙正常业务请求扰动水平低于 0.01%（误报率）；支持在原生 WAF、模型网关、MaaS 服务等位置开启；支持多种主流语言的提示词注入攻击、敏感信息泄露等检测；面对多轮诱导、间接注入等复杂攻击，支持 256K 超长会话阻断。 智能体安全：全面覆盖从任务接收、应用交互、工具调用到任务执行过程的全链路环节；华为云可对持续性试探攻击、异常…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-26T18:50:08Z",
+      "fetched_at": "2026-12-26T23:38:33Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -465,7 +532,7 @@
       "url": "https://www.ithome.com/1/047/920.htm",
       "summary": "IT之家 12 月 26 日消息，金融科技公司 Fintool 创始人尼古拉斯 · 布斯塔曼特（Nicolas Bustamante）根据马斯克此前披露的训练规模和时间，估算了 SpaceXAI 训练新一代 3.6 万亿参数 Grok 模型所需的算力成本。马斯克则回应称“Bullseye”（正中靶心）。 按照他的估算，以 SpaceX 使用 22 万块英伟达 GB300 连续运行 20 天计算，单次训练的自有硬件成本约为 2.44 亿美元（IT之家注：现汇率约合 16.32 亿元人民币）；而如果按照云服务商公开报价计算，同等算力的租赁费用可能高达 19 亿美元（现汇率约合 127.08 亿元人民币）。 马斯克此前表示，SpaceX 正在使用 22 万块英伟达 GB300 GPU 训练一个 3.6 万亿参数的循环…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-26T18:50:08Z",
+      "fetched_at": "2026-12-26T23:38:33Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -487,7 +554,7 @@
       "url": "https://www.ithome.com/1/047/905.htm",
       "summary": "IT之家 12 月 26 日消息，科技媒体 TechCrunch 昨日发文，盘点了 2026 年科技行业的一系列离奇事件。与去年相比，今年的种种怪象显得更加复杂，也更令人不安。 去年，AI 能力不断提升，科技巨头与白宫的关系日益紧密，同时也出现了马斯克打造 AI 二次元女友、抗衰老富豪布莱恩 · 约翰逊（Bryan Johnson）直播服用致幻蘑菇、OpenAI CEO 萨姆 · 奥尔特曼（Sam Altman）因橄榄油用法受到调侃等事件。 今年类似趋势仍在延续，AI 开始解决数学难题，SpaceX 与 xAI 业务在合并后启用 SpaceXAI 名称，随后又因美国总统特朗普有关“超级智能”称呼的行政令改用 SpaceXSI。 Anthropic 与五角大楼翻脸，体验到了“外国公司”才有的待遇 今年年初，Ant…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-26T18:50:08Z",
+      "fetched_at": "2026-12-26T23:38:33Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -511,7 +578,7 @@
       "url": "https://www.ithome.com/1/047/904.htm",
       "summary": "IT之家 12 月 26 日消息，华为董事、终端 BG CEO 何刚在脱不花主持的《长谈》节目中回顾了华为当年下定决心全面转向原生鸿蒙的经过。 据其透露，余承东在发布会上临时宣布华为未来新机只做鸿蒙、采用单框架路线，事先并未和团队商量。该决定公布后，余承东事后解释了两点考虑：一是不给自己留退路，二是给开发者信心。 何刚提到，不给自己留退路是指如果鸿蒙不成功，那华为终端基本上就走不下去了。给开发者信心就是要让开发者相信，华为未来的每一台发货，每一台消费者买的华为手机，未来都是原生鸿蒙系统。所以通过这种方式，让开发者更有信心的支持应用开发。 据IT之家 12 月 2 日报道，在华为鸿蒙生态集体大功连表彰大会上，余承东曾表示鸿蒙操作系统及生态的突破是中国科技力量的一次集体冲锋；截至 12 月 2 日，鸿蒙生态物联网设…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-26T18:50:08Z",
+      "fetched_at": "2026-12-26T23:38:33Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2103,7 +2170,7 @@
       "url": "https://www.ifanr.com/1704177",
       "summary": "物理 AI 找到了第三个 Scaling 维度 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-26T18:50:08Z",
+      "fetched_at": "2026-12-26T23:38:33Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2908,7 +2975,7 @@
       "url": "https://www.ifanr.com/1704107",
       "summary": "这个年末，AI 有话对你说 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-26T18:50:08Z",
+      "fetched_at": "2026-12-26T23:38:33Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -3285,7 +3352,7 @@
       "url": "https://openai.com/index/animating-worlds",
       "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
       "summary_status": "source",
-      "fetched_at": "2026-12-26T18:50:08Z",
+      "fetched_at": "2026-12-26T23:38:33Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -3307,7 +3374,7 @@
       "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
       "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
       "summary_status": "source",
-      "fetched_at": "2026-12-26T18:50:08Z",
+      "fetched_at": "2026-12-26T23:38:33Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -3329,7 +3396,7 @@
       "url": "https://openai.com/index/chatgpt-financial-services-updates",
       "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
       "summary_status": "source",
-      "fetched_at": "2026-12-26T18:50:08Z",
+      "fetched_at": "2026-12-26T23:38:33Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -3571,7 +3638,7 @@
       "url": "https://openai.com/index/openai-safety-cases-update",
       "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
       "summary_status": "source",
-      "fetched_at": "2026-12-26T18:50:08Z",
+      "fetched_at": "2026-12-26T23:38:33Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -4107,7 +4174,7 @@
       "url": "https://openai.com/index/opening-an-openai-office-in-canada",
       "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
       "summary_status": "source",
-      "fetched_at": "2026-12-26T18:50:08Z",
+      "fetched_at": "2026-12-26T23:38:33Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -4552,7 +4619,7 @@
       "url": "https://openai.com/index/voyager",
       "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
       "summary_status": "source",
-      "fetched_at": "2026-12-26T18:50:08Z",
+      "fetched_at": "2026-12-26T23:38:33Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -4840,7 +4907,7 @@
       "url": "https://openai.com/index/gpt-ada-physics",
       "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
       "summary_status": "source",
-      "fetched_at": "2026-12-26T18:50:08Z",
+      "fetched_at": "2026-12-26T23:38:33Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -4862,7 +4929,7 @@
       "url": "https://openai.com/index/next-generation-game-development",
       "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
       "summary_status": "source",
-      "fetched_at": "2026-12-26T18:50:08Z",
+      "fetched_at": "2026-12-26T23:38:33Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -5021,7 +5088,7 @@
       "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
       "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
       "summary_status": "source",
-      "fetched_at": "2026-12-26T18:50:08Z",
+      "fetched_at": "2026-12-26T23:38:33Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -5043,7 +5110,7 @@
       "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
       "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
       "summary_status": "source",
-      "fetched_at": "2026-12-26T18:50:08Z",
+      "fetched_at": "2026-12-26T23:38:33Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -5644,50 +5711,6 @@
       "summary": "IT之家 12 月 20 日消息，OpenAI 迄今为止能力最强的 AI 模型才发布一周，人们就已经发现了一些令人不安的用途。从还原被碎纸机粉碎的文件，到在看不到手机屏幕的情况下推断出解锁密码，GPT-6.3 Astra 大幅提升的视觉推理能力在社交媒体上引发关注。与此同时，OpenAI 自己的安全研究也揭示了该模型在行为上的一些令人担忧的变化。 根据 OpenAI 发布的 GPT-6.3 Astra 系统卡（System Card，当地时间 12 月 11 日发布），新模型比上一代更擅长寻找绕过障碍的方法，即便在本应停止操作并征求用户许可的情况下也是如此。 OpenAI 还发现，在分析视频画面时，Astra 遵守个人数据保护政策的表现不及高级语音模式（Advanced Voice Mode）。 上述发现公布之…",
       "summary_status": "excerpt",
       "fetched_at": "2026-12-20T04:53:44Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-687dab4aae84318fd0de",
-      "title": "美国《新闻周刊》起诉 OpenAI 擅用其数万篇文章训练 ChatGPT，每篇最高索赔 15 万美元",
-      "published": "2026-12-19T23:30:11Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/044/646.htm",
-      "summary": "IT之家 12 月 20 日消息，据路透社报道，美国《新闻周刊》（Newsweek）当地时间周四在曼哈顿联邦法院对 OpenAI 提起拟议集体诉讼，指控该公司未经授权使用其新闻作品训练大语言模型。 围绕 AI 模型训练使用受版权保护的内容这一问题，版权所有者已发起数十起诉讼，而本案是首起由新闻机构针对 AI 训练提起的集体诉讼。如果法院批准其集体诉讼资格，多家媒体的索赔请求有望合并审理，赔偿金额也可能随之大幅增加。 去年，Anthropic 斥资 15 亿美元（IT之家注：现汇率约合 100.65 亿元人民币），与一批因 AI 训练问题对其提起集体诉讼的作家达成和解，创下美国版权法史上已知最高赔付金额纪录。 针对《新闻周刊》的诉讼，OpenAI 发言人周四回应称：“我们的模型使用公开可获取的数据进行训练，符合合…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-20T04:53:44Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-20668610783f5692ff93",
-      "title": "苹果为 Siri 智能体招兵买马，进一步探索 AI 智能体布局",
-      "published": "2026-12-19T22:49:10Z",
-      "company": "苹果",
-      "companies": [
-        "苹果"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/044/635.htm",
-      "summary": "IT之家 12 月 20 日消息，苹果位于美国加利福尼亚州库比蒂诺的 Siri 团队本周发布一则招聘信息截图，显示苹果公司正在寻求“机器学习研究工程师：Siri 智能体建模”（Machine Learning Research Engineer, Siri Agent Modeling）。 苹果在招聘介绍中表示，入职人员将参与定义 AI 模型如何理解用户请求、进行推理并完成任务，为全球数十亿用户提供服务。相关工作不仅涉及训练能够执行任务的大语言模型，还需要进一步优化模型的运行速度和效率，使其能够直接在设备本地运行。 从招聘描述来看，这似乎是一项面向未来的技术研发项目，并非苹果目前已经公开推出的功能。招聘信息也没有透露具体发布时间或详细功能规划。 苹果已于今年 9 月随 iOS 27 推出 Siri AI 功能。…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-19T22:59:21Z",
       "kind": "rss",
       "report_type": "report"
     }
