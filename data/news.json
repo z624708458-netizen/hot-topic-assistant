@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-27T05:37:54Z",
-  "last_success_at": "2026-12-27T05:37:54Z",
+  "updated_at": "2026-12-27T13:07:32Z",
+  "last_success_at": "2026-12-27T13:07:32Z",
   "retention_days": 7,
   "sources": [
     {
@@ -16,10 +16,10 @@
       "publisher_id": "ithome",
       "status": "ok",
       "feed_items": 60,
-      "accepted": 15,
-      "skipped": 45,
-      "last_success_at": "2026-12-27T05:37:54Z",
-      "last_attempt_at": "2026-12-27T05:37:54Z"
+      "accepted": 13,
+      "skipped": 47,
+      "last_success_at": "2026-12-27T13:07:32Z",
+      "last_attempt_at": "2026-12-27T13:07:32Z"
     },
     {
       "id": "ifanr",
@@ -35,8 +35,8 @@
       "feed_items": 20,
       "accepted": 3,
       "skipped": 17,
-      "last_success_at": "2026-12-27T05:37:54Z",
-      "last_attempt_at": "2026-12-27T05:37:54Z"
+      "last_success_at": "2026-12-27T13:07:32Z",
+      "last_attempt_at": "2026-12-27T13:07:32Z"
     },
     {
       "id": "apple",
@@ -53,8 +53,8 @@
       "feed_items": 20,
       "accepted": 0,
       "skipped": 20,
-      "last_success_at": "2026-12-27T05:37:54Z",
-      "last_attempt_at": "2026-12-27T05:37:54Z"
+      "last_success_at": "2026-12-27T13:07:32Z",
+      "last_attempt_at": "2026-12-27T13:07:32Z"
     },
     {
       "id": "openai",
@@ -71,8 +71,8 @@
       "feed_items": 1492,
       "accepted": 10,
       "skipped": 1482,
-      "last_success_at": "2026-12-27T05:37:54Z",
-      "last_attempt_at": "2026-12-27T05:37:54Z"
+      "last_success_at": "2026-12-27T13:07:32Z",
+      "last_attempt_at": "2026-12-27T13:07:32Z"
     },
     {
       "id": "geekpark",
@@ -88,7 +88,7 @@
       "error": "HTTP Error 403: Forbidden",
       "accepted": 0,
       "last_success_at": "2026-12-14T06:24:05Z",
-      "last_attempt_at": "2026-12-27T05:37:54Z"
+      "last_attempt_at": "2026-12-27T13:07:32Z"
     }
   ],
   "disabled_sources": [
@@ -170,6 +170,304 @@
     }
   ],
   "news": [
+    {
+      "id": "rss-70c6d2ef704a3bc0e728",
+      "title": "【视频】终端数量突破一亿台，如何看鸿蒙生态变化？",
+      "published": "2026-12-27T09:35:08Z",
+      "company": "华为",
+      "companies": [
+        "华为"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/048/208.htm",
+      "summary": "12月26日，鸿蒙星光盛典在央视综合频道播出，并还将会在财经频道播出。一个操作系统走上央视的舞台，这背后，有哪些值得聊的？ 点击关注IT之家B站账号",
+      "summary_status": "source",
+      "fetched_at": "2026-12-27T13:07:32Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-7033b866940cdd5a941d",
+      "title": "26 年国补 31 日结束：苹果 Apple Watch S12 手表 46mm 版 2578 元",
+      "published": "2026-12-27T09:07:07Z",
+      "company": "苹果",
+      "companies": [
+        "苹果"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/048/201.htm",
+      "summary": "苹果 Apple Watch Series 12 开售于 2026 年 9 月，铝金属 GPS 款 46mm 定价 3399 元，今日国补后仅需 2578 元： 京东 Apple Watch Series 12GPS 款 46 毫米国补后 2578 元领 350 元券 Apple Watch Series 12 搭载全新健康感测系统和 S11 芯片，采用更大面积的光学心率传感器，可实现全天每 5 秒一次的心率测量，其心率变异性（HRV）的测量频率较上一代提升最高 24 倍。 基于新的健康感测数据，Series 12 引入了“准备状态”评分功能，通过分析近期活动量、训练负荷、生命体征和睡眠评分，以 0 至 10 分的数值呈现用户的身体恢复状态，并提供“需要恢复”“适度调整”“准备就绪”等建议。",
+      "summary_status": "source",
+      "fetched_at": "2026-12-27T13:07:32Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-ca54ff620ad03ad1a110",
+      "title": "AI 加速发现手机系统漏洞，苹果 iOS 年内披露漏洞数量已超去年两倍",
+      "published": "2026-12-27T08:58:16Z",
+      "company": "苹果",
+      "companies": [
+        "苹果"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/048/200.htm",
+      "summary": "IT之家 12 月 27 日消息，据科技媒体《连线》（WIRED）美国当地时间 12 月 26 日报道，随着 AI 工具大幅加快软件漏洞的挖掘速度，苹果、谷歌和微软在 2026 年均迎来了史上规模最大的软件补丁周期，手机操作系统的更新策略也正被迫调整。 报道统计的 2025 年与 2026 年修复漏洞数量及更新节奏对比显示： 平台 2025 年修复漏洞数 2026 年修复漏洞数 2026 年更新节奏苹果 iOS356 个798 个27 次含安全修复更新（2025 年为 20 次）谷歌 Android555 个755 个保持月度安全补丁周期谷歌 Chrome未披露未披露自 9 月起由四周一更缩短为两周一更 其中，苹果在今年 12 月的一次 iPhone 安全更新中就修复了超过 130 个漏洞；谷歌的安卓 9 月更…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-27T13:07:32Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-3cb879e228ebe2cb830d",
+      "title": "腾讯网盘内测名额开始发放，免费用户提供 5GB 存储空间",
+      "published": "2026-12-27T08:13:58Z",
+      "company": "腾讯",
+      "companies": [
+        "腾讯"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/048/181.htm",
+      "summary": "IT之家 12 月 27 日消息，据IT之家网友反馈，腾讯网盘内测名额今日开始发放，免费用户提供 5GB 空间，升级为 Buddy One 会员，存储容量将提升至 1024GB。 据官方介绍，腾讯希望打造一款面向 Agent 使用的网盘产品，作为 WorkBuddy 套件统一的存储基座，腾讯网盘致力于将用户散落在不同设备、应用与生态间的上下文统一归集、整理并供 WorkBuddy 丝滑消费，沉淀高价值成果。 产品页面显示，腾讯网盘提供 WorkBuddy 资料库、腾讯文档等官方连接，还支持 WorkBuddy 桌面版、DeepSeek Harness、OpenClaw 等 Agent。通过 MCP 协议接入更多工具能力，也可添加自定义连接器。 IT之家注意到，腾讯网盘于 10 月 29 日开启内测申请，官网已开…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-27T13:07:32Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-eb3b8a4ac429ac2b9992",
+      "title": "iPhone 17 Pro 京东 7159 元国补直降，AirPods 5 限时国补继续",
+      "published": "2026-12-27T08:03:33Z",
+      "company": "苹果",
+      "companies": [
+        "苹果"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/048/177.htm",
+      "summary": "京东现已开启苹果狂促，iPhone、AirPods 等国补后皆为好价：点此查看主会场。 京东 iPhone 17 Pro 256GB 国补后 7159 元领 200 元券 AirPods 5 支持主动降噪，国行定价 999 元起，京东目前大多数地区政府补贴，实付 840 元起即可入手。 京东 Apple AirPods 5 支持主动降噪国补后 840 元直达链接京东 Apple AirPods 5 搭配无线充电盒 增强续航国补后 968 元直达链接",
+      "summary_status": "source",
+      "fetched_at": "2026-12-27T13:07:32Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-faeb5115d52e01f357a7",
+      "title": "华为何刚透露鸿蒙 HarmonyOS 出海已在布局，“过关”大约需要 3000 万用户",
+      "published": "2026-12-27T08:00:37Z",
+      "company": "华为",
+      "companies": [
+        "华为"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/048/176.htm",
+      "summary": "IT之家 12 月 27 日消息，华为董事、终端 BG CEO 何刚近日作为嘉宾出席了脱不花主持的最新一期《长谈》。他在节目中分享了华为鸿蒙 HarmonyOS 系统的最新进展，以及后续规划。 何刚表示，鸿蒙下一个里程碑之一就是走向海外，希望 HarmonyOS 系统在海外也要有一定量的用户。他认为，在海外能“过关”就是要达到大概 3000 万用户。 面对华为鸿蒙 HarmonyOS 系统在海外“过关”大概需要多长时间这一提问。何刚预测，可能需要五年左右。 何刚表示，鸿蒙系统走向海外要面临很多挑战，华为也在探索到底采用什么路径去走。其中，动员海外开发者为鸿蒙做应用适配就是一个很大的挑战。但目标还是要走向海外。 何刚还透露，华为已经开始逐步地推进鸿蒙 HarmonyOS 的海外布局。 据IT之家此前报道，华为常务…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-27T13:07:32Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-3a055de5afb516a0de09",
+      "title": "让苹果芯片 Mac 运行 32 位 OS X 老游戏，开发者打造 32Silicon 项目",
+      "published": "2026-12-27T07:52:43Z",
+      "company": "苹果",
+      "companies": [
+        "苹果"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/048/174.htm",
+      "summary": "IT之家 12 月 27 日消息，开发者 Jackson Dam 近日在 GitHub 发布免费开源软件 32Silicon，能够让苹果芯片 Mac 运行那些仅支持 32 位的 Mac OS X 平台老旧游戏。 IT之家注：苹果自 2019 年起，在 macOS Catalina 等后续系统中移除 32 位应用程序支持，后来苹果为 Intel 架构应用打造的 Rosetta 2 转译器也无法运行 32 位应用。 而 32Silicon 无需依赖 Rosetta、Wine，就可以将游戏的 Intel 架构代码实时转译为 ARM 架构，并将 OpenGL 转译为 Metal。该软件还支持 Steam 游戏，已打补丁的游戏仍像以前一样从 Steam 启动，所有存档都可以保留。 性能方面，该开发者在 M4 Mac mi…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-27T13:07:32Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-f8fb120bd1b67d067326",
+      "title": "马斯克阐明 X 平台推荐算法调整方向：确保用户看到感兴趣的内容，而非仅看热度",
+      "published": "2026-12-27T07:52:14Z",
+      "company": "人物热点",
+      "companies": [
+        "人物热点"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [
+        "马斯克"
+      ],
+      "associated_companies": [
+        "特斯拉"
+      ],
+      "company_match_basis": "person_affiliation",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/048/173.htm",
+      "summary": "IT之家 12 月 27 日消息，埃隆 · 马斯克（Elon Musk）于当地时间 12 月 26 日 17 时 16 分（北京时间 12 月 27 日 09 时 16 分）在 X 平台回复网友关于平台推荐算法变化的反馈时，进一步阐明了 X 内容分发逻辑的调整方向。 此前，X 平台用户 Mentis（@adam_x_mentis）发帖感叹称，过去一周里自己的时间线上持续出现了越来越多来自粉丝极少的小账号、但具有极高上下文相关性与个人兴趣契合度的优质贴文，这些内容在以前几乎不可能被推送出来，他认为这很大程度上归功于 Grok 更深入地整合进了推荐引擎。 针对这一评价，马斯克随即回复称：“很好，我们正努力确保你看到的内容与你对它的兴趣程度成正比，而不是看它在大众范围内有多流行。” IT之家注意到，马斯克这一表态与 …",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-27T13:07:32Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-89febab691fb65948d1a",
+      "title": "马斯克称 SpaceX 和特斯拉所有高性能软件均采用 C/C++ 编写，仅少量场景使用 Rust",
+      "published": "2026-12-27T07:20:10Z",
+      "company": "特斯拉",
+      "companies": [
+        "特斯拉"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [
+        "马斯克"
+      ],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/048/163.htm",
+      "summary": "IT之家 12 月 27 日消息，埃隆 · 马斯克今日在 X 平台与网友互动时表示，SpaceX 和特斯拉的所有高性能软件都采用 C/C++ 编写，仅在个别地方使用了 Rust 语言。 IT之家注意到，此番讨论源于网友 Joe Doliner 对编程语言选择的看法。这名网友称，如今编写代码的成本已经很低，在 AI 智能体的辅助下，使用 C++ 编程比过去使用 Python 灵活得多，而且 Python 还存在巨大的性能开销。 同时，马斯克于 12 月 25 日发文介绍 SpaceX 在 AI 模型训练效率方面取得的进展，称公司基于第一性原理构建的 C/C++ 技术栈正在显现出效率优势。 马斯克当时表示，SpaceX 如今只需约 20 天时间，即可利用 22 万颗英伟达 GB300 GPU，完成 3.6 万亿参数…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-27T13:07:32Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-16ea86abaee5f6a95bec",
+      "title": "消息称华为内部起初不看好 Pura X View，最终还是由余承东直接拍板推进",
+      "published": "2026-12-27T07:17:50Z",
+      "company": "华为",
+      "companies": [
+        "华为"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [
+        "余承东"
+      ],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/048/162.htm",
+      "summary": "IT之家 12 月 27 日消息，此前的爆料显示，华为 Pura X View 阔直板手机最新销量已逼近 150 万台，周增量保持着超十万台的态势。 据博主 @馮偉文 透露，当初华为内部并不看好该项目，多次评审都被毙，最终还是由余承东（华为常务董事、产品投资委员会主任、终端 BG 董事长）直接拍板推进。博主提到，这款机型一开始备货没那么多，原本首批备货准备卖两三个月的，结果 2 天就清了。 参考IT之家此前报道，近日，华为董事、终端 BG CEO 何刚在脱不花主持的《长谈》节目中，披露了华为当年下定决心全面转向原生鸿蒙的经过。他称，余承东在发布会上临时宣布华为未来新机只做鸿蒙、采用单框架路线，事先并未和团队商量。该决定公布后，余承东事后解释了两点考虑：一是不给自己留退路，二是给开发者信心。 去年 12 月，北京…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-27T13:07:32Z",
+      "kind": "rss",
+      "report_type": "unconfirmed"
+    },
+    {
+      "id": "rss-8f4cd16ec527599cb545",
+      "title": "特斯拉 FSD v15.2 北美推送，支持点选停车位及通过 Grok 语音启动辅助驾驶",
+      "published": "2026-12-27T07:12:36Z",
+      "company": "特斯拉",
+      "companies": [
+        "特斯拉"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/048/161.htm",
+      "summary": "IT之家 12 月 27 日消息，据特斯拉软件追踪平台 Teslascope 以及科技媒体 Not a Tesla App 报道，特斯拉已于美国当地时间 12 月 25 日开始向早期体验用户推送版本号为 2026.44.25.15 的软件更新，其中包含最新的 FSD (Supervised) v15.2。此前，特斯拉官方 X 账号已于美国当地时间 12 月 24 日提前预览了新版本的点选泊车特性，员工车辆则在平安夜率先收到测试版本。 从目前公开的更新日志来看，FSD v15.2 带来了两项备受关注的新交互方式：Tap to Go（点选即行 / 点选停车位）和 Start Self-Driving with Grok（通过 Grok 语音启动辅助驾驶）。 在 Tap to Go 功能下，用户只需在车机 Reali…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-27T13:07:32Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-214a52ecef0472cc5c16",
+      "title": "马斯克再剧透 Grok 4.8：称多项基准超越 Gemini Neon，匹配 Neon 2 或需 3.6T 模型",
+      "published": "2026-12-27T06:47:24Z",
+      "company": "人物热点",
+      "companies": [
+        "人物热点"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [
+        "马斯克"
+      ],
+      "associated_companies": [
+        "特斯拉"
+      ],
+      "company_match_basis": "person_affiliation",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/048/139.htm",
+      "summary": "IT之家 12 月 27 日消息，埃隆 · 马斯克（Elon Musk）于当地时间 12 月 26 日晚（北京时间 12 月 27 日）在 X 平台连续回复互动时，进一步披露了下一代 AI 模型 Grok 4.8 的最新基准对比与研发进展。 Epic Games 首席执行官蒂姆 · 斯威尼（Tim Sweeney）在 X 平台转发了一则有关谷歌“Gemini 4 Neon 2 泄露基准测试”的帖子，并表示很高兴看到 Gemini Neon 排名上升，期待下一代 Grok 模型很快也能在榜单上跃升。马斯克随后回复称：“Grok 4.8 在多项基准测试中已经超越了 Neon，但如果 Neon 2 的数据属实，我们可能需要 3.6T（3.6 万亿参数）模型才能与 Neon 2 匹敌。”（结合上下文，原帖英文将“bea…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-27T13:07:32Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-322bebf163bfd42922f0",
+      "title": "挑战深圳–南宁全程 0 补能：鸿蒙智行享界 V8 纯电续航首测直播定档 12 月 28 日",
+      "published": "2026-12-27T06:43:47Z",
+      "company": "华为",
+      "companies": [
+        "华为"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/048/132.htm",
+      "summary": "IT之家 12 月 27 日消息，鸿蒙智行官方今日宣布，享界 V8 纯电续航首测直播定档 12 月 28 日 11:00 举行，将挑战深圳–南宁全程 0 补能。 享界 V8 发布于今年 11 月，分增程版和纯电版，售价 31.98 万-42.98 万元起。其中，纯电版搭载 120 kWh 电池，CLTC 续航最高 830km；增程版提供 56kWh 与 75.4kWh 两种电池规格，CLTC 综合续航超 1400km（四驱版 1365km）。 深圳 — 南宁高速公路简称“深南高速”，是中国境内连接广东省深圳市和广西壮族自治区南宁市的高速公路，东起深圳市，向西跨越珠江口，沿伶仃洋通道西延线延伸，途经珠海、中山、江门、阳江、茂名等城市，广西段终点设于邕宁东收费站，全长 679.673 千米，设计时速 120 千米 …",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-27T13:07:32Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
     {
       "id": "rss-658264eb3cf1259f7252",
       "title": "华为何刚称 PC 体验过关是鸿蒙下个里程碑，预期发货超 500 万台才能达到相对手机几千万、上亿水平",
@@ -254,7 +552,7 @@
       "url": "https://www.ifanr.com/1704626",
       "summary": "一个操作系统的生长，千千万万人的接力 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-27T05:37:54Z",
+      "fetched_at": "2026-12-27T13:07:32Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2412,7 +2710,7 @@
       "url": "https://www.ifanr.com/1704177",
       "summary": "物理 AI 找到了第三个 Scaling 维度 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-27T05:37:54Z",
+      "fetched_at": "2026-12-27T13:07:32Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -3217,7 +3515,7 @@
       "url": "https://www.ifanr.com/1704107",
       "summary": "这个年末，AI 有话对你说 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-27T05:37:54Z",
+      "fetched_at": "2026-12-27T13:07:32Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -3594,7 +3892,7 @@
       "url": "https://openai.com/index/animating-worlds",
       "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
       "summary_status": "source",
-      "fetched_at": "2026-12-27T05:37:54Z",
+      "fetched_at": "2026-12-27T13:07:32Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -3616,7 +3914,7 @@
       "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
       "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
       "summary_status": "source",
-      "fetched_at": "2026-12-27T05:37:54Z",
+      "fetched_at": "2026-12-27T13:07:32Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -3638,7 +3936,7 @@
       "url": "https://openai.com/index/chatgpt-financial-services-updates",
       "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
       "summary_status": "source",
-      "fetched_at": "2026-12-27T05:37:54Z",
+      "fetched_at": "2026-12-27T13:07:32Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -3880,7 +4178,7 @@
       "url": "https://openai.com/index/openai-safety-cases-update",
       "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
       "summary_status": "source",
-      "fetched_at": "2026-12-27T05:37:54Z",
+      "fetched_at": "2026-12-27T13:07:32Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -4416,7 +4714,7 @@
       "url": "https://openai.com/index/opening-an-openai-office-in-canada",
       "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
       "summary_status": "source",
-      "fetched_at": "2026-12-27T05:37:54Z",
+      "fetched_at": "2026-12-27T13:07:32Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -4861,7 +5159,7 @@
       "url": "https://openai.com/index/voyager",
       "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
       "summary_status": "source",
-      "fetched_at": "2026-12-27T05:37:54Z",
+      "fetched_at": "2026-12-27T13:07:32Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -5149,7 +5447,7 @@
       "url": "https://openai.com/index/gpt-ada-physics",
       "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
       "summary_status": "source",
-      "fetched_at": "2026-12-27T05:37:54Z",
+      "fetched_at": "2026-12-27T13:07:32Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -5171,7 +5469,7 @@
       "url": "https://openai.com/index/next-generation-game-development",
       "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
       "summary_status": "source",
-      "fetched_at": "2026-12-27T05:37:54Z",
+      "fetched_at": "2026-12-27T13:07:32Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -5330,7 +5628,7 @@
       "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
       "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
       "summary_status": "source",
-      "fetched_at": "2026-12-27T05:37:54Z",
+      "fetched_at": "2026-12-27T13:07:32Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -5352,7 +5650,7 @@
       "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
       "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
       "summary_status": "source",
-      "fetched_at": "2026-12-27T05:37:54Z",
+      "fetched_at": "2026-12-27T13:07:32Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -5399,160 +5697,6 @@
       "fetched_at": "2026-12-21T01:13:55Z",
       "kind": "rss",
       "report_type": "unconfirmed"
-    },
-    {
-      "id": "rss-09c8c547689972b1aaf0",
-      "title": "全颜色全容量大补货：华为 Pura X View 阔直板手机京东次日达",
-      "published": "2026-12-20T12:14:28Z",
-      "company": "华为",
-      "companies": [
-        "华为"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/044/816.htm",
-      "summary": "华为 Pura X View 阔直板手机官方定价 5999 元起，京东自营预售支持 500 元国补，实付 5499 元起 + 12 期免息。 今日京东全颜色、全容量大补货，大部分地区支持次日达： 京东 HUAWEI Pura X View12GB+512GB6999 元直达链接京东 HUAWEI Pura X View12GB+256GB 零度白国补后 5499 元直达链接 目前仅限 12GB+256GB 支持国补，其他版本暂不支持。 京东 HUAWEI Pura X View12GB+512GB6999 元直达链接",
-      "summary_status": "source",
-      "fetched_at": "2026-12-21T01:13:55Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-5a2c05246c4422a93d59",
-      "title": "消息称小米明年新机有望搭载 3D 人脸识别，数字系列无缘首款",
-      "published": "2026-12-20T12:01:01Z",
-      "company": "小米",
-      "companies": [
-        "小米"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/044/814.htm",
-      "summary": "IT之家 12 月 20 日消息，据微博博主“熊猫很秃然” 12 月 18 日发帖爆料，国内厂商小米将是下一个搭载 3D 人脸识别的厂商；博主同时称，首款机型不属于小米数字系列。 爆料细节方面，在回复网友“明年能见到吗”的提问时，博主回复“可以”；在另一则回复中表示“我只知道第一款不是数字系列”。至于新机归属哪条产品线、3D 人脸采用屏下方案还是可见传感器，以及相关技术规格，博主均未披露。 IT之家注意到，小米此前采用 3D 结构光方案的机型为 2018 年推出的小米 8 透明探索版，该机采用编码结构光方案，是首款支持 Face ID 人脸解锁的安卓手机，此后小米旗舰机型未延续该方案。当时报道另称，OVM（OPPO、vivo、小米）在 2027-2028 年节点可能有机型搭载 3D 人脸识别，目前尚无确定机型。…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-21T01:13:55Z",
-      "kind": "rss",
-      "report_type": "unconfirmed"
-    },
-    {
-      "id": "rss-3e1ac51ec4a502e08423",
-      "title": "OpenAI 被曝面临更严苛的融资条件，贷款期限由 5 年缩短至 3 年",
-      "published": "2026-12-20T11:19:40Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/044/808.htm",
-      "summary": "IT之家 12 月 20 日消息，当地时间 12 月 20 日，据金融时报报道，由于亏损和支出不断膨胀，OpenAI 正面临更严苛的融资条件。 OpenAI 计划到 2030 年在芯片、算力和基础设施方面投入 6,000 亿美元（IT之家注：现汇率约合 4.03 万亿元人民币）。截至 9 月底，其资产负债表上的现金及现金等价物约为 1,300 亿美元（现汇率约合 8,727.55 亿元人民币），但预计今年将亏损约 450 亿美元（现汇率约合 3,021.07 亿元人民币）。因此，该公司不得不依赖贷款方、风险投资机构和战略合作伙伴来为其增长提供资金。 据知情人士透露，那些考虑向 OpenAI 提供更多贷款的机构要求获得更优惠的条款，例如缩短融资合同期限，以便在 OpenAI 未来再次陷入财务困境时保护自身利益。 …",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-21T01:13:55Z",
-      "kind": "rss",
-      "report_type": "unconfirmed"
-    },
-    {
-      "id": "rss-5c7773b518cdf263c562",
-      "title": "微信整治账号名称信息乱象：今年处置账号近 10 万个，涉及仿冒官方机构等",
-      "published": "2026-12-20T08:20:30Z",
-      "company": "腾讯",
-      "companies": [
-        "腾讯"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/044/771.htm",
-      "summary": "IT之家 12 月 20 日消息，据“微信珊瑚安全”公众号 12 月 18 日发文，为进一步整治账号名称信息乱象，倡导创作者主动规范账号注册和认证行为，对于名称冒充、身份伪装、夹带违规信息、名称信息黑灰产等问题，平台在前期假冒仿冒账号治理工作基础上，将进一步从严处置相关违规账号和内容。 近期针对相关问题平台持续开展专项治理，今年以来，处置账号 98052 个，关闭账号 2950 个。其中账号“****** 大赛线上报名”等，涉及仿冒官方机构，使公众产生错误认知；账号“** 资讯中心”等，涉及使用具有新闻媒体属性表述，营造权威信息假象；账号“法律 **”等，涉及未经认证加注头衔，仿造权威专业形象；账号“新 ***32 点抗”等，涉及夹带违规信息，均予以清空资料信息、禁言、封号等处置。 平台提醒各位创作者，针对假冒…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-20T21:31:43Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-2fca54ef9a4fbe65c5b3",
-      "title": "谷歌财经应用登陆 iOS 平台，提供 AI 驱动的金融问答功能",
-      "published": "2026-12-20T07:06:09Z",
-      "company": "苹果",
-      "companies": [
-        "苹果"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/044/723.htm",
-      "summary": "IT之家 12 月 20 日消息，谷歌本周（12 月 17 日）宣布，谷歌财经（Google Finance）应用程序现已在全球范围登陆 iOS 平台。借助这款全新应用，用户可以更便捷地随时掌握市场动态。 IT之家了解到，这款应用可以让用户立即了解突发新闻及自选行情变化。并借助交互式图表和“关键时刻”功能，深入解析股价波动背后的原因。 同时，该应用还可创建或修改投资组合，集中查看持仓情况，数据将在网页版和移动版间无缝同步。用户还可以清晰了解资产配置、持仓集中度风险以及每日涨跌情况。 此外，用户还可以围绕金融领域提出问题，然后 AI 会生成回答并给出网页链接，深入分析市场趋势、对比不同股票，了解与自身投资组合相关的背景信息。",
-      "summary_status": "source",
-      "fetched_at": "2026-12-20T12:05:53Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-7b55d4d8fada56b75a61",
-      "title": "美国券商 Robinhood 推出智能体交易功能，支持 ChatGPT、Muse、Grok Bot 等",
-      "published": "2026-12-20T06:49:52Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/044/716.htm",
-      "summary": "IT之家 12 月 20 日消息，美国互联网券商 Robinhood 本周（12 月 17 日）宣布在 Muse、ChatGPT 和 Grok Bot 中推出智能体交易。用户可将自己的智能体连接到 Robinhood MCP（模型上下文协议）服务器，用于研究资产、分析投资组合或支出、提议或发起交易等。 据介绍，用户只需要在移动端或桌面端 App 进入 Robinhood Muse 连接器、ChatGPT 插件或 Grok Bot 插件，然后按照提示完成操作，整个过程最快不到一分钟。 Robinhood 表示，其 MCP 交易功能的设计核心是让客户掌握控制权，IT之家附详情如下： 交易只能在专用账户中进行。该账户与客户投资组合的其他资产相互独立，智能体只能使用存入隔离账户的资金。 通过 Robinhood Mus…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-20T12:05:53Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-0a91b315e1151a6292fa",
-      "title": "华境 S 汽车全系累计交付突破 5 万台，标配华为乾崑智驾 ADS Pro",
-      "published": "2026-12-20T06:02:03Z",
-      "company": "华为",
-      "companies": [
-        "华为"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/044/710.htm",
-      "summary": "IT之家 12 月 20 日消息，华境汽车官方宣布，华境 S 汽车全系累计交付突破 5 万台。 参考IT之家此前报道，华境 S 全系标配华为乾崑智驾 ADS Pro 增强版与鸿蒙座舱。该车已于 5 月 8 日正式上市，长 5235mm / 宽 1999mm / 高 1800mm，轴距 3105mm。9 月 12 日，华境 S 宣布新增 4 款配置（主要在鸿蒙座舱方面迎来升级），全系超级置换价 14.98 万元-19.68 万元。 本月 18 日，华境 S 五座版上市。新车搭载灵犀动力 3.0 插混系统，全系标配华为乾崑智驾 ADS 5 Pro、鸿蒙座舱、华为乾崑车云和宁德时代电芯，并提供后排一键纯平功能，官方指导价 18.68 万元起、超级置换价 17.68 万元起。",
-      "summary_status": "source",
-      "fetched_at": "2026-12-20T12:05:53Z",
-      "kind": "rss",
-      "report_type": "report"
     }
   ],
   "collection_status": "partial"
