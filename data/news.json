@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-28T06:16:23Z",
-  "last_success_at": "2026-12-28T06:16:23Z",
+  "updated_at": "2026-12-28T16:45:13Z",
+  "last_success_at": "2026-12-28T16:45:13Z",
   "retention_days": 7,
   "sources": [
     {
@@ -16,10 +16,10 @@
       "publisher_id": "ithome",
       "status": "ok",
       "feed_items": 60,
-      "accepted": 10,
-      "skipped": 50,
-      "last_success_at": "2026-12-28T06:16:23Z",
-      "last_attempt_at": "2026-12-28T06:16:23Z"
+      "accepted": 8,
+      "skipped": 52,
+      "last_success_at": "2026-12-28T16:45:13Z",
+      "last_attempt_at": "2026-12-28T16:45:13Z"
     },
     {
       "id": "ifanr",
@@ -33,10 +33,10 @@
       "publisher_id": "ifanr",
       "status": "ok",
       "feed_items": 20,
-      "accepted": 1,
-      "skipped": 19,
-      "last_success_at": "2026-12-28T06:16:23Z",
-      "last_attempt_at": "2026-12-28T06:16:23Z"
+      "accepted": 2,
+      "skipped": 18,
+      "last_success_at": "2026-12-28T16:45:13Z",
+      "last_attempt_at": "2026-12-28T16:45:13Z"
     },
     {
       "id": "apple",
@@ -53,8 +53,8 @@
       "feed_items": 20,
       "accepted": 0,
       "skipped": 20,
-      "last_success_at": "2026-12-28T06:16:23Z",
-      "last_attempt_at": "2026-12-28T06:16:23Z"
+      "last_success_at": "2026-12-28T16:45:13Z",
+      "last_attempt_at": "2026-12-28T16:45:13Z"
     },
     {
       "id": "openai",
@@ -69,10 +69,10 @@
       "publisher_id": "openai",
       "status": "ok",
       "feed_items": 1492,
-      "accepted": 6,
-      "skipped": 1486,
-      "last_success_at": "2026-12-28T06:16:23Z",
-      "last_attempt_at": "2026-12-28T06:16:23Z"
+      "accepted": 5,
+      "skipped": 1487,
+      "last_success_at": "2026-12-28T16:45:13Z",
+      "last_attempt_at": "2026-12-28T16:45:13Z"
     },
     {
       "id": "geekpark",
@@ -85,10 +85,10 @@
       "publisher_id": "geekpark",
       "enabled": true,
       "status": "error",
-      "error": "HTTP Error 403: Forbidden",
+      "error": "<urlopen error timed out>",
       "accepted": 0,
       "last_success_at": "2026-12-14T06:24:05Z",
-      "last_attempt_at": "2026-12-28T06:16:23Z"
+      "last_attempt_at": "2026-12-28T16:45:13Z"
     }
   ],
   "disabled_sources": [
@@ -170,6 +170,205 @@
     }
   ],
   "news": [
+    {
+      "id": "rss-3ba14dc14e4d8ba90b12",
+      "title": "腾讯混元发布物理世界智能体 Hypa，让通用 AI 智能体也能操控机器人",
+      "published": "2026-12-28T14:47:01Z",
+      "company": "腾讯",
+      "companies": [
+        "腾讯"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/048/787.htm",
+      "summary": "IT之家 12 月 28 日消息，腾讯混元今日公布了物理世界智能体研究成果 Hypa（Hunyuan Physical Agent），探索将通用 AI 智能体从数字世界拓展至物理世界的方法，并基于 Hy4 基座模型训练出了专门面向机器人操作的 Hy4-Hypa 模型。 腾讯混元团队认为，物理世界并不需要一套与数字世界完全割裂的新智能，而是可以在现有通用数字智能体的基础上继续发展。 编程智能体和计算机操作智能体已经具备机器人所需的推理、任务规划、工具调用及长程执行等核心能力。 任务成功率与 Token 费用的帕累托前沿。横轴为对数刻度的每个任务平均 Token 费用，纵轴为模型在 RoboDojo 和 RoboTwin 2.0 上的平均任务成功率。绿色连线表示帕累托前沿。 基于这一思路，Hypa 直接复用 Cla…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-28T16:45:13Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-3a58c4d21babf02edfe2",
+      "title": "OpenAI 被曝计划明年对外销售自研芯片，预计广告收入将覆盖全球免费用户成本",
+      "published": "2026-12-28T14:25:36Z",
+      "company": "OpenAI",
+      "companies": [
+        "OpenAI"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/048/782.htm",
+      "summary": "IT之家 12 月 28 日消息，据英国《金融时报》当地时间 12 月 28 日报道，多名 OpenAI 投资者表示，如果该公司希望明年以超过 1 万亿美元（IT之家注：现汇率约合 6.69 万亿元人民币）的估值成功上市，就必须削减成本，并证明自己有能力将庞大的用户群转化为收入。 今年，OpenAI 被主要竞争对手 Anthropic 超越，后者还抢先登陆资本市场。加之自身增长势头放缓，投资者对 OpenAI 能否顺利上市的担忧日益加剧。 据知情人士透露，OpenAI 目前的目标是在 2027 年上半年上市。 该公司于今年 6 月 8 日宣布，已秘密向美国证券交易委员会（SEC）提交 IPO 注册文件草案。 营收增长放缓，投资者质疑估值 据知情人士透露，OpenAI 的年化营收在今年夏季达到 500 亿美元（现…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-28T16:45:13Z",
+      "kind": "rss",
+      "report_type": "unconfirmed"
+    },
+    {
+      "id": "rss-7c56b85ee8930ce5f3b8",
+      "title": "华为应用市场面向开发者推出“预约 1v1 专家沟通服务”，提升上架效率",
+      "published": "2026-12-28T13:49:19Z",
+      "company": "华为",
+      "companies": [
+        "华为"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/048/776.htm",
+      "summary": "IT之家 12 月 28 日消息，HarmonyOS 开发者今日宣布，为帮助开发者更清晰地理解应用审核指南、规则理念及相关要求，提升应用上架效率，华为应用市场正式面向开发者推出“预约 1v1 专家沟通服务”。 IT之家从官方介绍获悉，若开发者需探讨审核指南 / 规则理念，或希望通过提前研讨规划提升通过率，可申请预约 1v1 专家沟通服务。申请通过后，审核专家将通过华为云会议展开深度交流。 预约场次 2026 年 1 月 6 日-1 月 7 日：1 月 4 日下午 18:00 之前提交申请 2026 年 1 月 20 日-1 月 21 日：1 月 6 日上午 9:00-1 月 18 日下午 18:00 之间提交申请 额度 每个自然年内，每位开发者拥有 3 次预约机会。 步骤 登录 HarmonyOS 开发者后台 …",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-28T16:45:13Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-457de2f49387e4e6d65b",
+      "title": "腾讯《王者荣耀》官宣适配苹果 iPhone Duo 手机，S46 新赛季无法支持 iOS 14 及以下系统",
+      "published": "2026-12-28T12:55:49Z",
+      "company": "腾讯",
+      "companies": [
+        "腾讯",
+        "苹果"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/048/768.htm",
+      "summary": "IT之家 12 月 28 日消息，腾讯手游《王者荣耀》今日发布 12 月 29 日正式服 S46 赛季「八方大吉」版本更新公告。 iOS 系统相关功能方面，《王者荣耀》官方称已适配苹果 iPhone Duo 折叠屏手机，如使用过程有异常表现，请升级设备至 iOS 最新系统。 此外，受 iOS 系统要求，S46 新赛季起游戏将无法支持 iOS14 及以下系统，届时该类系统将无法登录游戏，建议用户升级设备系统，或在新赛季开启后前往手机应用商店下载《云•王者荣耀》进行游玩。 苹果在 2026 年秋季发布会上发布了旗下首款折叠屏手机 iPhone Duo，10 月 23 日正式发售，国行定价 15,999 元起。 iPhone Duo 采用可折叠设计，配备了苹果迄今面积最大的 iPhone 显示屏。展开状态下，它是迄今…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-28T16:45:13Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-b746fa0de08ea8aef15b",
+      "title": "消息称华为 nova 17 标准 / 超能版采用常规比例设计，View 阔直板手机后置 2 亿红枫三摄",
+      "published": "2026-12-28T11:21:51Z",
+      "company": "华为",
+      "companies": [
+        "华为"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/048/718.htm",
+      "summary": "IT之家 12 月 28 日消息，华为 nova 17 系列及全场景新品发布会已定档 2027 年 1 月 5 日 14:30 举行。 博主 @数码闲聊站 刚刚发文，透露了 nova 17 系列手机的更多配置信息： nova 17 系机子都摸过了，反正超能版和标准版就是常规比例，万级大电池还是有点意思，但大内存给了 8GB+512GB。阔直板顶配给到了 12GB+1TB，7000mAh+66W+50W，2 亿红枫三摄，50Mp 3.7X 潜望长焦，6.68mm/199g，K9 芯刀法很精准，主要看价格了。 此前爆料显示，华为 nova 17 系列有“三杯”：标准版和超能版搭载麒麟 9010S 处理器，17 View 阔直板手机疑似会首发麒麟 9015S 处理器，并采用三摄 + 长焦方案。另外，超能版有望成为华为…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-28T16:45:13Z",
+      "kind": "rss",
+      "report_type": "unconfirmed"
+    },
+    {
+      "id": "rss-d10f2cd3e2aa22e94d2c",
+      "title": "华为 Mate 90 系列手机更新 HarmonyOS 7.0.0.136 版本，标准版 / Pro 补齐四卡三待特性",
+      "published": "2026-12-28T11:14:13Z",
+      "company": "华为",
+      "companies": [
+        "华为"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/048/717.htm",
+      "summary": "IT之家 12 月 28 日消息，据用户反馈，华为 Mate 90 系列手机今日开启了鸿蒙 HarmonyOS 7.0.0.136 版本的升级推送，包体大小约 5.21GB。值得一提的是，标准版和 Pro 更新后，补齐了四卡三待特性。 IT之家附华为 Mate 90 系列手机此次更新内容如下： 标准版 / Pro亮点功能 新增四卡三待功能，可支持 4 个号码（2 个 SIM 卡号码和 2 个 eSIM 号码），可启用其中 3 个号码同时待机，进行通话、短信、上网等功能。 安全 合入 2026 年 12 月安全补丁，增强系统安全。 系统扩展特性 对系统扩展特性进行同步更新，增强特性功能提升用户体验。 Pro Max 典藏版 / RS 非凡大师相机 优化与华为睿影 Z10 模块相机的连接体验，支持实况窗显示连接提示…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-28T16:45:13Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-1378f8ad48f42d3d4b7c",
+      "title": "华为 WATCH 6 系列智能手表开推鸿蒙 HarmonyOS 7.0.0.130 版本，新增支持双手机通话管理",
+      "published": "2026-12-28T09:55:32Z",
+      "company": "华为",
+      "companies": [
+        "华为"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/048/635.htm",
+      "summary": "IT之家 12 月 28 日消息，据用户反馈，华为 WATCH 6 系列智能手表已开启鸿蒙 HarmonyOS 7.0.0.130 SP15 版本升级推送，本次更新补齐了双手机通话管理特性。 IT之家附华为 WATCH 6 系列智能手表本次更新内容如下： 新增 1.手表支持双手机通话管理，可根据“设置 > 蓝牙 > 副手机”界面指引连接副手机（华为运动健康应用及运动健康服务均需更新至 17.0.10.300 及以上版本；HarmonyOS 5 及以上系统的手机需更新至 7.0.0.130 及以上版本） 2.应用市场新增网易云音乐等应用 优化 优化午睡小结界面的内容显示 需要注意的是，华为目前常采用分批的方式进行升级推送，未收到更新的用户需继续等待。 相关阅读： 《2799 元起，华为 WATCH 6 系列鸿蒙 …",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-28T16:45:13Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-6d02d92260fceac283e7",
+      "title": "时代电气：控股子公司中车电驱增资扩股，小米智造 3 亿元认购新增注册资本",
+      "published": "2026-12-28T09:35:32Z",
+      "company": "小米",
+      "companies": [
+        "小米"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/048/616.htm",
+      "summary": "IT之家 12 月 28 日消息，时代电气今日公告，公司控股子公司湖南中车时代电驱科技有限公司（简称“中车电驱”）实施增资扩股，注册资本由 10 亿元增加到 15.5 亿元。 官网信息显示，中车电驱打造了从关键器件、核心部件到系统集成的完整产业链，实现乘用车电驱和商用车电驱全覆盖，打造纯电、混动（含增程式）两大电驱动系统集成平台，功率等级 40kW-600kW，总成产品峰值扭矩可达 8000Nm，满足 A00 级到 D 级全系列车型动力需求。 IT之家从公告获悉，时代电气以货币方式向中车电驱增资 8 亿元，认购中车电驱新增注册资本 4 亿元。 中车电驱通过上海联合产权交易所公开挂牌方式征集到北京小米智造股权投资基金合伙企业（有限合伙）（简称“小米智造”）1 名投资者。 根据公开挂牌结果，小米智造以货币出资 3 …",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-28T16:45:13Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-d2812582d687706c2e5f",
+      "title": "强烈推荐开启 ChatGPT 这个功能，提前感受一下 AGI",
+      "published": "2026-12-28T08:18:22Z",
+      "company": "OpenAI",
+      "companies": [
+        "OpenAI"
+      ],
+      "source": "爱范儿",
+      "source_id": "ifanr",
+      "publisher_id": "ifanr",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ifanr.com/1704900",
+      "summary": "这聊天框比我还懂我 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "summary_status": "source",
+      "fetched_at": "2026-12-28T16:45:13Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
     {
       "id": "rss-7cdfa1ed69d81a6870c9",
       "title": "“把才华埋葬在昨天”的 DeepSeek 研究员刘胜与再发声：AI 明年底强大到难以想象，我还不能“大睡”，今年来了很多华为卡",
@@ -884,7 +1083,7 @@
       "url": "https://www.ifanr.com/1704626",
       "summary": "一个操作系统的生长，千千万万人的接力 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-28T06:16:23Z",
+      "fetched_at": "2026-12-28T16:45:13Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -4224,7 +4423,7 @@
       "url": "https://openai.com/index/animating-worlds",
       "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
       "summary_status": "source",
-      "fetched_at": "2026-12-28T06:16:23Z",
+      "fetched_at": "2026-12-28T16:45:13Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -4246,7 +4445,7 @@
       "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
       "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
       "summary_status": "source",
-      "fetched_at": "2026-12-28T06:16:23Z",
+      "fetched_at": "2026-12-28T16:45:13Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -4268,7 +4467,7 @@
       "url": "https://openai.com/index/chatgpt-financial-services-updates",
       "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
       "summary_status": "source",
-      "fetched_at": "2026-12-28T06:16:23Z",
+      "fetched_at": "2026-12-28T16:45:13Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -4510,7 +4709,7 @@
       "url": "https://openai.com/index/openai-safety-cases-update",
       "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
       "summary_status": "source",
-      "fetched_at": "2026-12-28T06:16:23Z",
+      "fetched_at": "2026-12-28T16:45:13Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -5046,7 +5245,7 @@
       "url": "https://openai.com/index/opening-an-openai-office-in-canada",
       "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
       "summary_status": "source",
-      "fetched_at": "2026-12-28T06:16:23Z",
+      "fetched_at": "2026-12-28T16:45:13Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -5337,404 +5536,6 @@
       "summary": "什么叫机械降神，这就叫机械降神 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
       "fetched_at": "2026-12-23T05:55:19Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-0abb182d488a00f27f8a",
-      "title": "澳门轻轨上线首批新闸机，新增支付宝 / 微信等乘车码、全国交通一卡通",
-      "published": "2026-12-21T15:34:11Z",
-      "company": "腾讯",
-      "companies": [
-        "腾讯"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/045/413.htm",
-      "summary": "IT之家 12 月 21 日消息，据澳门日报今天报道，澳门轻轨首批逾 80 条多元电子支付闸机今起投运，覆盖全线车站。 IT之家从原报道获悉，这些新闸机除了支持单程票、澳门通等本地支付方式外，还兼容内地常用的乘车码（含微信、支付宝、云闪付）和“全国交通一卡通”（交通联合），配合区域融合发展，让澳门居民及访澳旅客可享受更便捷的搭乘体验。 现阶段新旧闸机将同步使用，保留部分旧闸机，顾及部分人已习惯原有支付方式。待澳门轻轨东线（澳氹东线）开通时，会全部更换为新闸机。届时现有轻轨通卡不会继续沿用，将会推出新卡替代旧卡，计划 2027 年分阶段为市民完成换卡工作。 此外，澳门轻轨还同步启用全新自助售票机，提供电子支付购票服务，以提升购票效率。",
-      "summary_status": "source",
-      "fetched_at": "2026-12-22T02:07:02Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-bfb60d058de43077a156",
-      "title": "曝苹果重新设计 iOS“照片”应用：新照片移至屏幕顶部、筛选操作大幅简化",
-      "published": "2026-12-21T15:23:58Z",
-      "company": "苹果",
-      "companies": [
-        "苹果"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/045/411.htm",
-      "summary": "IT之家 12 月 21 日消息，代码发掘者 pdfu 今日在 X 平台发文称，苹果正在测试 iOS 系统的新版“照片”应用程序，让用户更轻松地浏览成千上万张照片。 据介绍，新版“照片”应用首次将新旧照片的排序方式改为倒序，新照片将显示在图库顶端（IT之家注：此前是底端），从上到下排序，导航栏随之移动到屏幕顶部。 同时，新版“照片”将部分二级菜单的筛选功能，改为直接显示在菜单栏，让用户更快地筛选图片。例如以前想查看编辑过的照片至少得点三次，如今只需点一次。在 iPhone Duo 上，新照片 App 还能显示更多筛选选项，用户无需滚动列表就能找到。",
-      "summary_status": "source",
-      "fetched_at": "2026-12-22T02:07:02Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-da2761b35ecd8ff3d91a",
-      "title": "OpenAI 公布 GPT-Ada 芯片设计成果：90% 满足标准，吞吐量达参考核 5 倍",
-      "published": "2026-12-21T14:37:11Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/045/399.htm",
-      "summary": "IT之家 12 月 21 日消息，OpenAI 官网今日发布 Voyager 计划介绍，该公司披露了首个模型 GPT-Ada 在芯片设计与 GPU 内核优化方向的早期内部成果；相关评估基于专有芯片设计与基准测试，模型尚未公开发布。 在 RISC-V CPU 核设计评估中，GPT-Ada 依据书面规格从零设计一个高性能 64 位 RISC-V CPU 核，目标是在固定芯片面积上限内性能超过乱序执行参考核。在最高推理强度下，模型生成的设计中有 90% 满足全部三项标准，并在每个留出测试工作负载上超越参考核。 吞吐量测算方面，合格设计平均估算吞吐量达到参考核的 5.0 倍；作为对照，GPT-6.3 Astra 合格设计平均为 2.1 倍，GPT-6.2 Astra 为 1.6 倍。仿真中，GPT-Ada 设计的 RI…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-22T02:07:02Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-d9dd2bdf63ce3fc000b7",
-      "title": "苹果请求驳回 OpenAI 反诉，称其观点站不住脚、只是在转移法院的注意力",
-      "published": "2026-12-21T14:13:48Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI",
-        "苹果"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/045/394.htm",
-      "summary": "IT之家 12 月 21 日消息，据外媒 Appleinsider 今天报道，苹果正请求法院驳回 OpenAI 提起的反诉，并指责萨姆 · 奥尔特曼通过缺乏证据支撑、理由单薄的指控，来转移法院注意力。 据IT之家此前报道，OpenAI 于 11 月 27 日主动出击，起诉苹果存在窃取商业机密等行为。 苹果已向美国加州北区联邦法院圣何塞分院提交动议，要求法院驳回 OpenAI 的全部反诉请求。苹果强调，OpenAI 反诉他们，只是为了转移法院对苹果起诉 OpenAI 的注意力。 苹果称，OpenAI 回避了原始诉讼的实质问题，仅就苹果涉嫌试图干预 OpenAI 供应商和员工一事提出了含糊的抱怨。即使假定 OpenAI 指控属实，这些指控也不足以构成可信的法律主张。 并且 OpenAI 还在诉状中承认，自己在和苹果…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-21T19:48:05Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-4247ad6ba02246505a1f",
-      "title": "OpenAI 与 Anthropic 被曝拟出售未公开前沿 AI 模型的访问权限，部分交易或达数亿美元",
-      "published": "2026-12-21T14:00:49Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/045/392.htm",
-      "summary": "IT之家 12 月 21 日消息，据 Axios 援引知情人士报道，OpenAI 和 Anthropic 已向潜在合作伙伴提议付费开放未公开发布的前沿 AI 模型访问权限，部分拟议合作的交易金额涉及九位数（即数亿美元），具体交易结构为定制化，会因合作伙伴与使用量而异。 报道称，部分企业将这些提议视为具有胁迫性，也有客户担心这标志着广泛、开放式前沿模型发布的终结。 IT之家注意到，OpenAI 正在推出名为 Voyager 的定向准入项目，允许一小批企业和研究合作伙伴访问尚未向公众或订阅者发布的新模型 GPT-Ada，以及目前仅在公司内部部署的早期开发中模型。OpenAI 表示，将针对芯片设计、AI 基础设施和工程等特定用例对合作伙伴进行审查；在部分情况下，OpenAI 研究人员还会代表合作伙伴在内部运行实验，以…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-21T19:48:05Z",
-      "kind": "rss",
-      "report_type": "unconfirmed"
-    },
-    {
-      "id": "rss-9cfd765805cdc7eab2ca",
-      "title": "OpenAI 推出 Voyager 项目：向少数企业开放前沿 AI 能力，首款模型 GPT-Ada 覆盖芯片设计、机器人等方向",
-      "published": "2026-12-21T14:00:28Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/045/391.htm",
-      "summary": "IT之家 12 月 21 日消息，据 OpenAI 官网 12 月 21 日发布的公告，该公司推出名为 Voyager 的全新定向合作计划，面向全球经过筛选的少数企业与研究机构提供尚未广泛开放的前沿 AI 能力；计划下首个可用模型为 GPT-Ada。 IT之家从官方介绍获悉，Voyager 按合作方希望解决的具体用例授予访问权限；部分合作方将直接使用模型，另有部分由 OpenAI 研究人员代为运行内部研发模型实验。合作积累的经验将用于评估后续是否向更广用户开放相关能力。 据官方公布信息，GPT-Ada 能力方向覆盖芯片设计、内核优化、动画与游戏开发、机器人、物理工程、预测与软件工程；该模型通过 OpenAI 全套安全、安全防护与对齐测试，含第三方评估，并内置防护措施。 开放渠道方面，GPT-Ada 将可在 Co…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-21T19:48:05Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-9935b53850acd7226995",
-      "title": "Introducing OpenAI Voyager",
-      "published": "2026-12-21T14:00:00Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "OpenAI 官方新闻",
-      "source_id": "openai",
-      "publisher_id": "openai",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "official_source",
-      "source_type": "official_rss",
-      "url": "https://openai.com/index/voyager",
-      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
-      "summary_status": "source",
-      "fetched_at": "2026-12-28T06:16:23Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-d77579debedb9c834d68",
-      "title": "折叠屏预期降温：曝三星明年出货目标降至 820 万台，苹果 iPhone Duo 面板订单下调",
-      "published": "2026-12-21T13:17:43Z",
-      "company": "苹果",
-      "companies": [
-        "苹果"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/045/372.htm",
-      "summary": "IT之家 12 月 21 日消息，据韩媒 ZDNet Korea 今日报道，三星电子 MX 部门已将其明年“Galaxy Z”系列折叠屏手机的出货目标设定为 820 万台，并将该数字告知了供应链合作伙伴。 这一总量包括 680 万台新机型和 140 万台（2026 年机型），尽管这一目标高于今年的目标出货量（约 600 万台），但仍低于此前讨论的规模。在第四季度初，三星电子曾提出 1000 万台的目标出货量。 一位智能手机零部件行业人士解释称：“在第四季度初的一次研讨会上，三星电子曾讨论过 1000 万台折叠屏手机的出货目标。然而，临近年末，受需求减少和存储芯片价格上涨等因素影响，该公司下调了相关计划。” 与此同时，据业内消息人士透露，市场对苹果折叠屏手机的预期也有所降温；尽管最初预计明年出货量可达 1100 …",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-21T19:48:05Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-1c76be4e0b5b1bc937f7",
-      "title": "华为 WATCH GT 6 系列鸿蒙 HarmonyOS 7 升级：新增卵巢功能，支持冠心病研究与心电图等监测",
-      "published": "2026-12-21T11:26:26Z",
-      "company": "华为",
-      "companies": [
-        "华为"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/045/301.htm",
-      "summary": "IT之家 12 月 21 日消息，华为 WATCH GT 6 系列鸿蒙 HarmonyOS 7 升级新增卵巢功能及多囊卵巢风险评估，支持冠心病研究与心电图等功能监测，新增毛茸茸、星尘情绪健康主题，三叶草升级为四叶草。 IT之家整理如下： 卵巢功能与多囊卵巢风险评估：无需繁琐操作，轻松完成卵巢功能与多囊卵巢风险评估，让健康管理从“盲目猜测”转向“科学评估”，科学且高效的守护女性健康。 手表一键激活心脏相关 2 项检测和 1 项研究：在手表端激活并启动脉搏波心律失常分析、心电图 2 大功能，和冠心病研究项目，让心脏健康管理更加主动便捷。 两种情绪主题，不同风格随心换：情绪健康新增“毛茸茸”和“星尘”主题皮肤。“毛茸茸”用蓬松柔软的视觉语言，温柔承接您的真实情绪；“星尘”用辽阔细腻的光影美学，赋予心情高级的宁静。 “…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-21T19:48:05Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-a6f8621e7e4127b32fc4",
-      "title": "华为 MatePad Mini 开更鸿蒙 7“130”新版本，率先支持苹果 Apple Watch 互联",
-      "published": "2026-12-21T10:42:38Z",
-      "company": "华为",
-      "companies": [
-        "华为",
-        "苹果"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/045/292.htm",
-      "summary": "IT之家 12 月 21 日消息，据用户反馈，华为 MatePad Mini 小平板今日率先开更鸿蒙 HarmonyOS 7.0.0.130 SP12 版本，包体大小约 1.14GB。新版本带来了小艺帮记跨端同步、键鼠共享、苹果设备互联等功能。 IT之家附新版本更新内容如下： 联系人 新增动态海报名片功能，可在联系人和账号中心设置您的个性形象，支持将静态图片一键转成动态海报名片，通话时会动的海报更带感。 小艺 新增小艺帮记跨端同步功能，支持内容收藏及智能合集在手机、平板、鸿蒙电脑多端间同步，无论切换哪台设备，都能轻松延续使用，实现知识在多端自由流转，让信息管理更便捷、跨端使用更连贯。 多设备协同 键鼠共享功能支持在平板与手机间共享键鼠，光标可在共享的平板和手机间自由穿越，您可拖拽文本、图片或文档至对端设备，还可…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-21T19:48:05Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-cf0003bf3fc1d6234f5f",
-      "title": "ChatGPT 订阅忠诚计划曝光，取消将失去奖励",
-      "published": "2026-12-21T08:06:49Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/045/165.htm",
-      "summary": "IT之家 12 月 21 日消息，当地时间 12 月 20 日，据 TestingCatalog 报道，OpenAI 正在开发一项名为“Persimmon”的 ChatGPT 用户忠诚度计划。 IT之家获悉，该计划面向符合条件的个人 Plus 和 Pro 订阅用户，当用户达到订阅里程碑（包括完成付费续订）时，即可获得奖励积分。目前，该计划的具体推出时间和适用账户范围尚未确定。 报道称，这一计划在“取消订阅”流程中体现得尤为明显：ChatGPT 会展示即将到来的奖励，以此鼓励用户继续订阅。 预览界面显示，该弹窗展示了三个以 ChatGPT Dots 风格设计的“沉睡云朵”吉祥物，分别对应不同的里程碑节点，提示用户继续订阅即可获得更丰厚的奖励，并提供“继续使用 Plus”和“继续取消订阅”选项。 ▲ 图中日期仅为示…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-21T08:49:19Z",
-      "kind": "rss",
-      "report_type": "unconfirmed"
-    },
-    {
-      "id": "rss-dadf81bc176840d2e7bd",
-      "title": "首款“纯血豆包车型”来了：赛力斯赛豆科技 AIVA ME7 开启预订，预售价 25-35 万元",
-      "published": "2026-12-21T07:53:40Z",
-      "company": "字节跳动",
-      "companies": [
-        "字节跳动"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/045/159.htm",
-      "summary": "IT之家 12 月 21 日消息，在今天进行的“AIVA 生命进化日”活动中，“纯血豆包车型”赛力斯赛豆科技 AIVA ME7 开启预订，该车是赛豆科技（重庆市沙坪坝区与赛力斯共同投资）旗下首款量产车型，预售价格区间 25 万元-35 万元，12 月展车将到店。 外观方面，该车采用流线型设计，风阻系数为 0.242，为了兼顾行驶稳定性与操控表现，车辆标配了 275mm 宽度的后轮，并提供了 305mm 宽度的后轮作为选装配置。 座舱方面，该车舱内有效长度达到 3339mm，轴长比为 61%，针对前排乘客的日常使用需求，车辆还设计了前排升舱功能，具备 480mm 的行程调节，可以进一步拓展前排的活动与休息空间。 官方强调，该车配备了 AI 自适应舒憩座椅，能够根据乘客的情绪和状态进行适应性调整，例如通过语音指令“…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-21T08:49:19Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-abccbda1640fc9435201",
-      "title": "“纯血豆包汽车”AIVA ME7 官宣座舱拥有游戏专属位，可放下 PS5 游戏机和手柄配件",
-      "published": "2026-12-21T07:49:39Z",
-      "company": "字节跳动",
-      "companies": [
-        "字节跳动"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/045/157.htm",
-      "summary": "IT之家 12 月 21 日消息，在今天的“AIVA ME7 ⽣命进化⽇”上，首款“纯血豆包汽车”AIVA ME7 正式亮相。 据介绍，该车首搭豆包座舱助手双擎版，新增端侧 AI 引擎，支持与云端协同工作，并会持续记住用户的偏好与习惯。同时，该车还带来了“豆姐”（拥有全身形象的豆包）。 IT之家注意到，该车还拥有游戏专属位。简单来说，AIVA ME7 车内拥有专属空间，可以放入 PS5 游戏机和手柄配件。官方演示视频显示，该车拥有后排娱乐屏，并支持边玩边问豆包游戏攻略等功能。 根据介绍，AIVA ME7 的后排娱乐屏支持 120Hz 高刷新和低蓝光显示，独创六向自由调节，宣传用户坐哪，哪就是最佳观影位，还可以跟豆包搭子一起追剧，一起聊剧情。 该车目前已开启预订，预售价 25 万元-35 万元。",
-      "summary_status": "source",
-      "fetched_at": "2026-12-21T08:49:19Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-469f769c6cc9ef64477b",
-      "title": "华为鸿蒙智能手表小艺 Work 官宣上线：工作自动跑起来，支持任务实时推送",
-      "published": "2026-12-21T07:31:59Z",
-      "company": "华为",
-      "companies": [
-        "华为"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/045/102.htm",
-      "summary": "IT之家 12 月 21 日消息，华为终端云服务今日宣布，小艺 Work Beta 上线鸿蒙智能手表，支持抬腕工作任务自动跑起来、多设备任务同步、办公接力，任务状态也能实时推送。支持机型如下： HUAWEI WATCH 5 系列 HUAWEI WATCH 6 系列 HUAWEI WATCH Ultimate 2 非凡探索 据IT之家此前报道，今年 9 月，华为宣布小艺 Work 开启内测。该服务定位为面向日常办公、代码开发和创意创作的 AI 工作助理，支持鸿蒙手机、平板和电脑。该服务支持手机、平板与电脑跨端协同，用户可通过移动设备远程下发任务、查看进度并验收结果。 今年 11 月，小艺 AI 订阅服务正式上线，支持多场景高阶 AI 能力，开通即享 50GB 起云空间。此前分散在“小艺 Work”等产品线中的付费…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-21T08:49:19Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-043e7cc5e6571922ac8b",
-      "title": "特斯拉 App 新增 Cybercab 支持，车主下车后可让车辆自行找车位、充电后开回家",
-      "published": "2026-12-21T07:19:50Z",
-      "company": "特斯拉",
-      "companies": [
-        "特斯拉"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/045/075.htm",
-      "summary": "IT之家 12 月 21 日消息，据外媒 Not a Tesla App 当地时间 12 月 20 日报道，特斯拉正在推送 4.64.0 版手机应用，新增对 Cybercab 的支持，包括车辆 3D 模型以及一整套面向私人车主的控制功能。 这意味着，首批 Cybercab 正式交付后，私人车主可以直接通过特斯拉主应用管理车辆，无需使用专门的 Robotaxi 应用。 今年 11 月，特斯拉以邀请制的方式向个人消费者开放 Cybercab 订购，售价为 29,990 美元（IT之家注：现汇率约合 20.1 万元人民币），预计于今年 12 月开始交付。按照这一时间表，留给特斯拉交付首辆私人 Cybercab 的时间已不足两周。 “反向召唤”功能终于来了 尽管特斯拉并未将这项功能命名为“Banish”（反向召唤），但…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-21T08:49:19Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-baf16a84f6a5d08a1c8e",
-      "title": "限时 0 元开卡：武汉通互联互通版交通卡陆续上线小米等安卓手机",
-      "published": "2026-12-21T07:13:08Z",
-      "company": "小米",
-      "companies": [
-        "小米"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/045/049.htm",
-      "summary": "IT之家 12 月 21 日消息，武汉城市一卡通支付有限公司近日宣布，该公司将陆续在各品牌安卓、鸿蒙终端发行交通联合标准的武汉通虚拟卡，原地标版武汉通虚拟卡同步停发。 据介绍，交通联合版武汉通支持在武汉公交、地铁、轮渡使用，可享受本地卡刷卡优惠，并支持在全国 336 个地级及以上城市和香港、澳门特别行政区使用，但不支持商超小额消费。 IT之家实测发现，该卡已经可以在小米手机的钱包应用中开通，限时免开卡费，首次最低充值 30 元。华为手机暂未在钱包 App、支付宝 App 上线该卡。 武汉通表示，该卡上线后公司将开展限量“0 元开卡”活动（名额总计 30000 个），截至 2026 年 12 月 23 日，每日 10:00 在各手机品牌钱包 App 限量投放。活动期间华为手机还可通过支付宝开卡，同享“0 元开卡”…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-21T08:49:19Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-3bfd70657515754febbe",
-      "title": "曝 OpenAI 为三星 Galaxy 手机开发 Hey ChatGPT 语音唤醒功能，将与多款原生应用深度整合",
-      "published": "2026-12-21T06:44:51Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/045/036.htm",
-      "summary": "IT之家 12 月 21 日消息，据 Android Authority 当地时间 12 月 20 日报道，OpenAI 正在为三星 Galaxy 手机开发“Hey ChatGPT”语音唤醒功能，并计划让 ChatGPT 与三星多款原生应用深度整合。 OpenAI 一直在努力拓展 ChatGPT 的功能，使其能够承担更多实际任务。目前，该公司正在测试让 ChatGPT 的 Dots 智能体代替用户拨打电话的功能。上个月，Android Authority 还发现 OpenAI 正在研究如何将 ChatGPT 接入谷歌健康（Google Health）服务。 如今，OpenAI 似乎还希望进一步简化用户调用 ChatGPT 的操作，至少在三星手机上是如此。 Android Authority 在拆解最新版 Cha…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-21T08:49:19Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-0f1213b16210d97af8d4",
-      "title": "小米 REDMI Note 18 Pro 系列手机官宣首搭跌倒风险预警，支持步态实时检测",
-      "published": "2026-12-21T06:44:05Z",
-      "company": "小米",
-      "companies": [
-        "小米"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/045/035.htm",
-      "summary": "IT之家 12 月 21 日消息，小米 REDMI 红米手机官方微博今日宣布，REDMI Note 18 全系出厂搭载小米澎湃 OS 4 系统，支持负载精算、预测性能需求和环境优化，号称第一方应用运行更高效。 IT之家注意到，该机还首搭跌倒风险预警，支持步态实时检测，提早预警跌倒风险。REDMI 红米手机官方微博介绍称，三大步态健康 AI 模型可识别潜在跌倒风险；感知常见五大步态支持精准检测步行步速。 另外，REDMI Note 18 还全系搭载 AI 防诈功能，支持 AI 防剧本哄骗、AI 防换脸欺诈、NFC 防银行卡盗刷、AI 防电话诈骗、AI 防钓鱼短信和 AI 防恶意 App。 小米 REDMI Note 18 系列手机已定档 12 月 22 日发布，将提供“三杯”不同配置，并首次提供 Pro Max …",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-21T08:49:19Z",
       "kind": "rss",
       "report_type": "report"
     }
