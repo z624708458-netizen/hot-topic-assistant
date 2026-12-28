@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-27T23:47:42Z",
-  "last_success_at": "2026-12-27T23:47:42Z",
+  "updated_at": "2026-12-28T06:16:23Z",
+  "last_success_at": "2026-12-28T06:16:23Z",
   "retention_days": 7,
   "sources": [
     {
@@ -16,10 +16,10 @@
       "publisher_id": "ithome",
       "status": "ok",
       "feed_items": 60,
-      "accepted": 8,
-      "skipped": 52,
-      "last_success_at": "2026-12-27T23:47:42Z",
-      "last_attempt_at": "2026-12-27T23:47:42Z"
+      "accepted": 10,
+      "skipped": 50,
+      "last_success_at": "2026-12-28T06:16:23Z",
+      "last_attempt_at": "2026-12-28T06:16:23Z"
     },
     {
       "id": "ifanr",
@@ -33,10 +33,10 @@
       "publisher_id": "ifanr",
       "status": "ok",
       "feed_items": 20,
-      "accepted": 3,
-      "skipped": 17,
-      "last_success_at": "2026-12-27T23:47:42Z",
-      "last_attempt_at": "2026-12-27T23:47:42Z"
+      "accepted": 1,
+      "skipped": 19,
+      "last_success_at": "2026-12-28T06:16:23Z",
+      "last_attempt_at": "2026-12-28T06:16:23Z"
     },
     {
       "id": "apple",
@@ -53,8 +53,8 @@
       "feed_items": 20,
       "accepted": 0,
       "skipped": 20,
-      "last_success_at": "2026-12-27T23:47:42Z",
-      "last_attempt_at": "2026-12-27T23:47:42Z"
+      "last_success_at": "2026-12-28T06:16:23Z",
+      "last_attempt_at": "2026-12-28T06:16:23Z"
     },
     {
       "id": "openai",
@@ -69,10 +69,10 @@
       "publisher_id": "openai",
       "status": "ok",
       "feed_items": 1492,
-      "accepted": 10,
-      "skipped": 1482,
-      "last_success_at": "2026-12-27T23:47:42Z",
-      "last_attempt_at": "2026-12-27T23:47:42Z"
+      "accepted": 6,
+      "skipped": 1486,
+      "last_success_at": "2026-12-28T06:16:23Z",
+      "last_attempt_at": "2026-12-28T06:16:23Z"
     },
     {
       "id": "geekpark",
@@ -88,7 +88,7 @@
       "error": "HTTP Error 403: Forbidden",
       "accepted": 0,
       "last_success_at": "2026-12-14T06:24:05Z",
-      "last_attempt_at": "2026-12-27T23:47:42Z"
+      "last_attempt_at": "2026-12-28T06:16:23Z"
     }
   ],
   "disabled_sources": [
@@ -170,6 +170,228 @@
     }
   ],
   "news": [
+    {
+      "id": "rss-7cdfa1ed69d81a6870c9",
+      "title": "“把才华埋葬在昨天”的 DeepSeek 研究员刘胜与再发声：AI 明年底强大到难以想象，我还不能“大睡”，今年来了很多华为卡",
+      "published": "2026-12-28T05:05:12Z",
+      "company": "华为",
+      "companies": [
+        "华为"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/048/403.htm",
+      "summary": "IT之家 12 月 28 日消息，DeepSeek 算子方面的研究员刘胜与在 9 月 14 日发文 《我不得不把才华埋葬在昨天》，引发网络热议，微信公众号获得 10 万 + 的阅读量，冲上了知乎热榜第一，并在 X 上也引发了不小的讨论。 时隔三个多月，刘胜与 12 月 27 日晚再度发布长文，总结了自己的 2026 年，表示“2026 年的夏天是我工作以来最好的夏天”。 刘胜与在文中感叹道： 在上半年，我的算子编写水平已经几近顶峰，在负责公司内英伟达平台上的 Core Attention 算子的同时，我编写的华为平台上的 Attention 算子更是把（张量单元的）利用率打到了一个无法想象的高度（98%+）。当时的我觉得自己无比强大，没有什么算子是我写不出来的，仿佛处在一座木屋之中，窗外是广袤的原野，结满了金黄…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-28T06:16:23Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-ba3880095f1ae44861d9",
+      "title": "麻雀虽小五脏俱全：消息称联想 moto razr X 手机折叠态也支持微信平板登录",
+      "published": "2026-12-28T04:17:47Z",
+      "company": "腾讯",
+      "companies": [
+        "腾讯"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/048/399.htm",
+      "summary": "IT之家 12 月 28 日消息，摩托罗拉首款阔折叠手机 —— moto razr X 已官宣将于 1 月 7 日开售。官方放出的预告称，这款新机将拥有“能一手把握的‘阔’”。 据博主 @肥威 分享，联想 moto razr X 手机“麻雀虽小五脏俱全”，新机折叠态同样支持微信平板登录。 结合此前海外流出的真机与渲染图来看，联想 moto razr X 阔折叠手机外屏边缘或采用微弧玻璃过渡，实体按键也集中排布于机身右侧，配合适中的机身高度，单手拇指触控更加顺手。爆料显示，该机还将搭载高通骁龙 8 Gen5 处理器，电池容量 5,000mAh，支持无线充电。",
+      "summary_status": "source",
+      "fetched_at": "2026-12-28T06:16:23Z",
+      "kind": "rss",
+      "report_type": "unconfirmed"
+    },
+    {
+      "id": "rss-9648d1143efc829958c5",
+      "title": "某厂母系骁龙 8E6 大屏旗舰曝光：双 2 亿影像、暂定 2027Q2，预计为小米 18 Max",
+      "published": "2026-12-28T04:17:25Z",
+      "company": "小米",
+      "companies": [
+        "小米"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/048/398.htm",
+      "summary": "IT之家 12 月 28 日消息，博主 @数码闲聊站 今天在微博发文称，某厂母系骁龙 8E6 大屏旗舰，目前工程机影像参数为双 2 亿，200Mp 1/1.28 英寸超大底主摄、200Mp 1/1.56 英寸大底潜望镜。 IT之家注意到，博主称这台手机的近距离长焦微距还处于待定状态，排期暂定 2027 年第二季度。 后续有用户在评论区询问：“电池呢，应该可以堆到 9000➕吧”，博主回复称：“目前工程机还是 8，看看量产会不会加一加吧”；另一名用户询问道：“前置升级了吗”，博主回复道：“这个没看，但肯定保底 32Mp，有希望 50Mp。” 结合博主文中暗示及评论区网友猜测，预计该机为小米 18 Max。",
+      "summary_status": "source",
+      "fetched_at": "2026-12-28T06:16:23Z",
+      "kind": "rss",
+      "report_type": "unconfirmed"
+    },
+    {
+      "id": "rss-3d82b92f43cebb255268",
+      "title": "89 元：小米推出米家电动清洁刷，配备 6 款磁吸可替换刷头",
+      "published": "2026-12-28T04:00:06Z",
+      "company": "小米",
+      "companies": [
+        "小米"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/048/378.htm",
+      "summary": "IT之家 12 月 28 日消息，小米米家电动清洁刷近日推出，新品现已在有品平台上架，定价 89 元，1 月 4 日开启众筹。（商品页：米家电动清洁刷-小米有品） IT之家了解到，这款产品配备 6 款磁吸可替换刷头，可以刷厨房、咖啡机、鱼缸、鞋子、汽车局部等。机身支持智能压感，可实时感知刷头受压变化，下压自动增力，辅助清洁顽固污渍；轻压恢复低速，刷头稳定旋转。 同时，该产品配备强磁高速电机，瞬时扭矩可达 0.8 牛 · 米，提升刷洗效率。机身支持 IPX7 防水，充电口配备硅胶密封塞。机身配备 2000mAh 电池，续航可达 180 分钟，采用 Type-C 接口充电。 此外，该产品还带有隐藏式挂钩，方便用户收纳，包装内随附便携收纳袋等物品。",
+      "summary_status": "source",
+      "fetched_at": "2026-12-28T06:16:23Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-95c99fe7f3e77d89b511",
+      "title": "京东京造推出苹果 iPhone Duo 手机 Au99.99 黄金背壳：提供 10-100 克版本，8639-81199 元",
+      "published": "2026-12-28T03:52:13Z",
+      "company": "苹果",
+      "companies": [
+        "苹果"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/048/362.htm",
+      "summary": "IT之家 12 月 28 日消息，京东京造现已为苹果 iPhone Duo 推出 Au99.99 黄金手机背壳，号称“不只是配饰”，更是能握在手里的“硬资产”，提供多种重量可选： 10 克：8639 元 20 克：16739 元 30 克：24769 元 50 克：40699 元 100 克：81199 元 京东京东京造黄金 iPhone Duo 手机壳 8639 元起直达链接 相应手机壳采用凹槽卡扣设计，金片可整套取出。手机壳具体重量取决于金片具体分量，厚度均为 14mm。需要注意的是，该手机壳为背壳，并未覆盖手机正面外屏区域。 IT之家附产品参数：",
+      "summary_status": "source",
+      "fetched_at": "2026-12-28T06:16:23Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-f689f5cbdebe0db92e09",
+      "title": "69 元：小米推出智能插座 4 Pro，1 月 4 日开启众筹",
+      "published": "2026-12-28T03:02:44Z",
+      "company": "小米",
+      "companies": [
+        "小米"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/048/337.htm",
+      "summary": "IT之家 12 月 28 日消息，小米智能插座 4 Pro 近日推出，新品现已在有品平台上架，1 月 4 日开启众筹，售价 69 元。（商品页：https://www.xiaomiyoupin.com/detail?gid=186214&spmref=YouPin_A.share.share_pop_copy.4.81605369） IT之家了解到，这款插座可以让老式家电接入手机 App，一键远程控制开关。该产品正面配备显示屏，可显示设备工作状态、功率、定时 / 倒计时任务时间，相比上代产品操作更加直观。支持 Wi-Fi 6 直连，无需网关即可使用。 同时，该插座支持多设备联动，具备充电保护、取暖保护等功能，可通过米家 App 实时监测设备用电量，插脚增设绝缘保护套，符合新国标，机身外壳采用 V-0 阻燃材料，…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-28T06:16:23Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-793a0435c246fbd80a04",
+      "title": "华为余承东被拍到现身刘德华演唱会：乘坐尊界 S800 到场，和网友打招呼",
+      "published": "2026-12-28T02:34:08Z",
+      "company": "华为",
+      "companies": [
+        "华为"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [
+        "余承东"
+      ],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/048/328.htm",
+      "summary": "IT之家 12 月 28 日消息，根据多位网友晒出的图片和视频，华为常务董事、产品投资评审委员会主任、终端 BG 董事长余承东 12 月 26 日晚现身香港红馆附近，前来观看刘德华的演唱会。 余承东戴着口罩，乘坐尊界 S800 汽车到场，被网友认出后还回头打招呼。 据IT之家此前报道，2023 年 9 月，华为超高端品牌 ULTIMATE DESIGN 非凡大师发布，号称“极致美学、极致工艺、极致创新的集大成者”。刘德华当时就宣布担任华为 Mate 非凡大师品牌大使，并在发布会现场发表演讲《不是天生非凡，而是敢于非凡》。 去年 12 月，华为终端公布了非凡大师品牌主题曲 ——《非凡》，由刘德华演唱、蔡晓恩作曲、唐恬作词、郑楠制作。这首主题曲也于今年 1 月，随 HarmonyOS 6.0.0.130 版本升级，…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-28T06:16:23Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-1291052b67d708581375",
+      "title": "天上掉下近万美元苹果手机：美国男子接连收到未订购的 iPhone 18 Pro，已攒够 8 台却退不掉",
+      "published": "2026-12-28T02:30:05Z",
+      "company": "苹果",
+      "companies": [
+        "苹果"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/048/326.htm",
+      "summary": "IT之家 12 月 28 日消息，据 PhoneArena 报道，一名美国 AT&T 用户 ecnalubman 近日在 Reddit 发帖称，自己几乎每隔一天就会收到一台全新的 iPhone 18 Pro，目前家中已经累计收到 8 台 256GB 版本手机，按照每台 1,199.99 美元（IT之家注：现汇率约合 8,023 元人民币）的零售价格计算，这批手机总价值达到 9,599.92 美元（现汇率约合 64,182 元人民币）。 涉事用户表示，自己并没有主动订购这些额外手机，但 AT&T 仍不断向其住址寄送 iPhone 18 Pro，自己已经多次致电运营商客服，但处理过程并不顺利，包括被转接至不同客服部门、反复解释事件经过、通话意外中断，以及等待始终没有兑现的回电。 针对网友“为何不拒收后续寄来的手机”…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-28T06:16:23Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-cae8ddff773e19b0d331",
+      "title": "仍在铺路：开发者放出微软 Surface Duo 2 刷苹果 iOS 27 脚本",
+      "published": "2026-12-28T01:28:09Z",
+      "company": "苹果",
+      "companies": [
+        "苹果"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/048/303.htm",
+      "summary": "IT之家 12 月 28 日消息，博主 @none25smu 现已放出了微软 Surface Duo 2 刷苹果 iOS 27.1 完整脚本。该项目已针对 Surface Duo 双屏进行适配，目前能够在两块屏幕上正常显示内容、响应触控操作。 在硬件适配方面，该项目已经实现基础图形渲染，通过 Turnip 驱动调用 Surface Duo 2 搭载的高通骁龙 888 芯片中的 Adreno 660 GPU，并借助 Metal 提供图形支持。不过目前部分图形特效仍存在渲染错误情况，整体运行速度也比较缓慢。 none25smu 表示，目前电池、Wi-Fi 和蓝牙相关驱动已经能够启动，但尚未完成适配，因此暂时无法连接 Wi-Fi 和蓝牙设备。而扬声器、蜂窝网络及摄像头驱动尚未解决。此外，iOS 目前默认将设备识别为处…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-28T06:16:23Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-5e264b027d8963e0ac45",
+      "title": "福布斯预测苹果将于 2027 年 3 月 1 日发布 iPhone 18/18e 手机，3 月 12 日开启首销",
+      "published": "2026-12-28T00:57:59Z",
+      "company": "苹果",
+      "companies": [
+        "苹果"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/048/294.htm",
+      "summary": "IT之家 12 月 28 日消息，福布斯发文，认为苹果预计于 2027 年 3 月 1 日（星期一）正式发布 iPhone 18、iPhone 18e 两款机型，其中 iPhone 18/18e 将于 2027 年 3 月 12 日（星期五）开启首销。 福布斯表示，今年 12 月初市场上开始流传“iPhone 18 可能无法按计划于 2027 年 3 月上市”的消息，有爆料称，该机原定于 2026 年 10 月或 11 月启动生产，但这一时间节点并未如期实现，因此大规模量产可能推迟至 2027 年 1 月第一周。 考虑到量产时间推迟，外界一度担心 iPhone 18 的上市计划也会受到影响。不过，苹果供应链在年底假期期间通常会安排例行停工，因此此次生产进度变化对最终上市时间的影响或许没有想象中那么大。 福布斯同…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-28T06:16:23Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
     {
       "id": "rss-b511506e75249b7b73fe",
       "title": "再攻数论核心难题：OpenAI 宣称证明强 BSD 猜想，距发布弱形式证明仅隔 6 天",
@@ -662,7 +884,7 @@
       "url": "https://www.ifanr.com/1704626",
       "summary": "一个操作系统的生长，千千万万人的接力 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-27T23:47:42Z",
+      "fetched_at": "2026-12-28T06:16:23Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -4002,7 +4224,7 @@
       "url": "https://openai.com/index/animating-worlds",
       "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
       "summary_status": "source",
-      "fetched_at": "2026-12-27T23:47:42Z",
+      "fetched_at": "2026-12-28T06:16:23Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -4024,7 +4246,7 @@
       "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
       "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
       "summary_status": "source",
-      "fetched_at": "2026-12-27T23:47:42Z",
+      "fetched_at": "2026-12-28T06:16:23Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -4046,7 +4268,7 @@
       "url": "https://openai.com/index/chatgpt-financial-services-updates",
       "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
       "summary_status": "source",
-      "fetched_at": "2026-12-27T23:47:42Z",
+      "fetched_at": "2026-12-28T06:16:23Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -4288,7 +4510,7 @@
       "url": "https://openai.com/index/openai-safety-cases-update",
       "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
       "summary_status": "source",
-      "fetched_at": "2026-12-27T23:47:42Z",
+      "fetched_at": "2026-12-28T06:16:23Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -4824,7 +5046,7 @@
       "url": "https://openai.com/index/opening-an-openai-office-in-canada",
       "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
       "summary_status": "source",
-      "fetched_at": "2026-12-27T23:47:42Z",
+      "fetched_at": "2026-12-28T06:16:23Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -5269,7 +5491,7 @@
       "url": "https://openai.com/index/voyager",
       "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
       "summary_status": "source",
-      "fetched_at": "2026-12-27T23:47:42Z",
+      "fetched_at": "2026-12-28T06:16:23Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -5513,254 +5735,6 @@
       "summary": "IT之家 12 月 21 日消息，小米 REDMI 红米手机官方微博今日宣布，REDMI Note 18 全系出厂搭载小米澎湃 OS 4 系统，支持负载精算、预测性能需求和环境优化，号称第一方应用运行更高效。 IT之家注意到，该机还首搭跌倒风险预警，支持步态实时检测，提早预警跌倒风险。REDMI 红米手机官方微博介绍称，三大步态健康 AI 模型可识别潜在跌倒风险；感知常见五大步态支持精准检测步行步速。 另外，REDMI Note 18 还全系搭载 AI 防诈功能，支持 AI 防剧本哄骗、AI 防换脸欺诈、NFC 防银行卡盗刷、AI 防电话诈骗、AI 防钓鱼短信和 AI 防恶意 App。 小米 REDMI Note 18 系列手机已定档 12 月 22 日发布，将提供“三杯”不同配置，并首次提供 Pro Max …",
       "summary_status": "excerpt",
       "fetched_at": "2026-12-21T08:49:19Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-8f5636bf30b0887faea0",
-      "title": "小米 REDMI K90 刷入 iOS 26 系统最新进展公开：隔空投送、录屏已正常，《原神》可启动",
-      "published": "2026-12-21T06:13:31Z",
-      "company": "小米",
-      "companies": [
-        "小米",
-        "苹果"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/045/001.htm",
-      "summary": "IT之家 12 月 21 日消息，B站 UP 主“iiiiol”在 19 日最新分享了小米 REDMI K90 刷入 iOS 26 系统的进展。 从 UP 的分享来看，REDMI K90 刷入 iOS 26 系统后，已完善了多项功能，隔空投送、录屏均已正常。值得一提的是，移动端的大型游戏《原神》已经可以正常启动，目前默认高画质，可设置 120 帧，最多可跑 30 帧。 虽然在《原神》上暂时不能发挥该机全部性能实力，但随着后续继续优化，有望在不久的将来实现更高帧率。参考此前 UP 进度分享，K90 已支持在 iOS 26 系统下 120 帧玩《王者荣耀》手游，而这是 iPhone Air 从“出生”至今都未获得的体验。 IT之家注意到，在评论区中，UP 还回复了更多问题。例如关于能否连接 Apple Watch，…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-21T08:49:19Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-446ffdd3202a17c57ae8",
-      "title": "GPT-Ada helps physicists make progress on decades-old problems",
-      "published": "2026-12-21T06:00:00Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "OpenAI 官方新闻",
-      "source_id": "openai",
-      "publisher_id": "openai",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "official_source",
-      "source_type": "official_rss",
-      "url": "https://openai.com/index/gpt-ada-physics",
-      "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
-      "summary_status": "source",
-      "fetched_at": "2026-12-27T23:47:42Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-7686e777aa8296aa1571",
-      "title": "The next generation of game development",
-      "published": "2026-12-21T05:44:00Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "OpenAI 官方新闻",
-      "source_id": "openai",
-      "publisher_id": "openai",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "official_source",
-      "source_type": "official_rss",
-      "url": "https://openai.com/index/next-generation-game-development",
-      "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
-      "summary_status": "source",
-      "fetched_at": "2026-12-27T23:47:42Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-970d9179d35f451d8482",
-      "title": "告别“大黑边”：小米米家 App 苹果 iOS 端推 11.11.201 版本升级，适配 iPhone Duo 及液态玻璃",
-      "published": "2026-12-21T05:19:58Z",
-      "company": "小米",
-      "companies": [
-        "小米",
-        "苹果"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/044/994.htm",
-      "summary": "IT之家 12 月 21 日消息，小米旗下米家 App iOS 版今日发布了最新的 11.11.201 更新，官方更新日志为“修复了一些已知问题”。 IT之家实测，最新版米家全面适配了 iPhone Duo，内外屏不再有黑边；外屏的五个功能标签移至屏幕右侧，采用纵向排列，同时引入了液态玻璃设计。",
-      "summary_status": "source",
-      "fetched_at": "2026-12-21T08:49:19Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-7ef7ef11db5f6bc24f03",
-      "title": "小米汽车冬季大挑战收官，“全家桶”极寒穿越续航挑战一镜到底视频发布",
-      "published": "2026-12-21T03:12:10Z",
-      "company": "小米",
-      "companies": [
-        "小米"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/044/929.htm",
-      "summary": "IT之家 12 月 21 日消息，小米汽车官方今日宣布，冬季大挑战三大低温场景正式收官。 -5℃ 至 5℃，山海关-哈尔滨，低温高速长途 -15℃ 至-8℃，哈尔滨三环，低温城区纯电续航 -35℃ 至-22℃，漠河-根河，极寒工况穿越 IT之家注意到，小米汽车官方还放出了小米汽车“全家桶”极寒穿越续航挑战一镜到底视频。据介绍，2026 年 12 月 10 日，从中国最北城市漠河出发，一路驶向“中国冷极”根河，全程约 350km，沿途气温-35℃ 至-22℃。四款车型全部换装雪地胎。 相关阅读： 《小米公布四款车型冬季续航实测数据：全系车型通关，三款里程“破千”》",
-      "summary_status": "source",
-      "fetched_at": "2026-12-21T08:49:19Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-359a0ce6662c51f6a875",
-      "title": "耗时 5 年开发的赛车游戏被人用 ChatGPT 花 20 分钟仿制，一独立开发者宣布退出游戏行业",
-      "published": "2026-12-21T03:02:37Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/044/927.htm",
-      "summary": "IT之家 12 月 21 日消息，一名独立游戏开发者表示，自己花费 5 年多时间打造的赛车游戏，被人利用 ChatGPT 仅用约 20 分钟就仿制了出来，甚至还被免费公开发布。这让他萌生了彻底告别游戏开发的念头。 网名为 Rozz Games 的开发者独自打造了复古街机风格赛车游戏《SPGP Super Polygon Grand Prix》。该作自 2024 年 8 月起在 Steam 平台开启抢先体验，拥有 48 条赛道、20 辆赛车，玩家评价为“特别好评”。 然而，当地时间 12 月 18 日，就在推送最新游戏更新的第二天，他在 X 平台宣布了自己的退圈计划：“好吧，我的计划是 2027 年 1 月底发布 1.0 正式版，随后在 2 月退出游戏行业（仍会持续提供后续支持）。” 促使他作出这一决定的，是一款…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-21T08:49:19Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-4e001cf478f541c909d5",
-      "title": "马斯克解释 Grok Bot 如何利用用户数据：重在收集失败案例",
-      "published": "2026-12-21T00:21:55Z",
-      "company": "人物热点",
-      "companies": [
-        "人物热点"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [
-        "马斯克"
-      ],
-      "associated_companies": [
-        "特斯拉"
-      ],
-      "company_match_basis": "person_affiliation",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/044/865.htm",
-      "summary": "IT之家 12 月 21 日消息，当地时间 12 月 20 日，埃隆 · 马斯克（Elon Musk）在社交平台 X 上发文，进一步解释了 AI 智能体 Grok Bot 利用用户数据进行训练的目的。他表示，开发团队最需要的是 Grok Bot 犯错或未能完成任务的案例，以便找出问题并加以修复。 IT之家注意到，马斯克将这一过程与特斯拉的 FSD 系统作了类比。他写道：“我们不需要再收集 100 万个 AI 或超级智能（SI）能够全部处理正确的简单案例。” 在他看来，要让 Grok Bot 变得更好，关键在于弄清楚它在哪些情况下会出错，以及为什么没能完成用户交代的任务。 特斯拉此前披露，其 FSD 系统会利用庞大车队积累的真实道路行驶数据，筛选出罕见且复杂的驾驶场景进行针对性训练，例如超车时旁边车辆突然打开车门…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-21T01:13:55Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-ea41ebfce0f40b5d6d43",
-      "title": "nxnative 让 Switch 游戏在苹果 Mac 上原生运行，已有 68 款 Switch 2 游戏完成测试",
-      "published": "2026-12-21T00:05:11Z",
-      "company": "苹果",
-      "companies": [
-        "苹果"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/044/863.htm",
-      "summary": "IT之家 12 月 21 日消息，今年 10 月，一款名为 nxnative 的开源项目问世，可以让任天堂 Switch 游戏在苹果自研芯片上原生运行，无需模拟 Switch 的 CPU。 IT之家注意到，据社区维护的兼容性追踪网站显示，该项目目前已测试 684 款游戏，涵盖两代任天堂 Switch 主机。其 GitHub 代码仓库列出了 68 款已在 Mac 上进行测试的 Switch 2 游戏。 其中就包括《马力欧卡丁车世界》。在一台搭载 M6 芯片、配备 16GB 内存的 Mac 上，该游戏在蘑菇杯首场比赛中的帧率达到了 60fps。 较早推出的苹果芯片似乎也能应付部分任天堂新作。在多轮每次持续 5 分钟的测试中，《咚奇刚蕉力全开》在 M4 Pro 芯片上能够以 60fps 运行，仅在画面较为复杂的场景中…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-21T01:13:55Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-425e319d4ba55158c523",
-      "title": "烧几万美元 Token 就能写出华为鸿蒙系统？李楠放话后“认错”，改口费用需要大约 221 万美元",
-      "published": "2026-12-21T00:03:04Z",
-      "company": "华为",
-      "companies": [
-        "华为"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/044/861.htm",
-      "summary": "IT之家 12 月 21 日消息，本月 18 日，Angry Miao 创始人、前魅族科技 CMO 李楠在微博放话，称现今自己烧个几万美金的 Token 就能写出鸿蒙系统。他认为：“模型，已经吞噬了软件。鸿蒙的研发投入，其实就是前几年技术人员的福利吧。鸿蒙的价值还是在华为的手机还能卖。” 李楠还指出，写个 OS 不难，但是软件工程和生态建设存在巨大挑战。他以阿里云 OS 为例，认为当年该系统的研发投入并不小，但在生态建设上的投入相对不足。 IT之家注意到，12 月 20 日凌晨，李楠“认错”并改口：“我说几万美金可以重写鸿蒙这事情，我错了…… 这数字其实破绽很大，是我纯拍脑袋蒙的。”他称，自己让 Gemini 根据开源鸿蒙的代码量算了一下重写系统的费用，得到的答案大概是 221 万美元（IT之家注：现汇率约合 …",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-21T01:13:55Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-8d12fe1fc95325c9ac77",
-      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-      "published": "2026-12-21T00:00:00Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "OpenAI 官方新闻",
-      "source_id": "openai",
-      "publisher_id": "openai",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "official_source",
-      "source_type": "official_rss",
-      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-      "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
-      "summary_status": "source",
-      "fetched_at": "2026-12-27T23:47:42Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-7bcfd617ed679f324479",
-      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-      "published": "2026-12-21T00:00:00Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "OpenAI 官方新闻",
-      "source_id": "openai",
-      "publisher_id": "openai",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "official_source",
-      "source_type": "official_rss",
-      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
-      "summary_status": "source",
-      "fetched_at": "2026-12-27T23:47:42Z",
       "kind": "rss",
       "report_type": "report"
     }
