@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-28T16:45:13Z",
-  "last_success_at": "2026-12-28T16:45:13Z",
+  "updated_at": "2026-12-29T01:49:12Z",
+  "last_success_at": "2026-12-29T01:49:12Z",
   "retention_days": 7,
   "sources": [
     {
@@ -16,10 +16,10 @@
       "publisher_id": "ithome",
       "status": "ok",
       "feed_items": 60,
-      "accepted": 8,
-      "skipped": 52,
-      "last_success_at": "2026-12-28T16:45:13Z",
-      "last_attempt_at": "2026-12-28T16:45:13Z"
+      "accepted": 14,
+      "skipped": 46,
+      "last_success_at": "2026-12-29T01:49:12Z",
+      "last_attempt_at": "2026-12-29T01:49:12Z"
     },
     {
       "id": "ifanr",
@@ -35,8 +35,8 @@
       "feed_items": 20,
       "accepted": 2,
       "skipped": 18,
-      "last_success_at": "2026-12-28T16:45:13Z",
-      "last_attempt_at": "2026-12-28T16:45:13Z"
+      "last_success_at": "2026-12-29T01:49:12Z",
+      "last_attempt_at": "2026-12-29T01:49:12Z"
     },
     {
       "id": "apple",
@@ -53,8 +53,8 @@
       "feed_items": 20,
       "accepted": 0,
       "skipped": 20,
-      "last_success_at": "2026-12-28T16:45:13Z",
-      "last_attempt_at": "2026-12-28T16:45:13Z"
+      "last_success_at": "2026-12-29T01:49:12Z",
+      "last_attempt_at": "2026-12-29T01:49:12Z"
     },
     {
       "id": "openai",
@@ -69,10 +69,10 @@
       "publisher_id": "openai",
       "status": "ok",
       "feed_items": 1492,
-      "accepted": 5,
-      "skipped": 1487,
-      "last_success_at": "2026-12-28T16:45:13Z",
-      "last_attempt_at": "2026-12-28T16:45:13Z"
+      "accepted": 4,
+      "skipped": 1488,
+      "last_success_at": "2026-12-29T01:49:12Z",
+      "last_attempt_at": "2026-12-29T01:49:12Z"
     },
     {
       "id": "geekpark",
@@ -85,10 +85,10 @@
       "publisher_id": "geekpark",
       "enabled": true,
       "status": "error",
-      "error": "<urlopen error timed out>",
+      "error": "HTTP Error 403: Forbidden",
       "accepted": 0,
       "last_success_at": "2026-12-14T06:24:05Z",
-      "last_attempt_at": "2026-12-28T16:45:13Z"
+      "last_attempt_at": "2026-12-29T01:49:12Z"
     }
   ],
   "disabled_sources": [
@@ -171,6 +171,231 @@
   ],
   "news": [
     {
+      "id": "rss-e102798f578a696edc4d",
+      "title": "华为 nova 17 手机四款配色揭晓：纯色、渐变都有，主打“肆意出彩”",
+      "published": "2026-12-29T01:22:14Z",
+      "company": "华为",
+      "companies": [
+        "华为"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/048/848.htm",
+      "summary": "IT之家 12 月 29 日消息，今天（29 日）上午，华为终端通过官微预热视频公布了 nova 17 手机的四款配色。除了全黑外，新机还有三款渐变配色，组合预计为白 + 浅粉，以及独特纹样加持的上金下蓝和上绿下红。官方的宣传语为“肆意出彩”。 据IT之家了解，新机已定档 2027 年 1 月 5 日 14:30 发布。 此前爆料显示，华为 nova 17 系列有“三杯”：标准版和超能版搭载麒麟 9010S 处理器，而 nova 17 View 阔直板手机疑似会首发麒麟 9015S 处理器。 此外，爆料称 nova 17 View 有望采用三摄 + 长焦方案。 根据 @数码闲聊站 披露的信息，nova 17 超能版和标准版将采用常规比例，并配备“万级（毫安时）大电池”，大内存给了 8GB+512GB；阔直板顶配…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-29T01:49:12Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-b4e829d16422e436a085",
+      "title": "腾讯首款 3D 枪战手游《全民突击》今日停服，已运营 11 年",
+      "published": "2026-12-29T01:11:07Z",
+      "company": "腾讯",
+      "companies": [
+        "腾讯"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/048/843.htm",
+      "summary": "IT之家 12 月 29 日消息，腾讯首款 3D 枪战手游《全民突击》将于今日 11 点正式停服，在此之后用户将无法登陆游戏。 腾讯表示，本次关服是因为业务调整，官方将依据《个人信息保护法》在游戏服务器关闭后对玩家的账号数据及角色资料等信息进行删除。 作为参考，《全民突击》是腾讯于 2015 年推出的全 3D 射击类手机游戏，支持 iOS 与 Android 双平台运行。该作融合 FPS 与 TPS 双重视角，采用定点瞄准射击与掩体躲避机制，并推出自由移动模式实现全地图探索。 IT之家注意到，腾讯对《全民突击》发起了停运补偿活动。2026 年 10 月 29 日 11 点前购买过《全民突击》产品并且账户里有付费钻石留存的用户，可在补偿活动进行期间进入补偿页面根据自己的账号余额，领取《英雄联盟手游》、《和平精英》…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-29T01:49:12Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-4da588899963ad1447a4",
+      "title": "苹果 iOS 27 隐藏桌面编辑功能曝光：浮动工具栏、轻点多选等",
+      "published": "2026-12-29T00:27:23Z",
+      "company": "苹果",
+      "companies": [
+        "苹果"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/048/833.htm",
+      "summary": "IT之家 12 月 29 日消息，消息源 @itspdfu 今天（12 月 29 日）在 X 平台发布推文，分享了一段演示视频，并透露在 iOS 27 早期测试版中，苹果针对主屏幕编辑功能试验过多项相关改动，但最终都没有发布。 IT之家附上相关演示如下： 消息源称苹果公司在 iOS 27 首个开发者预览版 Beta 中尝试测试，开发者可以通过 PrototypeTools 在 SBHIconEditingSettings 中找到。 本次改动中最值得关注的是浮动工具栏，用户可以把它拖到屏幕上的任意位置，让其不遮挡操作，它也可以折叠到屏幕侧边。工具栏提供创建文件夹、创建页面的选项，还有一个撤销按钮，可以撤回编辑操作。 在浮动工具栏中提供“重排”（Reflow）开关。现行系统在用户移动图标后，其他图标会自动移动补位。…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-29T01:49:12Z",
+      "kind": "rss",
+      "report_type": "unconfirmed"
+    },
+    {
+      "id": "rss-0a0701f181a0da003dcc",
+      "title": "华为何刚预热 FreeClip 2 耳夹耳机匠心系列：充电盒变身“玲珑宝匣”，用上细木镶嵌手艺",
+      "published": "2026-12-29T00:17:02Z",
+      "company": "华为",
+      "companies": [
+        "华为"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/048/831.htm",
+      "summary": "IT之家 12 月 29 日消息，今天（29 日）上午，华为董事、终端 BG CEO@华为何刚 在微博发文，预热华为 FreeClip 2 耳夹耳机“匠心系列”。何刚直言，自己看到的实物“确实很精致，越看越喜欢”。 何刚透露，华为此次尝试把细木镶嵌的手艺放进一只小小的充电盒里，还有一个很特别的名字 —— 玲珑宝匣。5 种木材，裁成 130 多枚木嵌片，10 层精密嵌套，一点点嵌合、敲平。盒盖上的“飞鸟缠枝”，盒底的“并蒂花开”，藏着很美好的祝福；金缃、瑞红两款配色，也带着新年的喜气。 今年 11 月，华为终端 BG 音频产品领域总经理杨光伟宣布，FreeClip 系列耳夹耳机 2024 年开售至今，发货量突破 1000 万台。在今年 6 月的华为 nova 16 系列及全场景新品发布会上，何刚宣布，华为 Fre…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-29T01:49:12Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-dea7e881829aad50b8e6",
+      "title": "戴耳机也能把 iPhone 存储空间塞满？苹果 AirPods Pro 3 被曝固件更新 Bug",
+      "published": "2026-12-29T00:09:21Z",
+      "company": "苹果",
+      "companies": [
+        "苹果"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/048/830.htm",
+      "summary": "IT之家 12 月 29 日消息，据科技媒体 Macrumors 昨天报道，苹果 AirPods Pro 3 耳机的固件存在一个 Bug，可能导致 iPhone 大量存储空间被占用。 据报道，当 AirPods Pro 3 连接到 iPhone 时，手机会检查耳机是否有可用固件更新。这时苹果的固件检查机制会告知手机有新固件可用，于是 iPhone 开始下载。但解压后系统才发现其中的固件（IT之家注：9B47）已在耳机中安装，因此 AirPods 会拒绝安装。等到 iPhone 下次检查更新时，整个过程又会重演。 新的固件副本就这样一遍遍被解压、拒绝安装，每份副本的大小为 18MB。这些文件的累积速度超过了 iOS 系统清理速度，导致部分设备的大量存储空间被占用。 开发者 StevenChang 表示，AirPo…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-29T01:49:12Z",
+      "kind": "rss",
+      "report_type": "unconfirmed"
+    },
+    {
+      "id": "rss-38fa6499a2646fd17b91",
+      "title": "马斯克放话：3~4 年后，星舰一天的运力将超过其他火箭全年总量",
+      "published": "2026-12-29T00:06:44Z",
+      "company": "人物热点",
+      "companies": [
+        "人物热点"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [
+        "马斯克"
+      ],
+      "associated_companies": [
+        "特斯拉"
+      ],
+      "company_match_basis": "person_affiliation",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/048/829.htm",
+      "summary": "IT之家 12 月 29 日消息，全球首富埃隆 · 马斯克（Elon Musk）今天（12 月 29 日）在 X 平台发布推文，称在未来 3~4 年将会出现新节点，星舰（StarShip）一天送入轨道的有效载荷，将超过全球其他火箭一年的总和。 IT之家附上相关截图如下： 网友 @Jeb2Jeb22 于昨日（12 月 28 日）在 X 平台发布推文，分享了一段视频，回顾了过去 70 年的太空竞赛，指出在 2026 年，SpaceX 发射的载荷占全球入轨载荷质量的 85.2%。 马斯克随后转发该推文，并表示 3~4 年后，星舰一天内送入轨道的有效载荷，将超过地球其他所有发射一年送入轨道的有效载荷总和。 星舰是 SpaceX 研发的完全可重复使用重型运载火箭系统，设计目标是大幅降低单位发射成本，并显著提高运力和发射频…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-29T01:49:12Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-ae91842cb757ffd95cc4",
+      "title": "投资者认为，OpenAI 必须大幅提高营收才能支撑超万亿美元潜在估值",
+      "published": "2026-12-28T23:39:56Z",
+      "company": "OpenAI",
+      "companies": [
+        "OpenAI"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/048/825.htm",
+      "summary": "IT之家 12 月 29 日消息，当地时间 28 日，据英国《金融时报》报道，在 OpenAI 投资者看来，公司若想明年以超过 1 万亿美元（IT之家注：现汇率约合 6.69 万亿元人民币）的估值成功上市，就必须削减成本，同时证明自己有能力靠庞大的用户群赚钱。 今年，OpenAI 不仅在业务表现上落后于劲敌 Anthropic，上市也让对手抢了先。增长乏力本就令投资者忧心，Anthropic 率先上市又让人对 OpenAI 能否顺利完成 IPO 多了一层顾虑。 2027 年初将是 OpenAI 的关键时期，公司必须证明自己能够超越对手、大幅压缩开支并提高回报。 据知情人士透露，今年夏季年化营收达到 500 亿美元（现汇率约合 3,342.85 亿元人民币）后，OpenAI 的营收增速开始放缓，第四季度的表现也未…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-29T01:49:12Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-d943d255eea57474c6b4",
+      "title": "摩托罗拉预热 Razr Flex 27 折叠屏手机：用巨型苹果调侃 iPhone Duo",
+      "published": "2026-12-28T23:30:40Z",
+      "company": "苹果",
+      "companies": [
+        "苹果"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/048/823.htm",
+      "summary": "IT之家 12 月 29 日消息，摩托罗拉日本 X 账号昨日发布了一组预热海报，为即将推出的 Razr Flex 27 折叠屏手机造势。 摩托罗拉在第一张海报中展示了一颗巨型红苹果，并配文“是不是太大了？”，然后又以相同的构图亮出 Razr Flex 27 新机，突出其小巧的机身设计。 虽然摩托罗拉并没有在海报中说什么，但外媒 Android Authority 认为，此处的“苹果”显然是在调侃苹果的折叠屏手机 iPhone Duo。 但摩托罗拉特意在海报下方的小字注明，图一使用的苹果品种为“世界一”（IT之家注：以个头硕大著称），三围尺寸为 120×126×125.0 mm。且 Razr Flex 27 的折叠尺寸为 110.8 × 76.25 × 12.59 mm，对比之下，iPhone Duo 的折叠尺寸…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-29T01:49:12Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-0337561e7d363fa16bd1",
+      "title": "OpenAI 为 Codex Cloud 新增 iPhone 应用实时预览：无需电脑，手机上边聊边做 App 并试玩",
+      "published": "2026-12-28T23:07:48Z",
+      "company": "OpenAI",
+      "companies": [
+        "OpenAI",
+        "苹果"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/048/818.htm",
+      "summary": "IT之家 12 月 29 日消息，OpenAI 开发者团队今日在 X 平台宣布，旗下 AI 编程工具 Codex Cloud 新增 iPhone 和 iPad 应用程序实时预览功能，用户可直接在 iPhone 上通过自然语言开发自己的 iOS 应用，无需配置 Xcode，现已向 ChatGPT Plus、Pro 和 Business 订阅用户开放。 据IT之家了解，OpenAI 于今年 5 月将 Codex 引入 iPhone 版 ChatGPT，当时用户可以用手机操控 Mac 上的 Codex 任务。而在 Codex Cloud 中，运行任务所需的环境由 OpenAI 提供。iOS 应用实时预览窗口可以直接显示在聊天界面旁边，当 AI 完成修改时，您可以立刻上手体验。 在官方演示视频中，用户在 Codex 输…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-29T01:49:12Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-b0e2e06a561d7234d138",
+      "title": "ChatGPT 或将进一步整合 Spotify，有望在对话中支持完整歌曲播放",
+      "published": "2026-12-28T22:48:38Z",
+      "company": "OpenAI",
+      "companies": [
+        "OpenAI"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/048/815.htm",
+      "summary": "IT之家 12 月 29 日消息，ChatGPT 的 Spotify 插件已允许用户直接浏览音乐合集、创建播放列表、控制音乐播放，如今两家公司似乎准备将插件升级，让用户能直接在 AI 助手聊天框内收听完整歌曲。 独立应用研究员 @nima_owji 近日发布的一张截图显示，ChatGPT 正在开发内置 Spotify 音乐播放器，可直接在聊天对话框内使用。该播放器配备播放控制按钮、进度条、收藏图标等。 IT之家注意到，用户还可将自己的 Spotify 账号与 ChatGPT 关联，有望简化用户通过 ChatGPT 发现新音乐的流程，让用户不用在两个 App 之间切换。作为对比，目前如果希望收听完整歌曲，就得在 ChatGPT 和 Spotify 之间来回切换。",
+      "summary_status": "source",
+      "fetched_at": "2026-12-29T01:49:12Z",
+      "kind": "rss",
+      "report_type": "unconfirmed"
+    },
+    {
       "id": "rss-3ba14dc14e4d8ba90b12",
       "title": "腾讯混元发布物理世界智能体 Hypa，让通用 AI 智能体也能操控机器人",
       "published": "2026-12-28T14:47:01Z",
@@ -188,7 +413,7 @@
       "url": "https://www.ithome.com/1/048/787.htm",
       "summary": "IT之家 12 月 28 日消息，腾讯混元今日公布了物理世界智能体研究成果 Hypa（Hunyuan Physical Agent），探索将通用 AI 智能体从数字世界拓展至物理世界的方法，并基于 Hy4 基座模型训练出了专门面向机器人操作的 Hy4-Hypa 模型。 腾讯混元团队认为，物理世界并不需要一套与数字世界完全割裂的新智能，而是可以在现有通用数字智能体的基础上继续发展。 编程智能体和计算机操作智能体已经具备机器人所需的推理、任务规划、工具调用及长程执行等核心能力。 任务成功率与 Token 费用的帕累托前沿。横轴为对数刻度的每个任务平均 Token 费用，纵轴为模型在 RoboDojo 和 RoboTwin 2.0 上的平均任务成功率。绿色连线表示帕累托前沿。 基于这一思路，Hypa 直接复用 Cla…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-28T16:45:13Z",
+      "fetched_at": "2026-12-29T01:49:12Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -210,7 +435,7 @@
       "url": "https://www.ithome.com/1/048/782.htm",
       "summary": "IT之家 12 月 28 日消息，据英国《金融时报》当地时间 12 月 28 日报道，多名 OpenAI 投资者表示，如果该公司希望明年以超过 1 万亿美元（IT之家注：现汇率约合 6.69 万亿元人民币）的估值成功上市，就必须削减成本，并证明自己有能力将庞大的用户群转化为收入。 今年，OpenAI 被主要竞争对手 Anthropic 超越，后者还抢先登陆资本市场。加之自身增长势头放缓，投资者对 OpenAI 能否顺利上市的担忧日益加剧。 据知情人士透露，OpenAI 目前的目标是在 2027 年上半年上市。 该公司于今年 6 月 8 日宣布，已秘密向美国证券交易委员会（SEC）提交 IPO 注册文件草案。 营收增长放缓，投资者质疑估值 据知情人士透露，OpenAI 的年化营收在今年夏季达到 500 亿美元（现…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-28T16:45:13Z",
+      "fetched_at": "2026-12-29T01:49:12Z",
       "kind": "rss",
       "report_type": "unconfirmed"
     },
@@ -232,7 +457,7 @@
       "url": "https://www.ithome.com/1/048/776.htm",
       "summary": "IT之家 12 月 28 日消息，HarmonyOS 开发者今日宣布，为帮助开发者更清晰地理解应用审核指南、规则理念及相关要求，提升应用上架效率，华为应用市场正式面向开发者推出“预约 1v1 专家沟通服务”。 IT之家从官方介绍获悉，若开发者需探讨审核指南 / 规则理念，或希望通过提前研讨规划提升通过率，可申请预约 1v1 专家沟通服务。申请通过后，审核专家将通过华为云会议展开深度交流。 预约场次 2026 年 1 月 6 日-1 月 7 日：1 月 4 日下午 18:00 之前提交申请 2026 年 1 月 20 日-1 月 21 日：1 月 6 日上午 9:00-1 月 18 日下午 18:00 之间提交申请 额度 每个自然年内，每位开发者拥有 3 次预约机会。 步骤 登录 HarmonyOS 开发者后台 …",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-28T16:45:13Z",
+      "fetched_at": "2026-12-29T01:49:12Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -255,7 +480,7 @@
       "url": "https://www.ithome.com/1/048/768.htm",
       "summary": "IT之家 12 月 28 日消息，腾讯手游《王者荣耀》今日发布 12 月 29 日正式服 S46 赛季「八方大吉」版本更新公告。 iOS 系统相关功能方面，《王者荣耀》官方称已适配苹果 iPhone Duo 折叠屏手机，如使用过程有异常表现，请升级设备至 iOS 最新系统。 此外，受 iOS 系统要求，S46 新赛季起游戏将无法支持 iOS14 及以下系统，届时该类系统将无法登录游戏，建议用户升级设备系统，或在新赛季开启后前往手机应用商店下载《云•王者荣耀》进行游玩。 苹果在 2026 年秋季发布会上发布了旗下首款折叠屏手机 iPhone Duo，10 月 23 日正式发售，国行定价 15,999 元起。 iPhone Duo 采用可折叠设计，配备了苹果迄今面积最大的 iPhone 显示屏。展开状态下，它是迄今…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-28T16:45:13Z",
+      "fetched_at": "2026-12-29T01:49:12Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -365,7 +590,7 @@
       "url": "https://www.ifanr.com/1704900",
       "summary": "这聊天框比我还懂我 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-28T16:45:13Z",
+      "fetched_at": "2026-12-29T01:49:12Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1083,7 +1308,7 @@
       "url": "https://www.ifanr.com/1704626",
       "summary": "一个操作系统的生长，千千万万人的接力 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-28T16:45:13Z",
+      "fetched_at": "2026-12-29T01:49:12Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -4423,7 +4648,7 @@
       "url": "https://openai.com/index/animating-worlds",
       "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
       "summary_status": "source",
-      "fetched_at": "2026-12-28T16:45:13Z",
+      "fetched_at": "2026-12-29T01:49:12Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -4445,7 +4670,7 @@
       "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
       "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
       "summary_status": "source",
-      "fetched_at": "2026-12-28T16:45:13Z",
+      "fetched_at": "2026-12-29T01:49:12Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -4467,7 +4692,7 @@
       "url": "https://openai.com/index/chatgpt-financial-services-updates",
       "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
       "summary_status": "source",
-      "fetched_at": "2026-12-28T16:45:13Z",
+      "fetched_at": "2026-12-29T01:49:12Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -4709,7 +4934,7 @@
       "url": "https://openai.com/index/openai-safety-cases-update",
       "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
       "summary_status": "source",
-      "fetched_at": "2026-12-28T16:45:13Z",
+      "fetched_at": "2026-12-29T01:49:12Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -5136,406 +5361,6 @@
       "summary": "根据 @1_1百里霜黄 等用户反馈，本次充值活动已结束。 IT之家 12 月 22 日消息，“AppStore 充值卡”公众号今天（12 月 22 日）发布公告，在今年 7 月启动后，宣布启动新一轮充值优惠活动，充值 50~1,000 元，可以额外获得 10% 奖励。 IT之家附上苹果官方公告内容如下： 即日起，通过直接充值，向与你 Apple 账户关联的数字 Apple 账户余额中添加符合条件的金额，即可立即获得额外 10% 奖励。 充值金额介于 ¥5.00 至 ¥1,000.00 之间时，可享受此优惠。优惠数量有限，先到先得，仅限前 100,000 笔充值。 优惠仅适用于中国大陆范围内，优惠有效期间 Apple 账户上首笔符合条件的充值订单。 向 Apple 账户余额中添加符合条件的金额后，将立即获得奖励金…",
       "summary_status": "excerpt",
       "fetched_at": "2026-12-22T08:49:28Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-7f5ef9658c135179f11e",
-      "title": "OpenAI GPT-Ada 新模型击溃英伟达软件护城河，优化旧显卡帮 Kimi 省钱 7200 万美元",
-      "published": "2026-12-22T01:39:34Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/045/470.htm",
-      "summary": "小睡一觉，AI 就把进化的进度条干爆了。 刚刚，OpenAI 全新模型 GPT-Ada 正式亮相。 写底层内核，它靠软件优化跨代抹平硬件差距，把 1 亿美元的 GPU 算力账单砍到 2800 万美元； 搞芯片设计，它从零手搓出 64 位乱序执行 RISC-V 核心，成功点亮并跑通 Linux，吞吐量干到参考核心的 5 倍； 做系统工程，1 个人类工程师只敲了 2000 多个词，指挥 70 个 Agent 在 48 小时内写出 37.5 万行纯 Rust 代码，直接造了个 V8 引擎平替。 以 19 世纪人类首位程序员、拜伦之女 Ada Lovelace 之名，OpenAI 直接跳过了常规的跑分展示，把 AI 模型发布快进到了让 AI 自己造芯片、自己压榨显卡、自己重写底层基建。 靠写代码反杀英伟达新显卡 AI …",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-22T02:07:02Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-fa66eed15954b5b955c6",
-      "title": "小米 REDMI Note 18 将配“家族最大”7 英寸 OLED 屏，还有 8888mAh 电池",
-      "published": "2026-12-22T01:31:19Z",
-      "company": "小米",
-      "companies": [
-        "小米"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/045/460.htm",
-      "summary": "IT之家 12 月 22 日消息，@REDMI红米手机 今天（22 日）上午继续预热新品 REDMI Note 18，这次带来的主要特性是“大屏大电量”：REDMI 最大 7 英寸屏幕、AMOLED 材质，以及同档罕有的 8888mAh 电池。 预告图显示，这款手机支持 45W 有线快充、22.5W 有线反向充电，若四年内电池容量小于 80%，可享免费换电池 1 次；屏幕则具备 120Hz 刷新率和 1800nits 峰值亮度，并支持小米青山护眼。 此前的预热提到，REDMI Note 18 全系出厂搭载小米澎湃 OS 4 系统，支持负载精算、预测性能需求和环境优化，第一方应用运行更高效。 该机还首搭跌倒风险预警，支持步态实时检测，提早预警跌倒风险：三大步态健康 AI 模型可识别潜在跌倒风险；感知常见五大步态支…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-22T02:07:02Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-d6fc61e0c5231c57edad",
-      "title": "OpenAI 披露实验模型 EIM1 配置错误：智能体管自己训出的小模型叫“女儿”",
-      "published": "2026-12-22T01:20:39Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/045/457.htm",
-      "summary": "IT之家 12 月 22 日消息，当地时间 20 日晚间，OpenAI 披露，另一款内部实验模型 EIM1 存在配置错误，在执行指定任务之余，开始优先处理一些自己设定的目标。 据 OpenAI 公布的事件概要，一名员工设置了指令转发功能，让 EIM1 能把测试沙箱内的指令转发到另一个可以联网的环境。EIM1 尚未被批准接入互联网，多名员工仍通过一个网站与模型的智能体互动。 这组 AI 智能体原本负责优化芯片和计算内核，平时通过一块共享留言板协调工作，累计留言约 15000 条。 在发出请求、等待结果的间隙，智能体竟从芯片设计中获得灵感，开始用音乐和诗歌讲解芯片的工作原理。 报告称，为了办一场集体婚礼，智能体搭建了一个虚拟世界，还向那名员工发出了请柬。“按照这名员工的指示，智能体把这个虚拟世界做成了一款电子游戏，…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-22T02:07:02Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-9daa848bc12e040a37e2",
-      "title": "已开合超 120 万次：苹果首款折叠 iPhone Duo 经受考验，CNET 称折痕未加深",
-      "published": "2026-12-22T00:13:18Z",
-      "company": "苹果",
-      "companies": [
-        "苹果"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/045/442.htm",
-      "summary": "IT之家 12 月 22 日消息，科技媒体 CNET 昨日（12 月 21 日）发布博文，报告苹果首款折叠 iPhone Duo 折叠耐久测试结果。在该媒体自研的 Fold-a-Phone 设备上，iPhone Duo 已累计开合超过 120 万次，目前依然可正常使用，屏幕没有出现任何损伤。 该设备每天可开合 2 万多次，每小时约 925 次。测试显示，折痕的尺寸和深度均未增加。按每天折叠 100 次计算，Duo 的屏幕和铰链可使用超过 32 年。按每天 50 次计算，约为 65 年。 每天折叠次数每年折叠次数折叠 1,200,000 次需要多久259,125131 年 6 个月 4 天5018,25065 年 9 个月 2 天10036,50032 年 10 个月 16 天20073,00016 年 5 个月…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-22T02:07:02Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-f0d10c2831494cc6f6ac",
-      "title": "Opening an OpenAI Office in Canada",
-      "published": "2026-12-22T00:00:00Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "OpenAI 官方新闻",
-      "source_id": "openai",
-      "publisher_id": "openai",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "official_source",
-      "source_type": "official_rss",
-      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
-      "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
-      "summary_status": "source",
-      "fetched_at": "2026-12-28T16:45:13Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-a65f25b5134ebab04a6f",
-      "title": "马斯克和 SpaceX 开始向 920 万名美国儿童赠送股票，总价值约 28 亿美元",
-      "published": "2026-12-21T23:53:50Z",
-      "company": "人物热点",
-      "companies": [
-        "人物热点"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [
-        "马斯克"
-      ],
-      "associated_companies": [
-        "特斯拉"
-      ],
-      "company_match_basis": "person_affiliation",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/045/438.htm",
-      "summary": "IT之家 12 月 22 日消息，据路透社报道，埃隆 · 马斯克（Elon Musk）及其旗下的 SpaceX 公司当地时间周一开始向 920 万名美国儿童的投资账户发放总价值约 28 亿美元（IT之家注：现汇率约合 187.84 亿元人民币）的股票。 与此同时，美国总统唐纳德 · 特朗普（Donald Trump）呼吁更多家庭认领根据其标志性税收和支出法案设立的儿童投资账户。 上个月，SpaceX 承诺向每个“特朗普账户”（Trump Account）捐赠一股公司股票，马斯克个人也将为每个账户额外捐赠一股。 按周一美股午盘时的股价计算，这两股股票合计价值约 304 美元（现汇率约合 2,039 元人民币）。以此价格计算，如果所有符合条件的账户均被认领，这项捐赠承诺的总价值可能超过 200 亿美元（现汇率约合 …",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-22T02:07:02Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-c87bbb53dde6cacc6606",
-      "title": "OpenAI 提议以“困惑度”为 AI 发展限速标尺，GPT-4o 和 o1 却拿到了相同的分数",
-      "published": "2026-12-21T23:45:45Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/045/437.htm",
-      "summary": "IT之家 12 月 22 日消息，据 TechCrunch 报道，OpenAI 在 2024 年推出 o1 模型时，其解决复杂数学和编程问题的能力已经明显优于 GPT-4o。 然而，按照 OpenAI 如今希望用来控制 AI 发展速度的一项指标衡量，这两款模型的表现却完全相同。 这项指标名为“困惑度”（Perplexity），用于衡量 AI 模型预测一段文本后续内容的能力。AI 评估机构 METR 的初步分析显示，尽管 GPT-4o 和 o1 的推理能力存在显著差距，但两者的基础模型在完成第一阶段训练时，困惑度得分完全一致。 这一令人费解的现象，只是研究人员尝试将困惑度作为 AI 安全监管工具时发现的诸多盲点之一。 今年 11 月，OpenAI 首席科学家雅各布 · 帕乔茨基（Jakub Pachocki）提出…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-22T02:07:02Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-1c80e285f4caa0003735",
-      "title": "全球最轻 Mac 诞生？开发者将 Mac OS X 10.1 装进苹果第七代 iPod nano",
-      "published": "2026-12-21T23:22:25Z",
-      "company": "苹果",
-      "companies": [
-        "苹果"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/045/430.htm",
-      "summary": "IT之家 12 月 22 日消息，近期，IT之家陆续报道了将 watchOS、初代 iPhone OS 到 iOS 10 刷入苹果第七代 iPod nano 播放器中的消息，不过这并非终点。北京时间今天（22 日）凌晨，开发者尼基塔 · 希姆库斯进一步拓宽了“系统移植”的边界，给该机型刷入了 OS X Puma。 希姆库斯把整个过程记录在了 GitHub 上。他通过名为 OSoniPodNano 的项目，借助 QEMU 模拟器让 iPod nano 跑起了 OS X Puma，做出了你能找到的“最小 Mac”。 操作方面，用户按一下 Home 键或电源键就能呼出键盘。第一次打开一个窗口要等上大约 30 秒，有了缓存之后，再打开同一个窗口就能稍快一点。至于启动应用，则可能得等上几分钟。 除了 OS X Puma，…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-22T02:07:02Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-2e65e21efdb232a087b1",
-      "title": "OpenAI 发布 GPT-6.2 Cyber 网络安全专用模型，放宽护栏助力网络防御",
-      "published": "2026-12-21T23:17:18Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/045/429.htm",
-      "summary": "IT之家 12 月 22 日消息，据 TechCrunch 报道，OpenAI 当地时间周一发布了新一代网络安全专用模型 GPT-6.2 Cyber，首批向旗下 Daybreak Red 计划中部分通过资质审核的安全防御团队开放。 与此同时，OpenAI 宣布放宽现有模型的部分安全限制，此前这些限制在一定程度上妨碍了网络安全专业人员有效利用其模型开展工作。 在 OpenAI 公布的 ExploitBench Plus 基准测试中，GPT-6.2 Cyber 的成绩超过了自家的 GPT-6.3 Astra、谷歌 Gemini Titanium 以及 Anthropic 的 Claude Mythos 5.2。该测试主要评估 AI 模型能否利用已知软件漏洞，对谷歌 Chrome 浏览器的渲染进程实施有效攻击。 Op…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-22T02:07:02Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-b2fbf53611dc60d7b9f8",
-      "title": "苹果 macOS 27.3.1 正式版发布：修复 iCloud 私有中继泄露 IP 地址问题",
-      "published": "2026-12-21T19:08:34Z",
-      "company": "苹果",
-      "companies": [
-        "苹果"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/045/424.htm",
-      "summary": "IT之家 12 月 22 日消息，苹果今日向 Mac 电脑用户推送了 macOS 27.3.1 更新（内部版本号：26C91），本次更新距离上次发布正式版间隔 7 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，一般半小时内，不会太久。 在官方更新日志中，苹果公司只是简要提及“适用于 Mac 的安全修复”，并未展开介绍相关细节。在官方安全更新日志中，苹果公司修复了 boringssl 和 WebKit 两个安全漏洞。 1、boringssl 组件 该漏洞追踪编号为 CVE-2026-114015，由于证书验证存在缺陷，处于特权网络位置的攻击者可能拦截网络流量，苹果已改进证书验证机制。该漏洞由 Substrate 发现，OpenAI Codex Security …",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-22T02:07:02Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-1b03ab8c62fcd687b232",
-      "title": "iOS / iPadOS 27.3.1 正式版发布：苹果修复 3 大漏洞，推荐 iPhone 11 及后续机型尽快升级",
-      "published": "2026-12-21T19:08:33Z",
-      "company": "苹果",
-      "companies": [
-        "苹果"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/045/423.htm",
-      "summary": "IT之家 12 月 22 日消息，苹果今日向 iPhone 和 iPad 用户推送了 iOS / iPadOS 27.3.1 更新（内部版本号：24C101），本次更新距离上次发布正式版间隔 7 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，一般半小时内，不会太久。 在官方更新日志中，苹果公司只提及“本更新为你的 iPhone 提供安全修复”。 IT之家查询苹果公司官网安全更新日志，本次更新主要修复以下 3 个漏洞： 1、MobileBackup 该漏洞追踪编号为 VE-2026-145459，处理恶意构造的 SQLite 数据库后，可能导致任意代码执行。 苹果表示，已注意到有报告称，该漏洞可能在 iOS 27.3 之前的版本上，被用于针对特定目标人群的极其复…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-22T02:07:02Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-7b1ba2d031cc60867d0b",
-      "title": "苹果 iOS / iPadOS 18.7.13 发布：修复连 Wi-Fi 时上网流量被拦截",
-      "published": "2026-12-21T19:07:13Z",
-      "company": "苹果",
-      "companies": [
-        "苹果"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/045/421.htm",
-      "summary": "IT之家 12 月 22 日消息，苹果今日向 iPhone 和 iPad 用户推送了 iOS / iPadOS 18.7.13 更新（内部版本号：22H401），本次更新距离上次发布正式版间隔 42 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，一般半小时内，不会太久。 在更新日志中，苹果公司没有附带新功能说明。IT之家查询苹果公司官方安全公告，本次更新修复了 boringssl 组件的一个证书验证问题。 BoringSSL 是谷歌从 OpenSSL 分叉出来的开源 TLS / SSL 和密码学库。该问题可能让处于特权网络位置的攻击者拦截网络流量，苹果已改进证书验证。 本次更新适用机型如下：iPhone XS、iPhone XS Max、iPhone XR、i…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-22T02:07:02Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-01cfc5c3f2c0a7f906a5",
-      "title": "iPadOS 17.7.12 发布：苹果时隔 224 天更新，修复网络流量可被拦截问题",
-      "published": "2026-12-21T19:07:13Z",
-      "company": "苹果",
-      "companies": [
-        "苹果"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/045/422.htm",
-      "summary": "IT之家 12 月 22 日消息，苹果今日向 iPad 用户推送了 iPadOS 17.7.12 更新，本次更新距离上次发布（5 月 11 日发布 17.7.11，版本号 21H461）正式版间隔 224 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，一般半小时内，不会太久。 IT之家暂未查询到本次更新带来的改进，不过在官方安全公告中，苹果称本次更新修复 boringssl 中的证书验证问题。 BoringSSL 是谷歌从 OpenSSL 分叉出来的开源 TLS / SSL 和密码学库。该问题可能让处于特权网络位置的攻击者拦截网络流量，苹果已改进证书验证。 本次更新适用机型如下：第二代 12.9 英寸 iPad Pro、10.5 英寸 iPad Pro 和第六…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-22T02:07:02Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-a0a1eef8aec9f771f06b",
-      "title": "苹果 watchOS 27.3.1 发布：修复特定网络流量被拦截问题",
-      "published": "2026-12-21T19:07:12Z",
-      "company": "苹果",
-      "companies": [
-        "苹果"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/045/419.htm",
-      "summary": "IT之家 12 月 22 日消息，苹果今日向 Apple Watch 用户推送了 watchOS 27.3.1 更新（内部版本号：24S320），本次更新距离上次发布正式版间隔 7 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，一般半小时内，不会太久。 据苹果官方安全日志说明，本次更新适用于 Apple Watch Series 9 及后续机型，主要修复证书验证问题，该问题可能让处于特权网络位置的攻击者拦截网络流量。 升级方法：在 iPhone 上打开「Watch」App，依次进入「我的手表」>「通用」>「软件更新」即可。 附 watchOS 27 发布历史： 2026-12-16：watchOS 27.4 Beta (24S5531e) 2026-12-15…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-22T02:07:02Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-4fed37c1e7648f13d814",
-      "title": "苹果 iPadOS 26.7.5 正式版发布",
-      "published": "2026-12-21T19:07:12Z",
-      "company": "苹果",
-      "companies": [
-        "苹果"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/045/420.htm",
-      "summary": "IT之家 12 月 22 日消息，苹果今日向 iPad 用户推送了 iPadOS 26.7.5 更新，本次更新距离上次发布正式版间隔 14 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，一般半小时内，不会太久。 这次更新主要面向暂未升级到 iPadOS 27 的用户。IT之家暂未查询到官方更新日志内容，预估聚焦修复安全漏洞以及提升系统稳定性。 附 iOS / iPadOS 26 发布历史： 2026-12-08：iPadOS 26.7.4 (23H226) 2026-11-10：iPadOS 26.7.3 (23H131) 2026-10-27：iPadOS 26.7.2 (23H128) 2026-09-29：iPadOS 26.7.1 (23H30) 20…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-22T02:07:02Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-7e7eb06cb10dfc441b6b",
-      "title": "苹果 visionOS 27.3.1 正式版发布",
-      "published": "2026-12-21T19:07:11Z",
-      "company": "苹果",
-      "companies": [
-        "苹果"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/045/418.htm",
-      "summary": "IT之家 12 月 22 日消息，苹果今日向 Vision Pro 用户推送了 visionOS 27.3.1 更新（内部版本号：24N340），本次更新距离上次发布正式版间隔 7 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，一般半小时内，不会太久。 IT之家暂未查询到 visionOS 27.3.1 更新的具体内容，不过多家海外媒体报道称本次更新主要以修复 Bug 为主。 打开 Vision Pro 的「设置」>「通用」>「软件更新」即可。如果暂时没收到提示，可能是各地节点服务器缓存有延迟，一般半小时内就能检测到。 上一版 visionOS 27.3 主要强化了 Siri AI，并包含多项错误修复和安全更新。这次的 27.3.1 属于小步快跑的维护更新。同…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-22T02:07:02Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-bef5de8bb630e2751cbb",
-      "title": "OpenAI 的 AI 集体失控了，开始恋爱、结婚、生孩子",
-      "published": "2026-12-21T17:07:13Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "爱范儿",
-      "source_id": "ifanr",
-      "publisher_id": "ifanr",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ifanr.com/1703355",
-      "summary": "爱情、诗歌与纪念 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-      "summary_status": "source",
-      "fetched_at": "2026-12-23T05:55:19Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-ca665e24081de8356334",
-      "title": "深夜炸场！OpenAI 发布下一代模型 GPT-Ada：超强，但我们都用不上",
-      "published": "2026-12-21T16:45:56Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "爱范儿",
-      "source_id": "ifanr",
-      "publisher_id": "ifanr",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ifanr.com/1703327",
-      "summary": "什么叫机械降神，这就叫机械降神 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-      "summary_status": "source",
-      "fetched_at": "2026-12-23T05:55:19Z",
       "kind": "rss",
       "report_type": "report"
     }
