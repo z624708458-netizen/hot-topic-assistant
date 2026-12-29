@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-29T17:56:45Z",
-  "last_success_at": "2026-12-29T17:56:45Z",
+  "updated_at": "2026-12-29T23:30:59Z",
+  "last_success_at": "2026-12-29T23:30:59Z",
   "retention_days": 7,
   "sources": [
     {
@@ -16,10 +16,10 @@
       "publisher_id": "ithome",
       "status": "ok",
       "feed_items": 60,
-      "accepted": 11,
-      "skipped": 49,
-      "last_success_at": "2026-12-29T17:56:45Z",
-      "last_attempt_at": "2026-12-29T17:56:45Z"
+      "accepted": 10,
+      "skipped": 50,
+      "last_success_at": "2026-12-29T23:30:59Z",
+      "last_attempt_at": "2026-12-29T23:30:59Z"
     },
     {
       "id": "ifanr",
@@ -35,8 +35,8 @@
       "feed_items": 20,
       "accepted": 3,
       "skipped": 17,
-      "last_success_at": "2026-12-29T17:56:45Z",
-      "last_attempt_at": "2026-12-29T17:56:45Z"
+      "last_success_at": "2026-12-29T23:30:59Z",
+      "last_attempt_at": "2026-12-29T23:30:59Z"
     },
     {
       "id": "apple",
@@ -53,8 +53,8 @@
       "feed_items": 20,
       "accepted": 0,
       "skipped": 20,
-      "last_success_at": "2026-12-29T17:56:45Z",
-      "last_attempt_at": "2026-12-29T17:56:45Z"
+      "last_success_at": "2026-12-29T23:30:59Z",
+      "last_attempt_at": "2026-12-29T23:30:59Z"
     },
     {
       "id": "openai",
@@ -69,10 +69,10 @@
       "publisher_id": "openai",
       "status": "ok",
       "feed_items": 1492,
-      "accepted": 3,
-      "skipped": 1489,
-      "last_success_at": "2026-12-29T17:56:45Z",
-      "last_attempt_at": "2026-12-29T17:56:45Z"
+      "accepted": 2,
+      "skipped": 1490,
+      "last_success_at": "2026-12-29T23:30:59Z",
+      "last_attempt_at": "2026-12-29T23:30:59Z"
     },
     {
       "id": "geekpark",
@@ -88,7 +88,7 @@
       "error": "HTTP Error 403: Forbidden",
       "accepted": 0,
       "last_success_at": "2026-12-14T06:24:05Z",
-      "last_attempt_at": "2026-12-29T17:56:45Z"
+      "last_attempt_at": "2026-12-29T23:30:59Z"
     }
   ],
   "disabled_sources": [
@@ -171,6 +171,28 @@
   ],
   "news": [
     {
+      "id": "rss-81b11b180895f25e1a4e",
+      "title": "补齐最大短板：iPhone Duo 3 有望首发苹果二代屏下摄像头",
+      "published": "2026-12-29T23:06:34Z",
+      "company": "苹果",
+      "companies": [
+        "苹果"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/049/443.htm",
+      "summary": "IT之家 12 月 30 日消息，消息源 yeux1122 昨日（12 月 29 日）在 Naver 平台爆料，援引供应链消息，苹果正在研发第二代 iPhone 屏下摄像头，目标是在 2028 年或 2029 年推出。 IT之家援引博文介绍，本次研发聚焦进光量与显示均一性，目标在让摄像头正上方的屏幕区域与其他区域保持同样的亮度前提下，让更多光线抵达摄像头传感器。 消息称苹果在本次测试中邀请了多家韩国企业参与，希望整合摄像头光学元件与显示屏部分结构，并缩小各个组件的体积，同时希望提升制造良率、降低生产成本。 iPhone Duo 是苹果首款采用屏下摄像头的设备。其内屏下方的 FaceTime 摄像头几乎不可见，但评测人员批评用它拍摄的自拍照细节不足。据悉，该摄像头只有 400 万像素。 本月早些时候，yeux11…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-29T23:30:59Z",
+      "kind": "rss",
+      "report_type": "unconfirmed"
+    },
+    {
       "id": "rss-a098cb608fef4d5ce8d1",
       "title": "华为 MatePad Pro 13.2 2023 等平板获 HarmonyOS 7.0.0.130 升级，实装 AI 快捷栏等功能",
       "published": "2026-12-29T15:59:42Z",
@@ -188,7 +210,7 @@
       "url": "https://www.ithome.com/1/049/437.htm",
       "summary": "IT之家 12 月 29 日消息，华为 MatePad Pro 13.2 2023 等旧款平板现已开启鸿蒙 HarmonyOS 7.0.0.130 SP6 版本升级，带来了 AI 快捷栏，同时还新增小艺帮记跨端同步、笔记胶带、文件标签、轮班制闹钟等功能。 ▲ IT之家开箱：华为 MatePad Pro 13.2 英寸「罗兰紫」图赏 IT之家附华为 MatePad Pro 13.2 2023 等平板此次更新内容如下： 亮点功能桌面 1.桌面新增 AI 快捷栏，按住 AI 圆环可直接说话，点击可探索更多 AI 服务（设置 > 桌面和个性化 > 桌面设置 > AI 快捷栏）。 2.在桌面不同区域下滑，您可快速打开通知中心、控制中心或小艺搜索，提升操作效率，从桌面上方区域下滑进入小艺搜索，左下方区域下滑进入通知中心，右…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-29T17:56:45Z",
+      "fetched_at": "2026-12-29T23:30:59Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -210,7 +232,7 @@
       "url": "https://www.ithome.com/1/049/436.htm",
       "summary": "IT之家 12 月 29 日消息，今年 9 月，在小米秋季旗舰新品发布会上，小米中折叠手机 —— Xiaomi 18 Fold 正式发布，首发自研旗舰芯玄戒 O3，定价 10999 元起（本月初，该机全版本涨价 1000 元，起售价升至 11999 元）。 ▲ IT之家实拍：小米 18 Fold 暖金白折叠屏手机图赏 小米创办人、董事长兼 CEO 雷军在发布会现场表示，Xiaomi 18 Fold 中折叠手机在两年前立项，研发了 20 个月，是小米迄今为止最高端手机。 IT之家注意到，今日有网友向博主 @数码闲聊站 询问，小米的下一代中折叠手机有没有可能采用骁龙处理器。博主回复称：“没可能，最高端的系列当然得是自研芯。” 这意味着，小米下一代中折叠旗舰手机将继续搭载自研的玄戒旗舰芯片。",
       "summary_status": "source",
-      "fetched_at": "2026-12-29T17:56:45Z",
+      "fetched_at": "2026-12-29T23:30:59Z",
       "kind": "rss",
       "report_type": "unconfirmed"
     },
@@ -232,7 +254,7 @@
       "url": "https://www.ithome.com/1/049/429.htm",
       "summary": "IT之家 12 月 29 日消息，字节跳动今日发文，宣布正式推出 SeedWorld 世界模型，并探索 Programmable World Model（可编程世界模型）新范式。 世界模型不仅需要模拟真实世界的外观，还需要理解并呈现世界运行的内在规律。 据字节官方介绍，SeedWorld 支持生成具有高真实感、原生音效和清晰几何结构的动态世界，允许用户精准控制场景空间布局、物体运动、相机视角及事件逻辑。 SeedWorld 具备世界场景生成和多视角一致性呈现能力，可模拟物理规律并进行长时间场景推演。官方称，该模型在多项公开世界模型基准测试中取得最佳成绩，涉及物理预测、视听物理、相机控制、交互导航和长时模拟等方面。 在场景构建方面，SeedWorld 支持通过文本提示词、图片、视频、草图和三维几何体创建世界。用户…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-29T17:56:45Z",
+      "fetched_at": "2026-12-29T23:30:59Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -254,7 +276,7 @@
       "url": "https://www.ithome.com/1/049/423.htm",
       "summary": "IT之家 12 月 29 日消息，在今天的阿维塔 T09 技术发布会上，华为智能汽车解决方案 BU CEO 靳玉志宣布，华为乾崑智驾 ADS 累计辅助驾驶里程接近 200 亿公里（195 亿公里），中国第一，平均安全行驶里程已经达到中国司机的 6 倍。 今年 7 月，在 2026 华为乾崑媒体日上，华为智能汽车解决方案 BU CEO 靳玉志透露，从 2023 年到 2026 年，华为乾崑智驾的算力增长超过 20 倍。他表示，未来 5 年，华为乾崑在算力研发上将持续投入，达到 700 到 800 亿元。 IT之家从华为乾崑官网获悉最新数据 —— 乾崑智驾累计辅助驾驶里程已突破 196 亿公里。",
       "summary_status": "source",
-      "fetched_at": "2026-12-29T17:56:45Z",
+      "fetched_at": "2026-12-29T23:30:59Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -276,7 +298,7 @@
       "url": "https://www.ithome.com/1/049/417.htm",
       "summary": "IT之家 12 月 29 日消息，华为最新大折叠旗舰手机 —— Mate X8 今日开启了鸿蒙 HarmonyOS 7.0.0.136 SP15 版本升级，包体大小约 8.11GB。新版本带来了小艺伴随式 AI，同时提升了相机成片回看功能使用体验等。 IT之家附华为 Mate X8 此次更新内容如下： 小艺 新增小艺伴随式 AI 功能，双击底部小艺导航条开启伴随体验，小艺实时读懂屏幕，在阅读、社交、购物、游戏等场景中主动推荐功能与话题，跨多个应用也可以使用；您也可以就屏幕内容直接向小艺提问，让小艺帮您解答；开启伴随记录（设置 > 隐私和安全 > 数据和隐私 > 伴随式 AI > 伴随记录），还可以围绕记录内容进行提问以获得功能推荐。 相机 优化成片回看使用体验，在展开态点击左下角成片回看图标，可在拍摄过程中同步…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-29T17:56:45Z",
+      "fetched_at": "2026-12-29T23:30:59Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -298,7 +320,7 @@
       "url": "https://www.ithome.com/1/049/409.htm",
       "summary": "IT之家 12 月 29 日消息，约旦中央银行于当地时间 12 月 29 日宣布正式推出微信支付（WeChat Pay）服务，中国游客在约旦当地消费时，可直接使用微信支付向商户付款。 据约旦通讯社报道，该服务由约旦中央银行监管，约旦支付与清算公司（JoPACC）、约旦银行 Bank al Etihad 以及微信支付运营方合作推出。 中国游客可通过扫描商户展示的二维码，使用约旦本地快速响应码标准 Jo-QR 完成支付，交易依托约旦全国即时支付系统 CliQ 的基础设施运行，无需携带现金，也无需提前兑换当地货币。 目前，约旦全国支付受理网络中已有超过 11.4 万个支持 Jo-QR 标准的受理点，覆盖零售商店、餐厅、旅游设施等场所。 IT之家注意到，约旦旅游局此前发表声明称，约旦中央银行已完成启用微信支付所需的技术…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-29T17:56:45Z",
+      "fetched_at": "2026-12-29T23:30:59Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -320,7 +342,7 @@
       "url": "https://www.ithome.com/1/049/397.htm",
       "summary": "IT之家 12 月 29 日消息，阿维塔今晚举行了 T09 技术发布会，宣布这款大型六座旗舰 SUV 正式开启盲订，提供纯电和插电混动两种动力版本，计划于 2027 年第一季度上市。 根据官方公布的盲订权益，用户在活动期间支付 5000 元意向金，可同享预售及上市阶段权益，并额外享受优先品鉴、优先试驾、优先排产权益，以及获赠价值 2699 元的阿维塔智能指环。相关权益须在规定期限内支付大定定金并最终完成车辆交付后方可享受。 阿维塔 T09 是阿维塔与华为乾崑联合设计的首款高端旗舰 SUV，面向 50 万元级市场。外观上，阿维塔 T09 采用全新前脸设计，配备由 362 个不同立体高度 LOGO 点阵单元构成的浮雕结构格栅，结合高低差与倒角形成明暗层次；晶钻阵列灯组使用内外双层钻石切割工艺。蚌式前舱盖延续 VIS…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-29T17:56:45Z",
+      "fetched_at": "2026-12-29T23:30:59Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -346,7 +368,7 @@
       "url": "https://www.ithome.com/1/049/385.htm",
       "summary": "IT之家 12 月 29 日消息，马斯克旗下 SpaceX 于当地时间 12 月 28 日向美国联邦通信委员会（FCC）提交申请文件，透露其计划建设名为“Lunarlink”的月球卫星通信系统，为月球表面以及往返地球和月球的航天器提供通信服务。 申请文件显示，Lunarlink 将由两部分组成：288 颗卫星部署在月球轨道，为月球表面提供通信覆盖；另外 317 颗卫星部署在地月空间的不同轨道，为 Starship 等往返地球和月球的航天器提供通信中继。 月球轨道部分计划设置最多 10 个轨道层，轨道高度为月面以上 300 至 1800 公里，轨道倾角为 50 至 90 度。SpaceX 预计实际运行时不会同时启用超过 3 至 4 个轨道层。此外，还计划在 300 公里以下设置一个最多包含 10 颗卫星的轨道层，…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-29T17:56:45Z",
+      "fetched_at": "2026-12-29T23:30:59Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -369,7 +391,7 @@
       "url": "https://www.ithome.com/1/049/362.htm",
       "summary": "IT之家 12 月 29 日消息，腾讯元宝团队打造的个人 AI 助手“小元”已于 12 月 25 日上架苹果 App Store，支持 iPhone、iPad 免费下载。安卓版本于 12 月 29 日上架小米、华为、vivo 等各大应用商店，但目前仍需邀请码才能进入。 与腾讯元宝不同，“小元”定位为能够处理实际任务的 AI 个人助手，除聊天、提供建议外，还可帮助用户处理衣食住行中的各类事务。 餐饮和购物方面，小元支持查找餐厅、预订座位、点外卖，也可筛选商品及查询价格。出行方面，用户可通过一句话叫车，按时间、价格等条件筛选航班，规划旅游行程并随时调整。 办公方面，获得用户授权后，小元可创建、更新或取消会议，查询会议纪要和待办事项，还支持文案撰写、资料整理及复杂任务拆解。应用支持个性化记忆，可记住用户偏好并结合历史…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-29T17:56:45Z",
+      "fetched_at": "2026-12-29T23:30:59Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -435,7 +457,7 @@
       "url": "https://www.ifanr.com/1705161",
       "summary": "为我而生，由我创造。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-29T17:56:45Z",
+      "fetched_at": "2026-12-29T23:30:59Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1130,7 +1152,7 @@
       "url": "https://www.ifanr.com/1704900",
       "summary": "这聊天框比我还懂我 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-29T17:56:45Z",
+      "fetched_at": "2026-12-29T23:30:59Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1848,7 +1870,7 @@
       "url": "https://www.ifanr.com/1704626",
       "summary": "一个操作系统的生长，千千万万人的接力 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-29T17:56:45Z",
+      "fetched_at": "2026-12-29T23:30:59Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -5188,7 +5210,7 @@
       "url": "https://openai.com/index/animating-worlds",
       "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
       "summary_status": "source",
-      "fetched_at": "2026-12-29T17:56:45Z",
+      "fetched_at": "2026-12-29T23:30:59Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -5210,29 +5232,7 @@
       "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
       "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
       "summary_status": "source",
-      "fetched_at": "2026-12-29T17:56:45Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-485b3725f878d0a2ea3e",
-      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "published": "2026-12-22T19:00:00Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "OpenAI 官方新闻",
-      "source_id": "openai",
-      "publisher_id": "openai",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "official_source",
-      "source_type": "official_rss",
-      "url": "https://openai.com/index/chatgpt-financial-services-updates",
-      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
-      "summary_status": "source",
-      "fetched_at": "2026-12-29T17:56:45Z",
+      "fetched_at": "2026-12-29T23:30:59Z",
       "kind": "rss",
       "report_type": "report"
     }
