@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-29T09:28:36Z",
-  "last_success_at": "2026-12-29T09:28:36Z",
+  "updated_at": "2026-12-29T17:56:45Z",
+  "last_success_at": "2026-12-29T17:56:45Z",
   "retention_days": 7,
   "sources": [
     {
@@ -16,10 +16,10 @@
       "publisher_id": "ithome",
       "status": "ok",
       "feed_items": 60,
-      "accepted": 12,
-      "skipped": 48,
-      "last_success_at": "2026-12-29T09:28:36Z",
-      "last_attempt_at": "2026-12-29T09:28:36Z"
+      "accepted": 11,
+      "skipped": 49,
+      "last_success_at": "2026-12-29T17:56:45Z",
+      "last_attempt_at": "2026-12-29T17:56:45Z"
     },
     {
       "id": "ifanr",
@@ -35,8 +35,8 @@
       "feed_items": 20,
       "accepted": 3,
       "skipped": 17,
-      "last_success_at": "2026-12-29T09:28:36Z",
-      "last_attempt_at": "2026-12-29T09:28:36Z"
+      "last_success_at": "2026-12-29T17:56:45Z",
+      "last_attempt_at": "2026-12-29T17:56:45Z"
     },
     {
       "id": "apple",
@@ -53,8 +53,8 @@
       "feed_items": 20,
       "accepted": 0,
       "skipped": 20,
-      "last_success_at": "2026-12-29T09:28:36Z",
-      "last_attempt_at": "2026-12-29T09:28:36Z"
+      "last_success_at": "2026-12-29T17:56:45Z",
+      "last_attempt_at": "2026-12-29T17:56:45Z"
     },
     {
       "id": "openai",
@@ -69,10 +69,10 @@
       "publisher_id": "openai",
       "status": "ok",
       "feed_items": 1492,
-      "accepted": 4,
-      "skipped": 1488,
-      "last_success_at": "2026-12-29T09:28:36Z",
-      "last_attempt_at": "2026-12-29T09:28:36Z"
+      "accepted": 3,
+      "skipped": 1489,
+      "last_success_at": "2026-12-29T17:56:45Z",
+      "last_attempt_at": "2026-12-29T17:56:45Z"
     },
     {
       "id": "geekpark",
@@ -88,7 +88,7 @@
       "error": "HTTP Error 403: Forbidden",
       "accepted": 0,
       "last_success_at": "2026-12-14T06:24:05Z",
-      "last_attempt_at": "2026-12-29T09:28:36Z"
+      "last_attempt_at": "2026-12-29T17:56:45Z"
     }
   ],
   "disabled_sources": [
@@ -171,6 +171,253 @@
   ],
   "news": [
     {
+      "id": "rss-a098cb608fef4d5ce8d1",
+      "title": "华为 MatePad Pro 13.2 2023 等平板获 HarmonyOS 7.0.0.130 升级，实装 AI 快捷栏等功能",
+      "published": "2026-12-29T15:59:42Z",
+      "company": "华为",
+      "companies": [
+        "华为"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/049/437.htm",
+      "summary": "IT之家 12 月 29 日消息，华为 MatePad Pro 13.2 2023 等旧款平板现已开启鸿蒙 HarmonyOS 7.0.0.130 SP6 版本升级，带来了 AI 快捷栏，同时还新增小艺帮记跨端同步、笔记胶带、文件标签、轮班制闹钟等功能。 ▲ IT之家开箱：华为 MatePad Pro 13.2 英寸「罗兰紫」图赏 IT之家附华为 MatePad Pro 13.2 2023 等平板此次更新内容如下： 亮点功能桌面 1.桌面新增 AI 快捷栏，按住 AI 圆环可直接说话，点击可探索更多 AI 服务（设置 > 桌面和个性化 > 桌面设置 > AI 快捷栏）。 2.在桌面不同区域下滑，您可快速打开通知中心、控制中心或小艺搜索，提升操作效率，从桌面上方区域下滑进入小艺搜索，左下方区域下滑进入通知中心，右…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-29T17:56:45Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-a7a84b48b415ebbcc50b",
+      "title": "没可能选骁龙：消息称小米中折叠手机属最高端系列产品，下一代继续搭载自研芯片",
+      "published": "2026-12-29T15:43:55Z",
+      "company": "小米",
+      "companies": [
+        "小米"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/049/436.htm",
+      "summary": "IT之家 12 月 29 日消息，今年 9 月，在小米秋季旗舰新品发布会上，小米中折叠手机 —— Xiaomi 18 Fold 正式发布，首发自研旗舰芯玄戒 O3，定价 10999 元起（本月初，该机全版本涨价 1000 元，起售价升至 11999 元）。 ▲ IT之家实拍：小米 18 Fold 暖金白折叠屏手机图赏 小米创办人、董事长兼 CEO 雷军在发布会现场表示，Xiaomi 18 Fold 中折叠手机在两年前立项，研发了 20 个月，是小米迄今为止最高端手机。 IT之家注意到，今日有网友向博主 @数码闲聊站 询问，小米的下一代中折叠手机有没有可能采用骁龙处理器。博主回复称：“没可能，最高端的系列当然得是自研芯。” 这意味着，小米下一代中折叠旗舰手机将继续搭载自研的玄戒旗舰芯片。",
+      "summary_status": "source",
+      "fetched_at": "2026-12-29T17:56:45Z",
+      "kind": "rss",
+      "report_type": "unconfirmed"
+    },
+    {
+      "id": "rss-8eed1d7a57c7248f506f",
+      "title": "字节跳动发布 SeedWorld 世界模型：支持 4D 场景构建、子弹时间及多视角生成",
+      "published": "2026-12-29T14:53:54Z",
+      "company": "字节跳动",
+      "companies": [
+        "字节跳动"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/049/429.htm",
+      "summary": "IT之家 12 月 29 日消息，字节跳动今日发文，宣布正式推出 SeedWorld 世界模型，并探索 Programmable World Model（可编程世界模型）新范式。 世界模型不仅需要模拟真实世界的外观，还需要理解并呈现世界运行的内在规律。 据字节官方介绍，SeedWorld 支持生成具有高真实感、原生音效和清晰几何结构的动态世界，允许用户精准控制场景空间布局、物体运动、相机视角及事件逻辑。 SeedWorld 具备世界场景生成和多视角一致性呈现能力，可模拟物理规律并进行长时间场景推演。官方称，该模型在多项公开世界模型基准测试中取得最佳成绩，涉及物理预测、视听物理、相机控制、交互导航和长时模拟等方面。 在场景构建方面，SeedWorld 支持通过文本提示词、图片、视频、草图和三维几何体创建世界。用户…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-29T17:56:45Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-311eda19649fcc874412",
+      "title": "中国第一！华为乾崑智驾 ADS 累计辅助驾驶里程官宣突破 195 亿公里",
+      "published": "2026-12-29T14:24:15Z",
+      "company": "华为",
+      "companies": [
+        "华为"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/049/423.htm",
+      "summary": "IT之家 12 月 29 日消息，在今天的阿维塔 T09 技术发布会上，华为智能汽车解决方案 BU CEO 靳玉志宣布，华为乾崑智驾 ADS 累计辅助驾驶里程接近 200 亿公里（195 亿公里），中国第一，平均安全行驶里程已经达到中国司机的 6 倍。 今年 7 月，在 2026 华为乾崑媒体日上，华为智能汽车解决方案 BU CEO 靳玉志透露，从 2023 年到 2026 年，华为乾崑智驾的算力增长超过 20 倍。他表示，未来 5 年，华为乾崑在算力研发上将持续投入，达到 700 到 800 亿元。 IT之家从华为乾崑官网获悉最新数据 —— 乾崑智驾累计辅助驾驶里程已突破 196 亿公里。",
+      "summary_status": "source",
+      "fetched_at": "2026-12-29T17:56:45Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-25073601f9477fcf0b28",
+      "title": "华为 Mate X8 大折旗舰机获鸿蒙 HarmonyOS 7.0.0.136 升级，小艺伴随式 AI 等功能上线",
+      "published": "2026-12-29T14:06:48Z",
+      "company": "华为",
+      "companies": [
+        "华为"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/049/417.htm",
+      "summary": "IT之家 12 月 29 日消息，华为最新大折叠旗舰手机 —— Mate X8 今日开启了鸿蒙 HarmonyOS 7.0.0.136 SP15 版本升级，包体大小约 8.11GB。新版本带来了小艺伴随式 AI，同时提升了相机成片回看功能使用体验等。 IT之家附华为 Mate X8 此次更新内容如下： 小艺 新增小艺伴随式 AI 功能，双击底部小艺导航条开启伴随体验，小艺实时读懂屏幕，在阅读、社交、购物、游戏等场景中主动推荐功能与话题，跨多个应用也可以使用；您也可以就屏幕内容直接向小艺提问，让小艺帮您解答；开启伴随记录（设置 > 隐私和安全 > 数据和隐私 > 伴随式 AI > 伴随记录），还可以围绕记录内容进行提问以获得功能推荐。 相机 优化成片回看使用体验，在展开态点击左下角成片回看图标，可在拍摄过程中同步…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-29T17:56:45Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-cb65e79f51d54183304d",
+      "title": "约旦面向中国游客正式推出微信支付服务，超 11.4 万个受理点支持扫码付款",
+      "published": "2026-12-29T13:41:26Z",
+      "company": "腾讯",
+      "companies": [
+        "腾讯"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/049/409.htm",
+      "summary": "IT之家 12 月 29 日消息，约旦中央银行于当地时间 12 月 29 日宣布正式推出微信支付（WeChat Pay）服务，中国游客在约旦当地消费时，可直接使用微信支付向商户付款。 据约旦通讯社报道，该服务由约旦中央银行监管，约旦支付与清算公司（JoPACC）、约旦银行 Bank al Etihad 以及微信支付运营方合作推出。 中国游客可通过扫描商户展示的二维码，使用约旦本地快速响应码标准 Jo-QR 完成支付，交易依托约旦全国即时支付系统 CliQ 的基础设施运行，无需携带现金，也无需提前兑换当地货币。 目前，约旦全国支付受理网络中已有超过 11.4 万个支持 Jo-QR 标准的受理点，覆盖零售商店、餐厅、旅游设施等场所。 IT之家注意到，约旦旅游局此前发表声明称，约旦中央银行已完成启用微信支付所需的技术…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-29T17:56:45Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-282f5439e7b0d4d240a6",
+      "title": "阿维塔 T09 大型六座旗舰 SUV 开启盲订：纯电 / 插混双动力，搭载华为乾崑 ADS 5+",
+      "published": "2026-12-29T12:44:53Z",
+      "company": "华为",
+      "companies": [
+        "华为"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/049/397.htm",
+      "summary": "IT之家 12 月 29 日消息，阿维塔今晚举行了 T09 技术发布会，宣布这款大型六座旗舰 SUV 正式开启盲订，提供纯电和插电混动两种动力版本，计划于 2027 年第一季度上市。 根据官方公布的盲订权益，用户在活动期间支付 5000 元意向金，可同享预售及上市阶段权益，并额外享受优先品鉴、优先试驾、优先排产权益，以及获赠价值 2699 元的阿维塔智能指环。相关权益须在规定期限内支付大定定金并最终完成车辆交付后方可享受。 阿维塔 T09 是阿维塔与华为乾崑联合设计的首款高端旗舰 SUV，面向 50 万元级市场。外观上，阿维塔 T09 采用全新前脸设计，配备由 362 个不同立体高度 LOGO 点阵单元构成的浮雕结构格栅，结合高低差与倒角形成明暗层次；晶钻阵列灯组使用内外双层钻石切割工艺。蚌式前舱盖延续 VIS…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-29T17:56:45Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-515837dc9d22362ceb46",
+      "title": "马斯克 SpaceX 申请部署 288 颗月球卫星、317 颗地月卫星，为月表和星舰提供通信服务",
+      "published": "2026-12-29T12:00:12Z",
+      "company": "人物热点",
+      "companies": [
+        "人物热点"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [
+        "马斯克"
+      ],
+      "associated_companies": [
+        "特斯拉"
+      ],
+      "company_match_basis": "person_affiliation",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/049/385.htm",
+      "summary": "IT之家 12 月 29 日消息，马斯克旗下 SpaceX 于当地时间 12 月 28 日向美国联邦通信委员会（FCC）提交申请文件，透露其计划建设名为“Lunarlink”的月球卫星通信系统，为月球表面以及往返地球和月球的航天器提供通信服务。 申请文件显示，Lunarlink 将由两部分组成：288 颗卫星部署在月球轨道，为月球表面提供通信覆盖；另外 317 颗卫星部署在地月空间的不同轨道，为 Starship 等往返地球和月球的航天器提供通信中继。 月球轨道部分计划设置最多 10 个轨道层，轨道高度为月面以上 300 至 1800 公里，轨道倾角为 50 至 90 度。SpaceX 预计实际运行时不会同时启用超过 3 至 4 个轨道层。此外，还计划在 300 公里以下设置一个最多包含 10 颗卫星的轨道层，…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-29T17:56:45Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-480360363464d9a639a1",
+      "title": "腾讯推出个人 AI 助手“小元”：一句话点外卖、叫车、订餐厅，已上架苹果 App Store 及安卓应用商店",
+      "published": "2026-12-29T11:41:20Z",
+      "company": "腾讯",
+      "companies": [
+        "腾讯",
+        "苹果"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/049/362.htm",
+      "summary": "IT之家 12 月 29 日消息，腾讯元宝团队打造的个人 AI 助手“小元”已于 12 月 25 日上架苹果 App Store，支持 iPhone、iPad 免费下载。安卓版本于 12 月 29 日上架小米、华为、vivo 等各大应用商店，但目前仍需邀请码才能进入。 与腾讯元宝不同，“小元”定位为能够处理实际任务的 AI 个人助手，除聊天、提供建议外，还可帮助用户处理衣食住行中的各类事务。 餐饮和购物方面，小元支持查找餐厅、预订座位、点外卖，也可筛选商品及查询价格。出行方面，用户可通过一句话叫车，按时间、价格等条件筛选航班，规划旅游行程并随时调整。 办公方面，获得用户授权后，小元可创建、更新或取消会议，查询会议纪要和待办事项，还支持文案撰写、资料整理及复杂任务拆解。应用支持个性化记忆，可记住用户偏好并结合历史…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-29T17:56:45Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-e6720c40504e73bb25d8",
+      "title": "小米电视音响影院版上架：配独立低音炮、300W 峰值功率，1999 元",
+      "published": "2026-12-29T11:18:42Z",
+      "company": "小米",
+      "companies": [
+        "小米"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/049/355.htm",
+      "summary": "IT之家 12 月 29 日消息，小米现已在有品上架小米电视音响影院版（点此访问），该产品包含条形音响主机与外置无线低音炮，定价为 1999 元。 其中，条形音响尺寸为 840 × 87 × 60mm，正面右侧数显屏，可显示当前通道与音量状态，机身顶部设有实体控制按键，机身背部设有安装结构，支持壁挂与座装两种摆放方式。外置无线低音炮尺寸为 249 × 249 × 363mm，整体造型简约，仅支持座装。 该音响系统采用 2.1 立体声道架构，共配置 3 个发声单元，包括条形音响内的 2 个全频扬声器以及无线低音炮内的 1 个 6.5 英寸低音单元。整机峰值功率为 300W，其中独立无线低音炮的峰值功率为 180W，负责低频部分的声学输出。 该音响系统支持 Dolby Audio（杜比数字增强）与 DTS Virt…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-29T17:56:45Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-d261e8cb879e2d7c7c65",
+      "title": "游戏《愤怒的小鸟：经典归来》确认将登陆华为鸿蒙端，12 月 30 日开服",
+      "published": "2026-12-29T11:15:09Z",
+      "company": "华为",
+      "companies": [
+        "华为"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/049/354.htm",
+      "summary": "IT之家 12 月 29 日消息，华为应用市场 App Gallery 显示，游戏《愤怒的小鸟：经典归来》已上架，目前也已开放下载。 根据规划，本作将于 12 月 30 日 10:00 正式开服。IT之家实测，游戏可以通过华为账号进行登录。 IT之家附游戏简介如下： 《愤怒的小鸟：经典归来》作为史上最大移动游戏《愤怒的小鸟 2》的重续新篇，即将重回中国市场！ 游戏由 Rovio 官方原班团队打造，中国大陆地区由金山世游代理发行，旨在将弹弓弹射玩法进化到 2.0 时代，它继承了简单有趣的触屏操作方式，但通过 3D 引擎技术、动态随机关卡、新角色和新魔法道具，带来了更丰富的策略性和破坏乐趣。 战斗模式全面升级，玩家可以自由选择小鸟的出战顺序，制定个性化的攻击策略，填满破坏蓄力计还能额外获得小鸟，新增暴风雪、辣椒、金…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-29T17:56:45Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
       "id": "rss-e5ce2568a8bbedfcbb73",
       "title": "刚刚，Codex 要颠覆 iPhone 应用开发，实测发现苹果还留了一手",
       "published": "2026-12-29T09:15:40Z",
@@ -188,7 +435,7 @@
       "url": "https://www.ifanr.com/1705161",
       "summary": "为我而生，由我创造。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-29T09:28:36Z",
+      "fetched_at": "2026-12-29T17:56:45Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -883,7 +1130,7 @@
       "url": "https://www.ifanr.com/1704900",
       "summary": "这聊天框比我还懂我 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-29T09:28:36Z",
+      "fetched_at": "2026-12-29T17:56:45Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1601,7 +1848,7 @@
       "url": "https://www.ifanr.com/1704626",
       "summary": "一个操作系统的生长，千千万万人的接力 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-29T09:28:36Z",
+      "fetched_at": "2026-12-29T17:56:45Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -4941,7 +5188,7 @@
       "url": "https://openai.com/index/animating-worlds",
       "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
       "summary_status": "source",
-      "fetched_at": "2026-12-29T09:28:36Z",
+      "fetched_at": "2026-12-29T17:56:45Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -4963,7 +5210,7 @@
       "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
       "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
       "summary_status": "source",
-      "fetched_at": "2026-12-29T09:28:36Z",
+      "fetched_at": "2026-12-29T17:56:45Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -4985,315 +5232,7 @@
       "url": "https://openai.com/index/chatgpt-financial-services-updates",
       "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
       "summary_status": "source",
-      "fetched_at": "2026-12-29T09:28:36Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-4f39679e244eb4040ee1",
-      "title": "无锡首个华为昇腾 950DT 算力集群上线，已完成 DeepSeek、Kimi 适配验证",
-      "published": "2026-12-22T15:48:21Z",
-      "company": "华为",
-      "companies": [
-        "华为"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/045/995.htm",
-      "summary": "IT之家 12 月 22 日消息，12 月 21 日，无锡梁溪科技城数智经济产业园内，搭载昇腾 950DT 芯片的智能算力集群正式上线。 这是无锡首个搭载该芯片的智能算力集群，作为梁溪科技城公共算力服务平台的核心工程，面向人工智能产业提供国产高性能算力供给。 该集群部署华为 Atlas 650E 算力服务器，单机搭载 8 颗昇腾 950DT 芯片。昇腾 950DT 是华为面向 AI 新阶段推出的旗舰算力芯片，搭载自研高速内存与高带宽互联技术，相比前代产品在计算效率、显存容量和多卡协同延迟上均有提升，可承接大模型微调训练、长上下文智能体及多模态生成等任务。 IT之家注：昇腾 950DT 是华为昇腾系列面向大模型训练与推理场景的芯片产品，Atlas 650E 为搭载该芯片的服务器型号。 适配方面，设备已完成 Dee…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-22T23:00:00Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-dd3a66a36e1295cff21b",
-      "title": "支持侧载！华为 MateBook 鸿蒙电脑获 HarmonyOS 7.0.0.136 升级，允许安装非应用市场 App",
-      "published": "2026-12-22T15:47:22Z",
-      "company": "华为",
-      "companies": [
-        "华为"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/045/994.htm",
-      "summary": "IT之家 12 月 22 日消息，华为官方今日发布多款 MateBook 鸿蒙电脑的版本升级说明，宣布 MateBook Pro、MateBook Fold 非凡大师、MateBook 14 鸿蒙版、MateBook Pro S 等系列推送了 HarmonyOS 7.0.0.136SP7 升级。 ▲ IT之家图赏：华为 MateBook 14 鸿蒙版实拍 值得一提的是，新版本支持了侧载能力，允许来自非应用市场的应用进行本地安装。IT之家附鸿蒙电脑 HarmonyOS 7.0.0.136 版本升级内容如下： 【充电】 超级快充 Turbo 模式支持更多开启方式，可根据需要选择“智能开启”、“始终开启”或“手动开启”，如选择“智能开启”则由系统根据当前充电条件智能调节是否使用 Turbo 充电 (设置> 电源和电池…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-22T23:00:00Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-3e9f21d3864bc9d56b03",
-      "title": "苹果教你如何保养 iPhone Duo：别撕内屏自带膜",
-      "published": "2026-12-22T15:27:38Z",
-      "company": "苹果",
-      "companies": [
-        "苹果"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/045/989.htm",
-      "summary": "IT之家 12 月 22 日消息，苹果近日在官网更新支持文档，向用户介绍 iPhone Duo 折叠屏手机的保养方法，其中给了不少内屏和铰链的保养建议。 IT之家附该文档核心内容如下： 如何让 iPhone Duo 保持清洁 如果您的 iPhone Duo 沾上了液体或沙子、砂砾等颗粒物，请用柔软、不起毛的布（如干净的 Apple 抛光布）将其擦掉。尽可能避免让 iPhone Duo 接触肥皂、洗涤剂、酸性物质或酸性食物，以及盐水、肥皂水、泳池水、香水、驱虫剂、乳液、防晒霜、油、除胶剂、染发剂、漂白剂、双氧水和溶剂等液体。 iPhone Duo 具备 IP68 级防水防尘能力，但沙子等颗粒物可能会阻碍铰链正常工作。请勿将 iPhone Duo 放在带有沙子的表面上，打开 iPhone Duo 之前，请确保铰链清…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-22T23:00:00Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-671092d172863f256aa6",
-      "title": "华为、中国电信、国盾量子完成量子与光网络融合空芯共纤工程验证：64.6km 光缆实现 24Tbps 传输",
-      "published": "2026-12-22T15:14:05Z",
-      "company": "华为",
-      "companies": [
-        "华为"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/045/986.htm",
-      "summary": "IT之家 12 月 22 日消息，中国电信研究院今日发文，宣布联合科大国盾量子技术股份有限公司、华为技术有限公司，在运营商现网完成量子与光网络融合空芯共纤工程验证，实现大容量密集波分复用光通信业务与商用量子密钥分发系统在真实网络环境下稳定共用光纤传输。 此次验证围绕长距离传输和高容量城域网络两类场景展开，项目团队依托空芯光纤，提出波道、功率、系统多维协同优化的共纤传输工程方案，并完成商用量子密钥分发设备与高速光传输设备的现网兼容性验证。 在长距离传输场景中，项目团队在 64.6 公里的空芯光缆链路上，实现了 24Tbps（30×800Gbps）经典光通信业务与量子信号共纤传输，安全密钥率达到 30kbps。 在高容量城域网络场景中，团队在 22.5 公里链路上完成同向、反向双向共纤对照试验，承载 36Tbps（…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-22T23:00:00Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-11bf1e36bfb41bb56645",
-      "title": "实属罕见：苹果在韩国官网发布公告，承认 App Store 存在违法行为",
-      "published": "2026-12-22T15:07:26Z",
-      "company": "苹果",
-      "companies": [
-        "苹果"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/045/985.htm",
-      "summary": "IT之家 12 月 22 日消息，苹果已按照韩国政府要求在其官网发布声明，详细说明 App Store 的行为违反了韩国法律。 当用户在苹果韩国官网访问 App Store 页面时，就能在导航栏下方看到这则公告。该公告的位置，恰好位于主栏宣传语“你喜爱的 App，来自值得信赖的地方”的正上方。 IT之家附该公告译文如下： Apple Inc.及 Apple Distribution International Limited 因违反《电信事业法》被责令整改 Apple Inc.及 Apple Distribution International Limited 因不当利用交易优势地位，强制使用特定支付方式、不合理拖延应用审核，以及在收取佣金时区别对待韩国境内外开发商，违反《电信事业法》第 50 条第 1 款第 …",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-22T23:00:00Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-691a485dac09aedc529c",
-      "title": "微信 Windows / macOS PC 版 4.2.2 更新发布",
-      "published": "2026-12-22T14:54:10Z",
-      "company": "腾讯",
-      "companies": [
-        "腾讯"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/045/968.htm",
-      "summary": "IT之家 12 月 22 日消息，微信官网今日发布公告，宣布推出微信 4.2.2 for Windows、微信 4.2.2 for Mac 更新发布。 虽然官方更新日志依然为“修复了一些已知问题”，但有IT之家用户发现，微信 4.2.2 for Mac 的聊天界面已经发生变化。 IT之家附官网下载地址： 微信 4.2.2 for Windows： https://dldir1v6.qq.com/weixin/Universal/Windows/WeChatWin_4.2.2.exe 微信 4.2.2 for Mac： https://dldir1v6.qq.com/weixin/Universal/Mac/WeChatMac_4.2.2.dmg 大家在IT之家微信号回复“微信”两字，即可获取当前最新官方内部版微…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-22T23:00:00Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-29037898691f96f70c9e",
-      "title": "OpenAI 将在加拿大多伦多开设办公室，大幅扩充当地团队",
-      "published": "2026-12-22T14:49:13Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/045/961.htm",
-      "summary": "IT之家 12 月 22 日消息，OpenAI 今天宣布，公司将在加拿大多伦多成立办公室。这家公司此前已在伦敦、新加坡等地设立办事处，拓展全球业务布局。 OpenAI 称其将大幅扩充多伦多研究团队，创造新的就业岗位，让更多加拿大人有机会在本国发展 AI 职业履历。 IT之家注意到，OpenAI 表示，加拿大目前已成为其全球 API 开发者数量排名前十的市场。业务合作方面，加拿大零售商 Loblaw 利用 OpenAI 的模型开发 Robin 助手，帮助门店经理管理库存。毕马威加拿大已向超过 3000 名员工部署 ChatGPT 企业版。 此外，OpenAI 还将与加拿大本地新闻网络 Village Media 合作，让人们获取可信赖的本地信息。",
-      "summary_status": "source",
-      "fetched_at": "2026-12-22T23:00:00Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-fdc163f723f59a001e1d",
-      "title": "腾讯《王者荣耀》安全团队协助警方成功抓获知名“miss”外挂售卖团伙",
-      "published": "2026-12-22T12:35:49Z",
-      "company": "腾讯",
-      "companies": [
-        "腾讯"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/045/936.htm",
-      "summary": "IT之家 12 月 22 日消息，腾讯《王者荣耀》官方今日宣布，在《王者荣耀》安全团队的协助下，高坪公安分局网安大队成功抓获一外挂销售团伙。 据介绍，该团伙通过境外渠道取得“miss”外挂一级代理权，形成完整且隐蔽的长线销售黑链，成为外挂圈内知名售卖团伙。游戏官方表示，仍在密切关注案件进展，将顺藤摸瓜、持续打击销售链上的涉案团伙和合作组织。 IT之家从《王者荣耀》官方了解到，近期游戏还针对盗号、黑灰产和外挂行为开展了一次集中打击，先对有疑似作弊或被盗风险的账号进行“安全冻结”。其中，7 天及以内的安全限制属于临时冻结，而并非封号，游戏官方会在冻结期间开展细致复核，尽快解冻无风险账号、封禁违规账号。 相关阅读： 《腾讯〈王者荣耀〉：已锁定未公开游戏内容泄露源头，将追究法律责任》",
-      "summary_status": "source",
-      "fetched_at": "2026-12-22T23:00:00Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-6c71a4a91f976f2a767a",
-      "title": "REDMI Note 18 Pro Max 体验：2099 元起，涨价潮下的「好用」选择",
-      "published": "2026-12-22T12:13:36Z",
-      "company": "小米",
-      "companies": [
-        "小米"
-      ],
-      "source": "爱范儿",
-      "source_id": "ifanr",
-      "publisher_id": "ifanr",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ifanr.com/1703729",
-      "summary": "在减法中做加法 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-      "summary_status": "source",
-      "fetched_at": "2026-12-24T06:12:46Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-7f4ab2211f6cff12afa0",
-      "title": "小米 REDMI 电视 A Pro 43 2027 发售：43 英寸 4K 165Hz，1499 元",
-      "published": "2026-12-22T12:04:31Z",
-      "company": "小米",
-      "companies": [
-        "小米"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/045/923.htm",
-      "summary": "IT之家 12 月 22 日消息，小米旗下 REDMI 电视 A Pro 43 2027 现已在京东发售，首发价 1499 元。 京东小米 REDMI 智能电视 A Pro 431499 元直达链接 电商商品详情页显示，这款电视搭载了一块 43 英寸 4K 165Hz LCD 屏幕，亮度 200-300 尼特，配备 1.5GB RAM + 32GB 存储，搭载 5 核 A55 芯片，支持远场语音、Wi-Fi 6 连接，搭载双扬声器，采用小米澎湃 OS 4。音响功率 10W，拥有 2 个 HDMI 2.0 接口、2 个 USB-A 2.0 接口。 IT之家附完整商品详情页如下：",
-      "summary_status": "source",
-      "fetched_at": "2026-12-22T23:00:00Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-bcb138e2775990be6991",
-      "title": "An update on OpenAI’s approach to safety cases",
-      "published": "2026-12-22T12:00:00Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "OpenAI 官方新闻",
-      "source_id": "openai",
-      "publisher_id": "openai",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "official_source",
-      "source_type": "official_rss",
-      "url": "https://openai.com/index/openai-safety-cases-update",
-      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
-      "summary_status": "source",
-      "fetched_at": "2026-12-29T09:28:36Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-660ff1dfa7dade4234f1",
-      "title": "华为星芒年末促销：OSTA O1 Pro 新老用户均可获赠 66W 冰糖充电器，2027 年 2 月底截止",
-      "published": "2026-12-22T11:53:09Z",
-      "company": "华为",
-      "companies": [
-        "华为"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/045/919.htm",
-      "summary": "IT之家 12 月 22 日消息，华为星芒品牌总经理刘赫发文称，为了方便大家在年底出行旅游，华为特意为星芒用户准备了一份回馈礼。 2027 年 2 月 28 日 24:00 前购买 OSTA O1 Pro 的用户，均可领取 1 个华为冰糖全能充电器（Max 66W，白色，不含数据线）。不过，具体领取时间和路径预计于 2027 年 1 月确认。 刘赫同时提醒，前期首销用户的 6 个月积分赠送已陆续推送提醒短信，符合活动要求但未收到通知的用户可通过私信反馈。 OSTA O1 Pro 是华为全新子品牌“星芒”于 2026 年 11 月发布的首款鸿蒙 AI 手机，搭载麒麟 9030S 芯片与 HarmonyOS 7 AI 先锋版，首发价 5499 元起。 此次赠送的华为冰糖全能充电器（Max 66W）支持华为 Supe…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-22T23:00:00Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-1679c1ded521f190d406",
-      "title": "小米 REDMI Note 18 Pro Max 手机发布：天玑 7550-Ultra 处理器、10080mAh 电池，国补 1784.15 元起",
-      "published": "2026-12-22T11:31:09Z",
-      "company": "小米",
-      "companies": [
-        "小米"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/045/913.htm",
-      "summary": "IT之家 12 月 22 日消息，在今晚的 REDMI Note 18 系列新品发布会上，小米 REDMI Note 18 Pro Max 手机正式发布。新机搭载天玑 7550-Ultra 处理器、内置 10080mAh 大电池，国补到手价 1784.15 元起。 8GB+128GB：建议零售价 2099 元、国补到手价 1784.15 元； 8GB+256GB：建议零售价 2399 元、国补到手价 1954.15 元； 8GB+512GB：建议零售价 2899 元、国补到手价 2379.15 元。 据介绍，REDMI Note 18 Pro Max 配备 6.83 英寸超级阳光屏，AMOLED 材质、分辨率 1.5K，支持 120Hz 高刷、3500nits 25% 面积峰值亮度、小米青山护眼。新机整机厚度约…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-22T23:00:00Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-5972a513a706e6769652",
-      "title": "豆包工作接入 Kimi K3.2 Flash 模型，面向高频任务场景",
-      "published": "2026-12-22T11:15:20Z",
-      "company": "字节跳动",
-      "companies": [
-        "字节跳动"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/045/910.htm",
-      "summary": "IT之家 12 月 22 日消息，豆包工作今日宣布接入 Kimi 最新模型 Kimi K3.2 Flash。 据介绍，Kimi K3.2 Flash 面向高频任务场景，在性能、速度和成本之间提供了均衡的选择。豆包工作已在此前支持 DeepSeek V4.1 Flash、GLM-5.4、MiniMax M4、Seed 2.2 Turbo 等多款模型。 IT之家此前报道，月之暗面今日发布 Kimi 3.2 Flash 模型，这是月之暗面的首个 Flash 模型，拥有 100 万 tokens 上下文，原生支持图片和视频输入。 基准测试显示，K3.2 Flash 在代码、推理和 Agent 任务上均有不错的表现。不过，在 Kimi 模型家族中，K3.1 Pro 在更难的任务上仍然更强。与其他前沿模型相比，K3.2 F…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-22T23:00:00Z",
+      "fetched_at": "2026-12-29T17:56:45Z",
       "kind": "rss",
       "report_type": "report"
     }
