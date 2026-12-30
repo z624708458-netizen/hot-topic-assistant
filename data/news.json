@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-30T06:12:42Z",
-  "last_success_at": "2026-12-30T06:12:42Z",
+  "updated_at": "2026-12-30T14:14:39Z",
+  "last_success_at": "2026-12-30T14:14:39Z",
   "retention_days": 7,
   "sources": [
     {
@@ -16,10 +16,10 @@
       "publisher_id": "ithome",
       "status": "ok",
       "feed_items": 60,
-      "accepted": 14,
-      "skipped": 46,
-      "last_success_at": "2026-12-30T06:12:42Z",
-      "last_attempt_at": "2026-12-30T06:12:42Z"
+      "accepted": 20,
+      "skipped": 40,
+      "last_success_at": "2026-12-30T14:14:39Z",
+      "last_attempt_at": "2026-12-30T14:14:39Z"
     },
     {
       "id": "ifanr",
@@ -35,8 +35,8 @@
       "feed_items": 20,
       "accepted": 3,
       "skipped": 17,
-      "last_success_at": "2026-12-30T06:12:42Z",
-      "last_attempt_at": "2026-12-30T06:12:42Z"
+      "last_success_at": "2026-12-30T14:14:39Z",
+      "last_attempt_at": "2026-12-30T14:14:39Z"
     },
     {
       "id": "apple",
@@ -53,8 +53,8 @@
       "feed_items": 20,
       "accepted": 0,
       "skipped": 20,
-      "last_success_at": "2026-12-30T06:12:42Z",
-      "last_attempt_at": "2026-12-30T06:12:42Z"
+      "last_success_at": "2026-12-30T14:14:39Z",
+      "last_attempt_at": "2026-12-30T14:14:39Z"
     },
     {
       "id": "openai",
@@ -71,8 +71,8 @@
       "feed_items": 1492,
       "accepted": 0,
       "skipped": 1492,
-      "last_success_at": "2026-12-30T06:12:42Z",
-      "last_attempt_at": "2026-12-30T06:12:42Z"
+      "last_success_at": "2026-12-30T14:14:39Z",
+      "last_attempt_at": "2026-12-30T14:14:39Z"
     },
     {
       "id": "geekpark",
@@ -84,11 +84,12 @@
       "type": "media_rss",
       "publisher_id": "geekpark",
       "enabled": true,
-      "status": "error",
-      "error": "HTTP Error 403: Forbidden",
-      "accepted": 0,
-      "last_success_at": "2026-12-14T06:24:05Z",
-      "last_attempt_at": "2026-12-30T06:12:42Z"
+      "status": "ok",
+      "feed_items": 30,
+      "accepted": 1,
+      "skipped": 29,
+      "last_success_at": "2026-12-30T14:14:39Z",
+      "last_attempt_at": "2026-12-30T14:14:39Z"
     }
   ],
   "disabled_sources": [
@@ -170,6 +171,457 @@
     }
   ],
   "news": [
+    {
+      "id": "rss-3fcae59da526cde21540",
+      "title": "不用折腾 Home Assistant：飞牛 NAS 新支持小米米家设备接入苹果家庭，实现 iPhone 原生控制",
+      "published": "2026-12-30T13:45:44Z",
+      "company": "小米",
+      "companies": [
+        "小米",
+        "苹果"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/050/033.htm",
+      "summary": "IT之家 12 月 30 日消息，飞牛 fnOS 官方宣布，飞牛应用生态开发者最新为飞牛 NAS 开发了“家联 HomeLink ”应用，不用折腾 Home Assistant，可以将受支持的米家智能设备接入苹果家庭。在完成设置后，用户就能在 iPhone 的家庭 App 中查看控制设备，使用 Siri 唤醒。 IT之家附操作流程如下： 在飞牛 NAS 的应用中心找到并安装「家联 HomeLink」。 安装完成后打开应用，点击「添加设备」，选择「小米米家」。 使用米家 App 扫码登录。登录成功后，账号下的设备会同步到家联。 首次配对时，需确保 iPhone、飞牛 NAS 和相关设备处于同一局域网。 IT之家从飞牛官方了解到，该功能不仅限于米家生态，还支持接入美的、海尔、海信、易微联、老板电器等品牌的部分设备。…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-30T14:14:39Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-6fe208b5d0be7860bf74",
+      "title": "苹果转向自研基带 + 安卓市场疲软，分析师预测高通 2026 年手机芯片业务双重承压",
+      "published": "2026-12-30T13:33:38Z",
+      "company": "苹果",
+      "companies": [
+        "苹果"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/050/030.htm",
+      "summary": "IT之家 12 月 30 日消息，高通的手机芯片业务正面临来自苹果和安卓市场的双重压力。 SemiAnalysis 分析师斯拉万 · 昆多贾拉（Sravan Kundojjala）昨日在 X 平台发文称，预计高通 2026 年面向安卓智能手机的处理器收入将下降 24%，来自苹果业务（主要是基带）的收入也将下降 21%，他形容这一局面为“双重打击”。 苹果此前已推出自研 C2 芯片，而 2026 年秋季发布的 iPhone 产品中，仅美国市场销售的 iPhone 18 Pro Max 仍采用高通基带。昆多贾拉预计，随着苹果进一步完成基带芯片自主替代，高通 2027 年来自苹果的业务收入还将继续大幅下降。 据《Digital Trends》数据，高通 2025 年来自苹果的收入约为 60 亿美元（IT之家注：现汇率…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-30T14:14:39Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-6811cf7da62b2b4d9b9b",
+      "title": "消息称三星向苹果提出移动 DRAM 涨价约 30%，对方已接受",
+      "published": "2026-12-30T13:10:28Z",
+      "company": "苹果",
+      "companies": [
+        "苹果"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/050/025.htm",
+      "summary": "IT之家 12 月 30 日消息，据《首尔经济日报》（서울경제）韩国时间 12 月 30 日报道，智能手机所搭载的存储芯片价格走势正出现明显分化。预测显示，明年（2027 年）第一季度移动 DRAM 固定交易价将环比大涨最高 21%，而同期用于智能手机的 NAND 闪存产品 UFS 固定交易价却将下跌 8%。 分析指出，存储厂商将产能集中投向人工智能（AI）服务器用的高附加值 DRAM，导致移动 DRAM 供应趋紧；相比之下，NAND 闪存则面临终端需求低迷与库存压力的双重夹击，价格下行压力持续加大。 根据 IT 市场调研机构群智咨询（Sigmaintell）30 日发布的数据，预计明年第一季度移动低功耗内存 LPDDR4X 4GB 与 LPDDR5X 12GB 的固定交易价，将分别较上一季度上涨 21% 和 …",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-30T14:14:39Z",
+      "kind": "rss",
+      "report_type": "unconfirmed"
+    },
+    {
+      "id": "rss-88148f247dba58b8a2a9",
+      "title": "华为 HarmonyOS 7 鸿蒙平板键鼠共享升级：打通与手机协同，支持跨端拖拽内容、键盘跨设备输入",
+      "published": "2026-12-30T12:57:55Z",
+      "company": "华为",
+      "companies": [
+        "华为"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/050/021.htm",
+      "summary": "IT之家 12 月 30 日消息，华为官方今日宣布，在 HarmonyOS 7 系统上，鸿蒙平板的键鼠共享功能迎来大版本升级，打通了平板与手机之间的协同链路，光标可以在两台设备之间自由穿越，支持跨端拖拽内容、键盘跨设备输入等。 ▲ 图源：华为官网 | 鸿蒙平板键鼠共享前置条件 1、体验新功能前，请确认您的平板设备已升级至 HarmonyOS 7.0.0.130SP12 版本，且共享的手机设备已升级至 HarmonyOS 5 及以上版本。升级路径：设置 > 搜索“软件更新”> 检查更新； 2、在平板在发起共享前，请确保已同时连接键盘与鼠标。 IT之家注意到，开启键鼠共享后，一套键鼠可同时链接平板与手机：光标滑至屏幕边缘，可穿梭在两块屏幕之间，不用切换输入设备。文本、图片、文档可以直接拖拽至对端；回复消息、编辑笔记…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-30T14:14:39Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-5c445070e3b82bbb2d75",
+      "title": "马斯克又“画饼”？承诺年内推出的 AI 版《奥德赛》悬了",
+      "published": "2026-12-30T12:53:14Z",
+      "company": "人物热点",
+      "companies": [
+        "人物热点"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [
+        "马斯克"
+      ],
+      "associated_companies": [
+        "特斯拉"
+      ],
+      "company_match_basis": "person_affiliation",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/050/019.htm",
+      "summary": "IT之家 12 月 30 日消息，据《商业内幕》（Business Insider）今日报道，埃隆・马斯克（Elon Musk）今年 7 月曾放话称，Grok Imagine 将打造一部完整的《奥德赛》AI 改编作品，但如今距离他自定的年底期限仅剩约一天，外界纷纷质疑这部作品究竟身在何处。 随着年底期限日益临近，不少 X 平台用户开始频频催更马斯克。有用户留言称“时间不多了”，也有人直接发问：“有进展了吗？”甚至还有部分网友配上了 2020 年 CNBC 的一篇报道截图 —— 当时马斯克称自己“高度自信”，SpaceX 将在“约六年后”把人类送上火星。 Grok Imagine 已于 10 月 23 日在 X 平台发布了一段时长 7 分钟的剧集片段；尽管马斯克最初宣称这将是一部电影，但该帖将其描述为系列剧集的第…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-30T14:14:39Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-9490a82c5b29ac8f0c7b",
+      "title": "淘宝闪购坚决拥护《外卖平台补贴行为规范十条》：逐条对照、逐项落实，自觉抵制“内卷式”竞争",
+      "published": "2026-12-30T12:52:51Z",
+      "company": "阿里巴巴",
+      "companies": [
+        "阿里巴巴"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/050/018.htm",
+      "summary": "IT之家 12 月 30 日消息，淘宝闪购今晚发布声明称，坚决拥护市场监管总局出台的《外卖平台补贴行为规范十条》，将逐条对照、逐项落实，自觉抵制“内卷式”竞争，并持续提升自身能力。 淘宝闪购表示，在市场监管总局及地方各级市场监管部门指导下，外卖行业竞争秩序和发展态势不断向好。淘宝闪购还称，愿与同行、商家和骑手共同推动行业高质量发展。 《外卖平台补贴行为规范十条》为市场监管总局针对外卖平台补贴行为出台的规范性文件。淘宝闪购在声明中表示，下一步将聚焦商家经营能力提升、骑手权益保障和消费体验改善。 IT之家附外卖平台补贴行为规范十条如下： 一、外卖平台开展补贴活动应当坚持公平、合理、无歧视原则，确保公平对待平台内经营者、外卖骑手、消费者等各方主体。 二、外卖平台应当通过提升服务水平、提高产品质量开展良性竞争，不得通过…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-30T14:14:39Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-eb47ba52f27691849575",
+      "title": "OpenAI 押注的 1X NEO 机器人终于交付，但首批用户仅限团队亲友",
+      "published": "2026-12-30T12:47:40Z",
+      "company": "OpenAI",
+      "companies": [
+        "OpenAI"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/050/017.htm",
+      "summary": "IT之家 12 月 30 日消息，获得 OpenAI 投资的人形机器人初创公司 1X 已开始交付其家用机器人 NEO，不过首批用户并非普通消费者，而是公司团队成员的亲友。 1X CEO 贝恩特 · 伯尔尼希（Bernt Børnich）当地时间 12 月 29 日发布年终公开信，宣布公司已于本月启动首批交付，产品仍处于早期阶段，暂时只向有限用户开放。 1X NEO 此前以 2 万美元（IT之家注：现汇率约合 13.4 万元人民币）的价格开放预订，消费者也可以选择每月支付 499 美元（现汇率约合 3,334 元人民币）订阅使用。 根据 1X 公布的信息，产品开放预订后的前 5 天内，预订人数就超过 1 万人。不过，距离开放预订一年多后，首批机器人才正式交付。 伯尔尼希在公开信中回应了消费者一直关注的问题：“我的…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-30T14:14:39Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-99d8804aec80abddb438",
+      "title": "SpaceX 拟建 605 颗卫星“月链”通信网络，马斯克称月球文明离不开互联网与 GPS",
+      "published": "2026-12-30T11:52:50Z",
+      "company": "人物热点",
+      "companies": [
+        "人物热点"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [
+        "马斯克"
+      ],
+      "associated_companies": [
+        "特斯拉"
+      ],
+      "company_match_basis": "person_affiliation",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/050/006.htm",
+      "summary": "IT之家 12 月 30 日消息，美国太空探索技术公司 SpaceX 于 28 日向美国联邦通信委员会提出申请，拟发射 605 颗卫星，搭建名为“月链”（Lunarlink）的月球通信网络。 据介绍，这些卫星中的 288 颗将环绕月球运行，用于在月球上提供互联网服务，其中一些将配备摄像头用于拍摄月球表面；另外 317 颗卫星将部署在地球与月球之间的太空中，为包括太空探索技术公司开发的“星舰”飞船等往返地月的航天器提供通信服务。 SpaceX 公司 CEO 埃隆 · 马斯克今日就“月链”发文，表示对月球文明来说，拥有互联网和 GPS 非常重要！ 据IT之家此前报道，今年 2 月，马斯克曾宣布，SpaceX 将在月球建设一座“自我生长的城市”，并可能在不到 10 年的时间内建成。马斯克表示，前往火星的时机仅限于每 …",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-30T14:14:39Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-cadb158f9fea5d183deb",
+      "title": "特斯拉 Robotaxi 车队累计自动驾驶里程突破 2000 万英里，27 天实现翻倍",
+      "published": "2026-12-30T11:37:53Z",
+      "company": "特斯拉",
+      "companies": [
+        "特斯拉"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/050/002.htm",
+      "summary": "IT之家 12 月 30 日消息，特斯拉旗下自动驾驶出租车 Robotaxi 官方账号今日在 X 平台宣布，其车队累计自动驾驶里程已突破 2000 万英里。 据IT之家此前报道，特斯拉于美国当地时间 12 月 2 日（北京时间 12 月 3 日）宣布，Robotaxi 车队累计自动驾驶里程突破 1000 万英里。两次宣布里程突破千万级关口仅相隔约 27 天，累计里程在不到一个月内实现翻倍。 作为对比，特斯拉今年 10 月公布的 Robotaxi 安全报告显示，截至 10 月 18 日，其车队累计自动驾驶里程为 311.25 万英里。短短两个多月，这一数字已增至当时的 6 倍以上。 目前，特斯拉 Robotaxi 车队由 Model Y 和 Cybercab 两款车型组成，已在美国得克萨斯州的奥斯汀、达拉斯、沃思…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-30T14:14:39Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-42a6db5718651c32aa6f",
+      "title": "字节跳动否认 Seedance 年化收入接近 45 亿美元：完全错误，与实际差距较大",
+      "published": "2026-12-30T11:28:01Z",
+      "company": "字节跳动",
+      "companies": [
+        "字节跳动"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/050/001.htm",
+      "summary": "IT之家 12 月 30 日消息，据第一财经今日报道，针对旗下视频生成模型 Seedance 年化收入（ARR）接近 45 亿美元（IT之家注：现汇率约合 300.7 亿元人民币）的消息，字节跳动方面回应称，相关信息完全错误，与实际差距较大。 字节跳动同时表示，近期获得的国产算力没有用于 Seedance 的推理，Seedance 推理主要由老旧型号芯片完成。 晚点 LatePost 今日报道称，Seedance 的 ARR 在今年下半年一度接近 45 亿美元（现汇率约合 300.7 亿元人民币），达到今年 6 月的两倍多，但目前已有所回落。火山引擎相关负责人当时已表示，上述 ARR 数据不实。 IT之家注意到，字节跳动 CEO 梁汝波此前已就视频生成模型的算力消耗问题作出回应。 在 12 月 16 日举行的火…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-30T14:14:39Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-33c318eb20a7bd4c4662",
+      "title": "OpenAI 董事长布雷特：AI 将取代一线电销岗位，单通电话成本可降两个数量级",
+      "published": "2026-12-30T11:16:50Z",
+      "company": "OpenAI",
+      "companies": [
+        "OpenAI"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/049/999.htm",
+      "summary": "IT之家 12 月 30 日消息，据《商业内幕》（Business Insider）北京时间 12 月 30 日报道，OpenAI 董事长兼初创公司 Sierra 联合创始人布雷特・泰勒（Bret Taylor）表示，企业未来可以保留核心销售团队，同时将与潜在客户的首次对话交由 AI 处理，这可能会消除对一线销售开发（SDR）人员的需求。 在当地时间周日（12 月 27 日）发布的《大卫・森拉》（David Senra）播客节目中，泰勒描绘了由 AI 接管大量外呼拨号工作的未来。泰勒创立的 Sierra 专注于为客服及其他商业场景开发对话式 AI 智能体。 他说道：“如果让 AI 来做这件事，由 AI 担任那道一线防线，你大概率仍会保留一支销售团队，但或许不再需要那些经常在第一线被人挂电话的销售开发专员了。” …",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-30T14:14:39Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-bfcd52ab94daeeec25e5",
+      "title": "需 31 日激活签收：iPhone 18 Pro / Pro Max / Duo 手机国补立减 500 元",
+      "published": "2026-12-30T10:56:03Z",
+      "company": "苹果",
+      "companies": [
+        "苹果"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/049/995.htm",
+      "summary": "2026 年线上国补需在 12 月 31 日 24:00 前完成激活签收并开票，京东数码国补主会场：点此查看主会场。 因物流时效问题，目前部分地区已无法使用 2026 年线上国补，此类地区的小伙伴们可去线下碰碰运气哦。 京东自营 iPhone 新品目前支持 500 元国补，叠加平台立减，折后价格如下： iPhone 18 Pro Max京东 iPhone 18 Pro Max256GB10999 → 10048 元直达链接京东 iPhone 18 Pro Max512GB12999 → 11838 元直达链接iPhone 18 Pro京东 iPhone 18 Pro256G9999 → 9150 元直达链接京东 iPhone 18 Pro512GB11999 → 11140 元直达链接iPhone Duo京东 …",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-30T14:14:39Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-35932f2e23cbea94942f",
+      "title": "雷军宣布小米计划近期全面开源 Xiaomi-Robotics-2，号称国内首个“真实场景开箱即用”具身模型",
+      "published": "2026-12-30T10:52:56Z",
+      "company": "小米",
+      "companies": [
+        "小米"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [
+        "雷军"
+      ],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/049/986.htm",
+      "summary": "IT之家 12 月 30 日消息，小米今天正式发布新一代通用机器人基座模型 Xiaomi-Robotics-2，号称国内首个“真实场景开箱即用”具身模型。 IT之家注意到，小米创办人、董事长兼 CEO 雷军刚刚发文宣布，小米计划于近期全面开源 Xiaomi-Robotics-2 模型。他表示，这将进一步推动通用机器人从“能演示”走向“真干活”。 小米今天正式发布新一代通用机器人基座模型 Xiaomi-Robotics-2。 这是国内首个实现开放场景“开箱即用”的具身模型：一个模型、一套权重，在训练中未见过的环境里，实测完成 200+ 开放任务 0 样本泛化，覆盖柔性物体操作、铰链机构开合、工具使用与精细操作。 在真实场景中，它在小米汽车超级工厂让两台机器人连续 20 小时折叠 3294 个料箱；在家庭环境中完成…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-30T14:14:39Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-ccfafed9a612fba739e7",
+      "title": "特斯拉上海超级工厂达成首个“年产百万辆”里程碑：累计产量超 500 万，零部件本土化率 98%",
+      "published": "2026-12-30T10:51:07Z",
+      "company": "特斯拉",
+      "companies": [
+        "特斯拉"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/049/985.htm",
+      "summary": "IT之家 12 月 30 日消息，特斯拉官方今日发文，宣布上海超级工厂 2026 年第 100 万辆整车正式下线，距离 2026 全年结束仅差 1 天。这是该工厂首个“年产百万辆”里程碑。 相比之下，特斯拉上海超级工厂此前从第 1 辆到第 100 万辆整车下线，用时 32 个月，此次完成同样规模的年度生产目标仅用了 364 天。 据特斯拉介绍，上海超级工厂是其首座海外超级工厂，投产不到 7 年，累计整车下线数量已达 500 万辆。目前，该工厂每隔 30 多秒便有一辆整车下线。 供应链方面，上海超级工厂生产车辆的零部件本土化率达到 98%。此外，该工厂也是特斯拉全球出口中心之一，生产的车辆销往全球约 50 个市场。 IT之家注：特斯拉上海超级工厂于 2019 年开工建设，同年年底正式投产，主要生产 Model 3…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-30T14:14:39Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-ab5c25e11ab19a3bf6a3",
+      "title": "曝某厂影像阔直板“大大杯”工程机屏幕有望支持双层 OLED 技术，预计归属华为 Pura 100 系列",
+      "published": "2026-12-30T10:39:52Z",
+      "company": "华为",
+      "companies": [
+        "华为"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/049/984.htm",
+      "summary": "IT之家 12 月 30 日消息，博主 @数码闲聊站 今日发文，爆料了某厂影像阔直板手机的配置信息。从爆料内容来看，系列机型将至少提供“两杯”，包括“大杯”和“大大杯”（分别对应 Pro 和 Pro Max）。 某厂的影像阔直板，大杯工程机是 6.39\" TM OLED，电路设计升级为 1-120Hz LTPO；大大杯工程机是 6.39\" 120Hz LTPO BOE OLED，疑似有双层 OLED 技术，都是真阔比例。 从评论区讨论及过往爆料内容来看，博主此次曝光的是华为 Pura 100 系列手机，对应的机型预计是 Pura 100 Pro 和 Pura 100 Pro Max。不过是否会沿用该数字命名，需待华为官方最终公布。 有网友询问其他家何时推出阔直板手机，博主回复称：“暂定 3-4 月吧，OHh 三…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-30T14:14:39Z",
+      "kind": "rss",
+      "report_type": "unconfirmed"
+    },
+    {
+      "id": "rss-7db01b5030e01cb98cd2",
+      "title": "荣耀 MagicOS 2027 年 1 月升级内容公布：新增手机投屏至 iPhone、iPad，还能远程操控 Mac",
+      "published": "2026-12-30T10:21:30Z",
+      "company": "苹果",
+      "companies": [
+        "苹果"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/049/981.htm",
+      "summary": "IT之家 12 月 30 日消息，负责荣耀存量产品维护与升级的 @荣耀小芳哥 今日公布了荣耀 MagicOS 2027 年 1 月升级内容，将于明年 1 月上旬起逐步推送。 IT之家附升级内容如下： 丝滑流畅 优化了以下场景的并行响应动画： 应用返回桌面过程中，可下拉调出搜索或通控中心。 打开桌面文件夹过程中，可滑动翻页。 打开应用过程中，可侧滑返回上一级页面。 桌面卡片 新增支持部分系统卡片尺寸调节功能，长按桌面卡片，可通过拖拽或点击按钮进行不同尺寸切换，灵活调整桌面布局。 新增系统健康和电池卡片，快速查看系统综合健康状态与电池状态。 系统颜色自定义 支持统一更换控制中心及高频应用内高亮色，轻松打造个性化的系统配色。 相机 新增多样化视频水印样式，满足个性化创作与专业表达需求。提供文字居中、品牌水印及文字靠左…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-30T14:14:39Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-9090bd0c7849b84edf21",
+      "title": "AI 出手又圆一梦：华为 Mate 40 Pro 手机成功用上鸿蒙 HarmonyOS 7 系统",
+      "published": "2026-12-30T10:13:19Z",
+      "company": "华为",
+      "companies": [
+        "华为"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/049/979.htm",
+      "summary": "IT之家 12 月 30 日消息，据博主 @小白测评 分享，在 AI 的辅助下，他成功让华为 Mate 40 Pro 手机用上了鸿蒙 HarmonyOS 7 系统。 从博主分享的照片来看，他手中的华为 Mate 40 Pro 用上的是鸿蒙 HarmonyOS 7.0.0.107 SP8 版本，设备型号能正常显示为 HUAWEI Mate 40 Pro。同时画面还显示，沉浸光感等特性也可以正常触发。 据IT之家了解，华为 Mate 40 Pro 手机于 2020 年 10 月 22 日在海外发布，出厂预置 EMUI 11 操作系统，搭载 5 纳米 5G SoC 麒麟 9000 旗舰芯片（也提供 4G 版），搭载 6.76 英寸曲面屏，2772*1344 分辨率，90Hz 刷新率，触控采样率 240Hz，P3 色域…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-30T14:14:39Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-45e828bfb51366d09421",
+      "title": "小米澎湃 OS 4 Beta 第二期明年 1 月 4 日结束内测招募，涵盖小米 18 系列、REDMI K100 等机型",
+      "published": "2026-12-30T10:02:33Z",
+      "company": "小米",
+      "companies": [
+        "小米"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/049/970.htm",
+      "summary": "IT之家 12 月 30 日消息，小米社区发布公告，宣布小米澎湃 OS 4 Beta 第二期内测招募将于 2027 年 1 月 4 日 14 点正式截止。尚未报名但有意参与体验的用户，可前往小米社区内测中心提交申请。 该轮测试自 2026 年 12 月 16 日启动，面向小米 18 系列、REDMI K100 系列以及小米平板 9 系列共 10 款设备开放。 小米澎湃 OS 4 Beta 第二期招募机型如下： 手机： Xiaomi 18 Fold、Xiaomi 18 Pro Max、Xiaomi 18 Pro、Xiaomi 18 REDMI K100 Pro Max、REDMI K100 Pro、REDMI K100 平板： Xiaomi Pad 9 Pro Max、Xiaomi Pad 9 Pro、Xiaom…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-30T14:14:39Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-42ba70a5cb2beadd4dd3",
+      "title": "消息称小米与徕卡持续深度合作，其它头部手机厂商在研究类似“传奇一瞬”方案",
+      "published": "2026-12-30T09:32:12Z",
+      "company": "小米",
+      "companies": [
+        "小米"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/049/920.htm",
+      "summary": "IT之家 12 月 30 日消息，博主 @数码闲聊站 今日发文称，小米与徕卡持续深度合作，除了直出光学味儿，AI 影像大模型也是发力方向。 传奇一瞬的用户口碑很好，听说其它头部手机厂商也在研究类似的方案了。 IT之家注：“徕卡一瞬”是小米与徕卡合作开发的一项专属摄影模式，随小米 17 Ultra 徕卡版推出。 今年 9 月，“传奇一瞬”功能由小米 18 Pro 系列手机首发，基于数百万张相机作品训练的端到端影像大模型，号称成像质感媲美专业相机，随后在 12 月首次下放到小米 18 标准版中。 据小米介绍，“传奇一瞬”支持相机级景深虚化，通过大模型算法，还原真实光学层次感，以最接近光学法则的效果实现模糊虚化。同时原片数据可在相册上传云端无损处理。 相关阅读： 《小米相机 App「传奇一瞬」与「调色盘」功能适配计划…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-30T14:14:39Z",
+      "kind": "rss",
+      "report_type": "unconfirmed"
+    },
+    {
+      "id": "rss-a4a021b347c528d9ec99",
+      "title": "特斯拉中国再延购车优惠至明年 1 月底，部分车型尾款立减最高 1 万元",
+      "published": "2026-12-30T09:16:07Z",
+      "company": "特斯拉",
+      "companies": [
+        "特斯拉"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/049/912.htm",
+      "summary": "IT之家 12 月 30 日消息，12 月 29 日，特斯拉中国官网更新购车优惠政策。 即日起至 2027 年 1 月 31 日（含），下单指定版本车型并按活动要求提车，可享受限时尾款立减、车漆选装优惠及金融权益等，IT之家整理汇总如下： Model 3 限时尾款立减：10,000 元 适用车型：Model 3 后轮驱动版、长续航后轮驱动版、长续航全轮驱动版 Model Y 限时尾款立减：4,000 元 适用车型：Model Y 后轮驱动版、长续航后轮驱动版、长续航全轮驱动版，Model Y L Model 3，Model Y 限时车漆选装福利车漆配置适用车型官网标价（原价）福利价（减免 ¥8,000 后）Model 3Model Y珍珠白车漆 ¥8,000¥0✓✓海洋蓝车漆 ¥8,000¥0✓ 冰河蓝车漆 ¥…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-30T14:14:39Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
     {
       "id": "rss-114288bfb68ab26120dc",
       "title": "开发者给苹果 MacBook Pro 装上 Linux，多重优化后续航有望比 macOS 更长",
@@ -299,6 +751,28 @@
       "summary": "IT之家 12 月 30 日消息，今天（30 日）上午，华为轮值董事长徐直军发表 2027 年新年致辞，主题为“战略聚焦，激发活力，全力以赴抓住时代机遇”。 IT之家附致辞全文如下： 迎难而上，再启新程。经过全体员工八年的艰苦努力，在客户、伙伴的支持下，我们迈上了新的台阶：2026 年销售收入预计超过 1 万亿元人民币，创历史新高！ 公司通过战略聚焦，实现稳健经营，业务发展态势良好。我们助力运营商建成 60 万个 5G-A站点，为 1.8 亿用户带来极速体验；昇腾 950 系列产品开始规模服务互联网企业和模型公司，为大模型训练与推理应用提供强劲的算力支撑；在金融、公共事业、制造、电力等行业，发展 CANN 等开发者生态，将 AI 技术与行业场景深度融合；鸿蒙手机及平板 / PC 设备数超过 1 亿台，跨越生态发…",
       "summary_status": "excerpt",
       "fetched_at": "2026-12-30T06:12:42Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-301f843037de77d4cad1",
+      "title": "OpenAI 最强模型 GPT-Ada：能造芯片、重写内核，不向公众开放",
+      "published": "2026-12-30T03:24:28Z",
+      "company": "OpenAI",
+      "companies": [
+        "OpenAI"
+      ],
+      "source": "极客公园",
+      "source_id": "geekpark",
+      "publisher_id": "geekpark",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "http://www.geekpark.net/news/376141",
+      "summary": "头图来源：OpenAI 官网 在爆出实验大模型「结婚生女儿」的奇闻之后，OpenAI 顺势推出了新模型。 当地时间 12 月 21 日，OpenAI 正式推出面向企业和科研机构的前沿合作计划 OpenAI Voyager，并同步发布了该计划下的首个模型——GPT-Ada。 OpenAI 推出 OpenAI Voyager，发布 GPT-Ada｜图片来源：X 这个以历史上第一位程序员 Ada Lovelace 命名的模型，定位显著高于 OpenAI 目前公开发售的最强旗舰 GPT-6.3 Astra。 和 OpenAI 以往的新模型发布不同，它采取严格的邀请制，首批名单包括 AMD、Epic Games、Shopify、Higgsfield 和 Diode Computers 等大公司。 从官网放出的实测来看，G…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-30T14:14:39Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -767,7 +1241,7 @@
       "url": "https://www.ifanr.com/1705161",
       "summary": "为我而生，由我创造。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-30T06:12:42Z",
+      "fetched_at": "2026-12-30T14:14:39Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1462,7 +1936,7 @@
       "url": "https://www.ifanr.com/1704900",
       "summary": "这聊天框比我还懂我 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-30T06:12:42Z",
+      "fetched_at": "2026-12-30T14:14:39Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2180,7 +2654,7 @@
       "url": "https://www.ifanr.com/1704626",
       "summary": "一个操作系统的生长，千千万万人的接力 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-30T06:12:42Z",
+      "fetched_at": "2026-12-30T14:14:39Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -4970,227 +5444,7 @@
       "fetched_at": "2026-12-24T00:17:01Z",
       "kind": "rss",
       "report_type": "report"
-    },
-    {
-      "id": "rss-bbca1ddf23143762fe48",
-      "title": "华为工程师助力 Linux 7.5 优化，进一步降低 AMD EPYC 服务器延迟",
-      "published": "2026-12-23T14:11:54Z",
-      "company": "华为",
-      "companies": [
-        "华为"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/046/584.htm",
-      "summary": "IT之家 12 月 23 日消息，得益于华为工程师 Luo Gengkun 最新提交的代码，AMD EPYC 服务器处理器有望从 Linux 7.5 内核调度器更新中获得更多额外性能提升。 最新合并到 Linux 7.5 的开发分支，其中有一项针对缓存感知调度（Cache Aware Scheduling，CAS）的优化，在 Valkey 服务器测试中进一步降低了 p99 延迟，并在 Hackbench 调度器基准测试中取得最高 19.8% 的性能提升。 缓存感知调度技术从 Linux 7.2 开始引入，其主要目标是将同一进程的线程尽可能安排到共享末级缓存（LLC）的 CPU 核心上运行，从而减少缓存未命中和缓存数据迁移带来的开销。 此次 Linux 7.5 的改进重点在于降低 task_cache_work(…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-24T00:17:01Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-df7cb55065a5ed3fed11",
-      "title": "知情人士称腾讯混元裁员 40% 系误读：7 月架构合并后的局部调整，仍在更新招聘岗位",
-      "published": "2026-12-23T13:56:07Z",
-      "company": "腾讯",
-      "companies": [
-        "腾讯"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/046/578.htm",
-      "summary": "IT之家 12 月 23 日消息，脉脉上今日有消息传出，称腾讯混元团队开启大比例裁员，裁员幅度达 40% 以上。知情人士当日向观察者网否认了这一说法，称该消息为“谣言”。 知情人士表示，混元此前确实进行了一轮组织架构调整，涉及部分员工的岗位变化，同时团队持续存在正常的人员流动，有流入也有流出。两者叠加所涉及的岗位仍为少数，远未达到网传的 40% 比例。 他还提到，混元团队近期仍在持续招人，此前外界关注的多模态团队也仍在正常发布招聘 JD（IT之家注：JD 即职位描述，Job Description）。 腾讯招聘官网显示，12 月 11 日和 15 日仍有“混元 AIGC 算法研究员（多模态生成基模方向）”和“混元 AI 多模态模型美学设计专家”等岗位更新。 混元的人员变动与 2026 年 7 月的一次架构调整直…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-24T00:17:01Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-7398ac97aab9102fadd8",
-      "title": "韩媒称苹果首款触屏 MacBook Pro 上市以来销量低迷",
-      "published": "2026-12-23T13:51:30Z",
-      "company": "苹果",
-      "companies": [
-        "苹果"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/046/577.htm",
-      "summary": "IT之家 12 月 23 日消息，韩媒 ZDNet Korea 前天在一篇有关 iPad Air OLED 的报道中声称，苹果首款触屏 MacBook 自上市以来销量低迷，而使用 OLED iPad Pro 的销量已经持续三年表现低迷。 据IT之家了解，苹果今年 10 月发布首款触屏 MacBook Pro（配备 PROLED XDR 显示屏的 MacBook Pro）时，仍保留了 Mini LED 版 MacBook Pro 机型，两种版本均提供相同的 M5 Pro 和 M5 Max 处理器选项。 在美国市场，无论选择哪种尺寸，触屏 MacBook Pro 的起售价都比 Mini LED 机型高出 400 美元（IT之家注：现汇率约合 2,685 元人民币）。市场研究机构 TrendForce 指出，两款 M…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-24T00:17:01Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-e554ac0b46d9f4318e8b",
-      "title": "华为 nova 17 View 阔直板手机再曝：后置三摄，有望 1 月 5 日发布",
-      "published": "2026-12-23T13:43:33Z",
-      "company": "华为",
-      "companies": [
-        "华为"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/046/576.htm",
-      "summary": "IT之家 12 月 23 日消息，国内男子演唱组合时代少年团成员宋亚轩最新路透视频今日在各大平台流出。视频中华为 nova 17 View 阔直板手机的更多细节曝光。 视频画面中，更多角度展示了这款新机的外观。虽然画质较为模糊，但依旧可以看到 nova 17 View 采用了后置三摄的影像方案，闪光灯左侧疑似为红枫原色摄像头。 据博主 @鹏鹏君驾到 分享，华为 nova 17 View 阔直板手机有望在 1 月 5 日发布。 参考IT之家此前报道，最新爆料显示，华为 nova 17 系列有“三杯”：中标准版和超能版搭载麒麟 9010S 处理器，而 nova 17 View 疑似会首发麒麟 9015S 处理器。",
-      "summary_status": "source",
-      "fetched_at": "2026-12-24T00:17:01Z",
-      "kind": "rss",
-      "report_type": "unconfirmed"
-    },
-    {
-      "id": "rss-544dae31d510e2872fb0",
-      "title": "华为提醒随行 WiFi 5 eSIM 用户：中国移动物联卡实名认证入口今日 21:40 起关闭，未实名卡将无法激活",
-      "published": "2026-12-23T13:16:56Z",
-      "company": "华为",
-      "companies": [
-        "华为"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/046/570.htm",
-      "summary": "IT之家 12 月 23 日消息，华为智慧生活官方账户今晚发文，如正在使用华为随行 WiFi 5 eSIM，如下紧急通知，请重点阅读。 接中国移动临时通知，中国移动物联卡实名认证入口于 2026 年 12 月 23 日 21:40 起关闭，未实名卡将无法激活使用。 一、以下情况不受影响，仍可正常使用 已完成内置中国移动物联网卡实名认证的用户，可正常使用。 内置中国联通物联卡暂不受此政策影响。 二、未完成内置中国移动物联网卡实名认证的用户，请于 2026 年 12 月 23 日 21:40 前按以下步骤尽快处理 进入微信搜索小程序《中移物联卡实名登记》，点击“立即办理”。 输入手机号，获取验证码完成登录。 点击“立即办理实名认证”，填写“物联卡号”、“物联卡 ICCID”。 实名证件类型选择“居民身份证”，点击“…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-24T00:17:01Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-b6f1c19e632ec77ba917",
-      "title": "百公里 7.62 度电：华为智擎官宣 HUAWEI DriveONE 拿下吉尼斯世界纪录",
-      "published": "2026-12-23T13:04:14Z",
-      "company": "华为",
-      "companies": [
-        "华为"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/046/566.htm",
-      "summary": "IT之家 12 月 23 日消息，华为电动技术有限公司官方账号“华为智擎”今日宣布：百公里 7.62 度电，HUAWEI DriveONE 拿下吉尼斯世界纪录。 据介绍，在 11 月 12 日，华为数字能源技术有限公司获吉尼斯世界纪录官方认证，创下“驾驶量产纯电轿车行驶珠三角城市群能耗最低”纪录。 挑战由 HUAWEI DriveONE 团队驾驶埃安 Ray7 完成。全程遵循吉尼斯官方规则，沿珠三角环线依次途经深圳、中山、珠海、江门、佛山、肇庆、广州、惠州、东莞九城，累计行驶 552.72 公里，桩端百公里能耗低至 7.62 千瓦时。 IT之家查询获悉，华为智擎 DriveONE 目前产品包括三合一动力总成、多合一动力总成、增程式发电动力总成、车载充电系统等。广汽埃安 Ray 7 搭载的是华为 DriveONE…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-24T00:17:01Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-891b394d9a17db351aeb",
-      "title": "为苹果芯片 Mac 适配 Linux：开源项目 Aurora Silicon 测试版发布，支持 M1-M6",
-      "published": "2026-12-23T11:49:24Z",
-      "company": "苹果",
-      "companies": [
-        "苹果"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/046/553.htm",
-      "summary": "IT之家 12 月 23 日消息，据外媒 Phoronix 昨天报道，为 Apple Silicon Mac 移植 Linux 的项目 Aurora Silicon 现已迎来 Beta 测试版本，可为 M1-M6 芯片的苹果 Mac 计算机带来 Linux 原生支持。 作为参考，Linux 内核主线仅对苹果 M1、M2 芯片提供较为完善的支持，开源社区较为知名的项目 Asahi Linux 适配到 M3，而 Aurora Silicon 在 AI 编程的帮助下，已初步实现 M5、M6 的支持。 该项目采用自行开发的 Vulkan 和 OpenGL 图形驱动，支持运行 x86 架构应用程序，并提供视频硬件加速功能，用户可选装 Fedora、Arch Linux、Debian、NixOS、Ubuntu 等发行版。 …",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-23T19:56:22Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-3792b1ae156a2e206b99",
-      "title": "让 ChatGPT 给你写一封年终信，可能是今年最流行的赛博算命",
-      "published": "2026-12-23T11:01:20Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "爱范儿",
-      "source_id": "ifanr",
-      "publisher_id": "ifanr",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ifanr.com/1704107",
-      "summary": "这个年末，AI 有话对你说 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-      "summary_status": "source",
-      "fetched_at": "2026-12-27T23:47:42Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-def392a3892b40f7f97d",
-      "title": "华为 WATCH 5 / ULTIMATE DESIGN 星钻绽放款开启 HarmonyOS 7 公测版升级尝鲜招募",
-      "published": "2026-12-23T09:02:53Z",
-      "company": "华为",
-      "companies": [
-        "华为"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/046/375.htm",
-      "summary": "IT之家 12 月 23 日消息，华为官方今日发布公告，宣布 HUAWEI WATCH 5 / ULTIMATE DESIGN 星钻绽放款开启 HarmonyOS 7 公测版升级尝鲜招募。 参考IT之家此前报道，华为 WATCH 5 系列智能手表在花粉 Beta 期间，已推送两个大版本，更新内容如下： HarmonyOS 7.0.0.107 SP18 1. 系统界面全面焕新，表盘与多任务列表等融入灵动光影，为您呈现更精致、流畅的交互体验 2. 新增 HarmonyOS 7 光穹表盘，柔和流光漫过盘面，光影层次细腻通透，将静谧和灵动凝于腕间 3. 健康三叶草升级为健康生活应用，新增饮食维度，在华为运动健康应用配置相关打卡任务后，即可解锁四叶草模型，多维度助您养成健康生活好习惯 4. 增强录音机同步能力，支持录音文…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-23T13:40:50Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-c1433744570ec5cfcd9f",
-      "title": "QQ 邮箱：微信里的重要资料，转发即可永久保存",
-      "published": "2026-12-23T09:01:31Z",
-      "company": "腾讯",
-      "companies": [
-        "腾讯"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/046/374.htm",
-      "summary": "IT之家 12 月 23 日消息，QQ 邮箱官方（10000@qq.com）今日向用户发送提醒邮件：微信里的重要资料，转发即可永久保存。 聊天越来越多，重要的东西也越来越容易被淹没。 一份合同、一张票据、一段要紧的话， 过些天再找，往往已经翻不到了。 现在，把它们转发给「QQ 邮箱提醒」， QQ 邮箱，会替你永久保存。 第一步：转发即保存 在微信聊天里长按消息，多选文字、图片或文件，点「… - 添加至邮件」打开发信页，收件人填“我”或拼音“wo”发送，就能保存至「我的邮箱」。 第二步：永久归档，随时查看 保存后的文件、票据、合同，可在 QQ 邮箱「文件云盘」里随时调取；转发的聊天文字，则自动归档到 QQ 邮箱「记事本」，方便回看整理。 存好的资料，要发给谁，直接邮件发过去，也能一键转回微信。 其它提醒 微信不想…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-23T13:40:50Z",
-      "kind": "rss",
-      "report_type": "report"
     }
   ],
-  "collection_status": "partial"
+  "collection_status": "ok"
 }
