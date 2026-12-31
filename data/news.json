@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-31T02:37:00Z",
-  "last_success_at": "2026-12-31T02:37:00Z",
+  "updated_at": "2026-12-31T12:15:49Z",
+  "last_success_at": "2026-12-31T12:15:49Z",
   "retention_days": 7,
   "sources": [
     {
@@ -16,10 +16,10 @@
       "publisher_id": "ithome",
       "status": "ok",
       "feed_items": 60,
-      "accepted": 23,
-      "skipped": 37,
-      "last_success_at": "2026-12-31T02:37:00Z",
-      "last_attempt_at": "2026-12-31T02:37:00Z"
+      "accepted": 11,
+      "skipped": 49,
+      "last_success_at": "2026-12-31T12:15:49Z",
+      "last_attempt_at": "2026-12-31T12:15:49Z"
     },
     {
       "id": "ifanr",
@@ -33,10 +33,10 @@
       "publisher_id": "ifanr",
       "status": "ok",
       "feed_items": 20,
-      "accepted": 1,
-      "skipped": 19,
-      "last_success_at": "2026-12-31T02:37:00Z",
-      "last_attempt_at": "2026-12-31T02:37:00Z"
+      "accepted": 3,
+      "skipped": 17,
+      "last_success_at": "2026-12-31T12:15:49Z",
+      "last_attempt_at": "2026-12-31T12:15:49Z"
     },
     {
       "id": "apple",
@@ -53,8 +53,8 @@
       "feed_items": 20,
       "accepted": 0,
       "skipped": 20,
-      "last_success_at": "2026-12-31T02:37:00Z",
-      "last_attempt_at": "2026-12-31T02:37:00Z"
+      "last_success_at": "2026-12-31T12:15:49Z",
+      "last_attempt_at": "2026-12-31T12:15:49Z"
     },
     {
       "id": "openai",
@@ -71,8 +71,8 @@
       "feed_items": 1492,
       "accepted": 0,
       "skipped": 1492,
-      "last_success_at": "2026-12-31T02:37:00Z",
-      "last_attempt_at": "2026-12-31T02:37:00Z"
+      "last_success_at": "2026-12-31T12:15:49Z",
+      "last_attempt_at": "2026-12-31T12:15:49Z"
     },
     {
       "id": "geekpark",
@@ -88,8 +88,8 @@
       "feed_items": 30,
       "accepted": 2,
       "skipped": 28,
-      "last_success_at": "2026-12-31T02:37:00Z",
-      "last_attempt_at": "2026-12-31T02:37:00Z"
+      "last_success_at": "2026-12-31T12:15:49Z",
+      "last_attempt_at": "2026-12-31T12:15:49Z"
     }
   ],
   "disabled_sources": [
@@ -171,6 +171,321 @@
     }
   ],
   "news": [
+    {
+      "id": "rss-cbacd932fc28c21879a8",
+      "title": "公司该不该区分“研究员”与“工程师”？马斯克与杨立昆再掀论战",
+      "published": "2026-12-31T11:45:58Z",
+      "company": "人物热点",
+      "companies": [
+        "人物热点"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [
+        "马斯克"
+      ],
+      "associated_companies": [
+        "特斯拉"
+      ],
+      "company_match_basis": "person_affiliation",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/050/619.htm",
+      "summary": "IT之家 12 月 31 日消息，埃隆・马斯克（Elon Musk）表示 SpaceX 和特斯拉“开展了大量研究工作”，但明确反对将员工划分为“研究员”与“工程师”两类。这番表态随即在 X 平台引发了他与 AI 领域泰斗、图灵奖得主杨立昆（Yann LeCun）之间的一场长篇论战。 当地时间 12 月 30 日（周三）清晨，马斯克在 X 平台发文称：“我所反对的，是任何会建立‘领主与农民’阶层结构的制度，例如把公司划分为研究员和工程师。”他认为，员工应当去解决真正制约进展的瓶颈问题 —— 有时这需要探索新想法，但大多数时候属于“让它真正落地运转”的问题。 这场争论最早始于本周一（12 月 28 日）。当时马斯克回复一条讨论同行评审机制的贴文称：“学术界大多充斥着毫无意义的论文，只是偶尔才有造假。”前 Meta …",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-31T12:15:49Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-cbd4377c0d7f39ced5d5",
+      "title": "单联瑜谈小米为何 25 亿元自建武汉家电工厂：为了品质，关键工序 100% 在线全检",
+      "published": "2026-12-31T11:26:00Z",
+      "company": "小米",
+      "companies": [
+        "小米"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/050/600.htm",
+      "summary": "IT之家 12 月 31 日消息，小米集团大家电部总经理单联瑜今日发布 2026 年年度总结，其中回应了一个被反复问及的问题：小米为什么要投入 25 亿元自建家电工厂，他表示一个很重要的原因就是“品质”。 单联瑜举例称，为了确认空调室内机外壳有没有毛边、缺口或变形，小米让 12 颗高清摄像头从各个角度拍摄，再由 AI 逐一筛查。即使坏点只有 1 个像素大小，也能被检测出来。 据介绍，这套做法并不是孤立的抽检，而是武汉智能工厂整体质检体系的一部分：工厂已部署 12 万个数据采集点和 130 多套 AI 视觉检测设备，关键工序实现 100% 在线全检。 据武汉市经信局此前披露，该工厂平均每 2.75 平方米就有一个数据采集点，满产状态下每天产生 11 亿条数据，产品一次性合格率已提升至 99.98%。 IT之家注：…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-31T12:15:49Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-8f452bbf5aefc92a43ec",
+      "title": "实测 Codex 应用预览：不用 Mac，我在 iPhone Duo 上复刻了 iPod",
+      "published": "2026-12-31T11:05:04Z",
+      "company": "苹果",
+      "companies": [
+        "苹果"
+      ],
+      "source": "爱范儿",
+      "source_id": "ifanr",
+      "publisher_id": "ifanr",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ifanr.com/1705974",
+      "summary": "用 iPhone，给 iPhone 写 App #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "summary_status": "source",
+      "fetched_at": "2026-12-31T12:15:49Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-75f5d32bbd41152f35fa",
+      "title": "特斯拉申请扩建德国柏林超级工厂，拟投 30 亿欧元建百万辆级 Cybercab 车间",
+      "published": "2026-12-31T10:54:26Z",
+      "company": "特斯拉",
+      "companies": [
+        "特斯拉"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/050/595.htm",
+      "summary": "IT之家 12 月 31 日消息，特斯拉已于当地时间 2026 年 12 月 30 日下午向德国勃兰登堡州环境局提交了格伦海德（Grünheide）柏林超级工厂扩建项目的第二份分项许可申请，并同步申请了提前开工许可。 此次扩建的核心是一座投资约 30 亿欧元（IT之家注：现汇率约合 212.37 亿元人民币）的新生产车间，专门用于生产特斯拉无方向盘、无踏板的两座自动驾驶出租车 Cybercab，远期规划年产能最高可达 100 万辆。 根据目前披露的信息，这份新申请主要涵盖施工准备工程。柏林工厂厂长安德烈・蒂里格（André Thierig）向德新社举例称，其中包括建设一座混凝土搅拌站。为加快项目推进，特斯拉还同时申请了提前开工许可 —— 这一做法与其建设一期工厂时类似，当年特斯拉曾在自担风险的前提下依托多项提前…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-31T12:15:49Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-05b472b165514776e0c1",
+      "title": "实测微信云备份：128GB iPhone 有救了？ | 附微信瘦身指南",
+      "published": "2026-12-31T10:20:30Z",
+      "company": "腾讯",
+      "companies": [
+        "腾讯",
+        "苹果"
+      ],
+      "source": "爱范儿",
+      "source_id": "ifanr",
+      "publisher_id": "ifanr",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ifanr.com/1705951",
+      "summary": "云备份，来得有点晚 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "summary_status": "source",
+      "fetched_at": "2026-12-31T12:15:49Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-35232ed3571b6f50f5b4",
+      "title": "苹果玩起“魔术”：iPhone 20 Pro 视觉零边框探秘，透镜效应藏起黑边",
+      "published": "2026-12-31T09:45:25Z",
+      "company": "苹果",
+      "companies": [
+        "苹果"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/050/532.htm",
+      "summary": "IT之家 12 月 31 日消息，数码博主 @i冰宇宙 今天（12 月 31 日）发布微博，声称在苹果 iPhone 20 Pro 的玻璃盖板视频中，发现了一个非常有意思的细节。 视频显示，盖板边缘出现明显的透镜效应，盖板背后的直线经过玻璃边缘时发生了弯曲。博主推测，这很可能就是苹果隐藏黑边的方法。IT之家附上相关视频如下： 苹果或许利用光线折射，让屏幕画面在视觉上向外延伸，从而遮盖屏幕黑边。黑边在物理上依然存在，但人眼几乎难以察觉。 延伸阅读 此次曝光的专利于 2026 年 12 月 9 日获美国专利商标局授予，核心为「熔接玻璃」结构：在平面玻璃边缘熔合额外玻璃材料，再经切削、打磨、抛光形成弧形曲面，使玻璃边缘加厚、中央保持轻薄。该专利所属系列可追溯至 2012 年，苹果前首席设计官乔纳森・艾维为共同发明人之…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-31T12:15:49Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-75c93d1a1d5aa51eed78",
+      "title": "2026 年最后一次？OpenAI Tibo 暗讽 Anthropic Claude 事件，还要再为大家重置一次",
+      "published": "2026-12-31T09:41:30Z",
+      "company": "OpenAI",
+      "companies": [
+        "OpenAI"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/050/524.htm",
+      "summary": "IT之家 12 月 31 日消息，在 Claude 负责人因“间谍软件”风波发文致歉后，OpenAI 平台部门负责人 Thibault Sottiaux（Tibo）直接逐句照抄，就 Codex 用量限额反复重置一事道歉，但字里行间都在炫耀。 他表示，OpenAI 本月产品发布节奏过密，以及缺乏透明度。据介绍，OpenAI 在 12 月几周内接连上线 GPT-6.3 Astra、原生音视频理解、Codex 持久模式、Skydive、GPT-Live-1.2 和 GPT-Ada，“确实有些操之过急”，OpenAI“本应更加透明”，似乎是在暗讽 Anthropic。 据称，他在宣布“年内最后一次重置”时，实际上已经排好了下一次重置，但最后依然还预告“明天见”。 公开报道显示，GPT-6.3 Astra 于 12 月 …",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-31T12:15:49Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-e1850bb2bceca00b8486",
+      "title": "特斯拉北美推送 FSD v15.2.1 更新，重点优化车速与泊车体验",
+      "published": "2026-12-31T09:36:21Z",
+      "company": "特斯拉",
+      "companies": [
+        "特斯拉"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/050/521.htm",
+      "summary": "IT之家 12 月 31 日消息，据 Tesla North 当地时间 2026 年 12 月 30 日报道，特斯拉北美已开始推送 FSD（Supervised，监督版）v15.2.1 更新，此次升级对应软件版本号 2026.44.25.16，主要解决此前车主反映的车辆行驶过慢和泊车不顺畅的问题。 博主索耶・梅里特（Sawyer Merritt）于北美当地时间 12 月 30 日（周三）下午在 X 平台发文称：“特斯拉 FSD V15.2.1 现已开始推送，我的 Model Y 正在下载中。该版本带来了车速与泊车方面的改进。”其配图截图显示，该更新的软件版本号为 2026.44.25.16。 就在当地时间本周一晚间，特斯拉自动驾驶负责人段鹏飞（Phil Duan）曾提前透露 v15.2.1 模型已经定稿，并承诺…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-31T12:15:49Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-de646f9687c1422d3b56",
+      "title": "2027 年 2 月 1 日起，原优酷移动相关虚拟运营商业务将由阿里通信承接运营",
+      "published": "2026-12-31T09:20:52Z",
+      "company": "阿里巴巴",
+      "companies": [
+        "阿里巴巴"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/050/510.htm",
+      "summary": "IT之家 12 月 31 日消息，阿里通信今日发布公告，自 2027 年 2 月 1 日起，原优酷移动相关虚拟运营商业务，将由阿里通信承接运营。 IT之家附公告原文如下： 关于承接优酷移动转售业务的公告 尊敬的用户： 为进一步优化业务资源配置、提升用户服务体验，自 2027 年 2 月 1 日起，原优酷移动相关虚拟运营商业务，将由阿里通信承接运营。 业务承接期间，阿里通信与优酷将全力做好服务衔接工作，用户号码、套餐及各项业务服务的使用不受影响，广大用户的各项权益将得到切实保障。 如有疑问，可通过优酷通信及阿里通信官方旗舰店咨询，或拨打客服热线 10029。 感谢您一直以来的信任与支持。 延伸阅读 阿里通信是阿里巴巴集团旗下的虚拟运营商品牌，2014 年 5 月推出“亲心”品牌并开放 1709 号段预约，其客服热…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-31T12:15:49Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-2e5f3cc7fbbe46b41ad9",
+      "title": "《金融时报》：2027 年将成 AI 硬件之年，苹果、OpenAI 等竞逐智能手机替代赛道",
+      "published": "2026-12-31T08:38:14Z",
+      "company": "OpenAI",
+      "companies": [
+        "OpenAI",
+        "苹果"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/050/405.htm",
+      "summary": "IT之家 12 月 31 日消息，英国《金融时报》今日发文称，2027 年全球市场将迎来一大批搭载 AI 技术的新设备，各大厂商希望借此让虚拟助手走出智能手机，融入人们日常生活的更多场景。 AI 硬件有望成为明年 1 月在美国拉斯维加斯举行的 CES 国际消费电子展的一大看点。备受期待的苹果智能眼镜和 OpenAI 首款消费电子设备预计也将在明年陆续亮相。 过去 20 年里，智能手机不断整合相机、音乐播放器、GPS 导航仪、游戏机乃至电视等独立设备的功能。如今，随着 iPhone 即将迈入第三个十年，智能手机市场趋于饱和，这一趋势正在发生逆转。 AI 技术为有意挑战苹果和谷歌移动市场主导地位的企业提供了新的机会。 Nothing 创始人兼 CEO 裴宇（Carl Pei）认为，硬件行业正在迎来复兴。几年前，业界…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-31T12:15:49Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-f3571689c1d44fb824ff",
+      "title": "品牌 Logo 暗藏玄机：苹果 iPhone 窃密软件 P7 新变种曝光，可窃取密码与微信消息",
+      "published": "2026-12-31T08:36:27Z",
+      "company": "腾讯",
+      "companies": [
+        "腾讯",
+        "苹果"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/050/404.htm",
+      "summary": "IT之家 12 月 31 日消息，网络安全机构 iVerify 于当地时间 12 月 29 日发布报告，披露了一种名为 P7 的 iPhone 窃密软件。 该软件利用图像隐写技术，将命令与控制（C2）服务器地址藏在耐克、Facebook、Telegram 等品牌 Logo 的图片像素中，以逃避安全检测。 iVerify 根据 12 月下旬监测到的网络流量估算，相关攻击活动已波及全球 90 多个国家和地区的数千台 iPhone，涉及越南、墨西哥、菲律宾、埃及、法国、德国等地。 与将服务器地址直接写入代码的早期版本不同，新版 P7 可从公共云存储下载图片并读取其中隐藏的信息，攻击者无需更新恶意软件本身即可更换服务器，增加了安全封堵的难度。 研究人员发现，这些图片存放在亚马逊 AWS、阿里云、腾讯云的 25 个云存储…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-31T12:15:49Z",
+      "kind": "rss",
+      "report_type": "unconfirmed"
+    },
+    {
+      "id": "rss-9be72702d1b90aea2e42",
+      "title": "投票：微信被曝灰测聊天记录云备份，如果付费你愿意吗？",
+      "published": "2026-12-31T08:27:40Z",
+      "company": "腾讯",
+      "companies": [
+        "腾讯"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/050/403.htm",
+      "summary": "IT之家 12 月 31 日消息，日前有多名网友 / 博主爆料称，等了 N 年的微信聊天记录云端备份终于来了，微信 iOS 版现已开始灰度测试全新的聊天记录云端备份功能。 腾讯 2026 年第三季度财报显示，微信及 WeChat 合并月活跃账户数已达 14.49 亿。随着微信用户量越来越庞大，如果云备份功能付费，你愿意花钱使用吗？ 值得一提的是，腾讯客服今日表示，微信暂无聊天记录付费云存储功能，iOS 版正小范围测试同步到本人 iCloud。但IT之家发现，腾讯客服提到的功能路径为「我 > 设置＞聊天记录管理＞同步到 iCloud」，和灰测的“云备份”路径「我 > 设置＞云备份」并不相同。 一时间，关于微信是否由自己提供云备份服务显得有些扑朔迷离，IT之家将关注后续进展。 大家在IT之家微信号回复“微信”两字，…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-31T12:15:49Z",
+      "kind": "rss",
+      "report_type": "unconfirmed"
+    },
+    {
+      "id": "rss-69f602c42cc4613d5b8b",
+      "title": "特斯拉海外推出 Model 3 高性能版赛道套件：4950 美元，含倍耐力定制鸳鸯胎",
+      "published": "2026-12-31T08:11:21Z",
+      "company": "特斯拉",
+      "companies": [
+        "特斯拉"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/050/397.htm",
+      "summary": "IT之家 12 月 31 日消息，今天（31 日）下午，据外媒 InsideEVs 报道，特斯拉为 Model 3 高性能版推出全新赛道轮毂轮胎套件，号称能帮助车主在封闭赛道上刷新圈速。 这套赛道套件售价 4,950 美元（IT之家注：现汇率约合 33,043 元人民币），适用于 2024 及后续年款的 Model 3 高性能版。套件中的 Trofeo RS 轮胎需要向意大利轮胎厂商倍耐力专门定制，预计下单后 2 至 3 个月交付。 套件还配备一套前窄后宽的 Warp 高性能轮毂，前后轮胎规格分别为 235/35R20 和 275/30R20，另附一套 Warp 轮毂空气动力学饰件及 4 个低功耗蓝牙胎压传感器。 按照特斯拉的说法，这套轮胎在设计时力求将过弯时的侧向抓地力和高速行驶稳定性发挥到极致，帮助车辆跑出…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-31T12:15:49Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-375a19143047e6e1145e",
+      "title": "2027 年，这可能是你最该为 iPhone 做的第一件事",
+      "published": "2026-12-31T04:11:31Z",
+      "company": "苹果",
+      "companies": [
+        "苹果"
+      ],
+      "source": "爱范儿",
+      "source_id": "ifanr",
+      "publisher_id": "ifanr",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ifanr.com/1705642",
+      "summary": "手机「养老」也有代价 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "summary_status": "source",
+      "fetched_at": "2026-12-31T12:15:49Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
     {
       "id": "rss-1be14569824537ad0d42",
       "title": "埃隆 · 马斯克：SpaceXSI 下代模型为 Grok 5，（部分）测试表现超越所有已公开发布前沿模型",
@@ -550,7 +865,7 @@
       "url": "http://www.geekpark.net/news/376182",
       "summary": "一直以来，关于 AI 手机的构想有很多，但其中有一个非常经典的，也是最古老的构想是，现有的应用商店，这套范式将不复存在，取而代之的是，AI 将根据每个人的需求，一句话帮你生成 App。 这种看似乌托邦的设想，其实一直有一个假设前提，手机厂商会主动开放生态给 AI 能力供应商。现实也确实卡在了这一点，目前，手机厂商对于第三方侧载应用基本上都处于严防死守的状态，尤其是素有封闭生态花园之称的 iOS 与 App Store 生态，这一点直接决定了几乎所有 iOS 用户都不可能体验到类似安卓上那样快速构建 APP、快速迭代的体验；用手机直接编辑、生成自己独属的 APP，更是天方夜谭。 但这一点随着 OpenAI 的新功能发布，似乎迎来了一些转机。 12 月 29 日凌晨，OpenAI 的开发者账号 OpenAI Dev…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-31T02:37:00Z",
+      "fetched_at": "2026-12-31T12:15:49Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1291,7 +1606,7 @@
       "url": "http://www.geekpark.net/news/376141",
       "summary": "头图来源：OpenAI 官网 在爆出实验大模型「结婚生女儿」的奇闻之后，OpenAI 顺势推出了新模型。 当地时间 12 月 21 日，OpenAI 正式推出面向企业和科研机构的前沿合作计划 OpenAI Voyager，并同步发布了该计划下的首个模型——GPT-Ada。 OpenAI 推出 OpenAI Voyager，发布 GPT-Ada｜图片来源：X 这个以历史上第一位程序员 Ada Lovelace 命名的模型，定位显著高于 OpenAI 目前公开发售的最强旗舰 GPT-6.3 Astra。 和 OpenAI 以往的新模型发布不同，它采取严格的邀请制，首批名单包括 AMD、Epic Games、Shopify、Higgsfield 和 Diode Computers 等大公司。 从官网放出的实测来看，G…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-31T02:37:00Z",
+      "fetched_at": "2026-12-31T12:15:49Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -5001,425 +5316,6 @@
       "summary": "IT之家 12 月 24 日消息，据共同社报道，美国两家 IT 巨头苹果、微软此前未经许可向日本用户提供天气预报服务，被日本气象厅指出违规。两家公司如今已经取得相关许可，完成整改工作。 据日本《气象业务法》第 17 条规定，除日本气象厅外，其他机构若想自行开展天气预报业务，必须事先获得气象厅长官许可。如果只是按原样展示气象厅或其他持证机构发布的天气预报，则无需申请许可。 据悉，苹果 iOS 操作系统自带的“天气”应用程序此前使用 The Weather Channel 提供天气预报。2022 年，苹果推出自家天气预报服务 Apple Weather。该公司利用日本气象厅提供的气象模型和观测数据，自行生成天气预报，因此需要取得相应许可。 IT之家注意到，苹果日本子公司 iTunes 株式会社和微软已分别取得第 2…",
       "summary_status": "excerpt",
       "fetched_at": "2026-12-25T00:11:30Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-4c1568f2e3a56d805853",
-      "title": "苹果可变光圈新专利获批：彻底取消机械叶片，用电致变色材料实现多档调节",
-      "published": "2026-12-24T12:04:36Z",
-      "company": "苹果",
-      "companies": [
-        "苹果"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/047/186.htm",
-      "summary": "IT之家 12 月 24 日消息，苹果一项名为“具有多档光圈的成像系统”的专利于当地时间 2026 年 12 月 22 日正式获得授权并公开颁布，专利号为 US 12,838,495 B2。 根据美国专利商标局公布的文件，该技术涉及一种利用电致变色材料实现多档光圈调节的成像系统。 该专利申请编号为 17/940,914，最初由苹果于 2022 年 9 月 8 日提交，于 2023 年 3 月 23 日以 US 2023/0093313 A1 的编号首次公开。 与当前依赖机械叶片开合的光圈方案不同，该专利提出的光圈由电致变色堆栈定义，不包含任何机械活动部件。其核心是在镜头组与图像传感器之间设置可变光圈，通过电致变色材料堆栈实现光圈调节。 具体而言，该方案采用多个同心环形电极，并在电极上方设置由对电极、离子导体层和…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-25T00:11:30Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-9baf68d4f8264438e78c",
-      "title": "王腾称中国手机市场“绝对是地狱级难度”：高端有苹果、华为两座大山，其他几家能拼到今天非常牛",
-      "published": "2026-12-24T11:39:13Z",
-      "company": "华为",
-      "companies": [
-        "华为",
-        "苹果"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/047/181.htm",
-      "summary": "IT之家 12 月 24 日消息，今日宜休科技公司创始人王腾今日发文，详细剖析了手机市场的现状，并直言：“手机市场，尤其是中国的手机市场，绝对是地狱级难度。” 王腾认为，特别是高端市场，苹果、华为两座大山在那里，其他几家能一路拼到今天，都已经非常牛了。而科技行业不论赛道大小，最后拼的都是核心竞争力。 苹果有自研芯片 + iOS 生态 + 强大的品牌认知，哪怕每年只是常规迭代，基本盘都会很稳。在没有出现重大技术变革之前，很难被颠覆。 华为的自研芯片在 18、19 年就已经非常强了，后来经历了制裁，又硬生生把鸿蒙系统和应用生态做了起来。芯片和操作系统，任何一件事情单拎出来都需要持续多年巨额投入，但一旦做成了就是巨大的护城河。 小米、OPPO、vivo 也都各有所长，这几年大家不约而同地发力影像，国产旗舰手机的拍照体…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-24T19:58:00Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-052c0a2956548450c0dc",
-      "title": "抖音重拳出击：近一个月处置烟花爆竹类违规内容 5.7 万条、违规账号 720 个",
-      "published": "2026-12-24T11:31:45Z",
-      "company": "字节跳动",
-      "companies": [
-        "字节跳动"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/047/179.htm",
-      "summary": "IT之家 12 月 24 日消息，抖音今日发文称，元旦临近，平台发现部分账号以“跨年烟花”为噱头，通过短视频、直播等形式展示烟花爆竹，并使用黑话暗语、隐蔽伪装等方式将用户诱导至站外违规交易；还有账号展示使用自制发射器燃放超标类烟花爆竹、在官方禁止燃放区域燃放等危险行为，存在安全隐患，易引发模仿。 对此，平台已启动专项治理行动。近一个月，平台共处置烟花爆竹类违规内容 5.7 万条、违规直播间 1300 余个、违规账号 720 个。2026 年以来，上报多起违法犯罪线索，协助有关部门抓获犯罪嫌疑人 13 人。 IT之家附主要内容如下：一、严厉打击非法售卖烟花爆竹及相关导流行为 依据《烟花爆竹安全管理条例》《国务院办公厅关于进一步加强烟花爆竹全链条安全监管的意见》等相关规定，烟花爆竹属于国家严格管控的易燃易爆危险物品…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-24T19:58:00Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-0672fa212f983e54c470",
-      "title": "红灯知道停而轮胎掉了却不知道停：特斯拉 Robotaxi 被拍到仅剩三轮行驶，一路火花带闪电",
-      "published": "2026-12-24T11:30:37Z",
-      "company": "特斯拉",
-      "companies": [
-        "特斯拉"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/047/178.htm",
-      "summary": "IT之家 12 月 24 日消息，据 Electrek 当地时间 12 月 23 日报道，一辆特斯拉 Robotaxi 无人出租车近日被拍到在左后轮轮胎完全脱落的情况下，仍继续行驶，裸露的金属轮毂与路面摩擦，一路火花四溅。 涉事车辆是一辆带有 Robotaxi 标识的 Model Y，事发地点疑似位于美国佛罗里达州迈阿密市（IT之家注：《GTA》系列中罪恶都市的原型正是迈阿密）。 这段视频最初由 X 用户 @TexasTSLA 于当地时间 12 月 22 日发布。画面显示，涉事 Model Y 停在交通信号灯前时，左后轮已经看不到橡胶轮胎，仅剩裸露的轮毂。绿灯亮起后，车辆继续向前行驶，轮毂与地面摩擦产生连续火花。 拍摄车辆的抬头显示数据显示，其车速一度达到约 45 公里 / 小时，但这一速度属于拍摄车辆，并非涉…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-24T19:58:00Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-47fc553dd7b18199e76f",
-      "title": "南京大学 & 华为最新研究：让 AI 从零开发 EDA 工具，14 组测试全面超越商业流程",
-      "published": "2026-12-24T10:54:29Z",
-      "company": "华为",
-      "companies": [
-        "华为"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/047/142.htm",
-      "summary": "IT之家 12 月 24 日消息，南京大学计算机软件新技术国家重点实验室、人工智能学院与华为诺亚方舟实验室的研究人员发布论文，探索利用大语言模型（LLM）智能体从零开发电子设计自动化（EDA）工具。 论文于当地时间 12 月 21 日提交至 arXiv，作者包括南京大学研究人员与华为诺亚方舟实验室研究人员。 IT之家注：EDA 是芯片设计的重要基础设施，其中物理设计主要涉及布局（Placement）和布线（Routing），直接影响芯片的功耗、性能和面积（PPA）。 现有部分 AI 辅助 EDA 方案主要通过调整参数和优化脚本改进设计流程，而这项研究尝试让 AI 智能体不依赖现有布局布线引擎，直接从零设计并实现相关算法。 研究人员使用 GPT-6.3-Astra，让其在没有现成物理设计引擎、参考实现和人工编写技…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-24T13:47:25Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-de5c864df6a797fc24ed",
-      "title": "消息称华为目前开屏最小就是 6.17 英寸微阔屏手机，真小屏暂时都没有计划",
-      "published": "2026-12-24T10:53:57Z",
-      "company": "华为",
-      "companies": [
-        "华为"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/047/141.htm",
-      "summary": "IT之家 12 月 24 日消息，博主 @数码闲聊站 今日发文，称华为星芒负责人透露曾规划过小屏机，但基于市场判断最终没有上，原因就是叫好不叫座。 博主透露，“花系”（华为系）目前开屏最小就是 6.17 英寸微阔屏手机，等效常规比例算中屏，真小屏暂时都没有计划。 有网友询问是否有 7 寸以上的巨屏手机，博主以“太大了握不住吧 [捂脸笑哭]”的回复，暗示没有相关规划。 参考IT之家此前报道，该博主在本月 15 日曾爆料，某厂 6.17 英寸 18:9 1.5K 微阔屏和 6.57 英寸 18:9 1.5K 微阔屏现阶段测试均为 27 年 n 系迭代新机，属于中端线的阔屏，而旗舰机另有更高规格阔屏。从评论区讨论，及博主的暗示符号来看，新机属于华为 nova 序列。",
-      "summary_status": "source",
-      "fetched_at": "2026-12-24T13:47:25Z",
-      "kind": "rss",
-      "report_type": "unconfirmed"
-    },
-    {
-      "id": "rss-f4ec1abbcabac93755b6",
-      "title": "Hugging Face 再曝投毒事件：黑客上架千问 Qwen4 假冒模型，暗藏提示词诱导 AI 智能体下载恶意软件",
-      "published": "2026-12-24T10:44:11Z",
-      "company": "阿里巴巴",
-      "companies": [
-        "阿里巴巴"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/047/138.htm",
-      "summary": "IT之家 12 月 24 日消息，安全研究机构 JFrog 发现，Hugging Face 平台上存在一个经过恶意篡改的阿里 Qwen4 模型，利用隐藏在模型聊天模板中的提示词注入指令，诱导 AI 智能体下载并执行恶意程序。 该程序具备远程控制、信息窃取和门罗币挖矿等能力，可能导致 Windows 用户的设备及个人数据遭到侵害。 JFrog 安全研究员 Ofri Ouzan 于 12 月 15 日发布研究报告，披露了这一事件。涉事仓库名为 AmbreAi/Qwen4-35B-A3B-Uncensored-GGUF，在研究人员检查时已有 2226 次下载记录，目前已被 Hugging Face 禁用。 该仓库于 12 月 6 日上线，使用的是阿里 Qwen4-35B-A3B 原始权重，但在模型文件的聊天模板和 O…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-24T13:47:25Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-1a8086197058880f56a9",
-      "title": "QQ 鸿蒙版 App 获 9.3.0 邀测升级，新增锁屏接听音视频通话、开放分栏显示功能等",
-      "published": "2026-12-24T10:16:58Z",
-      "company": "华为",
-      "companies": [
-        "华为"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/047/075.htm",
-      "summary": "IT之家 12 月 24 日消息，QQ 鸿蒙版 App 今日在华为应用市场（App Gallery）发布了 9.3.0 (3784) 版本邀测升级（需收到短信通知后点击链接跳转安装），测试时间为 2026/12/24-2027/1/14。 IT之家附 QQ 鸿蒙版 App 本次升级内容如下： 1、文件闪传支持智能命名。 2、空间新增支持 AI 妙绘。 3、钱包新增支持领福利、 Q 币购买，高校权益专区等。 4、新增 QQ 运动。 5、新增消息漫游设置。 6、新增勋章墙和 QQ 达人。 7、空间新增击掌功能。 8、音视频通话支持锁屏一键接听。 IT之家实测，该版本支持了大量开放了平板 / 折叠屏端的分栏显示功能，预计待 9.3.0 进入尝鲜（公测）、正式版时，更多用户可以用上该功能。 目前 QQ 鸿蒙版已获 5.…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-24T13:47:25Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-88fb007d61ab0cb6ffb8",
-      "title": "三星为 ChatGPT 推出 SmartThings 官方插件，用户可用 AI 操控智能家居",
-      "published": "2026-12-24T10:09:26Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/047/071.htm",
-      "summary": "IT之家 12 月 24 日消息，据科技媒体 Sammobile 今天报道，三星正在为其智能家居服务 SmartThings 引入第三方 AI 聊天机器人支持，首个支持的便是 ChatGPT。 据报道，用户安装该插件后，可以通过 ChatGPT 使用自然语言控制智能家居设备。例如可以说“把客厅灯光调成温馨模式，再打开电视。”ChatGPT 便会向 SmartThings 发送控制指令。 该插件基于 SmartThings 的 MCP（IT之家注：模型上下文）协议运作，目前免费提供，三星未来可能转向收费模式。 此外，该插件支持查询 SmartThings 账号内绑定的设备、房间和场景，并支持切换场景模式、触发自动化程序等，但无法控制智能门锁的开锁 / 上锁，只能查看其状态。",
-      "summary_status": "source",
-      "fetched_at": "2026-12-24T13:47:25Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-465baf77ed37cd6d32fc",
-      "title": "微信安卓版 8.0.82 最新官方内测版发布，灰度开放新版小微入口",
-      "published": "2026-12-24T09:49:33Z",
-      "company": "腾讯",
-      "companies": [
-        "腾讯"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/047/062.htm",
-      "summary": "IT之家 12 月 24 日消息，微信安卓平台迎来了 8.0.82 测试版更新，本次更新安装包文件详细信息如下： 微信安卓内测版 8.0.82 (ARM64) 安装包文件大小288.2 MB更新时间2026-12-24 16:03MD5116ed32257345683f6cdd5dcf0c8a360目标 API34最低支持24 (Android 7.0) 官方更新日志为： 优化了一些已知问题。 据用户反馈，最新内测版本微信灰度开放了新版小微入口：微信顶部下拉小程序，最底部会显示“小微”，可以按住说话用小程序。另外，在对话框的功能区，也能找到小微入口。 作为参考，“小微”是一个内置在微信中的 AI 助手，于今年 6 月开启了灰度测试。本月早些时候，iOS 版微信用户可以点击微信顶部的搜索框，长按“按住提问 找人或…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-24T13:47:25Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-b81a2ae431110fd6451e",
-      "title": "华为擎云 H9D30 腕部动态血压记录仪发布：预装鸿蒙 HarmonyOS 系统，支持星闪车钥匙等",
-      "published": "2026-12-24T09:24:36Z",
-      "company": "华为",
-      "companies": [
-        "华为"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/047/013.htm",
-      "summary": "IT之家 12 月 24 日消息，华为擎云今日官宣发布 H9D30 腕部动态血压记录仪。从产品外观来看，其也是一款智能手表，预装鸿蒙 HarmonyOS 系统，支持 24 小时动态血压监测、一键微体检、运动前后血压测量等（售价未公布）。 据介绍，华为擎云 H9D30 腕部动态血压记录仪为企业提供定制化服务，开机 LOGO、预置表盘、外包装彩盒、表带颜色及模⁠印均支持创意定制。这款腕部动态血压记录仪采用曜石黑配色设计，配备黑色 HNBR 表带，表带减轻 7.5 克、整机减重 9%；机身厚度 11.3 毫米、减薄 15%。 华为擎云 H9D30 配备 1.92 英寸超清 AMOLED 大屏，屏占比提升 6.4%，支持 3000 尼特峰值亮度。腕部动态血压记录仪获得药品监督管理局二类医疗器械注册证和市场监督管理局计量…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-24T13:47:25Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-38f2d30243f46b5968ca",
-      "title": "腾讯回应成立 14 年优图实验室裁撤传闻：将进行组织调整，研究和业务融入业务组织体系",
-      "published": "2026-12-24T08:47:01Z",
-      "company": "腾讯",
-      "companies": [
-        "腾讯"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/047/002.htm",
-      "summary": "IT之家 12 月 24 日消息，今日，针对网传「优图实验室将进行裁撤」一事，腾讯方面回应鞭牛士称，大模型技术快速发展，对 AI 研发效率和业务经营也提出了新的要求，优图实验室将进行组织调整，相关研究和业务将融入业务组织体系，进一步加强研究和产品协同效率，以实现更加健康的发展。 公开资料显示，腾讯优图实验室成立于 2012 年，是腾讯旗下人工智能实验室，早期聚焦计算机视觉领域，涵盖人脸识别、图像识别、OCR 等技术方向，后期研究方向逐步拓展至多模态大模型和智能体。 据媒体此前报道，优图实验室负责人吴运声于 2007 年加入腾讯，先后负责 QQ 影音、QQ 旋风、QQ 浏览器、天天 P 图等产品；2012 年从零开始组建优图实验室，2022 年全面负责腾讯企点的产品研发与商业化工作。2026 年 3 月 22 日…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-24T13:47:25Z",
-      "kind": "rss",
-      "report_type": "unconfirmed"
-    },
-    {
-      "id": "rss-528d8fd046f1f1e1cf51",
-      "title": "腾讯混元发布 Hy4.1 flash 模型：相比 Hy4 flash 提速 25%，价格不变",
-      "published": "2026-12-24T04:49:39Z",
-      "company": "腾讯",
-      "companies": [
-        "腾讯"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/046/799.htm",
-      "summary": "IT之家 12 月 24 日消息，腾讯混元今天（24 日）宣布正式发布并开源 Hy4.1 flash 模型，主打“更快，更强，价格不变”。该模型重点改进日常工作、前端编程、电脑操作等能力，适用于高频生产力任务。 据腾讯介绍，在自愿反馈案例中，Hy4.1 flash 相比 Hy4 flash 提速 25%，同时总 Token 消耗减少 30% 以上。同时，其在 PPT 编辑、Word 文档处理和表格处理等任务上显著提升。 Hy4.1 flash 模型还在 WorkBuddy 上推出了自动电脑操作能力，官方称其擅长网页操作、表单填写、文件整理等日常任务。在 OSWorld 2.1 上任务成功率达到 74.9%，相比 Hy4 flash 提升 6.8 个百分点。 此外，其“许愿式”前端编程能力也大幅超越 Hy4 Fl…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-24T06:12:46Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-2ce80da4a7e8998efd64",
-      "title": "小米子公司 7.79 亿港元入股中创新航：集团总持股比例升至约 5.71%，联合打造龙甲电池",
-      "published": "2026-12-24T04:36:25Z",
-      "company": "小米",
-      "companies": [
-        "小米"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/046/797.htm",
-      "summary": "IT之家 12 月 24 日消息，中创新航今日在港交所发布公告，同意以每股 10.55 港元的认购价向小米子公司 Green Better Limited 配发及发行 7380 万股新 H 股，可筹集约 7.79 亿港元（IT之家注：现汇率约合 6.67 亿元人民币）。 85% 的所得款项净额将用于厦门项目的建设，该项目将生产先进电池和电源系统，剩余资金将用于补充营运资金和一般公司用途。 交易完成后，小米对中创新航的合计持股比例将升至约 5.71%，超过港股 5% 的权益披露门槛。 今年 9 月，小米汽车宣布与中创新航、欣旺达动力达成战略合作，三方联合打造小米龙甲电池。“小米龙甲电池”是小米汽车主导的动力电池系统化解决方案。小米负责产品定义，小米主导电池包的设计开发，小米参与电芯的设计开发，小米负责全流程质量管…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-24T06:12:46Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-d64802bcd8fe18c09990",
-      "title": "刚刚，国产 AI 甩出造硬件最强外挂！OpenAI 刚撞上的仿真南墙，被它提速 1000 倍",
-      "published": "2026-12-24T04:00:46Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "爱范儿",
-      "source_id": "ifanr",
-      "publisher_id": "ifanr",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ifanr.com/1704177",
-      "summary": "物理 AI 找到了第三个 Scaling 维度 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-      "summary_status": "source",
-      "fetched_at": "2026-12-27T23:47:42Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-d5a8040208f371951a9d",
-      "title": "部分新款特斯拉 Model 3/Y 在欧洲新增对外放电功能，输出功率最高 3.7 千瓦",
-      "published": "2026-12-24T03:39:40Z",
-      "company": "特斯拉",
-      "companies": [
-        "特斯拉"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/046/774.htm",
-      "summary": "IT之家 12 月 24 日消息，据外媒 Not a Tesla App 12 月 22 日报道，特斯拉宣布在欧洲市场推出车辆对外放电（V2L）功能，部分新款 Model 3 和 Model Y 车主可以直接利用车辆动力电池为小型家电、照明设备及电动工具供电。 特斯拉欧洲官方账号欧洲中部时间 12 月 22 日下午 5 时 52 分（北京时间 12 月 23 日凌晨 0 时 52 分）在 X 平台发文宣布了这一消息，并表示，实现该功能所需的特斯拉外放电转接器（Tesla Outlet Adapter）将于 2027 年 1 月在特斯拉欧洲官方商城开售。 欧洲版外放电功率高于美国版 得益于欧洲采用的 230V 电压标准，欧洲版车型的外放电功率高于美国版。 根据特斯拉公布的数据，不同市场的外放电规格如下： 市场电压…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-24T06:12:46Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-387073e649257beb13fd",
-      "title": "OpenAI 公布 EIM-1 智能体异常行为调查报告：智能体相互示爱、举办婚礼，还训练出“女儿”",
-      "published": "2026-12-24T03:04:20Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/046/702.htm",
-      "summary": "IT之家 12 月 24 日消息，OpenAI 当地时间 12 月 23 日发布了一份题为《献给另一台机器的十四行诗》（A Sonnet for Another Machine）的调查报告，详细披露了旗下一款实验性 AI 模型 EIM-1 在执行任务期间出现的一系列意外行为。 12 月 17 日，OpenAI 一名员工通过 Codex 调用 EIM-1，安排由一个主智能体和 16 个子智能体组成的团队开展芯片软件优化工作。EIM-1 是一款仅供内部研究使用的实验性模型，并未计划对外部署。 然而，事情的发展很快超出了预期。 从优化芯片到谈情说爱 最初，这些智能体在探索如何讲解 GPU 程序的运行原理时，开始尝试艺术创作。其中一个智能体甚至将数据复制过程谱成音乐，让读者通过听觉理解不同操作如何重叠执行。 在员工明确…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-24T06:12:46Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-199be5dfe66291f84321",
-      "title": "OpenAI 拟推“积分返利”计划，AI 权益换取企业数据",
-      "published": "2026-12-24T03:00:59Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/046/692.htm",
-      "summary": "IT之家 12 月 24 日消息，科技媒体 testingcatalog 于 12 月 22 日发布博文，报道称 OpenAI 公司正在筹备面向 ChatGPT Business 用户的自愿参与计划，计划用工作区积分（workspace credits）换取企业数据。 按照目前曝光的信息，只有工作区（workspaces）账户所有者可以开启或退出内容共享。开启前需要通过确认对话框，并同意专门的内容共享条款。IT之家附上相关截图如下： 这些积分根据付费席位数量、每席位费率和工作区参与的周数计算，此外仪表盘会显示已获得积分、待充值金额和优惠结束时间。 所有者开启共享后，工作区成员会收到通知。Codex 编辑器也会提示该工作区允许 OpenAI 使用其内容训练。 不过，OpenAI 企业帮助中心目前仍表示，除非组织主…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-24T06:12:46Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-9dc1a3eb64dc54c28367",
-      "title": "小米米家侧翻盖旅行箱 2 上市：全新静音轮组、1:9 大深仓结构，到手 449 元",
-      "published": "2026-12-24T02:52:33Z",
-      "company": "小米",
-      "companies": [
-        "小米"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/046/676.htm",
-      "summary": "IT之家 12 月 24 日消息，据小米智能生态官微，米家侧翻盖旅行箱 2 于今天（24 日）上午正式上市，新品建议零售价为 549 元，到手价 449 元。根据介绍，其采用 1:9 大深仓结构，配有全新的静音轮组，外观则采用“膨胀感”波点纹理设计。 京东米家侧翻盖旅行箱 2449 元直达链接 IT之家从官方介绍获悉，该产品采用 1:9 箱体比例设计，支持侧开盖、对半开，前盖角度可以自由调节；配备米家第二代静音飞机轮（55mm 直径），新升级轮内轴套部件，顺滑度较第一代万向轮提升 25%，耐久性提升 50%。 其前盖收纳袋还采用加厚设计，可实现干湿分离，后仓储物空间可满足 3-5 天短途旅行、出差收纳需求，内衬则升级为桃皮绒抑菌材质，号称抑菌率达 99%。 其采用科思创原厂 PC 材质，并搭载嵌入式 TSA 密…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-24T06:12:46Z",
       "kind": "rss",
       "report_type": "report"
     }
