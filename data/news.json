@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-30T20:46:21Z",
-  "last_success_at": "2026-12-30T20:46:21Z",
+  "updated_at": "2026-12-31T02:37:00Z",
+  "last_success_at": "2026-12-31T02:37:00Z",
   "retention_days": 7,
   "sources": [
     {
@@ -16,10 +16,10 @@
       "publisher_id": "ithome",
       "status": "ok",
       "feed_items": 60,
-      "accepted": 22,
-      "skipped": 38,
-      "last_success_at": "2026-12-30T20:46:21Z",
-      "last_attempt_at": "2026-12-30T20:46:21Z"
+      "accepted": 23,
+      "skipped": 37,
+      "last_success_at": "2026-12-31T02:37:00Z",
+      "last_attempt_at": "2026-12-31T02:37:00Z"
     },
     {
       "id": "ifanr",
@@ -33,10 +33,10 @@
       "publisher_id": "ifanr",
       "status": "ok",
       "feed_items": 20,
-      "accepted": 2,
-      "skipped": 18,
-      "last_success_at": "2026-12-30T20:46:21Z",
-      "last_attempt_at": "2026-12-30T20:46:21Z"
+      "accepted": 1,
+      "skipped": 19,
+      "last_success_at": "2026-12-31T02:37:00Z",
+      "last_attempt_at": "2026-12-31T02:37:00Z"
     },
     {
       "id": "apple",
@@ -53,8 +53,8 @@
       "feed_items": 20,
       "accepted": 0,
       "skipped": 20,
-      "last_success_at": "2026-12-30T20:46:21Z",
-      "last_attempt_at": "2026-12-30T20:46:21Z"
+      "last_success_at": "2026-12-31T02:37:00Z",
+      "last_attempt_at": "2026-12-31T02:37:00Z"
     },
     {
       "id": "openai",
@@ -71,8 +71,8 @@
       "feed_items": 1492,
       "accepted": 0,
       "skipped": 1492,
-      "last_success_at": "2026-12-30T20:46:21Z",
-      "last_attempt_at": "2026-12-30T20:46:21Z"
+      "last_success_at": "2026-12-31T02:37:00Z",
+      "last_attempt_at": "2026-12-31T02:37:00Z"
     },
     {
       "id": "geekpark",
@@ -84,11 +84,12 @@
       "type": "media_rss",
       "publisher_id": "geekpark",
       "enabled": true,
-      "status": "error",
-      "error": "The read operation timed out",
-      "accepted": 0,
-      "last_success_at": "2026-12-30T14:14:39Z",
-      "last_attempt_at": "2026-12-30T20:46:21Z"
+      "status": "ok",
+      "feed_items": 30,
+      "accepted": 2,
+      "skipped": 28,
+      "last_success_at": "2026-12-31T02:37:00Z",
+      "last_attempt_at": "2026-12-31T02:37:00Z"
     }
   ],
   "disabled_sources": [
@@ -171,6 +172,389 @@
   ],
   "news": [
     {
+      "id": "rss-1be14569824537ad0d42",
+      "title": "埃隆 · 马斯克：SpaceXSI 下代模型为 Grok 5，（部分）测试表现超越所有已公开发布前沿模型",
+      "published": "2026-12-31T01:57:31Z",
+      "company": "人物热点",
+      "companies": [
+        "人物热点"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [
+        "马斯克"
+      ],
+      "associated_companies": [
+        "特斯拉"
+      ],
+      "company_match_basis": "person_affiliation",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/050/104.htm",
+      "summary": "IT之家 12 月 31 日消息，埃隆 · 马斯克不到一小时前在 X 平台表示，其旗下 SpaceXSI 的新一代模型将被命名为 Grok 5。 在部分基于特斯拉和 SpaceX 真实工程的基准测试中，Grok 5 的表现已超越所有公开发布前沿模型，且仍在提升之中。 SpaceXSI 已向部分特定客户开放 Grok 5 测试版的使用权限，以获取客户反馈，了解仍需改进的不足之处。 从时间上来看，平安夜开始训练的 3.6T 循环模型不太可能在一周内启动客户测试。埃隆 · 马斯克这里指的 \"Grok 5\" 更有可能指的是 1.8T 循环模型，即最近提到的新版 Grok 4.8，该模型曾计划以 Grok 4.9 的名义推出。 相关阅读： 《马斯克圣诞放大招：原定 Grok 4.9 的强力 AI 模型，直接提前变 4.8…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-31T02:37:00Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-9c706caff0dd7a77ff5f",
+      "title": "OpenAI 硬件副总裁：模型正推动算力基础设施进化，不排除自建晶圆厂可能",
+      "published": "2026-12-31T01:40:26Z",
+      "company": "OpenAI",
+      "companies": [
+        "OpenAI"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/050/101.htm",
+      "summary": "IT之家 12 月 31 日消息，据外媒 Semafor 当地时间昨日报道，OpenAI 硬件副总裁 Richard Ho 在近日接受其采访时表示，人工智能模型正推动该企业的算力物理基础设施的进化。 这位副总裁表示，AI 优化芯片设计的时代刚刚开始：OpenAI 模型已在自有 ASIC 和 AMD 处理器的改进上展现实力。Richard Ho 称该企业不排除与英伟达、谷歌达成类似合作。OpenAI 也并未排除自建晶圆厂实现完全垂直整合的可能性。 供电、互连完善的数据中心是 AI 芯片充分发挥其价值的前提。而数据中心设计是一项涉及多个学科的高复杂度工作，存在相当规模的孤立知识，人类非专家难以下手。而“通才”的人工智能正打破这一传统藩篱，提供跨领域的优化方案。OpenAI 已在利用人工智能模型识别供应链瓶颈，避免个…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-31T02:37:00Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-4542e4c8eeba3745b3c7",
+      "title": "微软 Office 掌门人放狠话：ChatGPT 和 Claude 做的 AI 办公软件只是“玩具”",
+      "published": "2026-12-31T01:36:29Z",
+      "company": "OpenAI",
+      "companies": [
+        "OpenAI"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/050/099.htm",
+      "summary": "IT之家 12 月 31 日消息，12 月 22 日接受 Geekwire 采访时，微软 Office 负责人苏米特 · 乔汉（Sumit Chauhan）表示，Claude 和 ChatGPT 等 AI 原生办公工具均是“玩具”，Office 应用不会消失。 Geekwire 记者 Mary Jo Foley 在采访中指出，最近几个月 AI 原生办公工具密集出现，包括 OpenAI、Anthropic 和亚马逊云科技（AWS）在内都推出了 AI 办公套件。部分评论人士据此认为，Office 的护城河已不复存在。 对此乔汉回应认为上述 AI 办公套件均为“玩具”，并表示：“竞争对手试图将工作引入 AI，而我们则专注于将 AI 引入工作”。 乔汉称微软的优势不仅在于提供了丰富的模型选择，还在于完善的 Office…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-31T02:37:00Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-67e45d809bc0d6521928",
+      "title": "华为 nova 17 系列参数曝光：麒麟 9010S/9015S，提供 6.39 英寸阔屏版",
+      "published": "2026-12-31T01:30:05Z",
+      "company": "华为",
+      "companies": [
+        "华为"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/050/098.htm",
+      "summary": "IT之家 12 月 31 日消息，华为 nova 17 系列手机于 12 月 29 日开启新品预订，博主 @数码闲聊站 现已曝光标准版和阔直板机型的部分规格。 nova 17 标准版 6.68 英寸 1.5K LTPS 直屏，搭载麒麟 9010S 芯片，前置 50Mp 镜头，后置 200Mp 大底主摄 +50Mp 3.3X 潜望长焦，配备红枫多光谱镜头，内置 7200mAh 电池 +100W 快充，侧边指纹，塑料中框。 nova17 阔直板 6.39 英寸 16:9.5 LTPS 直屏，搭载麒麟 9015S 芯片，前置 50Mp 镜头，后置 200Mp 大底主摄 + 超广角 +50Mp 3.7X 潜望长焦，配备红枫多光谱镜头，内置 7000mAh 电池 +66W 快充 +50W 无线快充，侧边指纹，金属中框。 …",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-31T02:37:00Z",
+      "kind": "rss",
+      "report_type": "unconfirmed"
+    },
+    {
+      "id": "rss-b96abd6f915617374c10",
+      "title": "每天开合 100 次能用 39 年：苹果首款折叠 iPhone Duo 扛住 142.5 万次开合，拉线再次崩断",
+      "published": "2026-12-31T01:20:29Z",
+      "company": "苹果",
+      "companies": [
+        "苹果"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/050/096.htm",
+      "summary": "IT之家 12 月 31 日消息，CNET 实验室主管马修 · 默里（Matthew Murray）昨日（12 月 30 日）在 X 平台发布推文，称针对苹果首款折叠手机 iPhone Duo 的耐用性测试中，该手机已开合超过 142.5 万次，用于拉开手机的开合线再次断裂。 若按每天开合 100 次来算，要攒够同样的折叠次数，需要连续使用 39 年多。不过，这只是理想状态下的推算，并未计入日常使用中的各类损耗。其中，灰尘和碎屑的侵入影响尤为突出，实际使用寿命可能因此打折扣。 默里在推文中称当地时间 12 月 30 日晚他离开后，开合线在夜间断裂，直到次日早晨才得以修复，导致目前的测试进度落后于原本预期。 该消息发布后，部分网友认为测试机器先于 iPhone Duo 损坏。对此默里回应称，坏掉的只是开合线，测试…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-31T02:37:00Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-9f211ca4b261892cc72a",
+      "title": "小米澎程新内饰“砂陶米 / 摩卡棕双色”1 月 1 日 0 点上线，全系可选",
+      "published": "2026-12-31T01:12:16Z",
+      "company": "小米",
+      "companies": [
+        "小米"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/050/092.htm",
+      "summary": "IT之家 12 月 31 日消息，小米澎程今日公布新年新内饰：砂陶米 / 摩卡棕双色，2027 年 1 月 1 日 0 点，正式上线，全系可选。 IT之家注意到，砂陶米与摩卡棕此前已是澎程的在售内饰配色。据小米澎程 2026 年 10 月 21 日公布的车主选配数据，摩卡棕是选择占比最高的内饰，达到 56%。 据官方公布信息，澎程 N70 采用 2+3 大五座布局，纯平地板长 2584mm，舱内最大可用面积 4.01㎡，配 5 根超长滑轨，二排座椅移动行程 600mm，后移后最大乘坐空间 1410mm。N70 前排配 8.8 英寸液晶仪表、20 英寸 HUD 与 16.1 英寸中控屏，内置 HyperOS 座舱系统，标配超级小爱，支持车内音区语音交互与车外语音控制。 尺寸方面，N70 长宽高为 4960/199…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-31T02:37:00Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-0da9eb462f81a1508623",
+      "title": "华为首款万级容量电池手机来了！nova 17 超能版今起预订，搭 12100mAh 巨鲸电池",
+      "published": "2026-12-31T01:08:59Z",
+      "company": "华为",
+      "companies": [
+        "华为"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/050/091.htm",
+      "summary": "IT之家 12 月 31 日消息，今天（31 日）上午，华为终端官微宣布：华为 nova 17 超能版手机将拥有“超能续航 + 超强防护”，搭载 12100mAh 巨鲸超大电池。同时，这款新机将于今天午间 12:08 开启新品预订。 官方暂时没有披露新机的更多配置信息。据IT之家了解，华为 nova 17 系列及全场景新品发布会已定档 2027 年 1 月 5 日 14:30 举行。 @数码闲聊站 在 28 日透露了 nova 17 系列手机的根的更多配置信息。 nova 17 系机子都摸过了，反正超能版和标准版就是常规比例，万级大电池还是有点意思，但大内存给了 8GB+512GB。阔直板顶配给到了 12GB+1TB，7000mAh+66W+50W，2 亿红枫三摄，50Mp 3.7X 潜望长焦，6.68mm/1…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-31T02:37:00Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-edfc1ab0ed71d4c029e4",
+      "title": "苹果“视觉零边框”专利曝光：iPhone 20 Pro 靠玻璃“障眼法”隐藏黑边",
+      "published": "2026-12-31T00:51:18Z",
+      "company": "苹果",
+      "companies": [
+        "苹果"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/050/087.htm",
+      "summary": "IT之家 12 月 31 日消息，数码博主 @i 冰宇宙昨日（12 月 30 日）在 X 平台发布推文，称苹果的一项专利或揭示了 iPhone 20 Pro 实现近乎无边框显示屏的思路，其关键在于曲面玻璃盖板。 推文展示了 3 张专利截面图，暗示屏幕最边缘那一排 OLED 像素的实际位置，与人眼所感知到的位置并不重合。IT之家附上相关截图如下： 光线在玻璃中经过两级折射后，画面在视觉上会向外延伸，超出物理像素的边界，下方的黑色边框也就被巧妙地遮挡起来。这种做法属于光学层面的“视觉隐藏”，边框并未消失，只是人眼难以窥见它的全貌。 延伸阅读 据多家爆料，苹果预计将跳过 iPhone 19，于 2027 年 iPhone 问世二十周年之际直接推出 iPhone 20，命名逻辑与 2017 年跳过 iPhone 9、推…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-31T02:37:00Z",
+      "kind": "rss",
+      "report_type": "unconfirmed"
+    },
+    {
+      "id": "rss-c9f15102446fc83885f8",
+      "title": "苹果 iPhone Air 2 机模曝光：补上第二颗摄像头，黑白双色抢先看",
+      "published": "2026-12-31T00:45:37Z",
+      "company": "苹果",
+      "companies": [
+        "苹果"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/050/085.htm",
+      "summary": "IT之家 12 月 31 日消息，数码博主 @i冰宇宙 昨日（12 月 30 日）发布微博，分享了一组照片，展示了苹果 iPhone Air 2 的机模，共有黑色、白色两种颜色。 从曝光的机模来看，相比较初代 iPhone Air，第二代最明显的变化在于机身背部新增了第二颗摄像头，预估是一颗超广角镜头。IT之家附上相关图片如下： 延伸阅读 iPhone Air 初代于 2025 年 9 月发布，主打 5.6 毫米超薄机身、165 克重量，仅配备一颗 4800 万像素融合主摄，影像能力不足也是该机被诟病的主要短板。据此前爆料，iPhone Air 2 预计 2027 年春季（3 月左右）发布，可能与基础款 iPhone 18、iPhone 18e 同期亮相，新增的第二颗镜头或为 4800 万像素超广角。 本月中旬…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-31T02:37:00Z",
+      "kind": "rss",
+      "report_type": "unconfirmed"
+    },
+    {
+      "id": "rss-32e23163479406cb90bf",
+      "title": "华为 Mate 90 手机全系限时降价，至高可享 1000 元优惠",
+      "published": "2026-12-31T00:30:03Z",
+      "company": "华为",
+      "companies": [
+        "华为"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/050/084.htm",
+      "summary": "IT之家 12 月 31 日消息，华为官网今日更新 Mate 90 系列最新价格，至高可享 1000 元限时优惠，活动时间 2026 年 12 月 31 日 ~2027 年 2 月 28 日。 其中，Mate 90 Pro Max 典藏降价 1000 元，Mate 90 Pro Max 降价 800 元，Mate 90 Pro 降价 500 元，Mate 90 降价 500 元。此外，京东平台显示该系列还能享受 500 元政府补贴。 IT之家附活动价格如下： Mate 90： 12GB+256GB 原价 5999 元，活动价 5499 元，京东平台政府补贴价 4999 元 12GB+512GB 原价 6999 元，活动价 6499 元，京东平台政府补贴价 5999 元 12GB+1TB 原价 8499 元，活动…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-31T02:37:00Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-28f939a62fd659162973",
+      "title": "背面类 iPhone Air 设计：HMD G55 Pro 手机曝光，7000mAh 打破自家纪录",
+      "published": "2026-12-31T00:06:25Z",
+      "company": "苹果",
+      "companies": [
+        "苹果"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/050/080.htm",
+      "summary": "IT之家 12 月 31 日消息，科技媒体 Notebookcheck 昨日（12 月 30 日）发布博文，报道称 HMD Global 计划推出 G55 系列手机，包含标准版和 Pro 版本。 其中 HMD G55 标准版内部开发代号为 Solo 2，IT之家曾于 12 月 18 日分享了该手机工程机外观谍照。 该机型号为 TA-1771，机身正面采用 6.7 英寸 HD+ 120Hz IPS LCD 显示屏，匹配 13Mp 自拍摄像头，屏幕下方的下巴相当宽，以 2026 年的标准来看十分明显。 该机背面采用类似 iPhone Air 的药丸状相机凸起设计，使用 48Mp 主摄 + 2Mp 辅助摄像头，模组内还集成了一个圆形通知指示氛围灯。 规格方面，该机搭载紫光展锐 T7250 芯片，匹配 8GB RAM …",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-31T02:37:00Z",
+      "kind": "rss",
+      "report_type": "unconfirmed"
+    },
+    {
+      "id": "rss-5c4adc9b4bc8234c55d7",
+      "title": "小米 SU7 与极氪 007 对撞案二审落槌：百万粉汽车博主被判刑一年八个月，并处罚金十万元",
+      "published": "2026-12-31T00:01:15Z",
+      "company": "小米",
+      "companies": [
+        "小米"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/050/079.htm",
+      "summary": "IT之家 12 月 31 日消息，据观察者网 12 月 30 日报道，百万粉丝汽车博主高某损害小米汽车商品声誉案二审已作出判决，维持一审原判，即判处有期徒刑一年八个月，并处罚金人民币十万元。报道称该消息系从北京司法机关获悉。 IT之家注意到，此案源于 2024 年 8 月 13 日发布的一条对撞测试视频。2024 年 8 月 14 日报道，汽车博主高若翔（网名“原来是翔翔啊”）发布《当小米 SU7 撞上一辆极氪 007》，称小米 SU7 碰撞后小电瓶断电、车门无法打开、紧急呼叫未接通。 该视频播放量迅速超过 300 万次。随后有网友发现，同一视频中小米 SU7 的小电瓶时有时无、标签破损情况前后不一，质疑其事先拆下电瓶再拍摄。小米方面随即发出律师函、公开回应并向警方报案，称该“测试”设置不严谨、记录不完整、结论…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-31T02:37:00Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-8ca0ed83f79ba88999a9",
+      "title": "隔 12 天就“变笨”了：OpenAI GPT-6.3 Astra AI 被曝暗中“降智”",
+      "published": "2026-12-30T23:50:33Z",
+      "company": "OpenAI",
+      "companies": [
+        "OpenAI"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/050/077.htm",
+      "summary": "IT之家 12 月 31 日消息，开发者 @marcthecreatorr 今天（12 月 31 日）在 X 平台发布推文，分享了一段对比视频，展示了 2026 年 12 月 18 日和 12 月 30 日（相隔 12 天）完成同一任务时的两组输出，从而质疑 GPT-6.3 Astra 模型被“降智”。 该开发者于 12 月 18 日发布测试视频，对比 GPT-6.3 Astra 和 Claude Fable 5.2 模型。使用完全相同的提示词，他于 12 月 30 日再次测试 GPT-6.3 Astra，发现效果明显变差，因此怀疑模型能力被调低。IT之家附上相关截图如下： 视频涉及火车、图书馆和星空等多个场景。以极光下的火车为例，12 月 18 日的画面中，车头更靠近镜头，烟雾也更明显；12 月 30 日的画…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-31T02:37:00Z",
+      "kind": "rss",
+      "report_type": "unconfirmed"
+    },
+    {
+      "id": "rss-e1e4b4261a4398827a69",
+      "title": "砍掉滑动留按压：iOS 27.4 暗示苹果要给 iPhone 相机控制键“做减法”",
+      "published": "2026-12-30T23:34:39Z",
+      "company": "苹果",
+      "companies": [
+        "苹果"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/050/074.htm",
+      "summary": "IT之家 12 月 31 日消息，消息源 @itspdfu 昨日（12 月 30 日）在 X 平台发布推文，通过挖掘 iOS 27.4 Beta 预览版更新代码，发现多项关于未来 iPhone 的线索，表明苹果公司正酝酿简化相机控制按钮（Camera Control）功能，可能会砍掉滑动仅留下按压。 在系统检测逻辑上，iOS 27.3 系统中只检测相机控制按钮是否存在；而在 iOS 27.4 预览版中，系统会先检测相机控制按钮是否支持触控，再允许第三方应用添加自己的控件。 此外消息源还展示了运行 iOS 27.4 Beta 版的 iPhone 18 Pro 原型设置界面，显示“强制轻按拍摄”选项处于启用状态，让用户通过轻按完成拍照。IT之家附上相关截图如下： 曾有消息称苹果计划在 iPhone 18 系列上简化…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-31T02:37:00Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-4c5e2d3fd1698885eb8a",
+      "title": "《纽约时报》曝 Grok 秘密蒸馏 Claude 模型超一年，马斯克怒斥“地球最垃圾报纸”",
+      "published": "2026-12-30T23:34:06Z",
+      "company": "人物热点",
+      "companies": [
+        "人物热点"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [
+        "马斯克"
+      ],
+      "associated_companies": [
+        "特斯拉"
+      ],
+      "company_match_basis": "person_affiliation",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/050/073.htm",
+      "summary": "IT之家 12 月 31 日消息，当地时间 30 日，《纽约时报》援引 5 名知情人士消息称，过去一年多来，SpaceX 的工程师和负责 AI 训练的数据标注人员一直在对比 Grok 与 Anthropic 模型给出的答案。其中 3 人透露，他们有时甚至会把 Anthropic 模型的回答直接上传给 Grok。 知情人士透露，SpaceX 工程师后来专门启动了一个项目，利用 Anthropic 的模型训练 Grok 的编程模型。其中一人介绍，团队原计划收集 100 万个示例，完整记录 Anthropic 的 AI 一步步完成编程任务的过程，数据量约合 5000 亿个 Token。 今年 1 月，SpaceX 旗下 AI 部门联合创始人吴宇怀告知工程师，Anthropic 切断了 SpaceX 使用其工具的权限。…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-31T02:37:00Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-0706c1f5f6244bed580f",
+      "title": "上市 7 年，腾讯国行任天堂 Switch 今日起停止维修服务",
+      "published": "2026-12-30T23:00:52Z",
+      "company": "腾讯",
+      "companies": [
+        "腾讯"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/050/067.htm",
+      "summary": "IT之家 12 月 31 日消息，根据腾讯 NintendoSwitch 公众号此前公布信息，今日起，国行 Nintendo Switch 及相关配件将不再提供官方维修服务。 国行 Nintendo Switch 将于 2026 年 12 月 31 日停止 Nintendo Switch 主机、Nintendo Switch 主机（OLED 版）及相关配件的维修服务。若您有维修需求，请务必于此日期前与客服中心联络，申请相关处理。 注 1：“相关配件”包含 Joy-Con、Nintendo Switch 基座、Nintendo Switch 电源适配器、Nintendo Switch 专业手柄、Joy-Con 充电握把、Nintendo Switch 充电支架（转轴式）、Ring-Con™（不包含握把海绵）、精灵…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-31T02:37:00Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-2dd238948b82b9ce7dd5",
+      "title": "iPhone 上五分钟自制 App，OpenAI 想让你告别应用商店",
+      "published": "2026-12-30T16:40:55Z",
+      "company": "OpenAI",
+      "companies": [
+        "OpenAI",
+        "苹果"
+      ],
+      "source": "极客公园",
+      "source_id": "geekpark",
+      "publisher_id": "geekpark",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "http://www.geekpark.net/news/376182",
+      "summary": "一直以来，关于 AI 手机的构想有很多，但其中有一个非常经典的，也是最古老的构想是，现有的应用商店，这套范式将不复存在，取而代之的是，AI 将根据每个人的需求，一句话帮你生成 App。 这种看似乌托邦的设想，其实一直有一个假设前提，手机厂商会主动开放生态给 AI 能力供应商。现实也确实卡在了这一点，目前，手机厂商对于第三方侧载应用基本上都处于严防死守的状态，尤其是素有封闭生态花园之称的 iOS 与 App Store 生态，这一点直接决定了几乎所有 iOS 用户都不可能体验到类似安卓上那样快速构建 APP、快速迭代的体验；用手机直接编辑、生成自己独属的 APP，更是天方夜谭。 但这一点随着 OpenAI 的新功能发布，似乎迎来了一些转机。 12 月 29 日凌晨，OpenAI 的开发者账号 OpenAI Dev…",
+      "summary_status": "excerpt",
+      "fetched_at": "2026-12-31T02:37:00Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
       "id": "rss-60a252966b65b3be09bf",
       "title": "马斯克被曝利用 Anthropic 模型训练 Grok 遭封禁，SpaceX 相关员工被永久切断访问权限",
       "published": "2026-12-30T15:58:41Z",
@@ -192,7 +576,7 @@
       "url": "https://www.ithome.com/1/050/061.htm",
       "summary": "IT之家 12 月 30 日消息，据《纽约时报》报道，马斯克旗下 SpaceX 工程师秘密利用 Anthropic 的人工智能模型训练自家 Grok 聊天机器人，被 Anthropic 发现后，相关访问权限遭到切断，涉及数百名参与数据标注和模型训练的员工。 Anthropic 发现后向 SpaceX 管理层提出交涉，SpaceX 随后关闭相关员工的模型访问权限，并叫停利用 Anthropic 模型训练 Grok 的项目。十余名 SpaceX 现任、前员工受访时称，一年多以来，SpaceX 一直借助 Anthropic 的模型优化 Grok，每次被 Anthropic 封禁后都会寻找新的规避办法。 IT之家从报道获悉，SpaceX 曾计划收集 100 万个 Anthropic 模型完成编程任务的逐步示例，最终在收…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-30T20:46:21Z",
+      "fetched_at": "2026-12-31T02:37:00Z",
       "kind": "rss",
       "report_type": "unconfirmed"
     },
@@ -214,7 +598,7 @@
       "url": "https://www.ithome.com/1/050/057.htm",
       "summary": "IT之家 12 月 30 日消息，华为官方今日宣布，Mate XT 非凡大师初代三折叠手机开启鸿蒙 HarmonyOS 7.0.0.130 SP6 版本升级。据介绍，新版本桌面新增 AI 快捷栏，同时带来了智感畅行模式、待机屏保、三分屏窗口等功能。 ▲ IT之家开箱：华为 Mate XT 非凡大师图赏 IT之家附华为 Mate XT 非凡大师本次更新内容如下： 亮点功能桌面 1. 桌面新增 AI 快捷栏，按住 AI 圆环可直接说话，点击可探索更多 AI 服务 (设置> 桌面和个性化 > 桌面设置 > AI 快捷栏) 2. 新增待机屏保功能，可自定义切换数字时钟、萌宠时钟、沉浸卡片、氛围播控；数字时钟支持自定义字体颜色和样式，萌宠时钟支持点击或隔空手势互动；氛围播控支持舞台灯光效果，营造沉浸式光影氛围 3. 在桌…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-30T20:46:21Z",
+      "fetched_at": "2026-12-31T02:37:00Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -236,7 +620,7 @@
       "url": "https://www.ithome.com/1/050/056.htm",
       "summary": "IT之家 12 月 30 日消息，《矩阵：零日危机》运营团队今日宣布，由于业务调整，腾讯将于 2027 年 3 月 2 日 11 点正式停止《矩阵：零日危机》在中国大陆地区的运营。 《矩阵：零日危机》是一款融合了虚拟多元世界题材的合作射击 PVE 端游，研发方为无端科技旗下的 PewPew Games 工作室，由腾讯负责发行，于 2025 年 7 月 30 日正式上线。 IT之家附停运具体事项安排如下： 2026 年 12 月 30 日 11 点，停止游戏充值和新用户注册； 2027 年 3 月 2 日 11 点，正式停止游戏运营，关闭游戏服务器，用户无法登陆游戏，同时关闭游戏官网； 2027 年 3 月 2 日 11 点，论坛、专属客服关闭。 官方称准备了补偿活动，该补偿活动所涉及的礼包 / 点券 / 抽奖同…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-30T20:46:21Z",
+      "fetched_at": "2026-12-31T02:37:00Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -258,7 +642,7 @@
       "url": "https://www.ithome.com/1/050/050.htm",
       "summary": "IT之家 12 月 30 日消息，字节 TRAE 昨日（29 日）宣布，TRAE Agent Team 现已支持本地运行。可直接访问本地文件与工具，支持连接多台设备，云端与本地按需协同。 TRAE 此前上线了 Agent Team，支持用户根据具体工作场景创建多角色 AI 团队。在该协作模式下，用户保留目标设定与决策判断的职责，而团队助理则承担拆解任务并协调多个 Agent 共同执行的工作。 无需将项目上传至 GitHub，Agent Team 就能直接读写本地代码、文档，使用本机已有的开发环境和工具。 IT之家注：将 TRAE 更新至最新版本，切换到 Agent Team，点击右侧「电脑」Tab，即可查看已连接的本地设备。新创建的团队和已有团队均已支持本地运行。 如果用户平时使用不止一台电脑，现在可以将它们同…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-30T20:46:21Z",
+      "fetched_at": "2026-12-31T02:37:00Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -280,7 +664,7 @@
       "url": "https://www.ithome.com/1/050/048.htm",
       "summary": "IT之家 12 月 30 日消息，华为 nova 17 系列及全场景新品发布会已定档 2027 年 1 月 5 日 14:30 举行。华为官方昨日也公布了 nova 17 标准版的外观。 IT之家注意到，目前 nova 17 标准版已现身华为官网，并公布了部分配置信息： 颜色 幻彩蓝 幻彩粉 幻夜黑 幻彩白 版本 12GB+256GB 12GB+512GB 幻彩蓝 幻彩粉 幻夜黑 幻彩白 据IT之家此前报道，最新爆料显示，nova 17 超能版中端线搭载 10000mAh+ 巨容量电池，芯片是麒麟 8020；阔直板是天马 OLED (PXV 和星芒也是) 显示屏，搭载 7000mAh 电池 + 麒麟 9015s 芯片；标准版麒麟 9 系芯片 + 超 7000mAh 电池，采用方圆大矩阵 Deco 设计。 根据 …",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-30T20:46:21Z",
+      "fetched_at": "2026-12-31T02:37:00Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -302,7 +686,7 @@
       "url": "https://www.ithome.com/1/050/046.htm",
       "summary": "IT之家 12 月 30 日消息，据路透社 12 月 30 日报道，尽管埃隆・马斯克（Elon Musk）在 2026 年淡化了汽车业务、将重心转向自动驾驶汽车和人形机器人，但在欧洲市场复苏的推动下，特斯拉仍有望实现三年来首次年度交付量增长。 Visible Alpha 汇集的华尔街分析师一致预期显示，这家电动汽车制造商预计将在本周六（2027 年 1 月 2 日）公布第四季度交付量增长数据。汽车业务仍贡献了特斯拉近四分之三的营收和约 70% 的毛利，为其 Robotaxi（无人驾驶出租车）、人形机器人以及储能业务的支出提供资金支撑。 不过，投资者当前更关注的仍是特斯拉能否完善支撑其 Robotaxi 服务和完全自动驾驶（FSD）软件的自动驾驶技术，并随后扩大 Cybercab 的生产规模。特斯拉也正寄望于监督…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-30T20:46:21Z",
+      "fetched_at": "2026-12-31T02:37:00Z",
       "kind": "rss",
       "report_type": "unconfirmed"
     },
@@ -325,7 +709,7 @@
       "url": "https://www.ithome.com/1/050/033.htm",
       "summary": "IT之家 12 月 30 日消息，飞牛 fnOS 官方宣布，飞牛应用生态开发者最新为飞牛 NAS 开发了“家联 HomeLink ”应用，不用折腾 Home Assistant，可以将受支持的米家智能设备接入苹果家庭。在完成设置后，用户就能在 iPhone 的家庭 App 中查看控制设备，使用 Siri 唤醒。 IT之家附操作流程如下： 在飞牛 NAS 的应用中心找到并安装「家联 HomeLink」。 安装完成后打开应用，点击「添加设备」，选择「小米米家」。 使用米家 App 扫码登录。登录成功后，账号下的设备会同步到家联。 首次配对时，需确保 iPhone、飞牛 NAS 和相关设备处于同一局域网。 IT之家从飞牛官方了解到，该功能不仅限于米家生态，还支持接入美的、海尔、海信、易微联、老板电器等品牌的部分设备。…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-30T20:46:21Z",
+      "fetched_at": "2026-12-31T02:37:00Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -907,7 +1291,7 @@
       "url": "http://www.geekpark.net/news/376141",
       "summary": "头图来源：OpenAI 官网 在爆出实验大模型「结婚生女儿」的奇闻之后，OpenAI 顺势推出了新模型。 当地时间 12 月 21 日，OpenAI 正式推出面向企业和科研机构的前沿合作计划 OpenAI Voyager，并同步发布了该计划下的首个模型——GPT-Ada。 OpenAI 推出 OpenAI Voyager，发布 GPT-Ada｜图片来源：X 这个以历史上第一位程序员 Ada Lovelace 命名的模型，定位显著高于 OpenAI 目前公开发售的最强旗舰 GPT-6.3 Astra。 和 OpenAI 以往的新模型发布不同，它采取严格的邀请制，首批名单包括 AMD、Epic Games、Shopify、Higgsfield 和 Diode Computers 等大公司。 从官网放出的实测来看，G…",
       "summary_status": "excerpt",
-      "fetched_at": "2026-12-30T14:14:39Z",
+      "fetched_at": "2026-12-31T02:37:00Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1376,7 +1760,7 @@
       "url": "https://www.ifanr.com/1705161",
       "summary": "为我而生，由我创造。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2026-12-30T20:46:21Z",
+      "fetched_at": "2026-12-31T02:37:00Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -5038,389 +5422,7 @@
       "fetched_at": "2026-12-24T06:12:46Z",
       "kind": "rss",
       "report_type": "report"
-    },
-    {
-      "id": "rss-440196d2b006118e7915",
-      "title": "Anthropic 惹毛 AI 研究者：杨立昆带头、马斯克力挺，Claude 退订潮已超 30 万美元",
-      "published": "2026-12-24T02:27:24Z",
-      "company": "人物热点",
-      "companies": [
-        "人物热点"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [
-        "马斯克"
-      ],
-      "associated_companies": [
-        "特斯拉"
-      ],
-      "company_match_basis": "person_affiliation",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/046/671.htm",
-      "summary": "IT之家 12 月 24 日消息，科技媒体 newsweek 于 12 月 22 日发布博文，报道称开发者社区强烈反对 Anthropic 限制外部预训练研究行为，兴起名为 DeClaude 的退订 Claude 活动，号召用户以取消订阅的方式抵制 Anthropic。 IT之家援引博文介绍，该事件的导火索是 Anthropic 联合创始人 Sam McCandlish 于 12 月 18 日宣布，从下一代 Claude Opus 起，默认限制外部用户用模型做大模型预训练研究，内部研究模型不受限。 消息发布后，开发者社区反应强烈。图灵奖得主、前 Meta 首席 AI 科学家杨立昆（Yann LeCun）表示“Time to declaude”，并称这类限制是蒙昧主义。 Stability AI 创始人伊马德 ·…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-24T06:12:46Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-c8783f4c92ad81427943",
-      "title": "剧情丑化奥尔特曼，亚马逊放弃发行 OpenAI 题材电影《Artificial》内幕曝光",
-      "published": "2026-12-24T02:25:11Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/046/670.htm",
-      "summary": "IT之家 12 月 24 日消息，据《华尔街日报》当地时间 12 月 23 日报道，亚马逊影业最初批准拍摄一部预算为 4,500 万美元（IT之家注：现汇率约合 3.02 亿元人民币）、以 OpenAI 为题材的电影时，内部并未出现太大争议。高管们认为，这部以批判和喜剧视角审视全球最强大技术发展历程的影片，无论在票房还是奥斯卡奖项方面，都有着不俗的潜力。 然而一年后，亚马逊 CEO 安迪 · 贾西（Andy Jassy）观看了这部名为《Artificial》的电影，并与旗下影视业务负责人迈克 · 霍普金斯（Mike Hopkins）讨论了一件在好莱坞极为罕见的事情 —— 如何转手一部已经制作完成的电影。 贾西很少干预电影发行决策，但这部影片却将 OpenAI CEO 萨姆 · 奥尔特曼（Sam Altman）塑…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-24T06:12:46Z",
-      "kind": "rss",
-      "report_type": "unconfirmed"
-    },
-    {
-      "id": "rss-447dfd420fe03b2f44ed",
-      "title": "小米全国首家城市旗舰店官宣 12 月 31 日在武汉开业，提供热干面风味拿铁",
-      "published": "2026-12-24T02:17:45Z",
-      "company": "小米",
-      "companies": [
-        "小米"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/046/668.htm",
-      "summary": "IT之家 12 月 24 日消息，小米公司今日官宣，小米全国首家城市旗舰店将于 12 月 31 日在湖北武汉光谷万象天地开业，以“人车家全生态”为核心，打造专属武汉的智能生活体验空间。 小米集团高级副总裁、中国区总裁王晓雁表示，十年来，小米之家稳步升级：实现了从手机、平板、笔记本到电视、冰箱、空调的品类全覆盖，如今汽车也进驻门店，产品生态日趋完善。这一次，小米之家更进一步：不止陈列产品，更把智能生活体验带进城市的烟火气。 “我们深知大家逛店早已不满足于一站式购物，更想亲身感受智能生活日常 —— 带家人体验人车家联动，参与活动结识同好。我们反复思考：怎样让一家店，真正懂一座城？这一次在武汉，我们交出了答卷。” 在小米之家旗舰店，顾客可以体验小米全品类最新旗舰与人气爆品，直接上手试试，不用再隔着屏幕看参数。顾客也可…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-24T06:12:46Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-f99d94696524eec663c7",
-      "title": "华为第三款阔直板手机来了：nova 17 View 今起开启预订",
-      "published": "2026-12-24T01:36:36Z",
-      "company": "华为",
-      "companies": [
-        "华为"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/046/657.htm",
-      "summary": "IT之家 12 月 24 日消息，@华为终端 宣布，华为 nova 17 View 将于 12 月 24 日 12:08 开启预订。官方为该机推出的宣传语为“打破边界，自成风潮，一握便‘阔’不释手”。 今天早些时候，华为终端宣布，华为 nova 17 系列及全场景新品发布会定档 2027 年 1 月 5 日 14:30。据悉，nova 17 View 将是继 Pura X View 和星芒 OSTA O1 Pro 之后的第三款华为阔直板手机。 消息称华为 nova 17 系列有“三杯”：标准版和超能版搭载麒麟 9010S 处理器，而 nova 17 View 阔直板手机疑似会首发麒麟 9015S 处理器，并有望采用三摄 + 长焦方案。 关于该系列新机的具体的配置信息，华为官方暂未公布。IT之家将保持关注，并在第…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-24T06:12:46Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-26ea8dc0466d7f03a5d9",
-      "title": "“我们的老板是 ChatGPT”：当领导用 AI 管人，打工人快被逼疯了",
-      "published": "2026-12-24T01:31:07Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/046/656.htm",
-      "summary": "IT之家 12 月 24 日消息，法新社昨日（12 月 23 日）报道，越来越多的管理者开始借助 AI 与团队沟通，从撰写普通邮件到打造 AI 虚拟形象，不一而足，但这种做法正引发员工的不信任与反感。 报道指出随着生成式 AI 加速渗透职场，企业内部的管理链条正被重塑，上下层之间的矛盾也愈发尖锐。 在不少科技公司和互联网企业中，以“上传下达”为主要职责的中层管理者，正成为降本增效的首要对象。 企业希望借助 AI 工具完成信息汇总、进度跟踪和周报整理等工作，从而压缩管理层级，让决策者与一线员工更直接地沟通。 IT之家援引博文介绍，法国就业机构 APEC 的一项研究显示，法国有 55% 的管理者每周至少使用一次生成式 AI，用于起草报告、分析数据或给同事写消息。 不过管理层级变扁平化并未改善沟通，一些员工反映，老板…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-24T06:12:46Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-dd80bafa5d61dbb287e0",
-      "title": "OpenAI 升级 ChatGPT 与 Codex 声音生成能力：支持高保真立体声，向所有付费用户开放",
-      "published": "2026-12-24T01:15:41Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/046/651.htm",
-      "summary": "IT之家 12 月 24 日消息，美国太平洋时间 12 月 23 日下午 4 时 21 分（北京时间 12 月 24 日上午 8 时 21 分），OpenAI 通过旗下开发者官方账号宣布，已升级 ChatGPT 和 Codex 的声音生成能力。 用户现在可以为游戏、视频及虚拟世界生成逼真的音效、环境音、器乐和人声，并以高保真立体声进行分层混音。 OpenAI 同时发布了一段时长 1 分 07 秒的演示视频，并建议用户戴上耳机体验。 据 OpenAI 介绍，ChatGPT 和 Codex 现在可以调用专门为声音生成打造的模型。用户既可以为已有项目添加声音，也可以在创建新项目之初就将音频设计纳入其中。 IT之家注意到，该功能支持多款推理模型，但 OpenAI 特别强调，与 GPT-6.3 Astra 搭配使用时效果…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-24T06:12:46Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-040b5217db42567999db",
-      "title": "华为第三款阔直板登场？nova 17 系列及全场景新品发布会定档明年 1 月 5 日",
-      "published": "2026-12-24T01:12:26Z",
-      "company": "华为",
-      "companies": [
-        "华为"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/046/648.htm",
-      "summary": "IT之家 12 月 24 日消息，今天（24 日）上午，@华为终端 官微宣布，华为 nova 17 系列及全场景新品发布会定档 2027 年 1 月 5 日 14:30。 参考IT之家此前报道，最新爆料显示，华为 nova 17 系列有“三杯”：标准版和超能版搭载麒麟 9010S 处理器，而 nova 17 View 阔直板手机疑似会首发麒麟 9015S 处理器。 此外，爆料称 nova 17 View 有望采用三摄 + 长焦方案。 关于该系列新机的具体的配置信息，华为官方暂未公布。IT之家将保持关注，并在第一时间带来新机最新情报。",
-      "summary_status": "source",
-      "fetched_at": "2026-12-24T06:12:46Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-4332c1dc1624b3760e1c",
-      "title": "OpenAI 展示 GPT-Ada 动画创作能力：通过编程构建完整 3D 世界，每个细节均可独立编辑",
-      "published": "2026-12-23T23:54:11Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/046/627.htm",
-      "summary": "IT之家 12 月 24 日消息，OpenAI 当地时间 12 月 23 日发布题为《Animating worlds》（让世界动起来）的文章，进一步展示旗下先进 AI 模型在动画制作领域的应用，创作者可以借助 AI 制作完全可编辑的动画作品。 OpenAI 表示，随着编程和工具使用能力的提升，AI 模型如今已经能够构建完整的虚拟世界并赋予其动态效果，同时让艺术家精确掌控从场景灯光到角色露出微笑的时机等各种细节。 IT之家注意到，OpenAI 正通过 Voyager 计划，让部分企业和研究机构提前体验其最先进的 AI 能力，GPT-Ada 是首批纳入该计划的模型之一。 GPT-Ada 能够编写代码并使用专业 3D 工具，创建动画电影中的角色、环境以及镜头运动，且每个元素均可独立编辑。 这意味着艺术家可以在整个制…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-24T00:17:01Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-ba09f0803ee63e1598f2",
-      "title": "特斯拉交付首辆私人版 Cybercab：顶流博主 MKBHD 愿赌服输，准备直播剃光头",
-      "published": "2026-12-23T23:52:59Z",
-      "company": "特斯拉",
-      "companies": [
-        "特斯拉"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/046/626.htm",
-      "summary": "IT之家 12 月 24 日消息，数码博主马奎斯 · 布朗利（Marques Brownlee，网名 MKBHD）今天（12 月 24 日）在 X 平台发布推文，晒出金色的理发器，宣布将于下周提车特斯拉 Cybercab，并计划兑现 2024 年承诺的剃光头。 布朗利是美国科技评测博主，被很多人视为全球影响力最大的科技 YouTube 主播之一，目前主频道订阅用户数量超过 2,150 万。 IT之家查询公开资料，特斯拉于 2024 年 10 月举办 We, Robot 发布会，推出双座无人驾驶的 Cybercab，并称售价低于 3 万美元（IT之家注：现汇率约合 20.1 万元人民币），产品将在 2027 年之前投产。 布朗利时隔数日在《The Tesla Robotaxi is Confusing》的视频中表…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-24T00:17:01Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-38e81ee3b00d03fea1a0",
-      "title": "美参议员警告 Meta、谷歌、OpenAI、SpaceXSI：不得报复“吹哨人”",
-      "published": "2026-12-23T23:38:39Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/046/622.htm",
-      "summary": "IT之家 12 月 24 日消息，据路透社报道，当地时间 23 日，美国康涅狄格州民主党籍联邦参议员理查德 · 布卢门撒尔透露，自己已分别致信 Meta、谷歌、OpenAI 和 SpaceXSI 的 CEO，警告四家公司不得打击报复“吹哨人”，也不得设法阻挠举报人配合国会调查。 布卢门撒尔明年将按计划出任参议院一个小组委员会的主席。据悉，该委员会将专门调查政府各分支机构不当行为。他长期批评美国几大科技巨头，曾表态要借此职务调查科技行业的不当行为。 IT之家从报道中获悉，布卢门撒尔在信中写道，“本小组委员会期望你们全面遵守各州及联邦政府保护举报人的法律。任何人若试图阻止或劝阻员工及其他人员报告不当行为、检举揭发或配合本小组委员会的调查，我们都将严肃对待。”",
-      "summary_status": "source",
-      "fetched_at": "2026-12-24T00:17:01Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-26550184b5f52218929d",
-      "title": "特斯拉收购德国机床制造商埃马克部分资产获批，涉及人形机器人生产设备",
-      "published": "2026-12-23T23:30:46Z",
-      "company": "特斯拉",
-      "companies": [
-        "特斯拉"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/046/620.htm",
-      "summary": "IT之家 12 月 24 日消息，据 MLex 当地时间 12 月 23 日报道，德国联邦卡特尔局（Bundeskartellamt）当天宣布，已在为期一个月的审查期限内，批准特斯拉收购德国机床制造商埃马克（EMAG）集团的部分资产。 此次收购涉及用于金属工件制造及电化学加工的生产系统和高精度机床，以及激光加工设备等。特斯拉还将一并接收相关知识产权及人员。 目前，交易金额尚未公布。 美国东部时间 12 月 23 日下午 1 时 34 分（北京时间 12 月 24 日凌晨 2 时 34 分），特斯拉 CEO 埃隆 · 马斯克（Elon Musk）在 X 平台回应了这则收购消息。 财经资讯账号 WOLF 发帖介绍了此次收购涉及的资产，并提及特斯拉将利用德国制造技术生产人形机器人。马斯克在回复中写道：“要制造那些用来…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-24T00:17:01Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-beb2787f5cb350db0268",
-      "title": "特斯拉高管段鹏飞透露：Cybercab 将支持“指哪开哪”",
-      "published": "2026-12-23T23:22:25Z",
-      "company": "特斯拉",
-      "companies": [
-        "特斯拉"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/046/618.htm",
-      "summary": "IT之家 12 月 24 日消息，在特斯拉向首位私人车主交付 Cybercab 无人驾驶汽车后不久，该公司自动驾驶业务负责人段鹏飞（Phil Duan）透露，特斯拉计划推出一项新功能，允许车主通过点击中控屏指定车辆行驶或停放的位置。 Cybercab 首位私人车主马特 · 霍尔姆（Matt Holm）此前在 X 平台发布了一段视频，展示自己如何通过中控屏上的虚拟摇杆挪动车辆。 段鹏飞在回复这段视频时表示：“在即将推出的一个版本中，你还可以点击屏幕上的任意位置，车辆就会自行驶往那里或停在那里。” 不过，他并未透露该功能的具体上线时间，也未说明是否支持在公共道路上使用。 特斯拉今年 2 月将段鹏飞提拔为 Autopilot 工程总监，其 X 平台个人简介显示，他目前负责特斯拉的自动驾驶业务。 目前只能通过虚拟摇杆低…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-24T00:17:01Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-e434d19feebf015a2ba6",
-      "title": "SpaceX、马斯克股票赠送计划带动特朗普儿童投资账户申领，48 小时内新增 230 万个",
-      "published": "2026-12-23T23:09:04Z",
-      "company": "人物热点",
-      "companies": [
-        "人物热点"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [
-        "马斯克"
-      ],
-      "associated_companies": [
-        "特斯拉"
-      ],
-      "company_match_basis": "person_affiliation",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/046/615.htm",
-      "summary": "IT之家 12 月 24 日消息，美国东部时间 12 月 23 日下午 1 时 39 分（北京时间 12 月 24 日凌晨 2 时 39 分），SpaceX CEO 埃隆 · 马斯克（Elon Musk）在 X 平台发文，呼吁美国家长为孩子认领“特朗普账户”（Trump Accounts），以领取免费赠送的 SpaceX 股票。 马斯克转发了投资机构 Altimeter Capital 创始人布拉德 · 格斯特纳（Brad Gerstner）的帖子，并配文称：“一定要记得为你的孩子认领账户！” 格斯特纳透露，过去 48 小时内，共有 230 万个账户被认领，创下历史新高。 看到自己持有的 SpaceX 股票，家长和孩子们都非常高兴。他还晒出了一张苹果 App Store 排行榜截图，显示特朗普账户官方应用已登顶…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-24T00:17:01Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-ccb8cb4b9f117421d4fc",
-      "title": "OpenAI 奥尔特曼：某些方面 AI 已经比人聪明了，呼吁给 AI 智商“戴上紧箍咒”",
-      "published": "2026-12-23T23:03:03Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/046/614.htm",
-      "summary": "IT之家 12 月 24 日消息，OpenAI 首席执行官萨姆 · 奥尔特曼（Sam Altman）今天（12 月 24 日）在 X 平台发布推文，当前是人工智能的紧迫时刻，并提议美国设立专门的联邦监管机构。 奥尔特曼表示，AI 模型在某些重要方面已经比人类更聪明，这是一次质的转变，需要联邦政府高度关注。 他强调，OpenAI 对安全的承诺并不取决于政府是否监管、如何监管。公司已主动大幅放缓能力提升的速度，把重心放在安全与保障上。 奥尔特曼称，随着超级智能到来，美国民众和整个行业都需要联邦政府给出明确指引。统一的安全标准有助于前沿领域的决策和风险管理，也能让行业生态的运行更可预期。 为此，他提议设立一个肩负双重使命的联邦机构：一是保护民众免受 AI 可能造成的严重危害，二是确保各地民众都能充分获得这项技术及其红…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-24T00:17:01Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-03809c0c20bac31ee533",
-      "title": "明年算力账单至少 900 亿美元，消息称 OpenAI 或被迫加快上市步伐",
-      "published": "2026-12-23T23:02:36Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/046/613.htm",
-      "summary": "IT之家 12 月 24 日消息，OpenAI 正面临日益沉重的财务负担、营收增速放缓以及投资者要求日趋严格等多重压力，可能不得不加快首次公开募股（IPO）的步伐。 据 The Information 当地时间 12 月 23 日报道，OpenAI 预计 2027 年至少需要支付 900 亿美元（IT之家注：现汇率约合 6,041.16 亿元人民币）的算力费用，2028 年这一数字将进一步增至 1,200 亿至 1,600 亿美元（现汇率约合 8,054.88 亿至 1.07 万亿元人民币）。 实际支出将取决于算力设施的交付和部署进度。 OpenAI 此前大举建设 AI 基础设施，寄希望于营收的高速增长为扩张提供资金支持。然而，该公司近期营收增速已经放缓，此前作出的巨额支出承诺却依然有效。 OpenAI 今年 …",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-24T00:17:01Z",
-      "kind": "rss",
-      "report_type": "unconfirmed"
-    },
-    {
-      "id": "rss-f74ba4a4c619840f7b35",
-      "title": "OpenAI ChatGPT AI 应用明年 1 月 15 日起不再支持 Intel Mac",
-      "published": "2026-12-23T22:51:15Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/046/611.htm",
-      "summary": "IT之家 12 月 24 日消息，OpenAI 宣布将于 2027 年 1 月 15 日开始，旗下 ChatGPT 应用和多款 Codex 工具将停止支持 Intel 芯片的 Mac 设备。 在 12 月 18 日发布的 ChatGPT 官方版本说明中，OpenAI 针对 Intel Mac 用户发布重要通知，IT之家翻译如下： 对基于英特尔处理器的 Mac 电脑的支持将于 2027 年 1 月 15 日结束 2027 年 1 月 15 日开始，OpenAI 将停止对基于 Intel 处理器的 Mac 电脑上的 ChatGPT 桌面应用程序、Codex 命令行界面（包括 codex exec）以及 Codex IDE 扩展的官方支持。现有安装不会被禁用。 OpenAI 在配套的支持文章中表示，截止日期之后仍可能…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-24T00:17:01Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-e0e027f0d101af25b0e0",
-      "title": "特斯拉首辆私人版 Cybercab 交付：无方向盘，新车自己开到家",
-      "published": "2026-12-23T22:49:57Z",
-      "company": "特斯拉",
-      "companies": [
-        "特斯拉"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/046/610.htm",
-      "summary": "IT之家 12 月 24 日消息，美国当地时间 12 月 23 日，特斯拉 CEO 埃隆 · 马斯克（Elon Musk）在 X 平台转发了一段新车交付视频，宣布特斯拉首次向外部客户交付 Cybercab 无人驾驶汽车。随后他又补充道：“当然，它是自己开过去交付的。” 这辆金色 Cybercab 的车主是美国得克萨斯州奥斯汀市的房地产经纪人、当地特斯拉车主俱乐部创始人马特 · 霍尔姆（Matt Holm）。这也是他拥有的第十辆特斯拉汽车。 霍尔姆在 X 平台发布了一系列视频，记录了整个提车过程。他在自家餐桌上与特斯拉工作人员签署完交付文件后，便打开手机上的特斯拉 App，直接从工厂召唤自己的新车。通过 App，他可以实时查看车辆行驶进度、目的地以及抵达后的停车位置。随后，这辆车内空无一人的 Cybercab 自…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-24T00:17:01Z",
-      "kind": "rss",
-      "report_type": "report"
     }
   ],
-  "collection_status": "partial"
+  "collection_status": "ok"
 }
