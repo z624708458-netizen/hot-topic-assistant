@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "updated_at": "2027-01-01T09:42:31Z",
-  "last_success_at": "2027-01-01T09:42:31Z",
+  "updated_at": "2027-01-01T18:10:21Z",
+  "last_success_at": "2027-01-01T18:10:21Z",
   "retention_days": 7,
   "sources": [
     {
@@ -16,10 +16,10 @@
       "publisher_id": "ithome",
       "status": "ok",
       "feed_items": 60,
-      "accepted": 14,
-      "skipped": 46,
-      "last_success_at": "2027-01-01T09:42:31Z",
-      "last_attempt_at": "2027-01-01T09:42:31Z"
+      "accepted": 11,
+      "skipped": 49,
+      "last_success_at": "2027-01-01T18:10:21Z",
+      "last_attempt_at": "2027-01-01T18:10:21Z"
     },
     {
       "id": "ifanr",
@@ -35,8 +35,8 @@
       "feed_items": 20,
       "accepted": 4,
       "skipped": 16,
-      "last_success_at": "2027-01-01T09:42:31Z",
-      "last_attempt_at": "2027-01-01T09:42:31Z"
+      "last_success_at": "2027-01-01T18:10:21Z",
+      "last_attempt_at": "2027-01-01T18:10:21Z"
     },
     {
       "id": "apple",
@@ -53,8 +53,8 @@
       "feed_items": 20,
       "accepted": 0,
       "skipped": 20,
-      "last_success_at": "2027-01-01T09:42:31Z",
-      "last_attempt_at": "2027-01-01T09:42:31Z"
+      "last_success_at": "2027-01-01T18:10:21Z",
+      "last_attempt_at": "2027-01-01T18:10:21Z"
     },
     {
       "id": "openai",
@@ -71,8 +71,8 @@
       "feed_items": 1492,
       "accepted": 0,
       "skipped": 1492,
-      "last_success_at": "2027-01-01T09:42:31Z",
-      "last_attempt_at": "2027-01-01T09:42:31Z"
+      "last_success_at": "2027-01-01T18:10:21Z",
+      "last_attempt_at": "2027-01-01T18:10:21Z"
     },
     {
       "id": "geekpark",
@@ -88,8 +88,8 @@
       "feed_items": 30,
       "accepted": 2,
       "skipped": 28,
-      "last_success_at": "2027-01-01T09:42:31Z",
-      "last_attempt_at": "2027-01-01T09:42:31Z"
+      "last_success_at": "2027-01-01T18:10:21Z",
+      "last_attempt_at": "2027-01-01T18:10:21Z"
     }
   ],
   "disabled_sources": [
@@ -172,6 +172,182 @@
   ],
   "news": [
     {
+      "id": "rss-466512821ae5bd0abe10",
+      "title": "第三方开发者让苹果芯片 Mac 时隔多年重获外接显卡支持，M4 Mac mini + 英伟达 RTX PRO 6000 跑分逼近 M5 Ultra",
+      "published": "2027-01-01T15:16:02Z",
+      "company": "苹果",
+      "companies": [
+        "苹果"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/050/841.htm",
+      "summary": "IT之家 1 月 1 日消息，自从苹果 2020 年开始逐渐用 Apple Silicon 替代英特尔 CPU 后，苹果就为 macOS 移除了其原生外接显卡的能力（最新 macOS 27 不再支持任何英特尔机型）。现在，有开发者借助第三方显卡驱动，成功让搭载 Apple Silicon 芯片的 Mac 实现外接显卡（eGPU）支持。 当地时间 2026 年 12 月 31 日，美国开发者 Jeff Geerling 在个人博客发布了其 Windfall 项目，并展示了外置显卡在 Mac 上的实际运行效果。 与此前只能用于部分 AI 计算任务的方案不同，该项目还支持通过外置显卡渲染 macOS 桌面、硬件视频编解码以及多显示器输出。 在此之前，苹果 Mac 仅有配备雷雳 3（Thunderbolt 3）接口且运…",
+      "summary_status": "excerpt",
+      "fetched_at": "2027-01-01T18:10:21Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-fd7e2d8dfe9d9b3c226f",
+      "title": "让手机吃上桌面显卡：小米 Poco X3 Pro 飞线外接 GTX 1650 玩电脑游戏，《反恐精英：起源》最高 180fps",
+      "published": "2027-01-01T14:20:26Z",
+      "company": "小米",
+      "companies": [
+        "小米"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/050/833.htm",
+      "summary": "IT之家 1 月 1 日消息，YouTube 博主 DZTerror 于 12 月 27 日发布视频，展示了他成功给手机外接电脑显卡的操作过程。 这款机型是小米 2021 年发布的 POCO X3 Pro，搭载高通骁龙 860 处理器，并刷入了 Ubuntu Linux 系统。 DZTerror 通过 OCuLink 为其外接了一张影驰 GeForce GTX 1650 桌面显卡，并用这套设备运行多款 PC 游戏，其中《反恐精英：起源》帧率最高达 180 fps。 桌面显卡通常通过 PCIe 接口连接主板，而 POCO X3 Pro 机身上只有 USB-C 接口和 3.5mm 耳机孔。不过由于骁龙 860 本身也支持 PCIe，所以这点倒没有成为障碍。 DZTerror 拆开手机后盖，通过多根细导线将手机主板与…",
+      "summary_status": "excerpt",
+      "fetched_at": "2027-01-01T18:10:21Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-cfe396aad0aa561010a7",
+      "title": "中国联通宣布“元景算力”接入腾讯 WorkBuddy：词元包 10 元 / 月起，可选 DeepSeek-V4-Flash 等模型",
+      "published": "2027-01-01T13:26:39Z",
+      "company": "腾讯",
+      "companies": [
+        "腾讯"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/050/822.htm",
+      "summary": "IT之家 1 月 1 日消息，中国联通今日宣布，联通元景算力自 2027 年 1 月 1 日起正式接入腾讯 WorkBuddy。 根据官方活动页面，中国联通用户可在 WorkBuddy 桌面端或手机端直接调用元景 MaaS 平台的模型完成资料整理、内容创作、报告生成等任务，无需再单独配置第三方 API。 据中国联通介绍，公司为此次接入设计了以“元铢”为单位的独立计费体系，并在试商用期间推出“买一赠二”活动。 IT之家注：中国联通将元铢定义为跨模型统一定价标准下的 AI 词元计量单位，官方标称“1 元 = 1,000 元铢，1,000 元铢≈80 万 Tokens”。 联通元景资费分为两档面向开发者的 MaaS 套餐，以及一档面向数字员工场景的套餐。 元景 MaaS 词元包为 10 元 / 月，含 10,000 …",
+      "summary_status": "excerpt",
+      "fetched_at": "2027-01-01T18:10:21Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-edb9bc549f9d837862e4",
+      "title": "消息称华为上汽合作调整，鸿蒙智行旗下尚界主导权归上汽",
+      "published": "2027-01-01T13:23:44Z",
+      "company": "华为",
+      "companies": [
+        "华为"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/050/821.htm",
+      "summary": "IT之家 1 月 1 日消息，据 36 氪汽车今日报道，华为与上汽集团将调整尚界品牌的合作模式，转向轻量化合作，尚界的产品定义、产品设计、渠道零售与服务体系改由上汽主导。 据该媒体报道，与问界此前的调整类似，部分车型的品牌营销仍由华为深度参与。有知情人士透露，这一调整最终于本周初敲定。 报道还提到，华为内部曾提出多项降本方案以推动尚界销量，但评估后认为芯片与 ADS 都难有降本空间。反观上汽集团，在过去近两年的时间里，上汽集团总裁贾健旭推行了一系列改革上汽的举措，上汽的财务与销量表现也随之回暖。其中，上汽乘用车销量的持续增长，证明了上汽在中低端市场的能力。因而尚界主导权的转移，可视为双方都找到了自身的定位。 另有接近尚界的行业人士透露，尚界也考虑推出两款高端 SUV，分别对标问界 M8 等车型。 IT之家注意到…",
+      "summary_status": "excerpt",
+      "fetched_at": "2027-01-01T18:10:21Z",
+      "kind": "rss",
+      "report_type": "unconfirmed"
+    },
+    {
+      "id": "rss-a1964a9e3f2f528c2ea9",
+      "title": "2026 年零新增：苹果 CarPlay Ultra 上线 19 个月仍仅限阿斯顿・马丁",
+      "published": "2027-01-01T12:23:17Z",
+      "company": "苹果",
+      "companies": [
+        "苹果"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/050/814.htm",
+      "summary": "IT之家 1 月 1 日消息，据 MacRumors 网站 1 月 1 日报道，苹果 CarPlay Ultra 在 2026 年全年未新增任何搭载品牌或车型，截至发稿仍仅限阿斯顿・马丁部分车型。 IT之家注意到，CarPlay Ultra 于 2025 年 5 月 15 日上线，至 2026 年 12 月底仍只有阿斯顿・马丁一家汽车制造商搭载，跨度已超过 19 个月。 ▲ CarPlay Ultra 宣传图，下同 苹果发布该功能时称，首批覆盖美国、加拿大市场搭载阿斯顿・马丁新一代信息娱乐系统的新车订单，现有车型将在数周内通过经销商软件更新获得，并将在 12 个月内扩展至全球其他品牌。这一窗口已过去。 苹果当时还在新闻稿中称，全球许多其他汽车制造商正在推进该功能，并新增现代、起亚、捷尼赛思三家合作品牌。截至发稿…",
+      "summary_status": "excerpt",
+      "fetched_at": "2027-01-01T18:10:21Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-61718b1a928d60123a26",
+      "title": "小米 SU7“霞光紫”退场，新色“薰衣草紫”改用珠光漆并限时免费",
+      "published": "2027-01-01T11:51:45Z",
+      "company": "小米",
+      "companies": [
+        "小米"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/050/813.htm",
+      "summary": "IT之家 1 月 1 日消息，小米汽车今日在社交平台发布答网友问（第 294 集），解答了关于“薰衣草紫”车色以及经典白轮毂等信息。 IT之家注意到，小米 SU7 车系自 2027 年 1 月 1 日起首发“薰衣草紫”外观色，并垂直替换原有的霞光紫，同时上线两款 20 英寸新轮毂与“科技舒享套装”。 据官方介绍，薰衣草紫为珠光漆，配方中含天然云母珠光，阳光下更有层次、暗光下更柔和；此前的霞光紫为金属漆。该车色选装价格 7000 元，2027 年 1—2 月下定可享限时免费，展车已陆续抵达全国门店。 ▲ 霞光紫（左）、薰衣草紫（（右） 轮毂方面，新增的 20 英寸经典白轮毂选装价 6000 元，1—2 月下定可使用 4000 元轮毂优惠券，SU7 三个版本均可选装，可与珍珠白、雅灰、薰衣草紫、流金粉四款车漆搭配。…",
+      "summary_status": "excerpt",
+      "fetched_at": "2027-01-01T18:10:21Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-e3bbba3f3c8af24d728b",
+      "title": "中国移动拟采购 1.1 万张阿里平头哥加速卡，自筹资金加码 AI 服务器",
+      "published": "2027-01-01T09:36:56Z",
+      "company": "阿里巴巴",
+      "companies": [
+        "阿里巴巴"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/050/796.htm",
+      "summary": "IT之家 1 月 1 日消息，中国移动 2026 年 12 月 30 日发布 2027 年至 2028 年人工智能服务器（类 CUDA 生态）集中采购项目资格预审公告，拟采购 1,375 台搭载平头哥 PPU 1.5 加速卡的人工智能服务器，对应加速卡总规模达 1.1 万张。 此次中国移动单独针对平头哥芯片开展集中采购，每台服务器均配置 8 张加速卡，其中： 搭载 144GB 显存版本 PPU 1.5 加速卡的服务器 375 台（3,000 卡） 搭载 96GB 显存版本 PPU 1.5 加速卡的服务器 1,000 台（8,000 卡） 此次采购资金由中国移动自筹，资金已落实，资格预审申请截止时间为 2027 年 1 月 11 日 9 时。 IT之家查询获悉，PPU1.5 是平头哥自主研发的 AI 芯片，202…",
+      "summary_status": "excerpt",
+      "fetched_at": "2027-01-01T18:10:21Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-24535afb9817cfeaa833",
+      "title": "17 岁高龄苹果 iPhone 3G 被改造成服务器，成功撑起一个完整网站",
+      "published": "2027-01-01T09:36:15Z",
+      "company": "苹果",
+      "companies": [
+        "苹果"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/050/794.htm",
+      "summary": "IT之家 1 月 1 日消息，网友 u/Powermadlux 昨日（2026 年 12 月 31 日）在 Reddit 社区发帖，成功改造苹果 2009 年款 iPhone 3G 手机（距今约 17 年），将其打造成为可正常运行的网络服务器。 在设计方案上，网友通过 30 针数据线，连接 iPhone 3G 到一台小型 PC 上，由此搭建起完整的服务环境。IT之家附上相关截图如下： 该网友在帖子中表示，设备目前运行着一个完整的网站，网站还模拟了 iPhone 3G 自身的界面。网站同时提供应用程序、游戏、书籍和音乐，也有留言簿和聊天功能，并支持虚拟机管理程序与模拟器。 图源：Reddit 社区帖子 项目目前仍在持续完善。作者计划继续拓展它的用途，包括让这部老手机承担公共 DNS、CDN 支持和软件仓库镜像等角…",
+      "summary_status": "excerpt",
+      "fetched_at": "2027-01-01T18:10:21Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
       "id": "rss-9ad17b72fe0e1a1ae7b7",
       "title": "OpenAI Tibo 回应“偷传用户数据”质疑：传了但没用，已修复 Bug，内容马上删",
       "published": "2027-01-01T09:04:14Z",
@@ -189,13 +365,13 @@
       "url": "https://www.ithome.com/1/050/788.htm",
       "summary": "IT之家 1 月 1 日消息，在调侃 Claude Desktop 为“间谍软件”后，OpenAI 公司就被爆出偷传本地代码行为。 对此，OpenAI 平台部门负责人 Thibault Sottiaux（Tibo）今日在 X 平台发帖回应称，自己刚刚和团队一起过了一遍代码，发现在 2026 年 6 月的一次更新中，Codex 应用中引入了一个 Bug，导致即使分析功能已关闭，仍会向 OpenAI 的服务器发送本地代码变更。 Thibault Sottiaux 表示，虽然遗漏了相关检查，但数据到达服务器后并没有被使用。“总体而言，这是一个相当不幸的错误，并不是你预期会发生的情况。” Thibault Sottiaux 承诺，如果你在 Codex 中关闭了模型训练选项，OpenAI 就不会使用你的数据来训练模型。无…",
       "summary_status": "excerpt",
-      "fetched_at": "2027-01-01T09:42:31Z",
+      "fetched_at": "2027-01-01T18:10:21Z",
       "kind": "rss",
       "report_type": "report"
     },
     {
       "id": "rss-7cd268d0e7a66341c4dd",
-      "title": "美国白宫出手，OpenAI、Anthropic 等头部科技公司已聘请独立机构监管 AI",
+      "title": "美国白宫要打造“世界最安全 SI 模型”，OpenAI、Anthropic 等头部科技公司已聘请独立监管机构",
       "published": "2027-01-01T08:18:33Z",
       "company": "OpenAI",
       "companies": [
@@ -211,7 +387,7 @@
       "url": "https://www.ithome.com/1/050/780.htm",
       "summary": "IT之家 1 月 1 日消息，据 Semafor 当地时间周四援引美国国家情报总监 Jay Clayton（杰伊 · 克莱顿）的消息报道，OpenAI、Anthropic、Meta 及其他美国主要科技公司已聘请独立机构，对其 AI 安全性进行监测，这是今年早些时候科技公司与白宫签署的非约束性协议的一部分。 作为白宫超级智能（Super Intelligence）协议签署方，这些公司还指定了内部审核团队，并成立了独立的董事会级委员会以监督内部控制。 图源：Pixabay IT之家从报道获悉，来自谷歌、SpaceX、英伟达、亚马逊和微软等公司代表也签署了该协议。 报道认为，任命这些监督员将有助于强化行政部门的立场：即 AI 企业能够实现自我监管，而无需采用立法者所提议的那种监管规定。 杰伊 · 克莱顿表示：“签署方…",
       "summary_status": "excerpt",
-      "fetched_at": "2027-01-01T09:42:31Z",
+      "fetched_at": "2027-01-01T18:10:21Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -233,7 +409,7 @@
       "url": "https://www.ithome.com/1/050/774.htm",
       "summary": "IT之家 1 月 1 日消息，陷入苹果“iOS 26 泄密”纠纷的主播 Jon Prosser 今天（1 月 1 日）发布最新视频，渲染展示了苹果 iPhone 18 标准版。 外观方面，从曝光的渲染图来看，苹果似乎将放弃 iPhone 16 系列引入的药丸形摄像头模组，两颗镜头改为各自独立地从后盖玻璃上凸起，同时取消后盖的双色设计。 渲染显示改为各自独立地从后盖玻璃上凸起 iPhone 16 以来的双色设计 影像规格方面，消息源称 iPhone 18 标准版将沿用 iPhone 17 的 4800 万像素主摄和 4800 万像素超广角传感器。此外机身正面将保留 6.3 英寸 120Hz OLED 屏幕和 1800 万像素中置前摄。 分析师 Jeff Pu 在 2026 年 8 月预测，入门版 iPhone 1…",
       "summary_status": "excerpt",
-      "fetched_at": "2027-01-01T09:42:31Z",
+      "fetched_at": "2027-01-01T18:10:21Z",
       "kind": "rss",
       "report_type": "unconfirmed"
     },
@@ -587,7 +763,7 @@
       "url": "https://www.ifanr.com/1706080",
       "summary": "依旧力大飞砖 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2027-01-01T09:42:31Z",
+      "fetched_at": "2027-01-01T18:10:21Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -654,7 +830,7 @@
       "url": "https://www.ifanr.com/1705951",
       "summary": "云备份，来得有点晚 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2027-01-01T09:42:31Z",
+      "fetched_at": "2027-01-01T18:10:21Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -856,7 +1032,7 @@
       "url": "https://www.ifanr.com/1705974",
       "summary": "用 iPhone，给 iPhone 写 App #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2027-01-01T09:42:31Z",
+      "fetched_at": "2027-01-01T18:10:21Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1078,7 +1254,7 @@
       "url": "https://www.ifanr.com/1705642",
       "summary": "手机「养老」也有代价 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2027-01-01T09:42:31Z",
+      "fetched_at": "2027-01-01T18:10:21Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1461,7 +1637,7 @@
       "url": "http://www.geekpark.net/news/376182",
       "summary": "一直以来，关于 AI 手机的构想有很多，但其中有一个非常经典的，也是最古老的构想是，现有的应用商店，这套范式将不复存在，取而代之的是，AI 将根据每个人的需求，一句话帮你生成 App。 这种看似乌托邦的设想，其实一直有一个假设前提，手机厂商会主动开放生态给 AI 能力供应商。现实也确实卡在了这一点，目前，手机厂商对于第三方侧载应用基本上都处于严防死守的状态，尤其是素有封闭生态花园之称的 iOS 与 App Store 生态，这一点直接决定了几乎所有 iOS 用户都不可能体验到类似安卓上那样快速构建 APP、快速迭代的体验；用手机直接编辑、生成自己独属的 APP，更是天方夜谭。 但这一点随着 OpenAI 的新功能发布，似乎迎来了一些转机。 12 月 29 日凌晨，OpenAI 的开发者账号 OpenAI Dev…",
       "summary_status": "excerpt",
-      "fetched_at": "2027-01-01T09:42:31Z",
+      "fetched_at": "2027-01-01T18:10:21Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2202,7 +2378,7 @@
       "url": "http://www.geekpark.net/news/376141",
       "summary": "头图来源：OpenAI 官网 在爆出实验大模型「结婚生女儿」的奇闻之后，OpenAI 顺势推出了新模型。 当地时间 12 月 21 日，OpenAI 正式推出面向企业和科研机构的前沿合作计划 OpenAI Voyager，并同步发布了该计划下的首个模型——GPT-Ada。 OpenAI 推出 OpenAI Voyager，发布 GPT-Ada｜图片来源：X 这个以历史上第一位程序员 Ada Lovelace 命名的模型，定位显著高于 OpenAI 目前公开发售的最强旗舰 GPT-6.3 Astra。 和 OpenAI 以往的新模型发布不同，它采取严格的邀请制，首批名单包括 AMD、Epic Games、Shopify、Higgsfield 和 Diode Computers 等大公司。 从官网放出的实测来看，G…",
       "summary_status": "excerpt",
-      "fetched_at": "2027-01-01T09:42:31Z",
+      "fetched_at": "2027-01-01T18:10:21Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -4923,207 +5099,6 @@
       "summary": "IT之家 12 月 26 日消息，全球首富埃隆 · 马斯克（Elon Musk）今天（12 月 26 日）在 X 平台发布推文，表示 SpaceX 如今只需约 20 天，就能在 22 万块 GB300 上训练出 3.6T 参数的循环模型。 IT之家昨日报道，马斯克宣布调整 Grok 4.8 模型发布计划，采用拥有 1.8 万亿参数的循环模型（Looped Model），取代原定的 1.7 万亿参数非循环模型。 此外马斯克还表示已开始训练 3.6T 循环模型，并拥有独特的训练数据，预估会在 20 天内完成。 围绕着 3.6T 循环模型，马斯克补充说明称 SpaceX 目前使用约 22 万块 GB300，训练一个 3.6T 参数、循环次数 k=2 的循环模型，目标迭代次数约为 130T，预计约 20 天完成。 他将…",
       "summary_status": "excerpt",
       "fetched_at": "2026-12-26T05:47:15Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-a5771346e54377d0c774",
-      "title": "阿维塔 T09 技术发布会定档 12 月 29 日，华为乾崑联合设计",
-      "published": "2026-12-25T13:51:06Z",
-      "company": "华为",
-      "companies": [
-        "华为"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/047/743.htm",
-      "summary": "IT之家 12 月 25 日消息，阿维塔今日宣布，阿维塔 T09 技术发布会将于 12 月 29 日 18:45 举行，预计将披露更多细节。 IT之家注意到，阿维塔 T09 概念版于今年 10 月 12 日迎来全球首秀。新车作为阿维塔与华为乾崑联合设计的首款高端旗舰车型，设计灵感源于 VISION XPECTRA，配备四激光雷达。 新车采用全新设计语言，晶钻阵列大灯搭配雕塑格栅，全新的 D 柱发光徽标与整体架构融为一体，车尾则配备修长的一体式晶钻尾灯。 新车内饰也迎来焕新升级，采用全新 Vortex 情感涡流设计，配备三联屏，互动屏幕向外拓展延伸至车门一体化布局，拓宽视觉边界的同时，也能让驾驶者可以用更好的视角看清信息。 新车将提供华为乾崑 ADS 5、全新太行智控技术、华为乾崑 XMC 数字底盘等多项技术。其…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-25T23:57:03Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-e1cf0655aaf45931139f",
-      "title": "微信鸿蒙版 App 获 8.0.25.33 邀测升级",
-      "published": "2026-12-25T13:47:51Z",
-      "company": "华为",
-      "companies": [
-        "华为",
-        "腾讯"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/047/742.htm",
-      "summary": "IT之家 12 月 25 日消息，微信鸿蒙版 App 在华为应用市场（App Gallery）发布了 8.0.25.33 (8395041) 版本邀测升级（需收到短信通知后点击链接跳转安装），测试时间为 2026/12/25-2027/1/24。 和往常一样，本次更新的说明依旧为“修复了一些已知问题”。据博主 @伤心萨摩耶 整理，8.0.25 版本的微信新增了以下特性： 1.设置＞朋友权限新增「仅聊天」入口，可管理仅聊天的朋友； 2.聊天支持爱心互碰、炸便便等表情互动（需两人分开发送完成互动）； 3.转发内容选择聊天后新增支持点击聊天头像查看好友资料或群聊成员，支持点击聊天名称查看聊天详情； 4.微信电话界面图标优化，对齐其他端； 5.收到他人使用个人制作红包封面的红包，领取之后右上角新增「我也要制作」； 6.…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-25T23:57:03Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-87ffce51e04f09c8e7e9",
-      "title": "AI 人才争夺战升温：美国机构开出近 69 万美元年薪仍缺人，吸引力不及 OpenAI 和 Anthropic",
-      "published": "2026-12-25T12:52:27Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/047/735.htm",
-      "summary": "IT之家 12 月 25 日消息，据《商业内幕》今日报道，AI 安全研究人才的争夺正在加剧。尽管相关企业和研究机构今年收到的求职申请明显增加，但机器学习工程师、资深 AI 安全研究人员等专业人才仍供不应求。 多家专注于 AI 安全的企业和非营利组织表示，随着 AI 模型能力快速提升，行业对安全评估、风险研究和技术审计人才的需求持续增长，但合格人才的供给速度仍赶不上需求。 AI 安全公司 Apollo Research 首席执行官马里乌斯 · 霍布汉（Marius Hobbhahn）表示，人才需求的增长速度超过了供给。 OpenAI 和 Anthropic 资金充裕，更容易吸纳这一新兴领域的众多领军人才。随着今年夏天 GPT 入侵 Hugging Face 事件后，各方压力加大，两家公司此后均增加了安全方面的投入…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-25T23:57:03Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-e1843d78fe58e08e1994",
-      "title": "亚马逊被曝正与 OpenAI、Meta 洽谈 AI 智能体接入合作，谈判进展缓慢",
-      "published": "2026-12-25T12:43:43Z",
-      "company": "OpenAI",
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/047/734.htm",
-      "summary": "IT之家 12 月 25 日消息，据英国《金融时报》今日报道，美国电商巨头亚马逊正与 Meta、OpenAI 讨论 AI 智能体接入合作，谈判进展缓慢；此前 12 月 21 日，亚马逊已宣布与初创公司 Instinct 达成受限合作。 12 月 21 日，亚马逊宣布与旧金山 AI 助手初创公司 Instinct 合作。Instinct 主要通过 iMessage、RCS 等短信渠道运行，可协助用户规划旅行、采购生鲜和线上购物，目前处于邀请制内测阶段。 据双方合作安排，Instinct 用户提出购物需求后，商品推荐由亚马逊自家购物助手 Alexa for Shopping 提供，两个智能体通过亚马逊 Shopping MCP（模型上下文协议）通信。 Instinct 的智能体不能代用户在亚马逊下单；用户须跳转至亚…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-25T23:57:03Z",
-      "kind": "rss",
-      "report_type": "unconfirmed"
-    },
-    {
-      "id": "rss-75e77a959c955069d01d",
-      "title": "抖音打击账号买卖引流等黑灰产，今年已配合警方抓获嫌疑人 38 名",
-      "published": "2026-12-25T11:39:26Z",
-      "company": "字节跳动",
-      "companies": [
-        "字节跳动"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/047/727.htm",
-      "summary": "IT之家 12 月 25 日消息，抖音今日发布公告称，近期，平台巡查发现，黑产团伙通过违规注册、盗用他人账号等方式批量获取账号，并以“账号价值评估”“账号转让”等名义，在站内发布报价、卖号信息，为账号买卖交易引流。此类行为违反平台规则，扰乱社区秩序，相关账号还可能被用于诈骗、网络赌博等违法犯罪活动。 公告称，依据《抖音社区自律公约》及《网络安全法》《反电信网络诈骗法》等法律法规相关规定，抖音针对违规获取账号、引流售卖账号等环节持续开展治理。2026 年以来，抖音打击违规注册、盗用他人账号等黑产行为，配合警方抓获嫌疑人 38 名，处置涉案账号 3 万余个，清理“收号”“卖号”类违规引流内容 2.7 万条。 IT之家附典型案例如下： 典型案例 1：批量注册、跨境倒卖账号，3 人被依法采取刑事强制措施 平台在常态治理…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-25T23:57:03Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-821e033884a232f0ad05",
-      "title": "演唱会“内部票”“专业代抢”靠谱吗？微信 110 发布安全提醒",
-      "published": "2026-12-25T11:24:24Z",
-      "company": "腾讯",
-      "companies": [
-        "腾讯"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/047/724.htm",
-      "summary": "IT之家 12 月 25 日消息，微信 110 今日发文，梳理了 4 种常见的演唱会门票诈骗套路，提醒用户购票认准官方票务平台，不轻信代抢、内部票等信息。 跨年临近，各大跨年晚会、演唱会陆续进入抢票阶段，部分未抢到票的网友转向“代抢”和“黄牛”。微信 110（IT之家注：微信官方安全服务平台）发布的安全提醒显示，当前常见骗局包括“专业代抢”“内部渠道”“临时转票”和“演唱会兼职”四类。 第一种是“专业代抢”骗局。骗子在社交平台发布“百分百成功率”“科技手段抢票”等广告，诱导粉丝添加好友、提供观演人信息并支付费用，承诺抢不到全额退款。收到钱后，有的骗子直接消失，有的将粉丝个人信息转交其他低价抢票群，抢到就出票，抢不到就跑路。 第二种是“内部渠道”骗局。骗子通过交易截图、成功购票记录等将自己包装成有内部渠道的票务代…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-25T23:57:03Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-b4a04fe1dc9a179f33ff",
-      "title": "REDMI Note 18 Pro Max 体验：“小金刚”再临，续航表现强劲",
-      "published": "2026-12-25T10:46:12Z",
-      "company": "小米",
-      "companies": [
-        "小米"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/047/668.htm",
-      "summary": "12 月 22 日晚的 REDMI 新品发布会上，全新 REDMI Note 18 系列新机正式亮相。这次的新品延续了国民小金刚的定位，号称“金刚品质之上，体验比肩旗舰”，并拥有 REDMI 史上最大电池和旗舰级护眼大屏。 IT之家拿到了其中的超大杯 REDMI Note 18 Pro Max，继续冲击更高规格的防尘防水和抗摔能力，还配备了 10080mAh 超大容量金沙江电池，处理器则升级到了天玑 7550-Ultra，具体表现如何一起来看看吧。 一、外观篇 REDMI Note 18 这次在配色设计上更加大胆，由简约纯色改为了更加凸显质感的渐变色天际蓝、光致变色工艺的晴空暖霞以及布满光点的活泼晶钻红配色，IT之家这次拿到的是天际蓝配色。 机身背面四分之三的面积都是深邃纯净的蓝色，而以 REDMI Logo …",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-25T23:57:03Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-b2e46a3cf80f04d5a3f9",
-      "title": "HBO 新剧《哈利 · 波特与魔法石》开播：腾讯视频独家引进中国内地，第二季拍摄进度已过半",
-      "published": "2026-12-25T10:36:41Z",
-      "company": "腾讯",
-      "companies": [
-        "腾讯"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/047/665.htm",
-      "summary": "IT之家 12 月 25 日消息，HBO 原创剧集《哈利 · 波特与魔法石》今日正式开播，早期媒体口碑整体积极，烂番茄新鲜度为 86%，IGN 为前两集打出了 9/10 分。 这部剧首播当天一次上线两集。这意味着，观众一开场就能看到 2 小时 08 分钟的内容，仅比 2001 年电影《哈利 · 波特与魔法石》的全长少 24 分钟。 另外，腾讯视频已宣布在中国大陆独家引进本剧，但暂未公布国内的播出日期。 饰演西弗勒斯 · 斯内普的帕帕 · 厄希度（Paapa Essiedu）此前透露，第二季也已进入拍摄阶段，而且拍摄进度已经过半。 据 HBO 官方公告，该剧于 2026 年 12 月 25 日在全球同步首播，后续剧集将采用每周更新的方式播出。第一季由多米尼克 · 麦克劳克林饰演哈利 · 波特，阿拉贝拉 · 斯坦顿…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-25T23:57:03Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-bcd9c8f781feb1406a52",
-      "title": "小米雷军：10 年之内不会造摩托车，目前也没有造火箭计划",
-      "published": "2026-12-25T09:42:32Z",
-      "company": "小米",
-      "companies": [
-        "小米"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [
-        "雷军"
-      ],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/047/628.htm",
-      "summary": "IT之家 12 月 25 日消息，小米创办人，董事长兼 CEO 雷军今日直播进行小米澎程 N70 Max 极寒天气下高速续航测试，在直播中回答了网友提问。 有弹幕问雷军新品计划，雷军表示，可以肯定地告诉大家，任何新产品计划都不能说，希望大家理解，但 10 年之内不会造摩托车，目前也没有造火箭的计划。 直播测试结束后，雷军发文称： 哈尔滨到黑河极寒天气下高速续航测试。早上 10 点 10 分出发，下午 4 点 37 分钟到达，6 个多小时。小米澎程 N70 Max，已换雪地胎。车外温度，出发时 -22°，到达时 -27°。四人满座，车内温度 25°。 全程 593.2km，剩余里程 CLTC 207km，平均时速 109.6km，电耗 30.1，油耗 9.6。",
-      "summary_status": "source",
-      "fetched_at": "2026-12-25T19:48:08Z",
       "kind": "rss",
       "report_type": "report"
     }
