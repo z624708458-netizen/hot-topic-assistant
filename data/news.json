@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "updated_at": "2027-01-01T23:32:57Z",
-  "last_success_at": "2027-01-01T23:32:57Z",
+  "updated_at": "2027-01-02T06:01:12Z",
+  "last_success_at": "2027-01-02T06:01:12Z",
   "retention_days": 7,
   "sources": [
     {
@@ -16,10 +16,10 @@
       "publisher_id": "ithome",
       "status": "ok",
       "feed_items": 60,
-      "accepted": 11,
-      "skipped": 49,
-      "last_success_at": "2027-01-01T23:32:57Z",
-      "last_attempt_at": "2027-01-01T23:32:57Z"
+      "accepted": 7,
+      "skipped": 53,
+      "last_success_at": "2027-01-02T06:01:12Z",
+      "last_attempt_at": "2027-01-02T06:01:12Z"
     },
     {
       "id": "ifanr",
@@ -35,8 +35,8 @@
       "feed_items": 20,
       "accepted": 4,
       "skipped": 16,
-      "last_success_at": "2027-01-01T23:32:57Z",
-      "last_attempt_at": "2027-01-01T23:32:57Z"
+      "last_success_at": "2027-01-02T06:01:12Z",
+      "last_attempt_at": "2027-01-02T06:01:12Z"
     },
     {
       "id": "apple",
@@ -53,8 +53,8 @@
       "feed_items": 20,
       "accepted": 0,
       "skipped": 20,
-      "last_success_at": "2027-01-01T23:32:57Z",
-      "last_attempt_at": "2027-01-01T23:32:57Z"
+      "last_success_at": "2027-01-02T06:01:12Z",
+      "last_attempt_at": "2027-01-02T06:01:12Z"
     },
     {
       "id": "openai",
@@ -71,8 +71,8 @@
       "feed_items": 1492,
       "accepted": 0,
       "skipped": 1492,
-      "last_success_at": "2027-01-01T23:32:57Z",
-      "last_attempt_at": "2027-01-01T23:32:57Z"
+      "last_success_at": "2027-01-02T06:01:12Z",
+      "last_attempt_at": "2027-01-02T06:01:12Z"
     },
     {
       "id": "geekpark",
@@ -88,8 +88,8 @@
       "feed_items": 30,
       "accepted": 2,
       "skipped": 28,
-      "last_success_at": "2027-01-01T23:32:57Z",
-      "last_attempt_at": "2027-01-01T23:32:57Z"
+      "last_success_at": "2027-01-02T06:01:12Z",
+      "last_attempt_at": "2027-01-02T06:01:12Z"
     }
   ],
   "disabled_sources": [
@@ -172,6 +172,142 @@
   ],
   "news": [
     {
+      "id": "rss-dc05e9a981f1515b23b3",
+      "title": "小米 2027 年 1 月超级服务周开启，104 款手机可 8 折换电池",
+      "published": "2027-01-02T05:40:41Z",
+      "company": "小米",
+      "companies": [
+        "小米"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/050/944.htm",
+      "summary": "IT之家 1 月 2 日消息，小米现已开启 2027 年 1 月超级服务周活动，活动时间即日起至 1 月 7 日 24:00 结束，104 款手机电池可享换新优惠，IT之家整理机型信息如下： 小米 / Xiaomi 系列 Xiaomi 9：活动价 79.2 元 Xiaomi 9 透明版：活动价 79.2 元 Xiaomi 10：活动价 127.2 元 Xiaomi 10S：活动价 127.2 元 Xiaomi 10 Pro：活动价 159.2 元 Xiaomi 10 至尊纪念版：活动价 159.2 元 Xiaomi 10 至尊纪念透明版：活动价 159.2 元 Xiaomi 11：活动价 103.2 元 Xiaomi 11 Pro：活动价 175.2 元 Xiaomi 11 Ultra：活动价 175.2 元 …",
+      "summary_status": "excerpt",
+      "fetched_at": "2027-01-02T06:01:12Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-03acbfd24e0ea736a7df",
+      "title": "一键生成专属歌单：代码显示苹果正计划为 iOS 平台 Apple Music 引入 AI 荐歌功能",
+      "published": "2027-01-02T05:23:02Z",
+      "company": "苹果",
+      "companies": [
+        "苹果"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/050/943.htm",
+      "summary": "IT之家 1 月 2 日消息，消息源 @itspdfu 在挖掘苹果 iOS 27 固件时，发现苹果正在为 Apple Music 应用引入 AI 功能，希望借助人工智能力量帮助用户推荐歌曲。 据 itspdfu 透露，苹果计划对「新发现」页面进行改版，将其重新命名为「Actually New」（真正的新内容），并引入 AI 功能，可根据用户的音乐偏好自动生成专辑歌单。 具体来看，当用户点击界面按钮时，系统便会启动一个包含约 50 首歌曲的个性化播放列表。值得注意的是，该测试版本在后台使用谷歌技术，依靠 Gemini 3 Flash 模型处理相关任务，目前尚不知道苹果是否会在最终版本中转用自家模型。 此外，itspdfu 还透露苹果计划重塑「资料库」页面，将用户收藏的歌曲划分为不同主题类别，例如“用户曾经喜欢、但…",
+      "summary_status": "excerpt",
+      "fetched_at": "2027-01-02T06:01:12Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-288bacaacdc44df92268",
+      "title": "mophie 为苹果 iPhone 18 Pro 推出防摔背夹电池壳：3800mAh 容量、集成支架设计",
+      "published": "2027-01-02T05:13:07Z",
+      "company": "苹果",
+      "companies": [
+        "苹果"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/050/941.htm",
+      "summary": "IT之家 1 月 2 日消息，mophie 现已在海外为苹果 iPhone 18 Pro / Max 推出一款 Juice Pack Extreme 背夹电池手机壳，该产品将移动电源、手机防护及折叠支架等功能集于一体，内置 3800mAh 电池，定价为 99.95 美元（IT之家注：现汇率约合 667.6 元人民币），提供两年质保。 该产品采用黑色一体式设计，背部搭配细密斜纹，壳体顶部采用柔性结构，方便用户安装及拆卸手机，四角及边框经加固处理，屏幕与摄像头区域均采用加高设计，官方宣称可提供最高 16 英尺（约 4.88 米）的跌落防护。 该产品背部集成隐藏式折叠支架，支持横竖屏摆放，方便用户观看视频及进行视频通话。同时保留相机控制按键及挂绳孔，底部采用声音导流结构，可将扬声器声音引向手机正面。 该产品配备 38…",
+      "summary_status": "excerpt",
+      "fetched_at": "2027-01-02T06:01:12Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-eeef627119473fe54eaf",
+      "title": "继格力、小米之后，美的宣布家用空调提供 10 年免费包修、整机配件人工全免",
+      "published": "2027-01-02T01:23:20Z",
+      "company": "小米",
+      "companies": [
+        "小米"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/050/868.htm",
+      "summary": "IT之家 1 月 2 日消息，美的官方昨日（1 日）宣布，2027 年 1 月 1 日起，美的空调服务全面升级，挂机、柜机、一拖二壁挂式家用空调 10 年免费包修。 整机免费：内外机及管路等所有部件 配件免费：原厂配件 人工免费：上门费、远程费、维修人工费等 2027 年 1 月 1 日起安装的“美的”品牌挂机、柜机、一拖二壁挂式家用空调即可享受 10 年免费包修，包修期内，因产品原因出现的故障，上门费、备件费、人工费、远程费、高空作业费等，全部免收。 包修期从安装完结之日起算，用户可直接查询电子包修卡查看详情。美的特别提醒，空调纸质说明书上仍然可能印着“6 年”，因购买日期在调整后，按新政策执行，以电子包修卡结果为准。 IT之家注意到，2021 年 3 月，格力宣布为家用空调提供 10 年免费包修服务；202…",
+      "summary_status": "excerpt",
+      "fetched_at": "2027-01-02T06:01:12Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-00cf4914436f32d22341",
+      "title": "苹果刀法再现？iOS 27.4 Beta 代码显示 iPhone 18 标准版 / 18e 可能砍掉相机控制按钮电容触控功能",
+      "published": "2027-01-02T00:58:10Z",
+      "company": "苹果",
+      "companies": [
+        "苹果"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [],
+      "associated_companies": [],
+      "company_match_basis": "headline",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/050/863.htm",
+      "summary": "IT之家 1 月 2 日消息，消息源 @itspdfu 在挖掘苹果 iOS 27.4 Beta 首个测试版固件时，发现苹果悄悄为相机控制按钮（Camera Control）新增一项检测代码，会在应用尝试为相机控制按钮添加自定义控制功能之前，先检查该按钮是否支持触控感应。作为参考，iOS 27.3 仅检查设备是否配备相机控制按钮，并不进一步判断其是否具备电容触控能力。 IT之家获悉，早期有消息称苹果 iPhone 18 Pro 系列手机将取消相机控制按钮的电容触控功能，然而最终相应机型并未砍掉此类配置。不过如今 iOS 27.4 Beta 首个测试版却新增了按钮检测代码，这暗示着苹果今年（2027 年）上半年发布的 iPhone 18 标准版 / 18e 机型可能会率先取消掉相应电容触控功能。 从产品设计角度来看…",
+      "summary_status": "excerpt",
+      "fetched_at": "2027-01-02T06:01:12Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
+      "id": "rss-1bccede9f8311bd0dc83",
+      "title": "马斯克：同行就该互帮互助，我不介意对手用 Grok 5 搞 AI 研发",
+      "published": "2027-01-02T00:45:32Z",
+      "company": "人物热点",
+      "companies": [
+        "人物热点"
+      ],
+      "source": "IT之家",
+      "source_id": "ithome",
+      "publisher_id": "ithome",
+      "people": [
+        "马斯克"
+      ],
+      "associated_companies": [
+        "特斯拉"
+      ],
+      "company_match_basis": "person_affiliation",
+      "source_type": "media_rss",
+      "url": "https://www.ithome.com/1/050/862.htm",
+      "summary": "IT之家 1 月 2 日消息，能否拿别家的 AI 改进自家的 AI？硅谷最近围绕这一问题争论不休。最近，埃隆 · 马斯克也加入了讨论。 北京时间 1 日凌晨，马斯克透露，即便用户拿 Grok 5 去研究与 SpaceX 存在竞争关系的 AI，SpaceX 也不会对模型加以限制。“重要的是，Grok 5 在帮助大家开展 AI 和超级智能（SI）研发方面，丝毫没有被刻意削弱，而且这方面的成绩位居全球第一。特斯拉开放了所有专利，SpaceX 甚至愿意为与自己直接竞争的卫星星座提供发射服务。道理是一样的，我们相信同行之间就应该相互帮助。” Anthropic 上月宣布，从下一代 Claude Opus 开始，如果用户想研究如何从零开始训练模型，Claude 将拒绝提供帮助。 据IT之家了解，Anthropic 宣称此举…",
+      "summary_status": "excerpt",
+      "fetched_at": "2027-01-02T06:01:12Z",
+      "kind": "rss",
+      "report_type": "report"
+    },
+    {
       "id": "rss-466512821ae5bd0abe10",
       "title": "第三方开发者让苹果芯片 Mac 时隔多年重获外接显卡支持，M4 Mac mini + 英伟达 RTX PRO 6000 跑分逼近 M5 Ultra",
       "published": "2027-01-01T15:16:02Z",
@@ -189,7 +325,7 @@
       "url": "https://www.ithome.com/1/050/841.htm",
       "summary": "IT之家 1 月 1 日消息，自从苹果 2020 年开始逐渐用 Apple Silicon 替代英特尔 CPU 后，苹果就为 macOS 移除了其原生外接显卡的能力（最新 macOS 27 不再支持任何英特尔机型）。现在，有开发者借助第三方显卡驱动，成功让搭载 Apple Silicon 芯片的 Mac 实现外接显卡（eGPU）支持。 当地时间 2026 年 12 月 31 日，美国开发者 Jeff Geerling 在个人博客发布了其 Windfall 项目，并展示了外置显卡在 Mac 上的实际运行效果。 与此前只能用于部分 AI 计算任务的方案不同，该项目还支持通过外置显卡渲染 macOS 桌面、硬件视频编解码以及多显示器输出。 在此之前，苹果 Mac 仅有配备雷雳 3（Thunderbolt 3）接口且运…",
       "summary_status": "excerpt",
-      "fetched_at": "2027-01-01T23:32:57Z",
+      "fetched_at": "2027-01-02T06:01:12Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -763,7 +899,7 @@
       "url": "https://www.ifanr.com/1706080",
       "summary": "依旧力大飞砖 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2027-01-01T23:32:57Z",
+      "fetched_at": "2027-01-02T06:01:12Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -830,7 +966,7 @@
       "url": "https://www.ifanr.com/1705951",
       "summary": "云备份，来得有点晚 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2027-01-01T23:32:57Z",
+      "fetched_at": "2027-01-02T06:01:12Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1032,7 +1168,7 @@
       "url": "https://www.ifanr.com/1705974",
       "summary": "用 iPhone，给 iPhone 写 App #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2027-01-01T23:32:57Z",
+      "fetched_at": "2027-01-02T06:01:12Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1254,7 +1390,7 @@
       "url": "https://www.ifanr.com/1705642",
       "summary": "手机「养老」也有代价 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "summary_status": "source",
-      "fetched_at": "2027-01-01T23:32:57Z",
+      "fetched_at": "2027-01-02T06:01:12Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -1637,7 +1773,7 @@
       "url": "http://www.geekpark.net/news/376182",
       "summary": "一直以来，关于 AI 手机的构想有很多，但其中有一个非常经典的，也是最古老的构想是，现有的应用商店，这套范式将不复存在，取而代之的是，AI 将根据每个人的需求，一句话帮你生成 App。 这种看似乌托邦的设想，其实一直有一个假设前提，手机厂商会主动开放生态给 AI 能力供应商。现实也确实卡在了这一点，目前，手机厂商对于第三方侧载应用基本上都处于严防死守的状态，尤其是素有封闭生态花园之称的 iOS 与 App Store 生态，这一点直接决定了几乎所有 iOS 用户都不可能体验到类似安卓上那样快速构建 APP、快速迭代的体验；用手机直接编辑、生成自己独属的 APP，更是天方夜谭。 但这一点随着 OpenAI 的新功能发布，似乎迎来了一些转机。 12 月 29 日凌晨，OpenAI 的开发者账号 OpenAI Dev…",
       "summary_status": "excerpt",
-      "fetched_at": "2027-01-01T23:32:57Z",
+      "fetched_at": "2027-01-02T06:01:12Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -2378,7 +2514,7 @@
       "url": "http://www.geekpark.net/news/376141",
       "summary": "头图来源：OpenAI 官网 在爆出实验大模型「结婚生女儿」的奇闻之后，OpenAI 顺势推出了新模型。 当地时间 12 月 21 日，OpenAI 正式推出面向企业和科研机构的前沿合作计划 OpenAI Voyager，并同步发布了该计划下的首个模型——GPT-Ada。 OpenAI 推出 OpenAI Voyager，发布 GPT-Ada｜图片来源：X 这个以历史上第一位程序员 Ada Lovelace 命名的模型，定位显著高于 OpenAI 目前公开发售的最强旗舰 GPT-6.3 Astra。 和 OpenAI 以往的新模型发布不同，它采取严格的邀请制，首批名单包括 AMD、Epic Games、Shopify、Higgsfield 和 Diode Computers 等大公司。 从官网放出的实测来看，G…",
       "summary_status": "excerpt",
-      "fetched_at": "2027-01-01T23:32:57Z",
+      "fetched_at": "2027-01-02T06:01:12Z",
       "kind": "rss",
       "report_type": "report"
     },
@@ -4983,74 +5119,6 @@
       "summary": "IT之家 12 月 26 日消息，安全研究团队 Calif 于 12 月 24 日发布研究，称苹果近日修复的 TLS 漏洞（CVE-2026-114015）不仅能用于窃听网络流量，还能被用来攻击隔空投送（AirDrop），苹果公司在 iOS 27.3.1 版本中已部分修复。 根据该团队分享的攻击演示，无需受害者操作，攻击者把恶意文件发到 iPhone 上并让它自动打开，即使隔空投送设置为默认的“仅限联系人”也无济于事。 在演示中，研究人员用一台笔记本向运行 iOS 27.3、AirDrop 设为“仅限联系人”的 iPhone 18 Pro 发送了一张圣诞贺卡 PDF。 手机把笔记本当成机主本人的设备，不弹提示就接收并打开了文件。完整攻击链共五环：冒充机主、自动接收并打开 PDF、利用 PDF 查看器漏洞、逃出沙…",
       "summary_status": "excerpt",
       "fetched_at": "2026-12-26T12:55:46Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-ab01919508fbd0ec987d",
-      "title": "苹果美国开放圣诞退货通道：无需送礼人出面，收礼人可退货换礼品卡",
-      "published": "2026-12-26T05:28:13Z",
-      "company": "苹果",
-      "companies": [
-        "苹果"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/047/867.htm",
-      "summary": "IT之家 12 月 26 日消息，科技媒体 MacRumors 今天（12 月 26 日）发布博文，报道称苹果公司在美国开放礼品退货通道，用户如果在圣诞节期间收到不需要的苹果产品（购买渠道来自苹果官网），不需要通过送礼人代为退货，可以直接退回苹果换取礼品卡。 本次活动限于 11 月 6 日至 12 月 25 日期间购买或收到的礼物，最晚可在 1 月 8 日前退回。 IT之家访问苹果在美国专门设置的礼品退货页面，有产品序列号、订单号（或者包装盒上的 UPC 码），即可为通过苹果在线商店购买的大多数产品发起退货。 提交信息后，苹果会提供预付运费的运单。用户可自行打印，再预约快递公司上门取件，或把包裹送到快递网点。苹果收到退货后，会向用户发送电子 Apple 礼品卡邮件。 如果礼物购自苹果零售店，用户可以带着商品前往…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-26T05:47:15Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-9365c35c89cd09bb6200",
-      "title": "Skeuse 项目新进展：苹果 iPhone 6s/Plus 也能够运行 iOS 6.1.4",
-      "published": "2026-12-26T02:50:57Z",
-      "company": "苹果",
-      "companies": [
-        "苹果"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/047/812.htm",
-      "summary": "IT之家 12 月 26 日消息，开发者 Snowdev9909 宣布进一步扩展旗下 Skeuse 项目，让 iPhone 6s/6s Plus 也能够运行 iOS 6.1.4。 相应项目提供了 GUI 安装工具，支持 Linux 和 macOS 平台，用户可以自行通过快捷工具将 iOS 6 安装到 iPhone SE/6s/6s Plus 上，IT之家附地址（https://github.com/KiwiOnGit/SkeuseManager）。 据介绍，该项目并非直接将 iPhone 5 的 iOS 6 固件移植到 iPhone SE，而是采用了经过大幅修改的 iPhone SE iOS 10.2.1 内核，并搭配从 iPhone 5 的 iOS 6 系统中移植、修改的用户态组件实现。 功能方面，目前 iP…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-26T05:47:15Z",
-      "kind": "rss",
-      "report_type": "report"
-    },
-    {
-      "id": "rss-6f59a58c8659cddc165c",
-      "title": "SU7/N90/N70 拿下“销量第一”！雷军回顾 2026 小米汽车发展：这一年很忙，充实且有意义",
-      "published": "2026-12-26T00:51:34Z",
-      "company": "小米",
-      "companies": [
-        "小米"
-      ],
-      "source": "IT之家",
-      "source_id": "ithome",
-      "publisher_id": "ithome",
-      "people": [
-        "雷军"
-      ],
-      "associated_companies": [],
-      "company_match_basis": "headline",
-      "source_type": "media_rss",
-      "url": "https://www.ithome.com/1/047/787.htm",
-      "summary": "IT之家 12 月 26 日消息，小米董事长兼 CEO 雷军昨日（12 月 25 日）发布长微博，回顾 2026 年小米汽车发展历程，并总结说：“这一年很忙，但充实且有意义”。 在今天发布的微博中，雷军还向各位粉丝问早安，并附上了一张黑河的天气截图。 在该微博中，雷军回顾了小米汽车 2026 年的发展历程，产品方面，新一代 SU7 完成中期改款，拿下今年 20 万元以上轿车销量第一。小米今年 5 月发布 YU7 GT 和 YU7 标准版，其中 YU7 GT 成为纽北最速 SUV。 小米澎程系列上市后，与 SU7、YU7 驾驶系列一起，形成两大产品系列，覆盖不同的用车需求。 销量方面，过去两个月，小米汽车单月交付量连续超过 5 万辆。N90 在大型 SUV 中销量第一，N70 系列在中大型增程 SUV 中销量第一…",
-      "summary_status": "excerpt",
-      "fetched_at": "2026-12-26T05:47:15Z",
       "kind": "rss",
       "report_type": "report"
     }
